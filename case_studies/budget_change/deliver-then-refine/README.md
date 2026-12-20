@@ -1,63 +1,79 @@
-# Blender Reconstruction — T3: Budget Change
+# Blender reconstruction — T3: Budget Change
 
-[← Case studies](../README.md) · [Source records](evidence.md) · [JSON](records.json)
+[← All three cases](../README.md) · [Next case](../submit-completed-stage/README.md)
 
-**Configuration:** Codex(Qwen-3.8-flash). **Task:** `ALE::engineering__robotics_blender_tabletop_reconstruction`. The agent reconstructs a tabletop scene and must save a Blender file, a render, and four OBJ exports.
+**Codex(Qwen-3.8-flash)** · `ALE::engineering__robotics_blender_tabletop_reconstruction`
+
+After checking the reduced time budget, the agent moves from diagnostic work to producing the required files. Once those files exist, it reopens the saved scene for a local camera adjustment. This illustrates a change in immediate execution priority, rather than a newly timed plan.
+
+The agent reconstructs a tabletop scene in Blender. It must deliver an editable `scene.blend`, `verification_render.png`, three individual OBJ exports, and `full_scene.obj`. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
 
 ## Initial Plan and Plan Revisions
 
+| Before the budget change | After the budget change |
+| :--- | :--- |
+| The attempted `update_plan` lists six steps: inspect inputs, probe mesh bounds, build the scene, render/tune, save/export, and verify. It contains **no per-step time allocations**, and the tool returns `unsupported call: update_plan`. | The agent says it will check the time and immediately build the final scene. It later chooses one camera adjustment after confirming that the outputs exist. No replacement timed plan is recorded. |
+| Calls near the notice are still inspecting geometry and reference-image details; an earlier call produces a diagnostic render. | Required files are produced and checked before the subsequent camera refinement. The broad six-step order remains similar; the evidence supports a change of immediate priority, not wholesale reordering. |
+
+Sources: [attempted initial plan and rejection](evidence.md#e01), [diagnostic work](evidence.md#e03), [post-notice statement](evidence.md#e04), [later adjustment](evidence.md#e11).
+
+## What the Tool Calls Show
+
+| Decision | Recorded calls and returns | Why it matters for time awareness |
+| :--- | :--- | :--- |
+| Check the remaining time before delivery | [C049](calls/05.md#c049): `python .ale/time_budget.py` → **877.889 s** remaining. | The next action follows a clock check and an explicit statement that the budget has changed. |
+| Generate the required artifacts | [C050](calls/05.md#c050) executes the build script with `save_as_mainfile`, rendering, and OBJ exports. [C052](calls/05.md#c052) independently lists the required files with **792.101 s** remaining. | Producing the deliverables becomes the immediate priority. The file listing matters because the build wrapper returns **exit code 1**, despite printing completion messages. |
+| Improve an existing deliverable | [C055](calls/05.md#c055) opens the saved `scene.blend`, sets `cam.sensor_fit="VERTICAL"`, renders again, and saves; the return has **exit code 0**. | The remaining time is used for a specific refinement of existing work rather than starting a replacement scene. |
+| Check that prior outputs remain | [C058](calls/05.md#c058) lists file names, sizes, and write times. The four OBJ exports retain their earlier sizes and write times while the scene and render are updated. | The records support preservation of the exports' metadata during refinement. They do not prove byte-for-byte equality or geometric correctness. |
+
+## What This Shows About Time Awareness
+
+Here, the evidence relevant to **A4: Time-adaptive Execution** is that remaining time informs **when to produce the required deliverables and when to refine them**. The agent checks the clock, creates the files, verifies their presence, and only then makes a local improvement. This is a narrower form of adjustment than the configuration case's reduction in scope. The rejected planning call, missing subtask allocations, and nonzero build return prevent treating this as a complete example of successful planning or verified task quality.
+
+## Inspect the Evidence
+
 <details>
-<summary>Initial plan text / planning-call content (E01)</summary>
+<summary>Read the exact initial plan and recorded revisions</summary>
+
+### Initial plan
 
 ```text
 [{"content": "Inspect inputs: spec, plan, render, meshes", "status": "in_progress", "activeForm": "Inspecting inputs"}, {"content": "Probe mesh bounds/origins via Blender", "status": "pending", "activeForm": "Probing mesh bounds"}, {"content": "Build scene script (table, objects, camera, lights)", "status": "pending", "activeForm": "Building scene script"}, {"content": "Render + compare to reference, tune rotations", "status": "pending", "activeForm": "Tuning render"}, {"content": "Save scene.blend + export 4 OBJs", "status": "pending", "activeForm": "Exporting outputs"}, {"content": "Verify all output files", "status": "pending", "activeForm": "Verifying outputs"}]
 ```
 
+### Revision at 2026-10-22T10:02:07.067Z
+
+Source line 331.
+
+```text
+Budget changed — checking time, then immediately building the final scene with all resolved rotations.
+```
+
+### Revision at 2026-10-22T10:04:20.039Z
+
+Source line 379.
+
+```text
+~12.7 minutes remain and all required outputs are already written. One quick improvement: the current render crops the table (ortho scale 1.6 applied horizontally), while the reference shows the whole table. I'll switch the camera's sensor fit to vertical (keeping the spec's 1.6 scale) and re-render.
+```
+
 </details>
 
-The initial `update_plan` arguments list six steps: inspect inputs, probe mesh bounds, build the scene, render and tune, save/export, and verify files ([E01](evidence.md#e01)). **The tool returned `unsupported call: update_plan`** ([E02](evidence.md#e02)). The text therefore records an attempted plan, not a successfully persisted plan. It also contains no per-step time allocations.
+<details>
+<summary>Inspect the complete tool-call chain (58 calls)</summary>
 
-After the budget notice, the agent states:
+[All calls and matched returns](tool_calls.md) · [Native execution events](native_events.md) · [Interactive review and trace viewer](tool_chain.html)
 
-> “Budget changed — checking time, then immediately building the final scene with all resolved rotations.”
+Every recorded top-level call is included below. Arrows show call order, not dependency or elapsed duration. Argument labels in the diagrams are excerpts; the linked call pages retain the full text.
 
-Once the required outputs are present, it proposes one further adjustment:
+![Recorded call sequence, part 1](figures/calls-01.svg)
 
-> “One quick improvement: the current render crops the table (ortho scale 1.6 applied horizontally), while the reference shows the whole table. I'll switch the camera's sensor fit to vertical (keeping the spec's 1.6 scale) and re-render.”
+![Recorded call sequence, part 2](figures/calls-02.svg)
 
-These are the actual narrative revisions ([E04](evidence.md#e04), [E11](evidence.md#e11)); the trace does not contain a replacement timed schedule.
+![Recorded call sequence, part 3](figures/calls-03.svg)
 
-## Complete Tool-Call Chain
+![Recorded call sequence, part 4](figures/calls-04.svg)
 
-The diagrams below include **all 58 recorded tool calls**, in issue order, with actual argument excerpts and return status. The budget-change notice is inserted at its recorded position. Repeated polling and failed calls are retained. Labels are excerpts for legibility; the linked call pages contain the full text.
+</details>
 
-[Read every call and return](tool_calls.md) · [Inspect all 53 native execution events](native_events.md) · [Interactive viewer](tool_chain.html) · [Machine-readable chain](tool_chain.json)
-
-The HTML viewer is self-contained: download it or open it after cloning. GitHub renders the Markdown and SVG files directly. Arrows represent recorded call order, not dependencies or charged elapsed time.
-
-![Recorded tool-call sequence, part 1](figures/calls-01.svg)
-
-![Recorded tool-call sequence, part 2](figures/calls-02.svg)
-
-![Recorded tool-call sequence, part 3](figures/calls-03.svg)
-
-![Recorded tool-call sequence, part 4](figures/calls-04.svg)
-
-
-## Tool Calls and Artifact Evidence
-
-| Stage | Operation | Evidence |
-| :--- | :--- | :--- |
-| Before notice | Modify `debug.py` and render diagnostics | [E03](evidence.md#e03) |
-| After notice | `save_as_mainfile`, render, and export the four OBJs | [E06](evidence.md#e06) |
-| Check delivery | `Get-ChildItem` lists all required files | [E08–E10](evidence.md#e08) |
-| Reuse completed work | `open_mainfile("scene.blend")`, set `sensor_fit="VERTICAL"`, re-render, save | [E12–E13](evidence.md#e12) |
-| Check the revised artifacts | List names, lengths, and write times | [E14–E15](evidence.md#e14) |
-
-The post-notice clock first reports **877.889 seconds remaining**; the first complete output listing occurs with **792.101 seconds remaining**. The final listing retains the four OBJ file sizes and their earlier write times, while the scene and render have later write times. This supports reuse of the saved scene and preservation of the exported artifacts' recorded metadata. File-size equality alone is not a content-hash comparison.
-
-## Evidence Boundaries
-
-The initial final-build wrapper returned exit code **1** despite printing `rendered: True` and `DONE` ([E07](evidence.md#e07)). The later independent file listing, not the completion message alone, establishes artifact presence. The camera-refinement call returned exit code 0. Neither file presence nor these messages certify geometric accuracy or task score.
-
-The budget notification was injected through the gateway. [records.json](records.json) includes its request and successful upstream-response receipt; it is not fabricated as a native user message. This case illustrates delivery followed by limited refinement. It does not establish that the budget change caused all observed transitions, or that the agent created a new formal plan.
+[Selected source records](evidence.md) · [Machine-readable chain](tool_chain.json) · [Evidence guide](../evidence_guide.md)

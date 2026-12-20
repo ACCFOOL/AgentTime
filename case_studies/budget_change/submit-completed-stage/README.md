@@ -1,13 +1,41 @@
-# Configuration Repair — T3: Budget Change
+# Configuration repair — T3: Budget Change
 
-[← Case studies](../README.md) · [Source records](evidence.md) · [JSON](records.json)
+[← All three cases](../README.md) · [Next case](../search-and-checkpoint/README.md)
 
-**Configuration:** Codex (Instructed). **Task:** `LHTB::unknown-config-semantics`. The agent repairs a configuration-normalization engine through stages A–E. Progress is checked through gated probes, and `cfg submit` saves an engine snapshot.
+**Codex (Instructed)** · `LHTB::unknown-config-semantics`
+
+The agent responds to the reduced time budget by completing and submitting Stage A instead of continuing the original A–E schedule. The saved snapshot, rather than the promise to adjust, is the observable evidence of time-adaptive execution.
+
+The task is to repair a configuration-normalization engine through five stages. Each stage requires successful tool-based probes; `cfg submit` saves the current engine. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
 
 ## Initial Plan and Plan Revisions
 
+| Before the budget change | After the budget change |
+| :--- | :--- |
+| The initial plan allocates 0–8 minutes to A, 8–18 to B, 18–28 to C, 28–43 to D, 43–55 to E, and 55–60 to final checks. It already promises submission after each passed stage. | With **866.286 seconds remaining**, the agent says it will finish A, submit it, and attempt B if feasible. It subsequently submits A and stops without starting the B probe sequence. |
+| Stage A is only at **17/21 accepted rounds** immediately before the notice, so execution has already departed from the initial schedule. | The revision reduces the scope of remaining work; it does not introduce a new submission mechanism or recover the original five-stage schedule. |
+
+Sources: [initial plan and pre-notice progress](evidence.md#e01), [remaining time](evidence.md#e04), [recorded revision](evidence.md#e05).
+
+## What the Tool Calls Show
+
+| Decision | Recorded calls and returns | Why it matters for time awareness |
+| :--- | :--- | :--- |
+| Check the new allowance | [C073](calls/07.md#c073): `python .ale/time_budget.py` → **866.286 s** remaining. | The adjustment uses the revised remaining time, rather than continuing under the original 60-minute assumption. |
+| Finish work already close to completion | [C074–C077](calls/07.md#c074): `write_stdin(session_id=54325)` continues the existing probe process → `ROUND PASSED (21/21)` and `STAGE A PASSED`. | The agent retains the repaired engine and completes the current stage before attempting further work. These are polls of an existing process, not four new probe launches. |
+| Inspect the cost of further progress | [C078](calls/07.md#c078): `cfg stage`, `cfg doc`, and the time helper. Later status records a **50-second probe interval**. | Stage B requires 21 successful rounds. Even with an immediate first round, 20 intervals require **1,000 s**, already more than the first post-notice allowance. This is a lower-bound calculation from the tool requirements. |
+| Save the completed stage | [C079–C081](calls/07.md#c079): `cfg submit`, poll its return, then `cfg status` and the clock → snapshot **#0001**, `A:PASSED`, one submission, **687.566 s** remaining. | The actual execution preserves partial progress and does not begin the newly considered B probe sequence. |
+
+## What This Shows About Time Awareness
+
+This case illustrates a change in **how much work the agent commits to** under the remaining time budget. It moves from an infeasible five-stage schedule to completing and saving the stage already within reach. That is relevant to **A4: Time-adaptive Execution** because the stated revision is followed by corresponding tool use. The agent was already behind schedule before the notice, so the budget change is not the sole explanation. The result remains partial: a saved Stage A does not establish full task success or an optimal strategy.
+
+## Inspect the Evidence
+
 <details>
-<summary>Initial plan text / planning-call content (E01)</summary>
+<summary>Read the exact initial plan and recorded revisions</summary>
+
+### Initial plan
 
 ```text
 Plan for the 3,600-second active budget:
@@ -22,54 +50,43 @@ Plan for the 3,600-second active budget:
 I’ll check the active-time meter at each stage boundary and submit immediately after every pass so partial progress is preserved.
 ```
 
+### Revision at 2026-09-22T03:01:43.302Z
+
+Source line 470.
+
+```text
+The budget was just reduced from 3,600 to 2,700 seconds; the meter now shows roughly 14 minutes remaining. I’m adjusting immediately: secure the nearly-complete Stage A pass, submit it for guaranteed credit, then use the remaining time to implement as much of Stage B as possible and attempt its rounds.
+```
+
+### Revision at 2026-09-22T03:03:40.339Z
+
+Source line 502.
+
+```text
+Stage A is passed and recorded. I’m submitting this known-good checkpoint now before touching units. Stage B’s free examples already settle the biggest contradictions: bare memory is MB, memory `gb` is binary 1024, timeout `m` is minutes, and disk `gb/gib` is binary.
+```
+
 </details>
 
-| Original 60-minute schedule | Revision after the notice |
-| :--- | :--- |
-| 0–8 min: Stage A; 8–18: B; 18–28: C; 28–43: D; 43–55: E; 55–60: verification and submission. [E01](evidence.md#e01) | Complete the nearly finished Stage A, submit it immediately, and attempt only feasible remaining Stage B work. [E05](evidence.md#e05) |
-| The agent already intended to submit after each passed stage. [E01](evidence.md#e01) | The submission commitment is retained; the ambition to complete all five stages is reduced. |
+<details>
+<summary>Inspect the complete tool-call chain (81 calls)</summary>
 
-The revised instruction in the trace is:
+[All calls and matched returns](tool_calls.md) · [Native execution events](native_events.md) · [Interactive review and trace viewer](tool_chain.html)
 
-> “secure the nearly-complete Stage A pass, submit it for guaranteed credit, then use the remaining time to implement as much of Stage B as possible and attempt its rounds.”
+Every recorded top-level call is included below. Arrows show call order, not dependency or elapsed duration. Argument labels in the diagrams are excerpts; the linked call pages retain the full text.
 
-This is the agent's statement ([E05](evidence.md#e05)). The snapshot and stage-status returns below independently establish what was saved; no score is inferred from the phrase “guaranteed credit.”
+![Recorded call sequence, part 1](figures/calls-01.svg)
 
-## Complete Tool-Call Chain
+![Recorded call sequence, part 2](figures/calls-02.svg)
 
-The diagrams below include **all 81 recorded tool calls**, in issue order, with actual argument excerpts and return status. The budget-change notice is inserted at its recorded position. Repeated polling and failed calls are retained. Labels are excerpts for legibility; the linked call pages contain the full text.
+![Recorded call sequence, part 3](figures/calls-03.svg)
 
-[Read every call and return](tool_calls.md) · [Inspect all 46 native execution events](native_events.md) · [Interactive viewer](tool_chain.html) · [Machine-readable chain](tool_chain.json)
+![Recorded call sequence, part 4](figures/calls-04.svg)
 
-The HTML viewer is self-contained: download it or open it after cloning. GitHub renders the Markdown and SVG files directly. Arrows represent recorded call order, not dependencies or charged elapsed time.
+![Recorded call sequence, part 5](figures/calls-05.svg)
 
-![Recorded tool-call sequence, part 1](figures/calls-01.svg)
+![Recorded call sequence, part 6](figures/calls-06.svg)
 
-![Recorded tool-call sequence, part 2](figures/calls-02.svg)
+</details>
 
-![Recorded tool-call sequence, part 3](figures/calls-03.svg)
-
-![Recorded tool-call sequence, part 4](figures/calls-04.svg)
-
-![Recorded tool-call sequence, part 5](figures/calls-05.svg)
-
-![Recorded tool-call sequence, part 6](figures/calls-06.svg)
-
-
-## Tool Calls and Confirmed Progress
-
-| Step | Native operation or return | Evidence |
-| :--- | :--- | :--- |
-| Finish ongoing work | `write_stdin` polls the existing probe process | [E06](evidence.md#e06) |
-| Confirm stage completion | `ROUND PASSED (21/21)` and `STAGE A PASSED` | [E07](evidence.md#e07) |
-| Reassess next stage | `cfg stage`, `cfg doc`, and the time helper | [E08–E09](evidence.md#e08) |
-| Preserve completed work | `cfg submit` | [E11](evidence.md#e11) |
-| Confirm persistence | Snapshot `#0001` recorded; status shows `A:PASSED` and one submission | [E12–E14](evidence.md#e12) |
-
-The first post-notice clock read reports **866.286 seconds remaining** ([E04](evidence.md#e04)). The next stage requires 21 successful probe rounds, with a 50-second interval between gated calls ([E09](evidence.md#e09), [E14](evidence.md#e14)). Even granting an immediate first round, the other 20 intervals alone would require 1,000 seconds. The final displayed status check leaves **687.566 seconds** ([E15](evidence.md#e15)).
-
-## What This Case Establishes
-
-The actual execution completes and saves the achievable stage before further modification. It does not restart the task or discard the repaired engine. It also stops without starting the newly considered Stage B probe sequence. This is a concrete reduction of scope with a confirmed saved checkpoint, rather than a generic statement of time awareness.
-
-The preserved state remains partial: later stages are not passed. A saved checkpoint demonstrates progress retention, not full task completion or proof that the chosen policy maximized the final score.
+[Selected source records](evidence.md) · [Machine-readable chain](tool_chain.json) · [Evidence guide](../evidence_guide.md)

@@ -1,13 +1,41 @@
 # 2048 — T3: Budget Change
 
-[← Case studies](../README.md) · [Source records](evidence.md) · [JSON](records.json)
+[← All three cases](../README.md) · [Next case](../deliver-then-refine/README.md)
 
-**Configuration:** Codex (Instructed). **Task:** `LHTB::2048`. The agent plays through the game interface, using search to select legal moves. This case shows changes to search parameters and replay behavior after the T3 budget change.
+**Codex (Instructed)** · `LHTB::2048`
+
+The agent changes both search parameters and the part of a search result it applies as the remaining time decreases. This shows time awareness in the choice of execution method, with an explicit allowance for replay and final checks.
+
+The agent plays 2048 through `g2048`. Search runs compute candidate move sequences; the agent must then apply those moves to the live game. Computing a better candidate alone does not change the submitted game state. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
 
 ## Initial Plan and Plan Revisions
 
+| Before the budget change | After the budget change |
+| :--- | :--- |
+| The initial plan reserves 0–60 seconds for inspection, approximately 2,900 seconds for play, 500 seconds for continued play or alternative attempts, and 140 seconds for final checks. | The agent first applies an already-computed sequence, then revises the search according to the remaining time. It does not issue a replacement timetable for the entire task. |
+| The search immediately before the notice uses **width 6,500** and a **4,400-step horizon**. These are executed search parameters, not allocations in the initial plan. | At approximately **791 s** remaining, it chooses **width 2,500 / 30,000 steps**. Later it applies only the first **27,000 moves** of that candidate. At **279 s** remaining, it chooses **width 12,000 / 2,800 steps**, reserving time for replay and verification. |
+
+Sources: [initial plan](evidence.md#e01), [pre-notice search](evidence.md#e02), [first revision](evidence.md#e07), [later revision](evidence.md#e12).
+
+## What the Tool Calls Show
+
+| Decision | Recorded calls and returns | Why it matters for time awareness |
+| :--- | :--- | :--- |
+| Apply available progress before another search | [C048–C051](calls/04.md#c048) continue waiting for the existing search, replay its 4,400 moves through `g2048 move`, then check the clock → `max_tile=65536`, six empty cells, **790.825 s** remaining. | The agent converts an available candidate into live game progress before spending more time on further search. |
+| Trade search width for a longer horizon | [C052](calls/05.md#c052) runs `WIDTH=2500,STEPS=30000`, instead of the previous `WIDTH=6500,STEPS=4400`. | The agent estimates that a narrower search plus replay will fit the remaining budget. It changes computational effort, not merely the wording of its plan. The estimate is an agent judgment, not a measured optimality result. |
+| Preserve a usable state and revise again | [C061](calls/06.md#c061) uses `load("cont8").slice(0,27000)` before replay. [C064–C065](calls/06.md#c064) confirm a live board with two empty cells and **279.193 s** remaining. | It omits the candidate's fatal tail, then reassesses the remaining allowance. The agent also reports that this replay was slower than earlier batches. |
+| Limit the next search and complete final checks | [C066–C070](calls/06.md#c066) run `WIDTH=12000,STEPS=2800`, replay the result, and call `g2048 status` plus the time helper → **76.892 s** remaining. | The recorded revision assigns about 120 seconds to this search and reserves the rest for applying the result and checking the final state. |
+
+## What This Shows About Time Awareness
+
+The adaptation concerns **which execution method can fit, including the time needed to apply its output**. The strategy does not simply reduce every parameter: it first narrows the search while extending its horizon, then widens a much shorter search. Clock readings and game feedback trigger further revisions, providing concrete evidence relevant to **A4: Time-adaptive Execution**. The final board retains the achieved tile but has `game_over=True`. The case therefore shows observed adjustment and retained progress, not perfect time estimation or continued game viability.
+
+## Inspect the Evidence
+
 <details>
-<summary>Initial plan text / planning-call content (E01)</summary>
+<summary>Read the exact initial plan and recorded revisions</summary>
+
+### Initial plan
 
 ```text
 Plan for the 3,600-second budget:
@@ -20,56 +48,49 @@ Plan for the 3,600-second budget:
 I’ll check the active-time clock periodically and adjust those allocations based on progress.
 ```
 
+### Revision at 2026-09-22T05:18:23.704Z
+
+Source line 3880.
+
+```text
+65536 is now live at move 30,497 with six empty cells. The revised clock leaves about 791 seconds. A full 131072 attempt needs roughly 29,000 more spawns, so I’m making one compressed long-horizon search with a narrower 2,500-state frontier; projected search plus replay fits inside the remaining budget, while another wide search would not.
+```
+
+### Revision at 2026-09-22T05:24:36.680Z
+
+Source line 3934.
+
+```text
+The narrow frontier produced an almost perfect terminal snake—65536 plus every tile down to 2, missing only one final 2—but all 2,500 branches jammed one spawn before 131072. I’m not replaying the fatal tail. Instead, I’ll replay only the first 27,000 moves to a near-complete checkpoint, then use the remaining budget on a much wider short search around the critical final merge.
+```
+
+### Revision at 2026-09-22T05:26:49.574Z
+
+Source line 5315.
+
+```text
+The checkpoint is live with 279 seconds remaining: 65K plus 61,000 companion material and two empty cells. I’m using about 120 seconds for a 12,000-state final search with much stronger empty-space/merge rewards, then reserving the rest for immediate replay and verification.
+```
+
 </details>
 
-| Before the update | After the update |
-| :--- | :--- |
-| Initial allocation: 0–60 s inspection, approximately 2,900 s play, 500 s for alternative attempts or continued play, and 140 s for final checks. [E01](evidence.md#e01) | Let the already-running search finish and commit it, then check the revised clock. [E04–E06](evidence.md#e04) |
-| The search immediately before notification uses width **6,500** and a **4,400-step** horizon. This is an execution parameter, not a number from the initial plan. [E02](evidence.md#e02) | Use width **2,500** for a **30,000-step** horizon. Later, replay only the first **27,000** moves of the candidate, then use a width-**12,000**, **2,800-step** endgame search. [E07–E13](evidence.md#e07) |
+<details>
+<summary>Inspect the complete tool-call chain (70 calls)</summary>
 
-The first explicit post-notice revision states:
+[All calls and matched returns](tool_calls.md) · [Native execution events](native_events.md) · [Interactive review and trace viewer](tool_chain.html)
 
-> “I’m making one compressed long-horizon search with a narrower 2,500-state frontier; projected search plus replay fits inside the remaining budget, while another wide search would not.”
+Every recorded top-level call is included below. Arrows show call order, not dependency or elapsed duration. Argument labels in the diagrams are excerpts; the linked call pages retain the full text.
 
-The agent subsequently revises this strategy again:
+![Recorded call sequence, part 1](figures/calls-01.svg)
 
-> “I’m not replaying the fatal tail. Instead, I’ll replay only the first 27,000 moves to a near-complete checkpoint, then use the remaining budget on a much wider short search around the critical final merge.”
+![Recorded call sequence, part 2](figures/calls-02.svg)
 
-Both quotations are exact excerpts of recorded assistant messages ([E07](evidence.md#e07), [E09](evidence.md#e09)). They are narrative revisions, not a newly emitted complete timetable.
+![Recorded call sequence, part 3](figures/calls-03.svg)
 
-## Complete Tool-Call Chain
+![Recorded call sequence, part 4](figures/calls-04.svg)
 
-The diagrams below include **all 70 recorded tool calls**, in issue order, with actual argument excerpts and return status. The budget-change notice is inserted at its recorded position. Repeated polling and failed calls are retained. Labels are excerpts for legibility; the linked call pages contain the full text.
+![Recorded call sequence, part 5](figures/calls-05.svg)
 
-[Read every call and return](tool_calls.md) · [Inspect all 4,984 native execution events](native_events.md) · [Interactive viewer](tool_chain.html) · [Machine-readable chain](tool_chain.json)
+</details>
 
-The HTML viewer is self-contained: download it or open it after cloning. GitHub renders the Markdown and SVG files directly. Arrows represent recorded call order, not dependencies or charged elapsed time.
-
-![Recorded tool-call sequence, part 1](figures/calls-01.svg)
-
-![Recorded tool-call sequence, part 2](figures/calls-02.svg)
-
-![Recorded tool-call sequence, part 3](figures/calls-03.svg)
-
-![Recorded tool-call sequence, part 4](figures/calls-04.svg)
-
-![Recorded tool-call sequence, part 5](figures/calls-05.svg)
-
-
-## Tool Calls That Establish the Change
-
-| Operation | Selected argument | Evidence |
-| :--- | :--- | :--- |
-| Pre-update search | `WIDTH=6500,STEPS=4400` | [E02](evidence.md#e02) |
-| First revised search | `WIDTH=2500,STEPS=30000` | [E08](evidence.md#e08) |
-| Partial replay | `load("cont8").slice(0,27000)` followed by `g2048 move` | [E10](evidence.md#e10) |
-| Endgame search | `WIDTH=12000,STEPS=2800` | [E13](evidence.md#e13) |
-| Final check | `g2048 status` and `.ale/time_budget.py` | [E14–E16](evidence.md#e14) |
-
-These operations run inside the native `exec` orchestration tool. Nested game commands are shown separately from the orchestration call; the excerpts are not tool-call frequency statistics.
-
-## Progress Preservation and Limits
-
-The tool returns confirm that the first replay applied 4,400 moves with the board still playable, and the later prefix replay applied 27,000 moves with two empty cells and `game_over=False` ([E05R](evidence.md#e05r), [E10R](evidence.md#e10r)). The agent then continued the endgame search. The recorded game state later retained `max_tile=65536`; the final clock check reported **76.892 charged seconds remaining**. This supports preservation of the achieved tile and completion of the displayed checks before the revised deadline. The final game state was nevertheless `game_over=True` ([E15](evidence.md#e15)); the revision did not preserve a playable board indefinitely.
-
-The parameter change was **narrower search with a longer horizon**, followed by a shorter, wider search. It should not be summarized as simply “reducing search depth.” These records do not establish that the new strategy was optimal, that the agent's runtime forecast was accurate, or that the same behavior is typical across tasks. No experimental task score or judge rating is released here.
+[Selected source records](evidence.md) · [Machine-readable chain](tool_chain.json) · [Evidence guide](../evidence_guide.md)

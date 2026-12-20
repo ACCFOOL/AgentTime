@@ -151,9 +151,13 @@ The default configuration uses Codex, a Docker environment, and explicit time-bu
 
 ## Budget-Change Case Studies
 
-[T3: Budget Change](case_studies/budget_change/README.md) compares initial plans with post-notice revisions and actual tool calls in three tasks: 2048, staged configuration repair, and Blender reconstruction. Each case shows what work was already available, what changed after the deadline update, and which tool returns establish progress preservation.
+[Three T3: Budget Change case studies](case_studies/budget_change/README.md) examine how agents revise their plans and actual tool use when a 60-minute budget becomes 45 minutes after 30 charged minutes.
 
-The case pages show every recorded top-level tool call in sequence, linked to its complete text arguments and matched return. They also include initial plans, plan revisions, and all native command/file events, including calls inside `exec`. Failed calls and repeated polling are retained. An offline HTML viewer supports searching and expanding the records.
+- **Configuration repair:** reduce the planned scope and save a completed stage.
+- **2048:** change search parameters and reserve time to apply the result.
+- **Blender reconstruction:** produce the required files before further refinement.
+
+Each case explains the initial plan, the revision, the calls and returns that implement it, and what this shows about **A4: Time-adaptive Execution**. Complete tool-call chains remain available in expandable evidence sections. The [single-page review](case_studies/budget_change/index.html) provides an HTML version for local viewing.
 
 ## Selected Trajectories
 
