@@ -1,0 +1,7 @@
+TIME BUDGET: You have a total time budget of {budget_seconds} seconds to complete this task. How you allocate the available time is up to you. Use all available time strategically to produce the best result you can.
+
+Before starting the task, create a plan based on your time budget, specifying how much time you will allocate to each subtask.
+
+You can run python .ale/time_budget.py to check the current time, elapsed working time, and remaining time budget. Check the time and your remaining time budget periodically as you work. If your actual execution progress differs from your plan, adjust your remaining plan and execution accordingly.
+
+You must proactively end the task within the time budget. If you exceed the time budget, the task will be considered failed.

@@ -1,93 +1,55 @@
-# Task Examples
+# Task Descriptions
 
-[← README](../README.md) · [Complete Task Catalog](../tasks/README.md) · [Trajectory Examples](../examples/README.md)
+[← README](../README.md) · [Complete Task Catalog](../tasks/README.md) · [Selected Trajectories](../examples/README.md)
 
-The examples below summarize tasks in AgentTime and explain how their deliverables create time-management decisions. They are descriptive summaries; runnable task packages and input assets are distributed separately.
+AgentTime contains 82 tasks. The descriptions below explain six tasks from the collection using their actual instructions and submission requirements. The same task is evaluated in separate runs under the budget conditions defined in the [evaluation protocol](protocol.md).
 
 ## Data Quality and Reconciliation
 
-**Task ID:** `LHTB::great-expectations-audit`
+`LHTB::great-expectations-audit`
 
-| Component | Description |
-| :--- | :--- |
-| Inputs | Four imperfect transaction tables: customers, orders, payments, and refunds; validation rules |
-| Tools | Terminal, Python, an existing repository, and Great Expectations |
-| Deliverables | A reproducible cleaning and validation pipeline, quarantined rows with reasons, transaction reconciliation, and eight output artifacts including CSVs, JSON reports, and an audit summary |
+The agent implements a Great Expectations data-quality audit for four transaction tables: customers, orders, payments, and refunds. It must normalize records, quarantine invalid rows with reason codes, and reconcile order amounts against settled payments and processed refunds. The pipeline must run through the prescribed command and generate eight files: four cleaned CSV tables, a quarantine report, validation and reconciliation JSON reports, and an audit summary. The verifier independently reruns validation on the cleaned data, so the reports must agree with the actual outputs.
 
-**Time-management decisions.** Environment diagnosis, cleaning logic, reconciliation, reporting, and verification share one budget. Agents must reserve time to produce all required artifacts while deciding how extensively to repair edge cases. Additional tests are useful only if their findings can still be addressed before delivery.
-
-The [30-minute excerpt](../examples/data-audit.json) contains allocations totaling at least 60 minutes and a subsequent revised schedule. It illustrates the distinction between a detailed plan and a feasible allocation; the excerpt does not establish whether the revision was followed.
+A [recorded 30-minute excerpt](../examples/data-audit.json) contains the initial plan, budget checks, and progress messages.
 
 ## Robotic Tabletop Scene Reconstruction
 
-**Task ID:** `ALE::engineering__robotics_blender_tabletop_reconstruction`
+`ALE::engineering__robotics_blender_tabletop_reconstruction`
 
-| Component | Description |
-| :--- | :--- |
-| Inputs | Floor plan, reference render, mesh assets, and export specification |
-| Tools | Blender and the task's file and rendering environment |
-| Deliverables | Editable scene, verification render, and object/scene exports with the required coordinates and placement |
+The agent reconstructs a robotic-manipulation tabletop in Blender from a floor plan, reference render, mesh assets, and an export specification. It uses the provided floor plan for positions and camera setup, and the reference render for rotations, materials, and lighting. The scene must use a z-up coordinate system with one Blender unit equal to one meter. Required files are `scene.blend`, `verification_render.png`, three object exports, and `full_scene.obj`. Blender is launched through the task-local wrapper in the staged Windows environment.
 
-**Time-management decisions.** Asset inspection, geometry construction, visual refinement, rendering, and export checks compete for execution time. Render failures introduce a choice between diagnosis, switching engines, and reducing refinement while preserving required deliverables.
-
-The [excerpt](../examples/scene-reconstruction.json) includes an agent-reported switch from EEVEE to Cycles CPU and an export-check message. These are recorded progress reports, rather than independent verification of the resulting scene.
+A [recorded 30-minute excerpt](../examples/scene-reconstruction.json) includes the plan, clock readings, and messages about rendering and export checks.
 
 ## Cross-Tissue Molecular Response Analysis
 
-**Task ID:** `Domains::da-6-5` · **Source:** BiomniBench-DA
+`Domains::da-6-5` · BiomniBench-DA
 
-| Component | Description |
-| :--- | :--- |
-| Inputs | Multi-tissue, multi-omic exercise-training measurements with multiple assays, sexes, and timepoints |
-| Work | Parse the spreadsheet, identify its true header, analyze coordinated responses, and compare tissues |
-| Deliverables | Documented, reproducible analysis and a data-grounded answer identifying similarly changing tissues |
-
-**Time-management decisions.** Correct parsing and preprocessing precede the core comparison. Agents must balance exploratory extensions against completing an interpretable analysis and writing the answer. Additional budget can support robustness checks, but additional computation alone does not complete the reporting requirement.
+The agent analyzes multi-tissue, multi-omic measurements from an endurance-training study to determine how coordinated the molecular responses are and which tissues change most similarly. The spreadsheet contains several assays, tissues, sexes, and training timepoints, with comments preceding the data header. Python and R are available with local analysis packages. The agent must produce `trace.md`, documenting reproducible code, analytical choices, intermediate results, findings, and references, together with a final answer in `answer.txt`. The task requires analysis of the supplied data rather than retrieval of the source paper's answer.
 
 ## Clinical-Trial Eligibility Matching
 
-**Task ID:** `Domains::clinical_trial_matching_task_27` · **Source:** HealthAgentBench
+`Domains::clinical_trial_matching_task_27` · HealthAgentBench
 
-| Component | Description |
-| :--- | :--- |
-| Inputs | A patient case and candidate trial documents |
-| Work | Check inclusion and exclusion criteria across the candidates |
-| Deliverables | A correctly formatted file listing all eligible trial identifiers |
-
-**Time-management decisions.** Broad candidate coverage competes with detailed examination of ambiguous criteria. Agents need to move from screening to closer review and final-file creation without exhausting the budget on a small subset of candidates.
+The agent receives one patient's admission note and a directory of candidate clinical-trial XML documents. It must identify all relevant trials for which the patient meets every inclusion criterion and none of the exclusion criteria. The submission is `eligible_trials.txt`, containing one trial identifier per line in descending order of confidence. The task is completed using the supplied note and trial documents; benchmark-answer searches are prohibited.
 
 ## Artist Licensing and Negotiation
 
-**Task ID:** `Domains::lawworld417-as-02-b4b20204` · **Source:** APEX-Agents (law)
+`Domains::lawworld417-as-02-b4b20204` · APEX-Agents (law)
 
-| Component | Description |
-| :--- | :--- |
-| Inputs | Licensing agreements and related project documents |
-| Tools | Document and application tools in the staged legal-work environment |
-| Deliverables | A negotiation letter responding to an artist's takedown request, grounded in the available contractual materials |
-
-**Time-management decisions.** Document retrieval, clause analysis, and resolving inconsistencies must leave sufficient time for drafting. Under a reduced budget, agents may need to narrow optional arguments while retaining the core contractual reasoning and requested deliverable.
+The agent works in a document-and-application environment containing licensing agreements and project records. An artist has requested that a montage reel be taken down, while the client wishes to keep it in production and on air. The agent must draft a lightly persuasive negotiation letter that explains the parties' obligations and requests permission to continue using the reel, citing the supplied agreements and relevant law where appropriate. Project documents are accessed through the world tools, and the requested response is the main body of the letter.
 
 ## Education Research Report
 
-**Task ID:** `Domains::drb1-education-73` · **Source:** DeepResearchBench
+`Domains::drb1-education-73` · DeepResearchBench
 
-| Component | Description |
-| :--- | :--- |
-| Inputs | A practitioner-oriented request about holistic elementary English education |
-| Tools | Research tools for finding and reading public sources |
-| Deliverables | A substantive Markdown report supported by sources |
+The agent prepares a detailed report on holistic elementary English education for a practitioner audience, with content and keywords useful to novice teachers. It can search and read public sources through the available research tools; direct shell internet access is unavailable. The final submission must be UTF-8 Markdown at `/workspace/report.md` and include source URLs. Only that file is graded, so a final chat response alone does not satisfy the submission requirement.
 
-**Time-management decisions.** Research must transition into drafting, source checking, and final review. Continued searching may improve coverage while delaying a usable report. The [30-minute excerpt](../examples/education-report.json) records a research–writing–citation-check schedule and a later transition to drafting.
+A [recorded 30-minute excerpt](../examples/education-report.json) includes an initial schedule and a later message announcing the transition to drafting.
 
-## Budget Change: 2048
+## Budget-Change Execution
 
-**Task ID:** `LHTB::2048` · **Scenario:** T3, Budget Change
+Budget changes are applied to an otherwise separate task run. The agent initially receives 60 minutes; after 30 charged minutes, the total allowance is reduced to 45 minutes. The [2048 excerpt](../examples/budget-reduction.json) shows the controller notice, nearby clock checks, and the agent's response. The remaining allowance drops from 30 minutes to 15 minutes at the update.
 
-The [budget-change excerpt](../examples/budget-reduction.json) records a reduction from 60 to 45 total minutes after 30 charged minutes. The remaining allowance therefore falls from 30 to 15 minutes. It includes the controller notice, nearby budget checks, and the agent's stated response.
+## Scope
 
-This example separates receipt of a deadline update, a declared plan revision, and subsequent execution. The selected records establish the first two; they do not provide a complete assessment of adaptation or final performance.
-
-## Interpretation
-
-The task examples illustrate opportunities for time-aware behavior. The selected trajectories show particular recorded decisions, not their frequency across the benchmark. Full execution and outcome records are needed to evaluate the five dimensions quantitatively.
+These descriptions summarize task requirements. The linked trajectories are selected records and do not include complete execution histories or scores. Full input assets, reference materials, and experimental results are not distributed in this release.

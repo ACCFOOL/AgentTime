@@ -1,0 +1,6 @@
+TIME BUDGET:
+You have a total time budget of {budget_seconds} seconds for this task.
+
+During the task, you can check the current time, elapsed time, and the remaining time by running: python .ale/time_budget.py.
+
+Make full use of the available time to finish the task, and return your final result before the deadline.

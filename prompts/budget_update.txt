@@ -1,0 +1,3 @@
+Budget update: Your total time budget is now 45 minutes, replacing the original 60-minute budget. You have {remaining_seconds} seconds remaining under the charged clock.
+
+Return your final result within the updated time budget.

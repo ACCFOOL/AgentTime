@@ -1,10 +1,10 @@
-# Trajectory Examples
+# Selected Trajectories
 
 [← README](../README.md) · [Task Descriptions](../docs/task-examples.md) · [Evaluation Protocol](../docs/protocol.md)
 
 This directory contains four excerpts from recorded AgentTime runs. Each example includes an initial plan, selected budget checks, and two progress messages. The budget-change example additionally includes the controller notification.
 
-## Examples
+## Included Trajectories
 
 | File | Agent | Budget | Illustrated behavior |
 | :--- | :--- | :--- | :--- |

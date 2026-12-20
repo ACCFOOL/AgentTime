@@ -10,7 +10,8 @@
 | Harbor runtime with time-budget integration | Included |
 | Qwen, DeepSeek, ALE, and domain adapters | Source snapshots included; deployment-specific dependencies required |
 | Task catalog | All 82 task identifiers and display names included |
-| Task descriptions | Six detailed examples and a budget-change example included |
+| Task descriptions | Six task descriptions and a budget-change description included |
+| Agent instructions | Manuscript templates, Instruction Without Planning, and recorded deployment variants included |
 | Trajectory examples | Four selected excerpts with provenance fields included |
 | Full task assets and reference materials | Not included |
 | Complete experimental trajectories and scores | Not included |

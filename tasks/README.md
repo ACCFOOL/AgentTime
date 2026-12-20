@@ -1,6 +1,6 @@
 # Task Catalog
 
-[← README](../README.md) · [Task Examples](../docs/task-examples.md) · [CSV Catalog](catalog.csv)
+[← README](../README.md) · [Task Descriptions](../docs/task-examples.md) · [CSV Catalog](catalog.csv)
 
 AgentTime comprises 82 selected tasks. The tables below list their archival identifiers and display names; [catalog.csv](catalog.csv) provides the same inventory in a machine-readable format.
 

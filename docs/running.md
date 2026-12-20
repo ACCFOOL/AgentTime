@@ -1,6 +1,6 @@
 # Execution Guide
 
-[← README](../README.md) · [Evaluation Protocol](protocol.md) · [Release Status](release-status.md)
+[← README](../README.md) · [Evaluation Protocol](protocol.md) · [Release Status](release-status.md) · [Agent Instructions](prompts.md)
 
 This guide covers the fixed-budget command-line entry point and the deployment requirements of the included agent and environment adapters.
 
@@ -70,6 +70,12 @@ python -m agenttime run --config /absolute/path/to/job.json
 ```
 
 Execution starts the configured agent and makes provider requests. The entry point refuses an existing job directory. To resume an interrupted run, use Harbor's explicit resume workflow and retain the original configuration and records.
+
+## Prompt Configuration
+
+[Agent Instructions](prompts.md) provides Simple, Instructed, and Instruction Without Planning templates, plus conditional submission guidance and the T3 update. The root CLI does not currently select these text files through a command-line flag. Its generated job uses the bundled Harbor prompt contract; specialized deployments install their own prompt hooks.
+
+To reproduce a recorded prompt condition, configure its deployment hook and compare the emitted initial instruction with the corresponding recorded template. Keep the task description and time-budget instruction separately identifiable. In particular, Instruction Without Planning does not contain the initial time-allocation request present in Simple.
 
 ## Agent Adapters
 

@@ -2,17 +2,54 @@
 
 **Benchmarking Time Awareness of LLM Agents in Long Horizon Tasks**
 
-[Task Catalog](tasks/README.md) · [Task Examples](docs/task-examples.md) · [Execution Guide](docs/running.md) · [Trajectory Examples](examples/README.md) · [Protocol](docs/protocol.md)
+[Architecture](docs/architecture.md) · [Runtime Environments](docs/environments.md) · [Tasks](tasks/README.md) · [Agent Instructions](docs/prompts.md) · [Execution Guide](docs/running.md)
 
 ## Overview
 
 AgentTime evaluates how LLM agents perceive time and regulate their plans and actions during long-horizon task execution. It comprises **82 tasks**, **three time-budget scenarios**, and **five evaluation dimensions**. Initial plans, execution traces, and task outcomes provide complementary evidence of an agent's ability to estimate, allocate, and use time.
 
-Tasks include data auditing, scientific analysis, 3D scene reconstruction, clinical-trial matching, legal document preparation, and research report writing. Each task requires agents to balance exploration, execution, verification, and delivery within a time budget. See the [task examples](docs/task-examples.md) for concrete inputs, deliverables, and time-management decisions.
+Tasks include data auditing, scientific analysis, 3D scene reconstruction, clinical-trial matching, legal document preparation, and research report writing. The benchmark records how agents carry out these tasks under different time budgets and instruction conditions.
 
 This release provides execution code, the complete task catalog, running instructions, and four selected trajectory excerpts. Full task assets and experimental results are not included. Component availability and validation are documented in [Release Status](docs/release-status.md).
 
-## Benchmark
+## Project Architecture
+
+The execution pipeline connects a task package and run configuration to Harbor, an agent harness, a task environment, and a verifier. The harness uses the configured model API and task tools; the time-budget controller tracks charged execution time and enforces the applicable deadline. Native traces, budget checks, submission artifacts, and verifier outputs are retained for subsequent analysis.
+
+```text
+AgentTime/
+├── src/agenttime/      # CLI: prepare, validate, and run a job
+├── runtime/harbor/     # Trial runner, clock, Codex integration, verification
+├── adapters/
+│   ├── qwen_flash/     # Qwen-code Flash deployment adapter
+│   ├── qwen_max/       # Qwen-code Max deployment adapter
+│   ├── deepseek/       # DeepSeek harness and budget hooks
+│   ├── ale/            # Guest tools, VM/container transport, verification
+│   └── domains/        # Specialized document and research environments
+├── prompts/            # Agent instructions and recorded prompt variants
+├── tasks/              # 82-task catalog
+├── examples/           # Selected execution records and HTML viewer
+├── docs/               # Architecture, environments, tasks, and protocol
+└── tests/              # Offline entry-point tests
+```
+
+The [architecture documentation](docs/architecture.md) describes component responsibilities and the run lifecycle. Metric aggregation and LLM-judge scoring are downstream analysis components, outside the current code release.
+
+## Runtime Environments
+
+Experiments use server-hosted containers and virtual machines, with backbone models accessed through their configured APIs.
+
+| Task collection | Runtime environment |
+| :--- | :--- |
+| LHTB | Linux Docker environments with task-specific repositories and software |
+| ALE | Docker tasks and QEMU-managed Windows/Linux VMs with native applications and staged assets |
+| BiomniBench-DA and HealthAgentBench | Task-specific analysis/data workspaces with local inputs and verification |
+| APEX-Agents (law) | Agent container connected to an isolated document-and-application world |
+| DeepResearchBench | Agent container with controlled research tools and a report workspace |
+
+Model access and task-network access are configured separately. For example, LHTB configurations use model-only egress, while DeepResearchBench provides research tools without direct shell internet access. Planning, inference, ordinary tools, and agent-run tests consume the execution budget; setup and controller-authorized verification are excluded. See [Runtime Environments](docs/environments.md) for software, network, and verification details.
+
+## Task Setup
 
 ### Task Collection
 
@@ -26,9 +63,17 @@ This release provides execution code, the complete task catalog, running instruc
 | DeepResearchBench | 6 |
 | **Total** | **82** |
 
-The [task catalog](tasks/README.md) lists every task ID and display name. A machine-readable version is available in [catalog.csv](tasks/catalog.csv).
+The [task catalog](tasks/README.md) lists every task ID and display name; [catalog.csv](tasks/catalog.csv) provides a machine-readable version. Each runnable task package specifies its task instruction, environment, assets, submission requirements, and verification procedure. Matched runs preserve the task requirements while varying the budget and agent configuration.
 
-### Evaluation Scenarios
+### Task Descriptions
+
+For **data quality and reconciliation**, the agent cleans four transaction tables, quarantines invalid records, reconciles payments and refunds, and generates eight required reports and data files. For **robotic tabletop reconstruction**, it builds a Blender scene from a floor plan and reference image and saves the editable scene, a render, and object exports. For an **education research report**, it uses research tools and writes a source-supported Markdown report to the required submission path.
+
+[Task Descriptions](docs/task-examples.md) explains these tasks and the molecular-analysis, clinical-trial-matching, and legal-letter tasks in more detail. The descriptions follow the actual task requirements.
+
+## Evaluation Scenarios and Dimensions
+
+### Scenarios
 
 | Scenario | Time budget | Evaluation focus |
 | :--- | :--- | :--- |
@@ -38,7 +83,7 @@ The [task catalog](tasks/README.md) lists every task ID and display name. A mach
 
 In T3, the remaining allowance decreases from 30 to 15 minutes. Execution uses a charged clock that excludes controller-authorized evaluator verification. See the [protocol](docs/protocol.md) for timing and submission semantics.
 
-### Evaluation Dimensions
+### Dimensions
 
 | Dimension | Assessment |
 | :--- | :--- |
@@ -49,6 +94,18 @@ In T3, the remaining allowance decreases from 30 to 15 minutes. Execution uses a
 | **A5: Time-Use Efficiency** | Improvement in task outcomes across matched runs with different budgets |
 
 The dimensions are assessed separately alongside task performance. Numerical scoring and judge pipelines are outside the current code release.
+
+## Agent Instructions
+
+The time-budget instruction is supplied alongside the task description. The following conditions are documented with their complete English text in [Agent Instructions](docs/prompts.md):
+
+| Instruction | Required behavior |
+| :--- | :--- |
+| **Simple Prompt** | Create an initial plan with per-subtask time allocations; finish within the stated budget |
+| **Instructed Prompt** | Additionally check time periodically, revise execution when progress deviates, and proactively finish before the deadline |
+| **Instruction Without Planning** | Receive the budget, clock command, and deadline requirement without being instructed to create an initial plan |
+
+Instruction Without Planning is used for the supplementary prompt-condition comparison. It allows spontaneous planning. The [prompt files](prompts/README.md) retain both manuscript templates and historical deployment variants, with their wording differences documented. Continuation guidance is conditional on the task; T3 notifications are delivered during execution.
 
 ## Installation
 
@@ -91,7 +148,7 @@ python -m agenttime run --config /absolute/path/to/job.json
 
 The default configuration uses Codex, a Docker environment, and explicit time-budget instructions. The `prepare` command accepts budgets of `600`, `1800`, or `7200` seconds. Provider authentication and task-specific settings must be configured before execution; `run` makes model requests. Refer to the [Execution Guide](docs/running.md) for Qwen, DeepSeek, ALE, and budget-change integration.
 
-## Trajectory Examples
+## Selected Trajectories
 
 Four excerpts illustrate initial planning, budget checks, and progress updates:
 
@@ -103,19 +160,6 @@ Four excerpts illustrate initial planning, budget checks, and progress updates:
 | 2048 | 60 → 45 minutes | [JSON](examples/budget-reduction.json) |
 
 Open `examples/index.html` locally to view the excerpts. The [example documentation](examples/README.md) describes the schema, selection, and timing fields.
-
-## Repository Structure
-
-```text
-AgentTime/
-├── src/agenttime/      # Command-line execution entry point
-├── runtime/harbor/     # Harbor runtime with time-budget integration
-├── adapters/           # Agent and task-environment adapters
-├── tasks/              # Task catalog and identifiers
-├── examples/           # Selected trajectory excerpts and HTML viewer
-├── docs/               # Protocol, task examples, and execution guide
-└── tests/              # Offline entry-point tests
-```
 
 ## Testing
 
