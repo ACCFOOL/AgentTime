@@ -1,6 +1,6 @@
 # Geospatial raster regression audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::gdal-proj-raster-regression` · LHTB
 
@@ -51,6 +51,23 @@ Expected behavior:
 The verifier reruns your CLI on public and hidden manifests with different rasters, CRS targets, resampling modes, nodata layouts, sample points, and zones. Passing only public summaries is not enough.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Validate raster statistics, GDAL warp dimensions/affine transforms/statistics, PROJ transforms and round trips, sampling, and zonal statistics. Extended checks cover terrain calculations, windows, rasterization, post-warp sampling, and nodata connected components. Version-3 checks also cover multiband per-pixel NDVI/NDMI and validity/QA, including parameterized pixels in 26-by-36 rasters.
+Generate hidden manifests with new inputs and independently compute references. Also check required artifacts, genuine tool/API source use, determinism, and entry points. The basic absolute tolerance is 1e-6 with per-call overrides. Numerous pixel-level instances contribute to the implemented denominator; high-level feature categories are not equally weighted.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

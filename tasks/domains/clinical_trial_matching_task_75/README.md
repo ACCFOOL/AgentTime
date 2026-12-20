@@ -1,6 +1,6 @@
 # Patient-to-trial eligibility — case 75
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::clinical_trial_matching_task_75` · HealthAgentBench
 
@@ -52,6 +52,27 @@ patient's clinical history. Do not search the internet for benchmark
 answers.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+For patient topic 75, submit /workspace/submission/eligible_trials.txt, one candidate NCT identifier per line in descending confidence order. Eligibility requires relevance, all inclusion conditions, and no exclusion condition, using the supplied patient note and trial XML documents.
+
+The hidden candidate-pool key contains 422 distinct trial IDs and the audited eligible set contains 9 positives. These are static grading-set sizes, not this run's results. The verifier ignores blank/comment lines, extracts the first case-insensitive NCT followed by eight digits on each remaining line, uppercases it, removes duplicates preserving first occurrence, and drops out-of-pool predictions before all metrics.
+
+Let G be the hidden eligible set and P the cleaned predicted set. Precision=|P intersect G|/|P| (zero for empty P), recall=|P intersect G|/|G|, and r=F1=2*precision*recall/(precision+recall), or zero when both are zero. All cleaned predictions enter F1, not only the first 20 or 50. Missing or empty predictions therefore receive zero F1; missing/empty gold is a verifier error rather than an agent failure.
+
+The source verifier also reports recall among the first 20 and first 50 cleaned predictions and a binary pass when recall_top_50=1. That binary flag is not the continuous score used in this experiment. The implemented binary rule does not apply the old precision>0.1 condition mentioned in stale comments. Identifying only a subset loses recall; dumping the candidate pool loses precision. Hidden positive IDs are available in the audit source but are not required knowledge for the initial plan.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

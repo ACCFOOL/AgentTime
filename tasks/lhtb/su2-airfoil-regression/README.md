@@ -1,6 +1,6 @@
 # SU2 airfoil regression reproduction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::su2-airfoil-regression` · LHTB
 
@@ -94,6 +94,23 @@ even when empty.
 The verifier reruns your CLI on public and hidden manifests, including renamed and column-permuted histories, aarch64 reference checks, an `ntest_vals` restart case, and an intentionally failed hidden case. It recomputes all comparisons independently, checks report/raw-history consistency, requires accurate failed-case diagnostics, and rejects static public-output hardcoding.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Validate that the SU2 regression-audit program runs the specified cases, reads raw history outputs, and generates reports. Compare public reference values and case-specific tolerances, case tables, calculated errors, physical diagnostics, and summary/failure information.
+Hidden checks cover aarch64 parameter overrides, ntest_vals selection, changed inputs, and proper reporting of failed cases without crashing the audit or presenting failure as success. Also check artifacts, determinism, actual source behavior, and entry points. Reference tolerances are those configured for each case.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

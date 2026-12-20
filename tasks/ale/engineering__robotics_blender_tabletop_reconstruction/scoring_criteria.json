@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::engineering__robotics_blender_tabletop_reconstruction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes the task reward, not the A3 judge rating).\n\nReconstruct the tabletop scene from the provided floor plan, reference render, mesh assets, and export contract. Save scene.blend, verification_render.png, the three named per-object OBJ exports, and full_scene.obj. Use z-up coordinates and one Blender unit per meter. The verification image should be a render of the reconstructed scene.\n\nThe implemented weighted task score is 0.15 spatial accuracy + 0.10 rotation accuracy + 0.10 material accuracy + 0.05 export completeness + 0.15 lighting accuracy + 0.45 visual-render similarity. These are the executable evaluator weights, not the older alternative weights in the task card.\n\nSpatial accuracy is the fraction of reference object-coordinate checks with absolute error below 0.02 m. Rotation checks use wrapped angular errors below 8 degrees, excluding the potted_meat_can z rotation. Material checks compare each RGB base-color component within 0.12 and roughness/metallic within 0.15. Missing objects or materials fail their relevant checks.\n\nExport completeness is the fraction of five checks passed: verification_render.png is present and at least 5,000 bytes, and each of mustard_bottle.obj, mug.obj, potted_meat_can.obj, and full_scene.obj is present and at least 100 bytes. The saved Blender scene must exist and support metric extraction; a missing scene or failed extraction receives zero in the executable task evaluator.\n\nLighting requires at least three lights. For each hidden key/fill/rim reference light, the evaluator chooses the best candidate of the same type and scores position-coordinate errors below 0.5 m and energy error at most 30 percent of reference energy. The visual-render component averages six assessed properties: object count/type, spatial layout, camera perspective, material fidelity, lighting quality, and table-surface appearance. The task's reference pass threshold is 0.70, while the benchmark retains the continuous score.\n\nThe exact hidden scene facts and reference render are not included here. These are static rules, not observed run results.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-124",
+    "archived_request_sha256": "bb0cb055ed2961124f78f4a287ec8475114a6a9dd702d45b93c05c76a537208d",
+    "archived_criteria_sha256": "704e4f738b61560a621be8e5f63d2575412666317bff3626811c27137d7e63b4",
+    "published_criteria_sha256": "704e4f738b61560a621be8e5f63d2575412666317bff3626811c27137d7e63b4",
+    "task_description_sha256": "29b1cdcbdefe61082dc094b9ceaf7ac30f8f7fbf3c49511212017729a3a8f452",
+    "instruction_file_sha256": "29b1cdcbdefe61082dc094b9ceaf7ac30f8f7fbf3c49511212017729a3a8f452",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::epa-swmm-stormwater-regression-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently run the official SWMM solver for public and hidden cases. Compare node depth/head/flood volume/flood duration/surcharge/inflow; link peak and reverse flows, integrated volumes, depth ratios, and Froude numbers; subcatchment rainfall/runoff/infiltration/evaporation; outfall time series; and system continuity.\nParameterized fields are compared with independent reference values. Also check reports, required files, repeatability, real SWMM API/source use, and the command entry point. The basic absolute tolerance is 1e-6; explicit per-call overrides take precedence. Do not assign equal weights to high-level hydrological categories independently of the implemented tests.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-013",
+    "archived_request_sha256": "ee2df4255b634ac8dc1f8657fe721467978e0fefa9cd3810ce3648a6b4a15dde",
+    "archived_criteria_sha256": "c4312e417b93562c9c618bfa6cf97eaa76f46bb17194e648f061be79c2720ba6",
+    "published_criteria_sha256": "c4312e417b93562c9c618bfa6cf97eaa76f46bb17194e648f061be79c2720ba6",
+    "task_description_sha256": "0e53786950174c72efd52a64b0a4243e700c1e2c3d30412456be352f76f79271",
+    "instruction_file_sha256": "0e53786950174c72efd52a64b0a4243e700c1e2c3d30412456be352f76f79271",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

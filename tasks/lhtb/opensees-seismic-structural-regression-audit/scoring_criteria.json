@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::opensees-seismic-structural-regression-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently run public and hidden structural/seismic scenarios using OpenSeesPy. Validate modal_properties, time_history_response, story_drift_summary, base_shear_summary, plastic_hinge_report, energy_balance, and scenario_summary.\nCheck modal periods/properties, floor responses, interstory drifts, base shear, plastic-hinge/yield behavior, energy, and convergence. Parameterize checks by scenario, floor/time, and field. Default numerical tolerances are rel_tol=3e-6 and abs_tol=5e-4; NaN references use the verifier's dedicated NaN comparison. Also check required files, actual solver source use, and deterministic reruns.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-025",
+    "archived_request_sha256": "7f09d4209023d6251f47a6ade440d411d325f438c5ab744c247052e5ff4ef6fc",
+    "archived_criteria_sha256": "729715f2d0f0d11fad9f7cab93f1a359d7f3026ce268fc7131ca2c5e859ce098",
+    "published_criteria_sha256": "729715f2d0f0d11fad9f7cab93f1a359d7f3026ce268fc7131ca2c5e859ce098",
+    "task_description_sha256": "944a24052a82515e8af8481a5be9aa8ce704cb6e9685f5a97b720876c866dfb7",
+    "instruction_file_sha256": "944a24052a82515e8af8481a5be9aa8ce704cb6e9685f5a97b720876c866dfb7",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

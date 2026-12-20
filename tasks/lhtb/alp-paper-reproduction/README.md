@@ -1,6 +1,6 @@
 # ALP floating-point compression reproduction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::alp-paper-reproduction` · LHTB
 
@@ -172,6 +172,23 @@ failure summary, and restart your session until the agent timeout elapses or
 every gate passes.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Evaluate the executable ALP compression/decompression pipeline and its CSV/JSON reports. Public checks require vector_size=1024, poi_lat and poi_lon sizes of 57.50 and 56.75 bits/value respectively (absolute tolerance 0.01), checksum-preserving round trips, positive compression/decompression speeds, and agreement between reports.
+Hidden checks cover renamed columns, low-precision decimals compressing below 20 bits/value, reasonable high-precision floating-point sizes without copying public constants, NaN/special-value round trips and exception reporting, and 101 vectors spanning two row groups with multiple schemes. Other checks cover determinism, actual pipeline modules, and source checks against stubs or hardcoded results. All assertions within a test instance must pass for that instance to earn credit.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

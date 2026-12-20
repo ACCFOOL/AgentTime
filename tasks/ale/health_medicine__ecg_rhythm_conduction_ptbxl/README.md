@@ -1,6 +1,6 @@
 # ECG rhythm and conduction classification
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::health_medicine__ecg_rhythm_conduction_ptbxl` · ALE
 
@@ -49,6 +49,22 @@ Build a multilabel classifier for rhythm and conduction findings from the staged
 - Use the staged task files as the source of truth for row set and schema
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+predictions.csv must have ecg_id followed by these 13 label columns in this order: SR, STACH, SBRAD, SARRH, AFIB, AFLT, PACE, CLBBB, CRBBB, LAFB, 1AVB, IRBBB, NORM. Row count must match hidden gold, IDs must be unique and in the same order, and label values must be 0/1. Failing these schema/ID gates yields zero.
+For each label, F1=2TP/(2TP+FP+FN), with zero F1 when the denominator is zero. macroF1 is the equal-weight mean across 13 labels. Reward=min(macroF1/0.70,1); macroF1>=0.70 earns full reward and meets the pass threshold.
+Score predictions against hidden gold labels, not diagnostic prose. Do not invent extra-file penalties absent from the recovered CSV verifier.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

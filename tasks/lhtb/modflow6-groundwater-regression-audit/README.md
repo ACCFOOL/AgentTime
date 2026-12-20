@@ -1,6 +1,6 @@
 # MODFLOW 6 groundwater regression
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::modflow6-groundwater-regression-audit` · LHTB
 
@@ -43,6 +43,23 @@ Compute per scenario and time:
 Hidden tests generate new MODFLOW 6 simulations with different grids, hydraulic conductivity fields, recharge, wells, drain lines, and boundary heads. Static public-output approaches fail.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently solve public and hidden groundwater models with MODFLOW 6/FloPy. Compare heads, observations, package budgets, well budgets, specific discharge, and mass-balance residuals/percentage errors, field by field.
+The hidden three-dimensional model changes structure and conditions. Also check complete reports, real solver/API use, deterministic reruns, and the command entry point. The basic absolute tolerance is 1e-6; explicit field-specific overrides take precedence.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

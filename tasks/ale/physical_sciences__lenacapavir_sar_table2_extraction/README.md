@@ -1,6 +1,6 @@
 # Lenacapavir SAR table extraction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::physical_sciences__lenacapavir_sar_table2_extraction` · ALE
 
@@ -45,6 +45,22 @@ Use the provided manuscript PDF to extract every compound in **Table 2** and rec
 - Do not rely on web search or external answer sources
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Parse the extracted CSV with whitespace-normalized headers Ligand_ID, SMILES, EC50_MT4. IDs must be nonempty, unique, and exactly match the hidden reference ID set. These gate failures yield zero rather than ordinary row-level partial credit.
+For each ligand, compare RDKit-normalized structures using InChIKey when available, falling back to canonical isomeric SMILES. EC50_MT4 must match as a whitespace-normalized string; do not introduce numerical tolerance. A row is correct only when both structure and EC50 match.
+Reward=correct_rows/reference_rows. Partial credit is available when some rows are correct after the ID/schema gates pass. The Boolean pass condition requires all rows correct.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

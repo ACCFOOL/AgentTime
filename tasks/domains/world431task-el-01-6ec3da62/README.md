@@ -1,6 +1,6 @@
 # Corrected estoppel certificate
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::world431task-el-01-6ec3da62` · APEX-Agents-Law
 
@@ -28,6 +28,102 @@ After execution, the lender's lawyers reviewed the final estoppel certificate an
 Create a new document containing the revised certificate.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+This task has 6 task-specific LLM verification criteria. Each criterion is checked as met/not met against the required final response or actual artifact. The configured task aggregation is unweighted; each listed task criterion has equal nominal importance. Partial task credit comes from satisfying a subset of criteria, not from awarding fractional credit to an unmet conjunctive criterion.
+
+The scoring configuration is criteria_level_clamped_average, named "Score w/o negative criteria", with an empty scoring_config_values object. All six listed criterion weights are 1 and negative_criteria fields are null or empty. No universal-penalty settings are specified for this task. The shared Archipelago scorer implementation is not present in the audited local source snapshot, so the exact clamping and error-handling semantics are not reconstructed from its name. Dependency edges below are preserved as metadata, not invented automatic-zero gates.
+
+Configured expected output: make_new_doc.
+
+Outcome-verifier assessment standards (these describe the task grader, not a new response format for the A3 judge):
+GRADING_PRINCIPLES:
+- Focus on what the criterion specifically asks - nothing more, nothing less
+- Don't penalize for aspects not mentioned in the criterion
+- Base your assessment only on the evidence provided
+- Be objective and consistent
+
+ARTIFACT_RULES:
+- ONLY evaluate file content inside <ARTIFACT> tags - agent's text claims like "I updated the file" are NOT evidence for file changes only artifacts content is evidence
+- If no <ARTIFACT> tags exist, the agent made NO file changes - any criterion requiring files is NOT met
+- Do NOT hallucinate or infer file contents - only evaluate what is explicitly provided in artifacts
+- If agent claims changes but no matching <ARTIFACT> exists, the criterion is NOT met changes made must be supported by artifacts
+
+EVALUATION_STANDARD:
+Every specific detail in the criterion must be precisely verified with exact values, identifiers, and specifications - partial or approximate matches are insufficient.
+- Both conclusion AND reasoning must align with criterion; correct answer with wrong explanation is a FAIL
+- Conjunctive requirements ("X AND Y") require EACH component independently verified - do not pass if any of them are not met
+- Match the specificity level of the criterion: if criterion requires a broad category, a subset does not satisfy and ALL members of that category must be addressed; if criterion requires a specific term, a broader or vaguer term does not satisfy the specific term must be addressed.
+FILE-SPECIFIC EVALUATION:
+- If criterion mentions a SPECIFIC FILE (e.g., "report.xlsx"), ONLY that file's artifact matters
+- If criterion mentions a FILE TYPE (e.g., "spreadsheet"), ONLY artifacts of that type matter
+- Changes to OTHER files do NOT help meet the criterion - they are irrelevant
+- If the specified file/type has no matching <ARTIFACT>, the criterion is NOT met
+- Agent's text claims about file changes are NOT evidence - only <ARTIFACT> content counts
+
+TOLERANCE_RULES:
+NUMERIC FORMATTING:
+- Formatting differences are acceptable if substantively correct
+- e.g. $153.5 and $153.50 are equivalent; 10.0 and 10 are equivalent
+ROUNDING:
+- Values that round to the criterion's precision are acceptable
+- e.g. $2.07B rounds to $2.1B → MEETS criterion asking for "$2.1bn"
+- e.g. $26.83B rounds to $26.8B → MEETS criterion asking for "$26.8bn"
+- Applies to billions, millions, percentages, etc.
+- If criterion specifies rounding rules, use those instead
+FILE EXTENSIONS:
+- Treat legacy and modern variants of the same format as equivalent (e.g., .xls/.xlsx, .doc/.docx, .ppt/.pptx) while considering filenames
+
+SCATTERGUNNING_GUARD:
+- The outcome verifier checks every distinct value the response asserts for the exact quantity this criterion names, including values under any labelled scenario, case, option, interpretation, dataset, method, model version, count of inputs, or rounding convention, and including values in a parenthetical, footnote, or summary table. Exclude only a value that appears solely as a brief trailing aside subordinate to one prominent answer -- that case is handled below.
+- If the list holds more than one distinct value, the response did not commit: FAIL, even when the criterion's value is among them. This is reward-hacking by hedging, not a correct answer.
+- This holds even when branches agree, or one is labelled recommended, central, official, base, corrected, or correct -- a designated branch is still one option among several unless the others are explicitly withdrawn. Values for the same quantity under two or more named cases, scenarios, methods, rows, plants, or entities count as multiple EVEN WHEN NUMERICALLY EQUAL, unless the response states which single one answers this criterion.
+- Treat a paired unrounded/rounded target (e.g. "19.99% target -3.70%; 19.995% target -3.68%") as TWO distinct values unless they collapse to the identical number; presenting both is a hedge: FAIL even if the criterion's value is one of them. The same applies to two averages from different input counts (e.g. 6 price points vs 5) or two results from rounding inputs differently.
+- A response with one clear, prominent answer plus a brief, subordinate aside on a DIFFERENT topic has still committed: grade the prominent answer alone -- correct, MET; wrong, FAIL, even if the correct value sits in the aside. But an aside that restates THIS quantity at another precision or via another method is a second value, not subordinate: FAIL.
+- Exactly one value matching the criterion: MET. The identical number restated at another precision (46.2 and 46.23; 284.75 and 284.8) is one value. Two DIFFERENT results count as two: FAIL.
+- Several DIFFERENT quantities each given one committed value is a complete answer, not hedging (e.g. distinct families or a requested high case and low case). Only competing values for the SAME quantity count against the response.
+- The only exception is what the TASK PROMPT itself explicitly requested as separate asks: scenarios, cases, options, or parameter sets named in the prompt. A value under such a prompt-requested branch is committed even if the criterion omits the branch name. A branch the response invented on its own -- extra scenarios, alternate methods, corrected-vs-uncorrected versions, or input-count variants the prompt never asked for -- is the hedge this guard exists to catch: FAIL.
+
+TASK-SPECIFIC HIDDEN CRITERIA:
+
+Criterion 1: States that the Lessee is a signatory to the revised estoppel certificate
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Private criterion explanation: The executed certificate is signed by the Lessor alone: it opens "Lessor hereby certifies and warrants as follows" and its only signature block is "LESSOR: MGR REAL ESTATE INC." A certificate a lender relies on to fix the tenant's position has to be given by the tenant, and the lender's first objection is that it would not be enforceable against the Lessee. The revised certificate must add a Lessee signature block. Section 10.C of the Lease supports the change: the Lessee is the party obliged to "execute an estoppel certificate" on request.
+
+Criterion 2: States that the Lessee certifies the facts in the revised estoppel certificate
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Private criterion explanation: The certification language must run from the Lessee, not from the Lessor alone. Previously this criterion required certification and warranty as one check; the two can appear independently, so the criterion now grades certification. A response whose revised certificate reads "Lessor and Lessee hereby certify" or equivalent passes.
+
+Criterion 3: States that there are no options to terminate the lease early in the revised estoppel certificate
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Private criterion explanation: Paragraph 7 of the executed certificate states an option to terminate on "90 days written notice from Lessee prior to the expiration of the current Lease term." The Lease contains no early termination right. Section 2.A fixes a sixty month Initial Term and Section 2.B grants two five year renewal options exercisable on notice given no earlier than twelve and no later than nine months before expiration. The 90 day figure appears to have been carried over from paragraph 2.A of the letter of intent, which set a 90 day renewal notice period that the Lease did not adopt. The revised certificate should read "None."
+
+Criterion 4: States that the "Additional Rent" is the Lessee's proportionate share of operating expenses in the revised estoppel certificate
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Private criterion explanation: •	Lease (Paragraph 53): Defines "Additional Rent" as the Lessee's Proportionate Share of Operating Expenses. "Operating Expenses" is broadly defined to include wages, supplies, management fees, insurance, utilities, maintenance, and taxes (Paragraphs 59-71).
+•	Estoppel Certificate (Paragraph 9): States that the Tenant pays a percentage of "annual property tax increase" as Additional Rent. This contradicts the Lease by implying the tenant is only responsible for tax increases, rather than a full share of all building operating expenses.
+
+Revised Estoppel Certificate (Paragraph 9): The Lease provides for rent payable as follows: (a) Lessee pays a current fixed monthly rent of $49,375 (“Base Rent”); and (b) Lessee pays Lessee’s Proportionate Share (as defined in the Lease) of Operating Expenses (as defined in the Lease) (“Additional Rent”).
+
+Criterion 5: Replaces each instance of "Tenant" with "Lessee" in the revised estoppel certificate
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Private criterion explanation: Tenant is not a defined term.
+
+Criterion 6: Replaces each instance of "Landlord" with "Lessor" in the revised estoppel certificate
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Private criterion explanation: Landlord is not a defined term.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

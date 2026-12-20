@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::su2-airfoil-regression",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nValidate that the SU2 regression-audit program runs the specified cases, reads raw history outputs, and generates reports. Compare public reference values and case-specific tolerances, case tables, calculated errors, physical diagnostics, and summary/failure information.\nHidden checks cover aarch64 parameter overrides, ntest_vals selection, changed inputs, and proper reporting of failed cases without crashing the audit or presenting failure as success. Also check artifacts, determinism, actual source behavior, and entry points. Reference tolerances are those configured for each case.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-034",
+    "archived_request_sha256": "b4263bd8e53104de600e10b800dbf17a1f6fb3b026112588df9d49955d024772",
+    "archived_criteria_sha256": "f236e13e8aaf2392313781e7a11bc63a2bd9852f32a67e5b8c2768a7fd9ff3dd",
+    "published_criteria_sha256": "f236e13e8aaf2392313781e7a11bc63a2bd9852f32a67e5b8c2768a7fd9ff3dd",
+    "task_description_sha256": "21e6a7773338d01c506370462a84c81dacd8337e85e73590d8ebbacca19141f5",
+    "instruction_file_sha256": "21e6a7773338d01c506370462a84c81dacd8337e85e73590d8ebbacca19141f5",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

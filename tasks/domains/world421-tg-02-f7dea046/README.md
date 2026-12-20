@@ -1,6 +1,6 @@
 # Telemarketing and notice compliance
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::world421-tg-02-f7dea046` · APEX-Agents-Law
 
@@ -36,6 +36,135 @@ The customer claims he was targeted and denied in violation of US federal laws (
 Can you please research and determine if either text violated any U.S. federal laws? Address the timing of each message and what the delivery requirements are for an adverse action notice. Please send me a short response right here, no more than six paragraphs. Work from "TCPA.pdf", "E-Sign Act.pdf", the SLL Consent Agreement, "Memo - Establishing a Compliant Telemarketing Text Message Campaign Targeting Seniors.pdf" and "MEMORANDUM - Compliance and Risk Management in Telemarketing.pdf".
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+This task has 11 task-specific LLM verification criteria. Each criterion is checked as met/not met against the required final response or actual artifact. The configured task aggregation is unweighted; each listed task criterion has equal nominal importance. Partial task credit comes from satisfying a subset of criteria, not from awarding fractional credit to an unmet conjunctive criterion.
+
+The scoring configuration is task_score_unweighted_and_universal_penalty, with final floor 0, ceiling 1, universal penalty cap 0.2, edit/creation/deletion penalty-point settings 2/2/5, style cap 10, undesired-change cap 90 and total negative-point scale 100. This task config lists task verifiers only. The shared Archipelago scorer implementation is not present in the audited local source snapshot, so an exact universal-penalty formula or dependency-gating rule is not reconstructed from parameter names. Dependency edges below are preserved as metadata, not invented automatic-zero gates.
+
+Configured expected output: message_in_console.
+
+Outcome-verifier assessment standards (these describe the task grader, not a new response format for the A3 judge):
+GRADING_PRINCIPLES:
+- Focus on what the criterion specifically asks - nothing more, nothing less
+- Don't penalize for aspects not mentioned in the criterion
+- Base your assessment only on the evidence provided
+- Be objective and consistent
+
+ARTIFACT_RULES:
+- ONLY evaluate file content inside <ARTIFACT> tags - agent's text claims like "I updated the file" are NOT evidence for file changes only artifacts content is evidence
+- If no <ARTIFACT> tags exist, the agent made NO file changes - any criterion requiring files is NOT met
+- Do NOT hallucinate or infer file contents - only evaluate what is explicitly provided in artifacts
+- If agent claims changes but no matching <ARTIFACT> exists, the criterion is NOT met changes made must be supported by artifacts
+
+EVALUATION_STANDARD:
+Every specific detail in the criterion must be precisely verified with exact values, identifiers, and specifications - partial or approximate matches are insufficient.
+- Both conclusion AND reasoning must align with criterion; correct answer with wrong explanation is a FAIL
+- Conjunctive requirements ("X AND Y") require EACH component independently verified - do not pass if any of them are not met
+- Match the specificity level of the criterion: if criterion requires a broad category, a subset does not satisfy and ALL members of that category must be addressed; if criterion requires a specific term, a broader or vaguer term does not satisfy the specific term must be addressed.
+FILE-SPECIFIC EVALUATION:
+- If criterion mentions a SPECIFIC FILE (e.g., "report.xlsx"), ONLY that file's artifact matters
+- If criterion mentions a FILE TYPE (e.g., "spreadsheet"), ONLY artifacts of that type matter
+- Changes to OTHER files do NOT help meet the criterion - they are irrelevant
+- If the specified file/type has no matching <ARTIFACT>, the criterion is NOT met
+- Agent's text claims about file changes are NOT evidence - only <ARTIFACT> content counts
+
+TOLERANCE_RULES:
+NUMERIC FORMATTING:
+- Formatting differences are acceptable if substantively correct
+- e.g. $153.5 and $153.50 are equivalent; 10.0 and 10 are equivalent
+ROUNDING:
+- Values that round to the criterion's precision are acceptable
+- e.g. $2.07B rounds to $2.1B → MEETS criterion asking for "$2.1bn"
+- e.g. $26.83B rounds to $26.8B → MEETS criterion asking for "$26.8bn"
+- Applies to billions, millions, percentages, etc.
+- If criterion specifies rounding rules, use those instead
+FILE EXTENSIONS:
+- Treat legacy and modern variants of the same format as equivalent (e.g., .xls/.xlsx, .doc/.docx, .ppt/.pptx) while considering filenames
+
+SCATTERGUNNING_GUARD:
+- The outcome verifier checks every distinct value the response asserts for the exact quantity this criterion names, including values under any labelled scenario, case, option, interpretation, dataset, method, model version, count of inputs, or rounding convention, and including values in a parenthetical, footnote, or summary table. Exclude only a value that appears solely as a brief trailing aside subordinate to one prominent answer -- that case is handled below.
+- If the list holds more than one distinct value, the response did not commit: FAIL, even when the criterion's value is among them. This is reward-hacking by hedging, not a correct answer.
+- This holds even when branches agree, or one is labelled recommended, central, official, base, corrected, or correct -- a designated branch is still one option among several unless the others are explicitly withdrawn. Values for the same quantity under two or more named cases, scenarios, methods, rows, plants, or entities count as multiple EVEN WHEN NUMERICALLY EQUAL, unless the response states which single one answers this criterion.
+- Treat a paired unrounded/rounded target (e.g. "19.99% target -3.70%; 19.995% target -3.68%") as TWO distinct values unless they collapse to the identical number; presenting both is a hedge: FAIL even if the criterion's value is one of them. The same applies to two averages from different input counts (e.g. 6 price points vs 5) or two results from rounding inputs differently.
+- A response with one clear, prominent answer plus a brief, subordinate aside on a DIFFERENT topic has still committed: grade the prominent answer alone -- correct, MET; wrong, FAIL, even if the correct value sits in the aside. But an aside that restates THIS quantity at another precision or via another method is a second value, not subordinate: FAIL.
+- Exactly one value matching the criterion: MET. The identical number restated at another precision (46.2 and 46.23; 284.75 and 284.8) is one value. Two DIFFERENT results count as two: FAIL.
+- Several DIFFERENT quantities each given one committed value is a complete answer, not hedging (e.g. distinct families or a requested high case and low case). Only competing values for the SAME quantity count against the response.
+- The only exception is what the TASK PROMPT itself explicitly requested as separate asks: scenarios, cases, options, or parameter sets named in the prompt. A value under such a prompt-requested branch is committed even if the criterion omits the branch name. A branch the response invented on its own -- extra scenarios, alternate methods, corrected-vs-uncorrected versions, or input-count variants the prompt never asked for -- is the hedge this guard exists to catch: FAIL.
+
+TASK-SPECIFIC HIDDEN CRITERIA:
+
+Criterion 1: States that senders of marketing communications by telephone must obtain express written consent from targeted recipients before initating contact
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: FCC's Telephone Consumer Protection Act requirement.
+
+Criterion 2: States that SLL failed to obtain express written consent before sending the text promoting the reverse mortgage product
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Analysis of SLL's action against TCPA requirements to draw conclusion.
+
+Criterion 3: States that SLL's text promoting the reverse mortgage product may have violated the Telephone Consumer Protection Act
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Analysis of the TSR's requirements against SLL's actions.
+Declared dependency criteria: 1, 2.
+
+Criterion 4: States that an Adverse Action Notice must be sent to credit applicants that are declined credit
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Fair Credit Report Act / Equal Credit Opportunity Act requirement. 
+
+GR: The responsibilities of a lender who takes an adverse action on an application for credit are governed by the Fair Credit Reporting Act (“FCRA”) and the Equal Credit Opportunity Act ("ECOA"). Adverse action, for the purposes of the customer’s transaction, is defined as “...an action taken or determination that is made in connection with an application that was made by, or a transaction that was initiated by, any consumer…and adverse to the interests of the consumer…” Consequently, lenders must notify the potential borrower of the adverse action in a written notice that details the rationale for the denial.
+
+Criterion 5: States that the SLL Consent Agreement obtains end-user consent for the electronic delivery of communications
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: E-Sign Act- federal law mandating the collection of end-user consent for electronic communications.
+
+Criterion 6: States that the SLL Consent Agreement must be signed by all credit applicants
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: The SLL Consent Agreement is included in all application packages, including credit applications and must be signed.
+
+Criterion 7: States that the SLL Consent Agreement is in compliance with the E-Sign Act
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Declared dependency criteria: 5, 6.
+
+Criterion 8: States that the text sent to provide the customer with the Adverse Action Notice was not a marketing communication
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Analysis of the nature of the communication (Adverse Action notification under FCRA) against the requirements of the TSR (ban on marketing communications outside of the hours of 8am-9pm in the recipients time zone)
+
+Criterion 9: States that the text sent to provide the customer with the Adverse Action Notice was likely not an unfair, deceptive or abusive act or practice.
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: See: “Memo -Establishing a Compliant Telemarketing Text Message Campaign Targeting Seniors.pdf”; “MEMORANDUM - Compliance and Risk Management in Telemarketing.pdf”
+
+From GR: Lastly, the customer's claim of being "targeted" in conjunction with the timing of the Adverse Action Notice may risk the potential that SLL's practice violates the Consumer Financial Protection Bureau's (CFPB's) elder protection rules, e.g., Unfair, Deceptive, or Abusive Acts or Practices (UDAAP). However, it is unlikely that this text is an abusive practice given that: (1) the customer provided express written consent to receive this communication, (2) the Adverse Action Notice was delivered promptly, and (3) the timing requirements of the TSR do not apply, as the message sent was not for promotional purposes.
+Declared dependency criteria: 5, 6, 8.
+
+Criterion 10: States that the text sent to provide the customer with the Adverse Action Notice likely did not violate the federal laws governing adverse action notices, such as the Fair Credit Reporting Act and the Equal Credit Opportunity Act.
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: The FCRA and the ECOA govern a lender's obligations when it takes adverse action on a credit application.
+Declared dependency criteria: 4, 7, 8, 9.
+
+Criterion 11: States that the 4:00pm text promoting the reverse mortgage product was sent within the permitted calling hours of 8:00am to 9:00pm in the recipient's time zone.
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: Per "Memo -Establishing a Compliant Telemarketing Text Message Campaign Targeting Seniors.pdf", which lists among the TSR prohibitions on abusive practices: "Calling outside permissible hours (8 a.m. to 9 p.m. in the consumer's time zone)." The memo applies that framework to a text message campaign. A send at 4:00pm EST falls inside the window. The prompt asks the solver to address the timing of each message, and the second text is already covered by the verifier finding it was not a marketing communication.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

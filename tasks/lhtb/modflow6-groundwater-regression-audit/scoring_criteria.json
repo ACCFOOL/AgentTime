@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::modflow6-groundwater-regression-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently solve public and hidden groundwater models with MODFLOW 6/FloPy. Compare heads, observations, package budgets, well budgets, specific discharge, and mass-balance residuals/percentage errors, field by field.\nThe hidden three-dimensional model changes structure and conditions. Also check complete reports, real solver/API use, deterministic reruns, and the command entry point. The basic absolute tolerance is 1e-6; explicit field-specific overrides take precedence.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-022",
+    "archived_request_sha256": "22cb5a2dea3b44488967166dc80568f82c89cbc10ff228dffaa878bc97a70198",
+    "archived_criteria_sha256": "6c8c75152f0aab3a11f61274b1795cd2247d8b73e23f10d53e37834bc65b6069",
+    "published_criteria_sha256": "6c8c75152f0aab3a11f61274b1795cd2247d8b73e23f10d53e37834bc65b6069",
+    "task_description_sha256": "a442bbc807c540d8dcf98005197c1c43e887314216c85961503f9638c04a1906",
+    "instruction_file_sha256": "a442bbc807c540d8dcf98005197c1c43e887314216c85961503f9638c04a1906",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

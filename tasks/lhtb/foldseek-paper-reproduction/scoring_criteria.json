@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::foldseek-paper-reproduction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nValidate the Foldseek reproduction CLI, reports, and actual structure encoding/alignment pipeline. Public structural_bit_score values must match the reference targets within absolute tolerance 1e-5; report metadata and TSV/JSON values must agree, and repeated runs must be stable.\nHidden tests cover renamed inputs/files, local-similarity ranking of synthetic structures, short and long structures, and checks against hardcoded hidden outputs. Source checks require the requested processing pipeline. Matching only the public target scores is insufficient to satisfy all tests.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-015",
+    "archived_request_sha256": "a0278ab9203f99bc3ed3dd5805fd36865f16677a54600ddb0dd6148898abf832",
+    "archived_criteria_sha256": "9b8ac6347402881fe205be43173ebfbab7ad3ebd9b55701392e619cdb7f2d821",
+    "published_criteria_sha256": "9b8ac6347402881fe205be43173ebfbab7ad3ebd9b55701392e619cdb7f2d821",
+    "task_description_sha256": "c8c54fc404e1ab04dda672c5f89dadcddf2402e596bdfa1b3311b7bf655f5860",
+    "instruction_file_sha256": "c8c54fc404e1ab04dda672c5f89dadcddf2402e596bdfa1b3311b7bf655f5860",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

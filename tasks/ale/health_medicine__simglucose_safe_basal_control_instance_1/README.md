@@ -1,6 +1,6 @@
 # SimGlucose basal controller
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::health_medicine__simglucose_safe_basal_control_instance_1` · ALE
 
@@ -37,6 +37,26 @@ Rules:
 - If you need Python dependencies for solving, install them yourself from `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env`.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Require submission/controller.py and metadata.json, then run hidden private/evaluate_hidden.py to obtain a summary. The verified outer formula is r=clip(T*max(0,1-C/max(N,1))^1.5,0,1), where T=mean_tir_70_180, C=catastrophic_count, and N=episodes.
+Missing submission files or failure to obtain a usable hidden evaluation result follows the zero-score path. The pass threshold is 0.10. eligible_for_ranking is reported but is not an additional zero-score switch in the inspected summary scorer.
+The generated evaluation package contains 72 hidden episodes, each lasting 24 simulated hours with a 3-minute control interval. These are simulation durations, separate from the agent's execution-time budget. The controller outputs a finite basal action in [0,30] U/min. It must expose build_controller() or SubmissionController, with reset() and act(obs). metadata.json must contain method_name, authoring_strategy, uses_learning (Boolean), external_dependencies (list), and notes.
+
+For each episode, TIR is the fraction of recorded CGM samples in the inclusive range [70,180] mg/dL. T is the equal-weight mean of episode TIRs, rather than pooling all samples across episodes. C counts episodes marked catastrophic: controller build/reset/act errors, a nonfinite or out-of-range action, simulated blood glucose below 40 mg/dL, or native simulator termination. Early-terminated episodes retain their recorded-sample metrics and receive the completion penalty through C; the denominator is the episode count N.
+
+The ranking-eligibility flag requires zero catastrophic episodes, mean time below 54 mg/dL <=0.01, and mean time below 70 mg/dL <=0.04. This flag does not additionally zero the continuous reward. The score-summary code, episode-metric code and scoring configuration were hash-matched to the original generated server package. Episode counts and durations were checked on that server without publishing identifiers, random seeds or hidden episode files.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json). [Verified scoring parameters](../../scoring_source_checks.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

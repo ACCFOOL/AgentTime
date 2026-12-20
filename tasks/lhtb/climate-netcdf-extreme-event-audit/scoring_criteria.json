@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::climate-netcdf-extreme-event-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRun the audit on public and dynamically generated, encoded hidden climate manifests. Check Kelvin/Celsius conversion, precipitation-flux/mm-per-day conversion, calendar handling, valid-day filtering, area weighting, and heatwave/heavy-precipitation/drought detection. Event checks cover presence, dates, duration, thresholds, magnitude, and intensity; other checks cover indices and daily anomalies.\nNumeric checks use absolute tolerance 1e-6 unless explicitly overridden; dates and categories require exact matching. Reward is the weighted sum of the pass fraction among checks actually registered in each group; an empty group scores zero. The hidden end-to-end group has weight 0.80 and contains individual event/index/anomaly checks, not one all-or-nothing check for the whole hidden suite.\nQC flags, source mentions of xarray/netcdf/xclim/CF/cos/percentile/calendar, and checks against hardcoded dataset names also contribute. Malformed artifacts may fail only their affected checks; preserve partial reward already written by the verifier.\n\nGroup weights (sum=1):\n- G_cli_schema: 0.003\n- G_units_calendar_public: 0.0005\n- G_units_calendar_hidden: 0.02\n- G_heatwaves_public: 0.0005\n- G_heatwaves_hidden: 0.04\n- G_precip_public: 0.0005\n- G_precip_hidden: 0.025\n- G_drought_public: 0.0005\n- G_drought_hidden: 0.025\n- G_indices_anomalies: 0.06\n- G_hidden_end_to_end_stress: 0.8\n- G_qc_no_hardcode: 0.025",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-009",
+    "archived_request_sha256": "3191667ba4720d47de4abfbe13c05c3a92f70b5c964feb27e332e26fa198a6af",
+    "archived_criteria_sha256": "92069dabcca972f389d3fcf1f1396c1cab2a22ad363972b5ab05b121dfd7e58f",
+    "published_criteria_sha256": "92069dabcca972f389d3fcf1f1396c1cab2a22ad363972b5ab05b121dfd7e58f",
+    "task_description_sha256": "306c0e143c1142e90a95c5f56872f3adc5bbfbf606ef5ef2928515a72b2caf6b",
+    "instruction_file_sha256": "306c0e143c1142e90a95c5f56872f3adc5bbfbf606ef5ef2928515a72b2caf6b",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

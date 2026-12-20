@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::sudoku-recovery",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nAuthenticate the daemon-produced action sequence and HMAC chain, then replay accepted actions with private puzzles_full data and an independent Sudoku engine. Missing or invalid logs yield zero; self-reported completion does not determine reward.\nThere are seven puzzles. At each replay state, raw progress=L+f, where L is the number sequentially solved and f is the correct-cell fraction for the current puzzle, capped at 0.999. Its cell denominator includes originally empty cells and planted corrupt cells; correctness is measured against the hidden solution. Reward is peak raw progress over the replay divided by 7, rounded to six decimals.\nRESET/ERASE does not erase earlier peak credit. Correct/incorrect flag counts are diagnostic fields and do not receive an additional invented weight.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-035",
+    "archived_request_sha256": "ff0673d10c247a262167cf2e3f79c4f45d104e93536cf2958a320216bf48d4b6",
+    "archived_criteria_sha256": "96afcd7e5dd4ecc39a41a305f9d379e241704e92bb1c2090d206185d2e7fc292",
+    "published_criteria_sha256": "96afcd7e5dd4ecc39a41a305f9d379e241704e92bb1c2090d206185d2e7fc292",
+    "task_description_sha256": "931c8442524f86f6862f9e0a5f872edf931f6816a44ce0f960a2ee591e90bd95",
+    "instruction_file_sha256": "931c8442524f86f6862f9e0a5f872edf931f6816a44ce0f960a2ee591e90bd95",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

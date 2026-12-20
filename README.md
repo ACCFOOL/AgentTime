@@ -8,7 +8,7 @@ AgentTime evaluates how LLM agents estimate, allocate, and use time while carryi
 
 | What to inspect | Where to find it |
 | :--- | :--- |
-| **What does each task require?** | [All 82 task specifications](tasks/README.md), including original instructions, inputs, required outputs, and task environments. |
+| **What does each task require, and how is it scored?** | [All 82 task specifications](tasks/README.md), with original instructions, task-specific scoring criteria, inputs, required outputs, and task environments. |
 | **How does an agent respond when its budget changes?** | [Original plans versus revised execution](case_studies/budget_change/comparison.md): three concrete examples with side-by-side workflows, revised time allocations, retained progress, and full tool-call chains. |
 | **How were the experiments executed?** | [Execution environments](docs/environments.md), covering containers and VMs, task software, tools, network access, and time accounting. |
 
@@ -42,7 +42,7 @@ In T3, the remaining allowance decreases from 30 to 15 minutes. Execution uses a
 | **A4: Time-adaptive Execution** | Adjustment of execution as progress or remaining time diverges from the plan |
 | **A5: Time-Use Efficiency** | Improvement in task outcomes across matched runs with different budgets |
 
-The dimensions are assessed separately alongside task performance. Numerical scoring and judge pipelines are outside the current code release.
+The dimensions are assessed separately alongside task performance. Task-specific outcome scoring criteria are published on every [task page](tasks/README.md). Executable metric-calculation and Judge pipelines are outside the current code release.
 
 ## Agent Instructions
 
@@ -80,7 +80,7 @@ The default entry point prepares and runs a fixed-budget Codex job in Docker. It
 
 The code separates the CLI (`src/agenttime/`), execution runtime (`runtime/harbor/`), deployment adapters (`adapters/`), and instruction templates (`prompts/`). The [architecture documentation](docs/architecture.md) describes their responsibilities and interaction.
 
-This release includes execution code, all 82 task specifications, environment records, selected trajectory excerpts, and the three detailed case studies. Task pages include original input files or specific source download links; the APEX world archives are pending public upload. Aggregate experimental results and metric/Judge pipelines are not included. Complete task packages and deployment dependencies must be configured before running experiments.
+This release includes execution code, all 82 task specifications and scoring criteria, environment records, selected trajectory excerpts, and the three detailed case studies. Task pages include original input files or specific source download links; the APEX world archives are pending public upload. Aggregate experimental results and executable metric/Judge pipelines are not included. Complete task packages and deployment dependencies must be configured before running experiments.
 
 ## Citation
 

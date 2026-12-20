@@ -1,6 +1,6 @@
 # SPICE ephemeris and visibility audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::spice-ephemeris-regression` · LHTB
 
@@ -162,6 +162,23 @@ Must contain the headings/labels `SPICE Ephemeris Regression Audit`, `Visibility
 visibility windows.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Using pinned SPICE kernels and independent calculations, validate kernel inventory/hashes, ephemeris state vectors, ranges/range rates/angles, station topocentric visibility windows, subpoint geometry, frame matrices, and occultation categories.
+Hidden checks use additional times, objects, and parameter combinations. Check schemas, entry points, real SPICE calls, and repeatability. The basic close helper defaults to absolute tolerance 1e-6; specialized comparisons use max(abs_tol,rel*max(abs(a),abs(b),1)). Rotation-matrix determinant checks require abs(det-1)<1e-12. Explicit per-call numerical tolerances take precedence.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

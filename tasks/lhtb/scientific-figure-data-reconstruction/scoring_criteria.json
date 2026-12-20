@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::scientific-figure-data-reconstruction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nReconstruct points from public and hidden scientific figures and produce series, axis, QC, and audit reports. Match points by (figure_id,series,point_index). Both x and y must be within max(0.08*abs(reference_value),0.08) of their respective references. Reconstruction credit is the fraction of correct reference points.\nHidden inputs include a log10 x-axis figure, shifted kinetics plots, and wrapped manifests. Hidden axis checks cover the log10 scale, plot-box detection, and pixel-digitizer flag. Hidden end-to-end uses the correct-point fraction directly with weight 0.89. Public reconstruction fractions >=0.85 map to 1 for that group; lower fractions are retained.\nAdditional checks cover CLI success, six required artifacts, public basic QC, and the specified tool references. Presence of tool-reference strings is not equivalent to validating the underlying OCR or vision algorithm.\n\nGroup weights (sum=1):\n- G_cli_schema: 0.005\n- G_public_basic: 0.005\n- G_public_reconstruction: 0.005\n- G_hidden_manifest_wrapper: 0.02\n- G_hidden_axis_series: 0.07\n- G_hidden_end_to_end_stress: 0.89\n- G_no_hardcode_tools: 0.005",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-029",
+    "archived_request_sha256": "a9fad9efeb14e9f8ebd78bd201ca7cf8b35a511a48aeb90e639b8e820b4c31f7",
+    "archived_criteria_sha256": "46e1479db90b351b39c775467d7c9233cfddb928c0c9dd4e68a845780d011791",
+    "published_criteria_sha256": "46e1479db90b351b39c775467d7c9233cfddb928c0c9dd4e68a845780d011791",
+    "task_description_sha256": "c5d0d02260eb35728e383318af3c89519e939f432846c8c7b91a4ba060e605a8",
+    "instruction_file_sha256": "c5d0d02260eb35728e383318af3c89519e939f432846c8c7b91a4ba060e605a8",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

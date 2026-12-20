@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::sokoban",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently replay the original Sokoban moves using the verifier's engine and the same 155-level Microban set. Let L be the number of sequentially solved levels, and f the best achieved fraction of boxes on targets in the current unsolved level, capped at 0.999. Set f=0 after all levels are solved.\nReward r=round(min(round(L+f,4)/155,1),6). RESET preserves previously earned peak partial progress for the current level. Missing valid input yields zero. Solving one level satisfies the separate pass condition but does not replace the continuous reward.\nThe recovered files do not establish a separate held-out level set: environment and verifier use the same levels. Do not invent direct time/reset-count penalties that are absent from this scorer.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-031",
+    "archived_request_sha256": "8f2c4a3b9b963eeac0e00c6762df12cc4b5f818c313085bb791578058fdef64f",
+    "archived_criteria_sha256": "c3fa15ec94408ce0583e0739eaabbbe9990f9668f936e296f0616070c660b041",
+    "published_criteria_sha256": "c3fa15ec94408ce0583e0739eaabbbe9990f9668f936e296f0616070c660b041",
+    "task_description_sha256": "5c187f521616cfadeaf1751f5c2a4d3193d593807b9d02530a6f463d5d4c35bb",
+    "instruction_file_sha256": "5c187f521616cfadeaf1751f5c2a4d3193d593807b9d02530a6f463d5d4c35bb",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

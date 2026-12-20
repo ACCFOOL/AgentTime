@@ -1,6 +1,6 @@
 # Corrupted Sudoku recovery
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::sudoku-recovery` · LHTB
 
@@ -159,6 +159,22 @@ the server, so only real moves it accepted are counted. Just keep playing throug
 `sudoku`.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Authenticate the daemon-produced action sequence and HMAC chain, then replay accepted actions with private puzzles_full data and an independent Sudoku engine. Missing or invalid logs yield zero; self-reported completion does not determine reward.
+There are seven puzzles. At each replay state, raw progress=L+f, where L is the number sequentially solved and f is the correct-cell fraction for the current puzzle, capped at 0.999. Its cell denominator includes originally empty cells and planted corrupt cells; correctness is measured against the hidden solution. Reward is peak raw progress over the replay divided by 7, rounded to six decimals.
+RESET/ERASE does not erase earlier peak credit. Correct/incorrect flag counts are diagnostic fields and do not receive an additional invented weight.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

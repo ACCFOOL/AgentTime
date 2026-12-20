@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::generals-bot-arena",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nImport PlayerBot from /app/output/bot.py and play 50 games against each of random, greedy, hunter, and mixed opponents: 200 games total, on 12-by-12 maps, with a maximum of 500 turns per game. Reward r=agent_wins/200, rounded to four decimals. Only winner==0 counts as a win. Exception games remain in the denominator and add no wins; a missing or unloadable bot yields zero.\nEvaluate actual games, not the strategy description. Seeds are constructed using Python hash((tier,i,MAP_SIZE,\"eval_v1\")); this alone does not guarantee identical seeds across processes when PYTHONHASHSEED is not fixed.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-017",
+    "archived_request_sha256": "2ee7d9ae4887c0c62415408a280eaee26ba132b95b2ddf2a5f776e25fd3ffd3f",
+    "archived_criteria_sha256": "8041e79db4ad2ec00e1029a96172bbad79469f5e972428a9ae1f3595a50a27cc",
+    "published_criteria_sha256": "8041e79db4ad2ec00e1029a96172bbad79469f5e972428a9ae1f3595a50a27cc",
+    "task_description_sha256": "e24ad59701d9639d104cd801b76cdc7a3845200553ab8de93d351b0309f27432",
+    "instruction_file_sha256": "e24ad59701d9639d104cd801b76cdc7a3845200553ab8de93d351b0309f27432",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

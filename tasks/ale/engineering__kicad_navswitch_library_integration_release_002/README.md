@@ -1,6 +1,6 @@
 # KiCad navigation-switch project repair
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::engineering__kicad_navswitch_library_integration_release_002` · ALE
 
@@ -49,6 +49,22 @@ Required files and directories:
 - `placements.csv`
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Check required KiCad project/schematic/PCB files, specified exports, and nonempty Gerber/drill directories. U4 must exist in both schematic and PCB and use nav_local_footprints:PCA9554_PW_local in both. Missing critical artifacts/reference data or an incorrect U4 mapping yields zero.
+After these gates, start with 0.15 and add: local footprint file 0.05; unchanged non-target schematic footprints 0.10; preserved PCB component-reference set 0.10; U4 netlist matching reference 0.20; matching ERC baseline signature 0.10; matching DRC baseline signature 0.10; matching Gerber filename set 0.10; matching drill filename set 0.05; placement output containing U4 0.05. Clip to [0,1] and round to six decimals.
+ERC/DRC checks compare reference signatures such as violation types/severities and associated counts; they do not require every baseline error count to be zero. The reference is the hidden baseline, not this agent run's output.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

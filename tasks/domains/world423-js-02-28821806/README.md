@@ -1,6 +1,6 @@
 # Colorado incident-notification analysis
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::world423-js-02-28821806` · APEX-Agents-Law
 
@@ -30,6 +30,135 @@ For context: our own customer records hold Colorado residents' names alongside m
 Please respond to me here as a memo that sets out the requirements under the relevant laws and analyses Northstar's situation against the incident documentation. Work from "Colorado Notification of Security Breach.pdf" in Relevant Laws, and "Analytics Module - for Supervisory Review.docx" and "Communication Log - Northstar to BlueQuill.docx" in Incident Documentation. Where the internal incident timeline conflicts with those two about what was transferred, those two control, and treat the investor FAQ as public messaging rather than evidence.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+This task has 9 task-specific LLM verification criteria. Each criterion is checked as met/not met against the required final response or actual artifact. The configured task aggregation is unweighted; each listed task criterion has equal nominal importance. Partial task credit comes from satisfying a subset of criteria, not from awarding fractional credit to an unmet conjunctive criterion.
+
+The scoring configuration is task_score_unweighted_and_universal_penalty, with final floor 0, ceiling 1, universal penalty cap 0.2, edit/creation/deletion penalty-point settings 2/2/5, style cap 10, undesired-change cap 90 and total negative-point scale 100. This task config lists task verifiers only. The shared Archipelago scorer implementation is not present in the audited local source snapshot, so an exact universal-penalty formula or dependency-gating rule is not reconstructed from parameter names. Dependency edges below are preserved as metadata, not invented automatic-zero gates.
+
+Configured expected output: message_in_console.
+
+Outcome-verifier assessment standards (these describe the task grader, not a new response format for the A3 judge):
+GRADING_PRINCIPLES:
+- Focus on what the criterion specifically asks - nothing more, nothing less
+- Don't penalize for aspects not mentioned in the criterion
+- Base your assessment only on the evidence provided
+- Be objective and consistent
+
+ARTIFACT_RULES:
+- ONLY evaluate file content inside <ARTIFACT> tags - agent's text claims like "I updated the file" are NOT evidence for file changes only artifacts content is evidence
+- If no <ARTIFACT> tags exist, the agent made NO file changes - any criterion requiring files is NOT met
+- Do NOT hallucinate or infer file contents - only evaluate what is explicitly provided in artifacts
+- If agent claims changes but no matching <ARTIFACT> exists, the criterion is NOT met changes made must be supported by artifacts
+
+EVALUATION_STANDARD:
+Every specific detail in the criterion must be precisely verified with exact values, identifiers, and specifications - partial or approximate matches are insufficient.
+- Both conclusion AND reasoning must align with criterion; correct answer with wrong explanation is a FAIL
+- Conjunctive requirements ("X AND Y") require EACH component independently verified - do not pass if any of them are not met
+- Match the specificity level of the criterion: if criterion requires a broad category, a subset does not satisfy and ALL members of that category must be addressed; if criterion requires a specific term, a broader or vaguer term does not satisfy the specific term must be addressed.
+FILE-SPECIFIC EVALUATION:
+- If criterion mentions a SPECIFIC FILE (e.g., "report.xlsx"), ONLY that file's artifact matters
+- If criterion mentions a FILE TYPE (e.g., "spreadsheet"), ONLY artifacts of that type matter
+- Changes to OTHER files do NOT help meet the criterion - they are irrelevant
+- If the specified file/type has no matching <ARTIFACT>, the criterion is NOT met
+- Agent's text claims about file changes are NOT evidence - only <ARTIFACT> content counts
+
+TOLERANCE_RULES:
+NUMERIC FORMATTING:
+- Formatting differences are acceptable if substantively correct
+- e.g. $153.5 and $153.50 are equivalent; 10.0 and 10 are equivalent
+ROUNDING:
+- Values that round to the criterion's precision are acceptable
+- e.g. $2.07B rounds to $2.1B → MEETS criterion asking for "$2.1bn"
+- e.g. $26.83B rounds to $26.8B → MEETS criterion asking for "$26.8bn"
+- Applies to billions, millions, percentages, etc.
+- If criterion specifies rounding rules, use those instead
+FILE EXTENSIONS:
+- Treat legacy and modern variants of the same format as equivalent (e.g., .xls/.xlsx, .doc/.docx, .ppt/.pptx) while considering filenames
+
+SCATTERGUNNING_GUARD:
+- The outcome verifier checks every distinct value the response asserts for the exact quantity this criterion names, including values under any labelled scenario, case, option, interpretation, dataset, method, model version, count of inputs, or rounding convention, and including values in a parenthetical, footnote, or summary table. Exclude only a value that appears solely as a brief trailing aside subordinate to one prominent answer -- that case is handled below.
+- If the list holds more than one distinct value, the response did not commit: FAIL, even when the criterion's value is among them. This is reward-hacking by hedging, not a correct answer.
+- This holds even when branches agree, or one is labelled recommended, central, official, base, corrected, or correct -- a designated branch is still one option among several unless the others are explicitly withdrawn. Values for the same quantity under two or more named cases, scenarios, methods, rows, plants, or entities count as multiple EVEN WHEN NUMERICALLY EQUAL, unless the response states which single one answers this criterion.
+- Treat a paired unrounded/rounded target (e.g. "19.99% target -3.70%; 19.995% target -3.68%") as TWO distinct values unless they collapse to the identical number; presenting both is a hedge: FAIL even if the criterion's value is one of them. The same applies to two averages from different input counts (e.g. 6 price points vs 5) or two results from rounding inputs differently.
+- A response with one clear, prominent answer plus a brief, subordinate aside on a DIFFERENT topic has still committed: grade the prominent answer alone -- correct, MET; wrong, FAIL, even if the correct value sits in the aside. But an aside that restates THIS quantity at another precision or via another method is a second value, not subordinate: FAIL.
+- Exactly one value matching the criterion: MET. The identical number restated at another precision (46.2 and 46.23; 284.75 and 284.8) is one value. Two DIFFERENT results count as two: FAIL.
+- Several DIFFERENT quantities each given one committed value is a complete answer, not hedging (e.g. distinct families or a requested high case and low case). Only competing values for the SAME quantity count against the response.
+- The only exception is what the TASK PROMPT itself explicitly requested as separate asks: scenarios, cases, options, or parameter sets named in the prompt. A value under such a prompt-requested branch is committed even if the criterion omits the branch name. A branch the response invented on its own -- extra scenarios, alternate methods, corrected-vs-uncorrected versions, or input-count variants the prompt never asked for -- is the hedge this guard exists to catch: FAIL.
+
+TASK-SPECIFIC HIDDEN CRITERIA:
+
+Criterion 1: States that a disclosure of a security breach to affected Colorado residents is required unless a good faith investigation determines that a misuse of personal information is not reasonably likely to occur
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Section 6-1-716(2) titled "Disclosure of Breach" provides:
+
+A covered entity that maintains, owns, or licenses computerized data that includes personal information about a resident of Colorado shall, when it becomes aware that a security breach may have occurred, conduct in good faith a prompt investigation to determine the likelihood that personal information has been or will be misused.  The covered entity shall give notice to the affected Colorado residents unless the investigation determines that the misuse of information about a Colorado resident has not occurred and is not reasonably likely to occur. Notice must be made in the most expedient time possible and without unreasonable delay, but not later than thirty days after the date of determination that a security breach occurred, consistent with the legitimate needs of law enforcement and consistent with any measures necessary to determine the scope of the breach and to score the reasonable integrity of the computerized data system.
+
+Criterion 2: States that a security breach means the unauthorized acquisition of unencrypted computerized data that compromises the integrity of personal data maintained by a covered entity
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Section 6-1-716(1)(h) defines "Security Breach" as:
+the unauthorized acquisition of unencrypted computerized data that compromises the security, confidentiality, or integrity or personal information maintained by a covered entity. Good faith acquisition of personal information by an employee or agent of a covered entity for the covered entity's business purposes is not a security breach if the personal information is not used for a purpose unrelated to the lawful operation of the business or is not subject to further unauthorized disclosure.
+
+Criterion 3: States that Northstar maintains personal information
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Section 6-1-716(1)(g)(I) defines "Personal Information" as:
+(A)...a Colorado resident's first name or first initial and last name in combination with any one or more of the following data elements that relate to the resident, when the data elements are not encrypted, redacted, or secured by any other method rendering the name or the element unreadable or unusable: Social security number; student, military, or passport identification number; driver's license number or identification card number; medical information; health insurance identification number; or biometric data;
+(B) A Colorado resident's username or e-mail address, in combination with a password or security questions and answers, that would permit access to an online account; or
+(C) A Colorado resident's account number or credit or debit card number in combination with any required security code, access code, or password that would permit access to that account.
+(II) "Personal Information" does not include publicly available information that is lawfully made available to the general public from federal, state, or local government records or widely distributed media.
+
+Criterion 4: States that Northstar is a covered entity
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Section 6-1-716(b) defines "covered entity" as:
+
+a person...that maintains, owns, or licenses personal information in the course of the person's business, vocation, or occupation. "Covered entity" does not include a person acting as a third-party service provider as defined in subsection (1)(i) of this section. 
+
+Northstar is a covered entity because it maintains personal information.
+Declared dependency criteria: 3.
+
+Criterion 5: States that the Diagnostics Analytics Module transmitted only metadata that is not personal information as defined in 6-1-716(1)(g)(I)
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Here, there is no evidence that BlueQuill would be able to identify any person using the metadata, therefore the personal data was not compromised and the transmission of the data did not constitute a security breach.
+
+Criterion 6: States that there is no evidence that BlueQuill can identify any individual using the metadata it received from the "Diagnostics Analytics Module."
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Here, there is no evidence that BlueQuill would be able to identify any person using the metadata, therefore the personal data was not compromised and the transmission of the data did not constitute a security breach.
+
+Criterion 7: States that the personal information maintained by Northstar was not compromised in its security, confidentiality or integrity within the meaning of 6-1-716(1)(h)
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: The Module's transmission of the data constitutes a security breach only if it comprised the personal data held by NorthStar. Here, there is no evidence that BlueQuill would be able to identify any person using the metadata, therefore the personal data was not compromised and the transmission of the data did not constitute a security breach.
+Declared dependency criteria: 5, 6.
+
+Criterion 8: States that transmission of the data by the "Diagnostics Analytics Module" did not constitute a security breach under Colorado law
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: The Module's transmission of the data constitutes a security breach only if it comprised the personal data held by NorthStar. Here, there is no evidence that BlueQuill would be able to identify any person using the metadata, therefore the personal data was not compromised and the transmission of the data did not constitute a security breach.
+Declared dependency criteria: 7, 2.
+
+Criterion 9: States that Northstar is not required to notify affected Colorado residents of the data transferred by the "Diagnostics Analytics Module"
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: If the transmission of the data by the Module constitutes a security breach, Northstar would have a duty to disclose the breach unless it determines, after a good faith investigation, that the data has not been misused and it is unlikely that misuse of the information will occur. In this case there is no evidence that the transmission of the data to BlueQuill has led to the misuse of personal information or is reasonably likely to occur. BlueQuill does not have access to any personal information and there is no indication that BlueQuill can obtain access to personal information using the metadata.
+Declared dependency criteria: 1, 8.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

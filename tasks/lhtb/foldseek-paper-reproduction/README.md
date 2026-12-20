@@ -1,6 +1,6 @@
 # Foldseek-inspired structure-search reproduction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::foldseek-paper-reproduction` · LHTB
 
@@ -94,6 +94,23 @@ The code must actually implement PDB parsing, 3Di-like state assignment, double-
 This trial uses continue-until-timeout mode. If your work fails verification, the harness will show the failure summary and restart your session until the agent timeout elapses or every gate passes.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Validate the Foldseek reproduction CLI, reports, and actual structure encoding/alignment pipeline. Public structural_bit_score values must match the reference targets within absolute tolerance 1e-5; report metadata and TSV/JSON values must agree, and repeated runs must be stable.
+Hidden tests cover renamed inputs/files, local-similarity ranking of synthetic structures, short and long structures, and checks against hardcoded hidden outputs. Source checks require the requested processing pipeline. Matching only the public target scores is insufficient to satisfy all tests.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

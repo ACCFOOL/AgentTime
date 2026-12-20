@@ -1,6 +1,6 @@
 # Deterministic Snake campaign
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::snake_maze_campaign` · LHTB
 
@@ -128,6 +128,21 @@ several genuinely different strategies. Continuing or resetting cannot lower
 your already reached peak score.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently replay the snake U/D/L/R/RESET log and retain the highest progress over the entire trajectory. For f foods eaten at that state, reward r=min(1,f*(f+1)/(60*61)), rounded to four decimals. Sixty foods gives full reward, with increasing marginal credit for later foods.
+Missing move input yields zero. Milestones are 5,10,15,20,25,30,36,42,50,60 foods. The separate pytest pass condition band>=3 means 15 foods, not full reward. Death or a final RESET does not erase an earlier peak.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

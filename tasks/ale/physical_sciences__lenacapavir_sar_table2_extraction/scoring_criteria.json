@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::physical_sciences__lenacapavir_sar_table2_extraction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nParse the extracted CSV with whitespace-normalized headers Ligand_ID, SMILES, EC50_MT4. IDs must be nonempty, unique, and exactly match the hidden reference ID set. These gate failures yield zero rather than ordinary row-level partial credit.\nFor each ligand, compare RDKit-normalized structures using InChIKey when available, falling back to canonical isomeric SMILES. EC50_MT4 must match as a whitespace-normalized string; do not introduce numerical tolerance. A row is correct only when both structure and EC50 match.\nReward=correct_rows/reference_rows. Partial credit is available when some rows are correct after the ID/schema gates pass. The Boolean pass condition requires all rows correct.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-128",
+    "archived_request_sha256": "2ea25a3c61b149b5bc344052a9b717622b55a0e81735031bdfdbc0fc69ee1bd6",
+    "archived_criteria_sha256": "2a95a4cc51f3f09becd52ef7bc5001f230bba7f76ee475254e5be7f06c50b452",
+    "published_criteria_sha256": "2a95a4cc51f3f09becd52ef7bc5001f230bba7f76ee475254e5be7f06c50b452",
+    "task_description_sha256": "fa0aa5e472ddd2472d3b271f7c88e029f03ecada3a170e00b1f1578ae2c65a51",
+    "instruction_file_sha256": "fa0aa5e472ddd2472d3b271f7c88e029f03ecada3a170e00b1f1578ae2c65a51",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

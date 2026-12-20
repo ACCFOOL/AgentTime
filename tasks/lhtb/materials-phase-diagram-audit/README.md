@@ -1,6 +1,6 @@
 # Materials phase-diagram audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::materials-phase-diagram-audit` · LHTB
 
@@ -74,6 +74,38 @@ normalization traps, and decomposition-product checks. Passing only the public
 rows is not enough.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Run public and hidden material-phase manifests. Check stable binary boundaries and exclusion of metastable rows, temperature-unit conversion, ternary phase regions, invariant reactions, lever-rule fractions, convex-hull stability/formation energy, and decomposition products.
+Absolute tolerances include 2 K for ordinary binary boundaries, 1e-4 K for strict hidden boundaries/unit checks, 1e-6 for invariant temperatures, 1e-8 for invariant composition, 0.02 for lever fractions, 1e-6 for fraction sums, and 2e-4 for per-atom and formation energies. Phase labels, stability values, and decomposition strings use the implemented exact comparisons.
+Reward is the weighted sum of within-group check pass fractions. Hidden end-to-end checks, weighted 0.70, cover boundaries, phase regions, hull entries, and reactions. Thermodynamic consistency, pycalphad/pymatgen/PhaseDiagram source mentions, forbidden hardcoding, and journal references to unit/convex issues contribute separately.
+
+Group weights (sum=1):
+- G_cli_schema: 0.005
+- G_binary_boundaries_public: 0.001
+- G_binary_boundaries_hidden: 0.07
+- G_temperature_units_hidden: 0.04
+- G_ternary_sections_public: 0.001
+- G_ternary_sections_hidden: 0.04
+- G_invariant_reactions: 0.015
+- G_lever_rule: 0.01
+- G_convex_hull_public: 0.001
+- G_convex_hull_hidden: 0.05
+- G_decomposition_hidden: 0.03
+- G_hidden_end_to_end_stress: 0.7
+- G_thermo_consistency: 0.01
+- G_no_hardcode: 0.027
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

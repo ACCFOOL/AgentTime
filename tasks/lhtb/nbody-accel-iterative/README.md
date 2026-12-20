@@ -1,6 +1,6 @@
 # N-body acceleration optimization
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::nbody-accel-iterative` · LHTB
 
@@ -158,6 +158,20 @@ You may document your optimization journey in `/app/output/JOURNAL.md`:
 - Design decisions and trade-offs
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+The retained task instruction discloses the following held-out grading contract. Only simulator.py is submitted to an isolated verifier. Each stage must preserve particle count, unique IDs, ID-to-mass mapping and finite state at every simulated step; maximum absolute position error per coordinate is 1e-2, and velocity tolerance is 0.25 for the guard and 0.5 otherwise. Failure of a stage gives zero for that stage. The correctness guard contributes 0.10 (448-576 particles). Passing performance stages contribute weight * min(speedup/cap, 1): local mixed contributes 0.20 with cap 6 (11k-13k particles); global all-to-all contributes 0.45 with cap 2 (125k-135k particles); large local contributes 0.25 with cap 15 (95k-100k particles). The total is the sum of these contributions. Held-out worlds randomize IDs, velocities, masses, layouts, coordinates, cull radius and deltaTime; public bench worlds do not determine the final grade. All repeated fresh-process runs must pass correctness; the fastest wall time is used after subtracting measured serialization overhead, with a 5% wall-time floor. The exact quadratic baseline is calibrated on the verifier host, using measured-subset extrapolation for large sparse worlds. The implementation must respect the supplied parameters, symplectic Euler and softened finite-radius gravity, remain self-contained except for standard library, NumPy and world, and avoid imported spatial-tree libraries. No actual seed, test realization, final reward or execution outcome is supplied.
+
+For the reported experiment scores, the recorded live task grade is authoritative when a later offline replay differs. The grading contract above describes the task criteria; a later replay does not replace the retained live reward.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

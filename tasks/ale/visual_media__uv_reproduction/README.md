@@ -1,6 +1,6 @@
 # UV and textured-material reproduction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::visual_media__uv_reproduction` · ALE
 
@@ -25,6 +25,24 @@ Required submission:
 - textures referenced by your material under `E:\agenthle\visual_media\uv_reproduction\uv_reproduction_anime_singing_girl\output\submission\textures`
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 judge rating).
+
+Reproduce the single-part singing-girl model's UV layout and textured material appearance. The required package is a UV-bearing singing.obj, material.mtl, and all referenced textures under the requested submission directory. Validate asset paths and loadability.
+
+This benchmark uses the visual soft score as the task reward: r = soft_score. The visual score is the yes-ratio for three criteria: whether texture placement and orientation are correct; whether material appearance and the reference color palette are preserved; and whether obvious UV seams, stretching, or texture artifacts are sufficiently absent. Tiny lighting or seam differences may be acceptable; large misalignment, wrong orientation, or loss of color is not.
+
+No programmatic-render weighted component or color-match hard gate is included in this scoring policy. Required deliverables remain those specified in TASK. These are scoring rules, not the hidden reference images, run-specific outputs, observed component scores, or final reward.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

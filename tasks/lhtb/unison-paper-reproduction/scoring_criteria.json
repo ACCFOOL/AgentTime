@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::unison-paper-reproduction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nValidate the Unison reproduction's topology, partition, scheduler, simulator, report, CLI modules, and suite artifacts. Public numerical results must satisfy their reference-specific tolerances. Partition and scheduler behavior must be nontrivial.\nIdentical seeds must reproduce results deterministically; hidden seed/scheduler changes must affect results appropriately instead of returning fixed reports. Use the implemented public-reference and hidden-behavior assertions rather than judging the report prose alone.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-038",
+    "archived_request_sha256": "5debf33d307594265d870fa135de1659b78baa812dbc3b100ddb64d90cc103c5",
+    "archived_criteria_sha256": "7b9ee0ac04d3ec3a62b7a5a2bdd7d0411eac6790cb7f1bf9c63145555f13b292",
+    "published_criteria_sha256": "7b9ee0ac04d3ec3a62b7a5a2bdd7d0411eac6790cb7f1bf9c63145555f13b292",
+    "task_description_sha256": "bc6708ddb1004a643f655a53f596915895eb8398bd634abb505f0fa30127dc13",
+    "instruction_file_sha256": "bc6708ddb1004a643f655a53f596915895eb8398bd634abb505f0fa30127dc13",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

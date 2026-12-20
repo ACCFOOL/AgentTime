@@ -1,6 +1,6 @@
 # Silicon GW band-gap calculation
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::physical_sciences__computational_materials_science` · ALE
 
@@ -49,6 +49,23 @@ You may also use Python, shell utilities, and editors available on the VM.
 Do not write outputs outside `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output`.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Require silicon/bandstructure.dat, eqp.dat, and bandstructure_inteqp.png. Data must be nonempty, numeric tables parseable with finite values, and the image in PNG format. Failed submission gates yield zero. Missing reference data raises an infrastructure exception in the shared verifier.
+Define I(x;[a,b],w)=1 inside [a,b], decreasing linearly outside by distance_to_nearest_endpoint/w, floored at zero. Reward is 0.25*I(DFT_gap;[0.50,0.70],0.20)+0.35*I(GW_gap;[1.0,1.3],0.25)+0.20*topology+0.10*I(GW_gap-DFT_gap;[0.35,1.0],0.35)+0.10*eqp_plausibility.
+Topology averages I(d;[0,0.08],0.16) for DFT/GW VBM-to-Gamma and CBM-to-Delta-line distances. eqp_plausibility=0.5*I(sorted_absolute_corrections[floor(n/2)];[0.05,2.5],1.0)+0.5*fraction(abs(correction)<=5). Clip to [0,1] and round to six decimals. The pass threshold is 0.70.
+This scores physical feature ranges rather than exact reference-table equality. The shared verifier was hash-matched to the generated server-official-materials-v3 evaluation package (SHA-256 99f25850db67827c1b254f73d23f975942bd2f80d893cef04774b5cbdf3286a8).
+
+[Machine-readable criteria and source provenance](scoring_criteria.json). [Verified scoring parameters](../../scoring_source_checks.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

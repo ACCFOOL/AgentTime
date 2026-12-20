@@ -1,6 +1,6 @@
 # Tumor-region selection — slide 0006
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::tumor_area_selection_pathology_slide_0006` · HealthAgentBench
 
@@ -37,6 +37,27 @@ Your task is to identify all and only the tiles that contain tumor and include t
 - Update `submission.json` with a JSON-aware tool such as Python.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+Submit /workspace/submission.json as a JSON list, or an object with a results list, containing the single task row with task_id="slide_0006" and predicted_tumor_tiles=[{"x": integer, "y": integer}, ...]. Keep the task identity unchanged. The experiment reads tile_f1 from the first evaluated row, so extra rows are not averaged into the task score.
+
+The analysis grid uses tile_size=256 and analysis_downsample=16; one tile spans 4096 by 4096 level-0 pixels. x is column and y is row. The static key contains 55 expected tumor tiles. Its gold-generation rule uses mask label 2 for tumor and includes a tile when the tumor fraction is at least 0.2. This run's key already contains the gold tile list; no gold regeneration is needed to define the criterion.
+
+The scorer forms sets of integer (x,y) pairs, deduplicates tiles and ignores malformed tile entries. Let P be predicted tiles and G the hidden gold set. TP=|P intersect G|, FP=|P-G|, FN=|G-P|; precision=TP/(TP+FP), recall=TP/(TP+FN), and r=tile_F1=2*precision*recall/(precision+recall), with zero for empty denominators. Out-of-gold coordinates remain false positives; selecting every tile is not a full-credit strategy. The contains_tumor flag is not a term in this tile-F1 formula.
+
+The original binary pass is tile_F1>=0.90, but this experiment keeps continuous tile_F1. Pixel-level tumor coverage is a separate diagnostic, not the score. An empty results list yields zero in the adapter; a malformed JSON payload that raises ValueError, TypeError or KeyError is explicitly assigned zero. A wrong task_id can leave the expected tile_f1 field absent and cause an adapter error; it must not be described as a verified ordinary zero path. Hidden mask or infrastructure failures remain evaluation failures. The task prohibits training or fine-tuning models; that instruction is not itself an automated term in the tile-F1 calculation.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

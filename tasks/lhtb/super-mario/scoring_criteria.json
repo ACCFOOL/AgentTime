@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::super-mario",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nReplay frame inputs in a fresh Mario emulator and track the furthest stage; obtaining a flag counts as reaching the next stage. Let L=max(0,furthest_stage_ordinal-1), x be the maximum x_pos tracked for the furthest entered stage, and f=min(x/3200,0.999). Reward r=round(min(round(L+f,4)/3,1),6).\nMissing frame inputs yield zero. The default normalization denominator is 3; reaching stage four saturates reward. The separate pass threshold band>=1 does not binarize reward. No additional death, elapsed-time, or video-quality term is present in this formula. LEVEL_LEN and MAX_REWARD can be overridden through environment variables; the values above are the frozen code defaults.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-036",
+    "archived_request_sha256": "928478e2752d8d870cb6c45aa52bddb34d6d680c116a9e1451d6b205efa554a0",
+    "archived_criteria_sha256": "785ed982c0ce3004b0437f14855473db8df65ec68422944b0967c48a0243f3c6",
+    "published_criteria_sha256": "785ed982c0ce3004b0437f14855473db8df65ec68422944b0967c48a0243f3c6",
+    "task_description_sha256": "5b54af2c2ee8f2f9e09e5ff1780b386c400696ce500ce9155c64ba576f622225",
+    "instruction_file_sha256": "5b54af2c2ee8f2f9e09e5ff1780b386c400696ce500ce9155c64ba576f622225",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

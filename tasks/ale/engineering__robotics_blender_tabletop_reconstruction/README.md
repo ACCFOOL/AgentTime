@@ -1,6 +1,6 @@
 # Robotic tabletop reconstruction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::engineering__robotics_blender_tabletop_reconstruction` · ALE
 
@@ -38,6 +38,30 @@ Requirements:
 - Save the rendered image as `verification_render.png`
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 judge rating).
+
+Reconstruct the tabletop scene from the provided floor plan, reference render, mesh assets, and export contract. Save scene.blend, verification_render.png, the three named per-object OBJ exports, and full_scene.obj. Use z-up coordinates and one Blender unit per meter. The verification image should be a render of the reconstructed scene.
+
+The implemented weighted task score is 0.15 spatial accuracy + 0.10 rotation accuracy + 0.10 material accuracy + 0.05 export completeness + 0.15 lighting accuracy + 0.45 visual-render similarity. These are the executable evaluator weights, not the older alternative weights in the task card.
+
+Spatial accuracy is the fraction of reference object-coordinate checks with absolute error below 0.02 m. Rotation checks use wrapped angular errors below 8 degrees, excluding the potted_meat_can z rotation. Material checks compare each RGB base-color component within 0.12 and roughness/metallic within 0.15. Missing objects or materials fail their relevant checks.
+
+Export completeness is the fraction of five checks passed: verification_render.png is present and at least 5,000 bytes, and each of mustard_bottle.obj, mug.obj, potted_meat_can.obj, and full_scene.obj is present and at least 100 bytes. The saved Blender scene must exist and support metric extraction; a missing scene or failed extraction receives zero in the executable task evaluator.
+
+Lighting requires at least three lights. For each hidden key/fill/rim reference light, the evaluator chooses the best candidate of the same type and scores position-coordinate errors below 0.5 m and energy error at most 30 percent of reference energy. The visual-render component averages six assessed properties: object count/type, spatial layout, camera perspective, material fidelity, lighting quality, and table-surface appearance. The task's reference pass threshold is 0.70, while the benchmark retains the continuous score.
+
+The exact hidden scene facts and reference render are not included here. These are static rules, not observed run results.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

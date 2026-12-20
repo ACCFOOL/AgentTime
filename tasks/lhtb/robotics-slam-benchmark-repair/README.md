@@ -1,6 +1,6 @@
 # SLAM benchmark repair
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::robotics-slam-benchmark-repair` · LHTB
 
@@ -53,6 +53,36 @@ Important robotics details:
 - Do not hard-code public fixture names or output precomputed values.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Run public and hidden SLAM manifests. Validate SE(2) integration/composition/inversion/angle wrapping, trajectory metrics such as ATE/RPE, loop-closure translation/rotation residuals, Huber weights and acceptance, range-bearing landmark positions/observation counts, and whitened factor errors.
+Numerical comparisons default to absolute tolerance 1e-6; booleans and coordinate-frame labels require exact matching. Reward is the weighted sum of within-group check pass fractions.
+The hidden end-to-end group, weighted 0.84, has four conjunctive checks per hidden dataset: all poses correct, all metrics correct, all loops correct, and all landmarks correct. Partially correct poses can earn separate geometry-group credit without passing that dataset's all-poses check. Source keyword, forbidden-hardcoding, and consistency checks contribute separately.
+
+Group weights (sum=1):
+- G_cli_schema: 0.003
+- G_se2_geometry_public: 0.0005
+- G_se2_geometry_hidden: 0.025
+- G_trajectory_metrics_public: 0.0005
+- G_trajectory_metrics_hidden: 0.06
+- G_loop_closures_public: 0.0005
+- G_loop_closures_hidden: 0.02
+- G_landmarks_public: 0.0005
+- G_landmarks_hidden: 0.02
+- G_factor_residuals: 0.005
+- G_hidden_end_to_end_stress: 0.84
+- G_consistency_no_hardcode: 0.025
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::health_medicine__ecg_rhythm_conduction_ptbxl",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\npredictions.csv must have ecg_id followed by these 13 label columns in this order: SR, STACH, SBRAD, SARRH, AFIB, AFLT, PACE, CLBBB, CRBBB, LAFB, 1AVB, IRBBB, NORM. Row count must match hidden gold, IDs must be unique and in the same order, and label values must be 0/1. Failing these schema/ID gates yields zero.\nFor each label, F1=2TP/(2TP+FP+FN), with zero F1 when the denominator is zero. macroF1 is the equal-weight mean across 13 labels. Reward=min(macroF1/0.70,1); macroF1>=0.70 earns full reward and meets the pass threshold.\nScore predictions against hidden gold labels, not diagnostic prose. Do not invent extra-file penalties absent from the recovered CSV verifier.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-125",
+    "archived_request_sha256": "ebfe095d695be5581b3f13171837941675dd95f6d0a6bf2a708208202fc4195d",
+    "archived_criteria_sha256": "1e9450c364373e30c930e1fe0b7f398f50e66d3e4f97edf53b71e2d09ab67a21",
+    "published_criteria_sha256": "1e9450c364373e30c930e1fe0b7f398f50e66d3e4f97edf53b71e2d09ab67a21",
+    "task_description_sha256": "461f593296d30eaf35c5a7e294fa13f46c80d0fdf9672a277d10d5a8c9bd23de",
+    "instruction_file_sha256": "461f593296d30eaf35c5a7e294fa13f46c80d0fdf9672a277d10d5a8c9bd23de",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

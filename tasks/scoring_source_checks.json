@@ -1,0 +1,33 @@
+{
+  "verified_on": "2026-12-21",
+  "purpose": "Supplement task scoring descriptions with original generated-package parameters; no hidden test assets or run outcomes.",
+  "blender": {
+    "task_id": "ALE::visual_media__blender_character_reconstruction_from_multiview_01",
+    "weights": {
+      "bbox_score": 0.1,
+      "geometry_score": 0.55,
+      "render_score": 0.35
+    },
+    "geometry_downsample_limit": 6000,
+    "pass_threshold": 0.8,
+    "configuration_sha256": "fd8f5936d10ac9cb0bc0453c134879b5d3d4c98d0259c64693217468df3d4e8b",
+    "center_limit_world_units": 0.05,
+    "center_limit_source": "ale/visual_media__blender_character_reconstruction_from_multiview_01/inputs/input/scale_orientation_guide.json"
+  },
+  "simglucose": {
+    "task_id": "ALE::health_medicine__simglucose_safe_basal_control_instance_1",
+    "hidden_episode_count": 72,
+    "episode_duration_hours_counts": {
+      "24": 72
+    },
+    "source_sha256": {
+      "score_hidden_summary.py": "db0bfb667891cc1c382459ca545ab0a1b698ac2e8f5751d5034fa7445f26954a",
+      "benchmark_core.py": "fc72806f64cedf809b326fd73bc9ae9e369601428c646bf6345187aa121a2a5f",
+      "scoring_config.yaml": "343007db88c62904f81a54c228658cef6eaf79d8ccef0debf93ee4ed16788cb6"
+    }
+  },
+  "materials": {
+    "task_id": "ALE::physical_sciences__computational_materials_science",
+    "shared_verifier_sha256": "99f25850db67827c1b254f73d23f975942bd2f80d893cef04774b5cbdf3286a8"
+  }
+}

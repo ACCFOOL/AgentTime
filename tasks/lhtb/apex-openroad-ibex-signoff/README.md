@@ -1,6 +1,6 @@
 # Ibex RTL-to-GDSII signoff closure
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::apex-openroad-ibex-signoff` · LHTB
 
@@ -101,6 +101,36 @@ cp /app/output/workspace/flow/logs/sky130hd/ibex/base/pass*.stamp     /app/outpu
 ```
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Score actual OpenROAD flow artifacts, metrics, pass snapshots, and JOURNAL.md rather than self-reported stage values. ORFS metrics JSON takes precedence over text reports. Reward r=sum(weight_g*score_g), using the gate specification below.
+Numeric threshold gates are binary. LVS gives 1 for a match, 0.5 for a completed mismatch verdict, and 0 for absent/crashed verification. The pass-budget gate gives 1 for 1-8 completed passes, 0.5 for 9-12, and 0 for zero or more than 12. G_run actually checks only whether at least one pass*.stamp was found; despite its specification text, that gate does not additionally verify GDS/DEF existence.
+Journal credit is the fraction of variable changes between adjacent config snapshots whose variable names occur in the journal; fewer than two snapshots or no changes yield zero. It does not verify the reported before/after values.
+This task version parses existing artifacts by default; APEX_GRADE_RERUN=1 enables a flow rerun. Do not substitute the separate twelve-gate ALE rubric. No additional reproducibility gate is present in this task's gate list.
+
+Gate specification (weight; original description; implementation qualifications above take precedence):
+- G_run: 0.05; At least one completed flow->GDSII pass (pass*.stamp + 6_final.gds/def).
+- G_setup_wns: 0.18; Setup WNS >= 0 ns.
+- G_setup_tns: 0.12; Setup TNS = 0 (|TNS| <= 1 ps).
+- G_hold_wns: 0.12; Hold WNS >= 0 ns.
+- G_hold_tns: 0.05; Hold TNS >= -5 ps (soft).
+- G_drc: 0.15; KLayout DRC violation count = 0.
+- G_lvs: 0.08; LVS verdict reached (match=full, reached-with-mismatch=partial, crash=0).
+- G_area: 0.08; Die area within +/-8% of ~290,000 um^2.
+- G_power: 0.07; Total power within +/-15% of ~23 mW.
+- G_budget: 0.05; <= 8 completed passes full credit; <= 12 partial; > 12 zero.
+- G_journal: 0.05; JOURNAL.md before->after diffs are consistent with per-pass config.mk snapshots.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

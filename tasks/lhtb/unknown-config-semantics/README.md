@@ -1,6 +1,6 @@
 # Configuration normalization repair
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::unknown-config-semantics` · LHTB
 
@@ -120,6 +120,23 @@ reproducing **every field of every hidden config exactly**. Submitting often
 never lowers your score, so submit whenever a stage passes or a rule improves.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Verify the daemon's HMAC-chained log and recorded formal submissions. Run each submitted engine snapshot against 58 hidden configuration cases, comparing 12 output fields exactly. A correct field earns credit only if its owning stage has been passed.
+For each snapshot, q=number_of_correct_stage_eligible_case_field_pairs/(58*12); reward=max(q over submitted snapshots). The fixed denominator is 696. Fields belonging to unpassed stages stay in the denominator even when predicted correctly.
+Stage A: workers, retries, batch_size; B: memory_mb, timeout_sec, disk_mb; C: precision, log_level, scheduler; D: mem_per_worker_mb, effective_batch; E: effective_throughput. Coverage includes aliases/defaults/preset precedence/clamping, unit families, enums, coupled values, and derived throughput.
+No formal submissions or an untrusted log yields zero. Missing/failed snapshots receive zero snapshot credit. The best submitted snapshot determines the score, not necessarily the last one. The separate pass threshold of 1.0 does not remove partial reward.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

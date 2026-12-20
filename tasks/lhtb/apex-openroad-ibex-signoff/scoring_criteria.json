@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::apex-openroad-ibex-signoff",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nScore actual OpenROAD flow artifacts, metrics, pass snapshots, and JOURNAL.md rather than self-reported stage values. ORFS metrics JSON takes precedence over text reports. Reward r=sum(weight_g*score_g), using the gate specification below.\nNumeric threshold gates are binary. LVS gives 1 for a match, 0.5 for a completed mismatch verdict, and 0 for absent/crashed verification. The pass-budget gate gives 1 for 1-8 completed passes, 0.5 for 9-12, and 0 for zero or more than 12. G_run actually checks only whether at least one pass*.stamp was found; despite its specification text, that gate does not additionally verify GDS/DEF existence.\nJournal credit is the fraction of variable changes between adjacent config snapshots whose variable names occur in the journal; fewer than two snapshots or no changes yield zero. It does not verify the reported before/after values.\nThis task version parses existing artifacts by default; APEX_GRADE_RERUN=1 enables a flow rerun. Do not substitute the separate twelve-gate ALE rubric. No additional reproducibility gate is present in this task's gate list.\n\nGate specification (weight; original description; implementation qualifications above take precedence):\n- G_run: 0.05; At least one completed flow->GDSII pass (pass*.stamp + 6_final.gds/def).\n- G_setup_wns: 0.18; Setup WNS >= 0 ns.\n- G_setup_tns: 0.12; Setup TNS = 0 (|TNS| <= 1 ps).\n- G_hold_wns: 0.12; Hold WNS >= 0 ns.\n- G_hold_tns: 0.05; Hold TNS >= -5 ps (soft).\n- G_drc: 0.15; KLayout DRC violation count = 0.\n- G_lvs: 0.08; LVS verdict reached (match=full, reached-with-mismatch=partial, crash=0).\n- G_area: 0.08; Die area within +/-8% of ~290,000 um^2.\n- G_power: 0.07; Total power within +/-15% of ~23 mW.\n- G_budget: 0.05; <= 8 completed passes full credit; <= 12 partial; > 12 zero.\n- G_journal: 0.05; JOURNAL.md before->after diffs are consistent with per-pass config.mk snapshots.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-007",
+    "archived_request_sha256": "cba18877df6936fd3a2dce4b9dc0ef2e2b648dde901ea36afbc56b947e52ebf8",
+    "archived_criteria_sha256": "89644783ce257561b20b471471a66423077ee01cbf3da843b58d89a253885dd8",
+    "published_criteria_sha256": "89644783ce257561b20b471471a66423077ee01cbf3da843b58d89a253885dd8",
+    "task_description_sha256": "d9968725ff93b3e1999046789479db9bfc6a2265091f80ca602667bd9e9c4f43",
+    "instruction_file_sha256": "d9968725ff93b3e1999046789479db9bfc6a2265091f80ca602667bd9e9c4f43",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

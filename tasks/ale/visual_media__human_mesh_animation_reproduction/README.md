@@ -1,6 +1,6 @@
 # Human-mesh animation reproduction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::visual_media__human_mesh_animation_reproduction` · ALE
 
@@ -30,6 +30,22 @@ Requirements:
 - Preserve the character identity, proportions, topology, and overall geometry while reproducing the motion.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Require nonempty final.blend and exactly 60 OBJ files named frame_0001.obj through frame_0060.obj. Compare each frame with the hidden reference geometry. Missing/extra frames, unreadable meshes, or incomplete references follow zero-score paths. If Blender is available, the blend must open; without Blender, the inspected implementation checks only existence/nonzero size.
+For each frame, sample 100000 surface points proportional to triangle area. Chamfer distance is half the sum of the mean nearest-neighbor Euclidean distances in both directions. Normalize by D, the input character OBJ's bounding-box diagonal. Reward=clip(exp(-40*mean_over_60_frames(Chamfer/D)),0,1).
+Sampling uses a fixed seed per frame. Meshes without valid faces fall back to vertex sampling; without cKDTree the evaluator uses reduced sampling and NumPy distances. Compare geometry in the supplied coordinate frame without extra rigid alignment. Although the task requests 30 fps and identity/topology preservation, the implemented continuous score is geometric frame similarity, not additional manual-animation, topology-equality, or fps-weighted terms.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

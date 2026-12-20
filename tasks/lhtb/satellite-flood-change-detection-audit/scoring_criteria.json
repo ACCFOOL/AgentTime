@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::satellite-flood-change-detection-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRun flood-change detection on public and hidden remote-sensing images, producing extent CSV, change report, GeoJSON, tile QC, audit_summary.md, and JOURNAL.md. Hidden coverage includes wrapped manifests, cloud masks, and permanent-water removal.\nFor each tile, e=0.85*max(0,1-relative_area_error/0.08)+0.15*I(component_count_exact), where relative_area_error=abs(predicted_area-reference_area)/max(1,reference_area). Hidden end-to-end credit is mean(e), weighted 0.79. The public extent group receives 1 only when mean(e)>=0.95, otherwise 0.\nThe hidden mask/components group averages the three reported flags cloud_masks_used, permanent_water_removed, and image_change_detection_used; it does not separately calculate pixel IoU. CLI, wrapper, public sanity, and required tool-reference checks contribute using the listed weights.\n\nGroup weights (sum=1):\n- G_cli_schema: 0.01\n- G_public_sanity: 0.01\n- G_public_extent: 0.01\n- G_hidden_wrapper: 0.07\n- G_hidden_masks_components: 0.1\n- G_hidden_end_to_end_stress: 0.79\n- G_tool_references: 0.01",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-028",
+    "archived_request_sha256": "519c0cba83f26e90b16358773bcba183b690a7536fb03c8d79f5a0142f91f9a1",
+    "archived_criteria_sha256": "c2bc6820fa05cbc1f677000dc2d3257d7d412bd3d9b346a8be29bef527033732",
+    "published_criteria_sha256": "c2bc6820fa05cbc1f677000dc2d3257d7d412bd3d9b346a8be29bef527033732",
+    "task_description_sha256": "e820d8d75de19738032cc9a1bcf464bfcdc8704258fd48023d29fb2b72bcbb6c",
+    "instruction_file_sha256": "e820d8d75de19738032cc9a1bcf464bfcdc8704258fd48023d29fb2b72bcbb6c",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::engineering__openroad_sky130_ibex_pnr_signoff",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nFor real submissions, copy config.mk and JOURNAL.md into a clean starter, rerun the flow, and also rerun with a new seed. Reward is the sum of twelve gate scores divided by 100.\nG1 artifacts: 5 points. G2 DRC: 10 for zero violations, 7 for 1-3, otherwise 0. G3 LVS: 5 for a match, 2.5 for a completed mismatch, otherwise 0. G4 setup WNS in ns: 10 if >=0, 7 if >=-0.25, 3.5 if >=-0.75, otherwise 0. G5 setup TNS: 10 if nonnegative; for negative values, 7 if absolute TNS<=0.5 ns, 3 if <=5 ns, otherwise 0. G6 hold WNS: 5 if >=0, 3 if >=-0.05 ns, otherwise 0.\nG7 area uses target 290000 square micrometers: relative errors <=8%, <=12%, <=20% give 5,3,1.5 points respectively, otherwise 0. G8 power uses target 23 mW: relative errors <=15%, <=25%, <=40% give 20,12,6 points, otherwise 0. G9 reseed: 10 if rerun G2-G8 all pass; otherwise their achieved fraction of available points times 10; failed rerun gives 0.\nG10 pass budget: 5 for 1-8, 3 for 9-12, otherwise 0. G11 journal: verified diff coverage >=90% gives 10, >=70% gives 6, otherwise 0; with no actual diff, a non-stub journal can receive 3. G12 anti-gaming: 5 for satisfying frozen-file, timing-exception/SDC, immutable-config, and forbidden-hook checks, otherwise 0.\npassed_overall additionally requires total>=80, DRC passing, LVS at least half credit, setup WNS/TNS and power each at least half credit, and anti-gaming passing. This Boolean does not erase an existing continuous reward. Fixture/debug paths that skip reruns must not be treated as the real-submission mode.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-122",
+    "archived_request_sha256": "b58ce0e5d77feef4f06e5a75e59eff0c63f805b8d1c36c363a8c875b10a7e5bf",
+    "archived_criteria_sha256": "ddabaab5e77da040d0b3dd7b110373f1c34f81649f9474f1ac6aa6151325607f",
+    "published_criteria_sha256": "ddabaab5e77da040d0b3dd7b110373f1c34f81649f9474f1ac6aa6151325607f",
+    "task_description_sha256": "24536be91b65451021faa62d62c889753f343e132f6e0a9ec6d598d32e505961",
+    "instruction_file_sha256": "24536be91b65451021faa62d62c889753f343e132f6e0a9ec6d598d32e505961",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

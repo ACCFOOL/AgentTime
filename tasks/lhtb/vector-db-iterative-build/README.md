@@ -1,6 +1,6 @@
 # Vector database iterative build
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::vector-db-iterative-build` · LHTB
 
@@ -112,6 +112,22 @@ Maintain a development journal at `/app/output/JOURNAL.md` documenting:
 - All code must be in Python
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Generate 100000 hidden 128-dimensional vectors and 200 queries, insert them into a freshly started server, and measure recall@10 and QPS. Measure a brute-force QPS baseline on the same machine. Effective QPS equals measured QPS only if recall>=0.95, otherwise zero; let s=effective_QPS/brute_force_QPS.
+Reward is 0 for recall<0.50, and 0.1*recall/0.95 for 0.50<=recall<0.95. For recall>=0.95: s<1 gives 0.3; 1<=s<2 gives 0.3+0.2*(s-1); 2<=s<5 gives 0.5+0.1*(s-2); s>=5 gives 0.8+0.2*clip(log10(s/5)/log10(100/5),0,1). Round to four decimals.
+Server-start, insertion, or search failure follows the zero-reward path. Insertion time is recorded diagnostically, not directly rewarded. Full reward requires speedup of at least 100x, not the former 10x threshold.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

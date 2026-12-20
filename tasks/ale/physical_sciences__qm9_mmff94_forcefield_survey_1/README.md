@@ -1,6 +1,6 @@
 # QM9 force-field failure survey
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::physical_sciences__qm9_mmff94_forcefield_survey_1` · ALE
 
@@ -86,6 +86,24 @@ The following 10 files under `E:\agenthle\physical_sciences\qm9_mmff94_forcefiel
   same Python process — sequential per-molecule processing is sufficient.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+First validate ten required artifacts, including five phase-4 PNGs, parseable CSV/JSON, the phase-2 classification column, phase-4 ranks 1-5 with valid SMILES/data blocks, and four required phase-5 top-level keys. Failed structural gates yield zero. PNGs are checked for existence, not visual quality.
+Reward=0.10*phase1+0.25*phase2+0.25*phase3+0.30*phase4+0.10*phase5; each phase is the mean of its implemented Boolean checks.
+Phase 1 checks row count within 10, Discrepancy_A>=1, and distances/discrepancies within 0.005 for overlapping IDs among the first ten reference rows; at least one overlap is required for those spot-check aggregates. Phase 2 checks genuine/artifact counts within 5, fraction within 0.01, and the reference top five: global-minimum distance within 0.010, energy within 0.10, residual within 0.010, and classification. Phase 3 checks counts/fraction, major scaffold, ordered top-five functional groups, top-five SMILES set, and sorted residual values.
+Phase 4 has ten checks per rank: canonical SMILES, an unordered heteroatom pair, seven numeric fields, and PNG existence. Numeric tolerances are qm9_dist 0.001, global_min_dist 0.010, global_min_energy 0.10, quantum_forced_energy 0.10, snap_distance 0.10, snap_energy_drop 0.20, and delta_e 0.15.
+Phase 5 checks scanned count within 100, candidates within 10, genuine/artifact counts within 5, fraction within 0.01, scaffold/functional-group summaries, short/long group sets, and agreement of the complete top-five block. Compare against hidden reference analyses. Do not add penalties for task-prose constraints that the verifier does not implement.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

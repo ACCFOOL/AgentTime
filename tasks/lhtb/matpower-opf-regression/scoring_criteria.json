@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::matpower-opf-regression",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently run PYPOWER AC-OPF and compare public cases including case9, case14, case30, case57, and case118. Check bus voltages, generator dispatch, branch loading, objective values, convergence, constraint violations, and diagnostics.\nHidden cases modify loads/system parameters and include stressed or failing scenarios. Failures must be reported correctly rather than crashing the entire audit or fabricating convergence. Also check artifacts, entry points, real solver source use, and repeatability. The basic absolute tolerance is 1e-6, subject to explicit per-call overrides.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-020",
+    "archived_request_sha256": "cc60d2445857e95d32ca84f52e78a6f5f979d07d0185e386fcf2df6fed4af7fe",
+    "archived_criteria_sha256": "94c83d7e1387dea96131fb3e57ea7a8033c04388f48350bef145d293562aed63",
+    "published_criteria_sha256": "94c83d7e1387dea96131fb3e57ea7a8033c04388f48350bef145d293562aed63",
+    "task_description_sha256": "1bb7fe7e040f34ca457838c83115257bcfe3a3b93f13824ddb60c93253e8737e",
+    "instruction_file_sha256": "1bb7fe7e040f34ca457838c83115257bcfe3a3b93f13824ddb60c93253e8737e",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

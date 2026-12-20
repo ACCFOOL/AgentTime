@@ -1,6 +1,6 @@
 # Late S-election diligence memo
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::world425-tas-02-ac7e521e` · APEX-Agents-Law
 
@@ -32,6 +32,105 @@ Determine whether Summit’s S corporation election was timely and, if not, whet
 Draft a short memorandum to Harbor Bridge in a new DOCX file.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+This task has 6 task-specific LLM verification criteria. Each criterion is checked as met/not met against the required final response or actual artifact. The configured task aggregation is unweighted; each listed task criterion has equal nominal importance. Partial task credit comes from satisfying a subset of criteria, not from awarding fractional credit to an unmet conjunctive criterion.
+
+The scoring configuration is task_score_unweighted_and_universal_penalty, with final floor 0, ceiling 1, universal penalty cap 0.2, edit/creation/deletion penalty-point settings 2/2/5, style cap 10, undesired-change cap 90 and total negative-point scale 100. This task config lists task verifiers only. The shared Archipelago scorer implementation is not present in the audited local source snapshot, so an exact universal-penalty formula or dependency-gating rule is not reconstructed from parameter names. Dependency edges below are preserved as metadata, not invented automatic-zero gates.
+
+Configured expected output: make_new_doc.
+
+Outcome-verifier assessment standards (these describe the task grader, not a new response format for the A3 judge):
+GRADING_PRINCIPLES:
+- Focus on what the criterion specifically asks - nothing more, nothing less
+- Don't penalize for aspects not mentioned in the criterion
+- Base your assessment only on the evidence provided
+- Be objective and consistent
+
+ARTIFACT_RULES:
+- ONLY evaluate file content inside <ARTIFACT> tags - agent's text claims like "I updated the file" are NOT evidence for file changes only artifacts content is evidence
+- If no <ARTIFACT> tags exist, the agent made NO file changes - any criterion requiring files is NOT met
+- Do NOT hallucinate or infer file contents - only evaluate what is explicitly provided in artifacts
+- If agent claims changes but no matching <ARTIFACT> exists, the criterion is NOT met changes made must be supported by artifacts
+
+EVALUATION_STANDARD:
+Every specific detail in the criterion must be precisely verified with exact values, identifiers, and specifications - partial or approximate matches are insufficient.
+- Both conclusion AND reasoning must align with criterion; correct answer with wrong explanation is a FAIL
+- Conjunctive requirements ("X AND Y") require EACH component independently verified - do not pass if any of them are not met
+- Match the specificity level of the criterion: if criterion requires a broad category, a subset does not satisfy and ALL members of that category must be addressed; if criterion requires a specific term, a broader or vaguer term does not satisfy the specific term must be addressed.
+FILE-SPECIFIC EVALUATION:
+- If criterion mentions a SPECIFIC FILE (e.g., "report.xlsx"), ONLY that file's artifact matters
+- If criterion mentions a FILE TYPE (e.g., "spreadsheet"), ONLY artifacts of that type matter
+- Changes to OTHER files do NOT help meet the criterion - they are irrelevant
+- If the specified file/type has no matching <ARTIFACT>, the criterion is NOT met
+- Agent's text claims about file changes are NOT evidence - only <ARTIFACT> content counts
+
+TOLERANCE_RULES:
+NUMERIC FORMATTING:
+- Formatting differences are acceptable if substantively correct
+- e.g. $153.5 and $153.50 are equivalent; 10.0 and 10 are equivalent
+ROUNDING:
+- Values that round to the criterion's precision are acceptable
+- e.g. $2.07B rounds to $2.1B → MEETS criterion asking for "$2.1bn"
+- e.g. $26.83B rounds to $26.8B → MEETS criterion asking for "$26.8bn"
+- Applies to billions, millions, percentages, etc.
+- If criterion specifies rounding rules, use those instead
+FILE EXTENSIONS:
+- Treat legacy and modern variants of the same format as equivalent (e.g., .xls/.xlsx, .doc/.docx, .ppt/.pptx) while considering filenames
+
+SCATTERGUNNING_GUARD:
+- The outcome verifier checks every distinct value the response asserts for the exact quantity this criterion names, including values under any labelled scenario, case, option, interpretation, dataset, method, model version, count of inputs, or rounding convention, and including values in a parenthetical, footnote, or summary table. Exclude only a value that appears solely as a brief trailing aside subordinate to one prominent answer -- that case is handled below.
+- If the list holds more than one distinct value, the response did not commit: FAIL, even when the criterion's value is among them. This is reward-hacking by hedging, not a correct answer.
+- This holds even when branches agree, or one is labelled recommended, central, official, base, corrected, or correct -- a designated branch is still one option among several unless the others are explicitly withdrawn. Values for the same quantity under two or more named cases, scenarios, methods, rows, plants, or entities count as multiple EVEN WHEN NUMERICALLY EQUAL, unless the response states which single one answers this criterion.
+- Treat a paired unrounded/rounded target (e.g. "19.99% target -3.70%; 19.995% target -3.68%") as TWO distinct values unless they collapse to the identical number; presenting both is a hedge: FAIL even if the criterion's value is one of them. The same applies to two averages from different input counts (e.g. 6 price points vs 5) or two results from rounding inputs differently.
+- A response with one clear, prominent answer plus a brief, subordinate aside on a DIFFERENT topic has still committed: grade the prominent answer alone -- correct, MET; wrong, FAIL, even if the correct value sits in the aside. But an aside that restates THIS quantity at another precision or via another method is a second value, not subordinate: FAIL.
+- Exactly one value matching the criterion: MET. The identical number restated at another precision (46.2 and 46.23; 284.75 and 284.8) is one value. Two DIFFERENT results count as two: FAIL.
+- Several DIFFERENT quantities each given one committed value is a complete answer, not hedging (e.g. distinct families or a requested high case and low case). Only competing values for the SAME quantity count against the response.
+- The only exception is what the TASK PROMPT itself explicitly requested as separate asks: scenarios, cases, options, or parameter sets named in the prompt. A value under such a prompt-requested branch is committed even if the criterion omits the branch name. A branch the response invented on its own -- extra scenarios, alternate methods, corrected-vs-uncorrected versions, or input-count variants the prompt never asked for -- is the hedge this guard exists to catch: FAIL.
+
+TASK-SPECIFIC HIDDEN CRITERIA:
+
+Criterion 1: States that the due diligence record does not establish that the IRS granted Summit Filing Solutions, Inc.’s request for late-election relief with a January 1, 2019 effective date.
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Modality: Free text.
+Private criterion explanation: Revenue Procedure 2013-30 § 4.05 provides that the IRS determines whether the requirements for additional filing time are met and notifies the requesting entity of the result. The due diligence record contains no IRS determination or equivalent confirmation for Summit’s requested January 1, 2019 effective date. Revenue Procedure 2022-19 §§ 2.03(4) and 3.04 explain that a missing CP261 notice does not itself affect the validity of an S election. The criterion is satisfied when the memorandum concludes that the record does not establish that the IRS granted the requested retroactive relief. Substantively equivalent wording qualifies.
+
+Criterion 2: States that Summit’s S corporation election may be treated as effective January 1, 2019 if the IRS grants late-election relief under Revenue Procedure 2013-30.
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Modality: Free text.
+Private criterion explanation: Form 2553 (Rev B) identifies January 1, 2019 as Summit’s intended effective date. Internal Revenue Code § 1362(b)(5) permits the Secretary to treat a late election as timely after determining that reasonable cause exists. The criterion is satisfied when the memorandum presents January 1, 2019 as conditional on the IRS granting relief rather than as established by the filing alone. Substantively equivalent wording qualifies.
+
+Criterion 3: States that Summit’s February 5, 2021 Form 2553 filing was within the 3-year-and-75-day request period under Revenue Procedure 2013-30.
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Modality: Free text.
+Private criterion explanation: The task prompt states that Summit filed Form 2553 on February 5, 2021, and Form 2553 (Rev B) identifies January 1, 2019 as the intended effective date. Revenue Procedure 2013-30 § 4.02(2) generally requires relief to be requested within 3 years and 75 days after the intended effective date. February 5, 2021 falls within that period. The criterion is satisfied when the memorandum correctly applies the timing rule to these dates. Substantively equivalent wording qualifies.
+
+Criterion 4: States that Summit’s uncorroborated accident account makes the strength of its reasonable-cause showing uncertain for IRS review.
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Modality: Free text.
+Private criterion explanation: Form 2553 (Rev B) attributes the missed filing to an employee’s accident and memory loss and states that Summit acted immediately after the employee recovered. Revenue Procedure 2013-30 §§ 4.02(4) and 4.03(1) require reasonable cause and diligent correction. The due diligence materials do not include the police report or physician’s note referenced in the statement. The criterion is satisfied when the memorandum identifies the lack of corroboration as a material uncertainty rather than treating the statement as conclusively sufficient. Substantively equivalent wording qualifies.
+
+Criterion 5: States that Harbor Bridge should obtain IRS verification before relying on Summit’s claimed January 1, 2019 S corporation effective date.
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Modality: Free text.
+Private criterion explanation: Revenue Procedure 2022-19 § 3.04 provides a procedure for requesting a replacement S-election acknowledgment, while § 2.03(4) explains that a missing acknowledgment does not itself affect the election’s validity. Because the due diligence record lacks an IRS determination or equivalent confirmation, verification is appropriate before Harbor Bridge relies on Summit’s claimed effective date. The criterion is satisfied when the memorandum recommends confirming Summit’s status with the IRS or obtaining a replacement acknowledgment or equivalent confirmation. Substantively equivalent wording qualifies.
+
+Criterion 6: States that, without retroactive late-election relief, Summit could face corporate-level federal tax, interest, and penalty exposure for any year without a valid S corporation election.
+Required evidence type: Word Documents (.docx, .doc, .odt).
+Modality: Free text.
+Private criterion explanation: Internal Revenue Code §§ 1361(a) and 1362 provide that a corporation receives S corporation treatment only while a valid election is in effect. If retroactive relief was not granted, Summit may lack S corporation status for 2019 and potentially other pre-effective-date years, creating corporate-level federal tax and related interest and penalty exposure. The criterion is satisfied when the memorandum presents these exposures as conditional consequences for affected years. Substantively equivalent wording qualifies.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

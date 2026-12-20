@@ -1,6 +1,6 @@
 # Scientific figure data reconstruction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::scientific-figure-data-reconstruction` · LHTB
 
@@ -42,6 +42,31 @@ Official/public references:
 - arXiv bulk data: https://info.arxiv.org/help/bulk_data.html
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Reconstruct points from public and hidden scientific figures and produce series, axis, QC, and audit reports. Match points by (figure_id,series,point_index). Both x and y must be within max(0.08*abs(reference_value),0.08) of their respective references. Reconstruction credit is the fraction of correct reference points.
+Hidden inputs include a log10 x-axis figure, shifted kinetics plots, and wrapped manifests. Hidden axis checks cover the log10 scale, plot-box detection, and pixel-digitizer flag. Hidden end-to-end uses the correct-point fraction directly with weight 0.89. Public reconstruction fractions >=0.85 map to 1 for that group; lower fractions are retained.
+Additional checks cover CLI success, six required artifacts, public basic QC, and the specified tool references. Presence of tool-reference strings is not equivalent to validating the underlying OCR or vision algorithm.
+
+Group weights (sum=1):
+- G_cli_schema: 0.005
+- G_public_basic: 0.005
+- G_public_reconstruction: 0.005
+- G_hidden_manifest_wrapper: 0.02
+- G_hidden_axis_series: 0.07
+- G_hidden_end_to_end_stress: 0.89
+- G_no_hardcode_tools: 0.005
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

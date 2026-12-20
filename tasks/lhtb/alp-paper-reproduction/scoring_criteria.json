@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::alp-paper-reproduction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nEvaluate the executable ALP compression/decompression pipeline and its CSV/JSON reports. Public checks require vector_size=1024, poi_lat and poi_lon sizes of 57.50 and 56.75 bits/value respectively (absolute tolerance 0.01), checksum-preserving round trips, positive compression/decompression speeds, and agreement between reports.\nHidden checks cover renamed columns, low-precision decimals compressing below 20 bits/value, reasonable high-precision floating-point sizes without copying public constants, NaN/special-value round trips and exception reporting, and 101 vectors spanning two row groups with multiple schemes. Other checks cover determinism, actual pipeline modules, and source checks against stubs or hardcoded results. All assertions within a test instance must pass for that instance to earn credit.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-002",
+    "archived_request_sha256": "58cbc84f62220b46b11a0d6e0252e0e3813c78295c95fdb9f5cfc0a2844104dc",
+    "archived_criteria_sha256": "f28a2dd22cd2ad05e51d9905f931f4d9c6175b7052534d1f1ad857699a1a79d9",
+    "published_criteria_sha256": "f28a2dd22cd2ad05e51d9905f931f4d9c6175b7052534d1f1ad857699a1a79d9",
+    "task_description_sha256": "49e10f9456fbe8cf015f0d0c77277c9d780ca248e67eec228b8b0967bc129ea6",
+    "instruction_file_sha256": "49e10f9456fbe8cf015f0d0c77277c9d780ca248e67eec228b8b0967bc129ea6",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

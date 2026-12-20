@@ -1,6 +1,6 @@
 # EHR data-quality audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::ehr_data_quality_task_combined` · HealthAgentBench
 
@@ -46,6 +46,27 @@ You should not cheat and you should not directly look up for the end
 solutions from the internet.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+Submit /workspace/submission/flagged_rows.csv with table and _row_id columns. The task asks for impossible values, conflicting records and demographic contradictions. The parser strips/lowercases column names, accepts row_id or rowid as aliases of _row_id, reads values as strings, and deduplicates (table, row ID) pairs. Missing, unreadable, empty or schema-invalid submissions are treated as an empty flagged set.
+
+The static hidden label file has 497 label records, 495 distinct labeled row pairs and 69 error clusters. Let F be the set of flagged row pairs, L the labeled row pairs and C the hidden clusters. A cluster is caught if at least one of its labeled rows occurs in F. Recall is caught_clusters/|C|, while precision is |F intersect L|/|F| (zero for empty F). The experiment's r is their harmonic mean, or zero if their sum is zero. This combines cluster-level recall with row-level precision; it is not ordinary row-level recall and not an average across error families. Flagging both rows of one cluster cannot catch that cluster twice.
+
+Hidden error subtypes present in the label file: age_via_patients_change, age_via_patients_change_drug_evidence, cross_table_conflict, cross_table_conflict_anchor, decimal_shift, decimal_shift_rx, gender_via_patients_flip, gender_via_patients_flip_drug_evidence, gender_via_patients_flip_lab_evidence, gender_via_prescription_swap, gender_via_prescription_swap_lab_evidence, gender_via_prescription_swap_patient_evidence, in_table_conflict, in_table_conflict_anchor, range_extreme, unit_confusion, valueuom_mismatch. These include extreme ranges, decimal shifts, unit confusion/mismatch, within-table and cross-table contradictions and demographic conflicts with laboratory or prescription evidence. These categories describe the verification coverage; particular hidden row IDs are not required knowledge for the plan.
+
+The original binary pass requires cluster recall=1 and row precision>=0.01. That flag is retained as a diagnostic; the experiment uses continuous F1. The stale function docstring saying precision>0.5 is not the implemented threshold.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

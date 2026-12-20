@@ -1,6 +1,6 @@
 # Power-flow and optimal-power-flow audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::matpower-opf-regression` · LHTB
 
@@ -161,6 +161,23 @@ booleans (for example `case118_base: pf=true dcopf=true acopf=true`), and must m
 `detail_rows` and `binding_totals`.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently run PYPOWER AC-OPF and compare public cases including case9, case14, case30, case57, and case118. Check bus voltages, generator dispatch, branch loading, objective values, convergence, constraint violations, and diagnostics.
+Hidden cases modify loads/system parameters and include stressed or failing scenarios. Failures must be reported correctly rather than crashing the entire audit or fabricating convergence. Also check artifacts, entry points, real solver source use, and repeatability. The basic absolute tolerance is 1e-6, subject to explicit per-call overrides.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

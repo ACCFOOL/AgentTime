@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::visual_media__human_mesh_animation_reproduction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRequire nonempty final.blend and exactly 60 OBJ files named frame_0001.obj through frame_0060.obj. Compare each frame with the hidden reference geometry. Missing/extra frames, unreadable meshes, or incomplete references follow zero-score paths. If Blender is available, the blend must open; without Blender, the inspected implementation checks only existence/nonzero size.\nFor each frame, sample 100000 surface points proportional to triangle area. Chamfer distance is half the sum of the mean nearest-neighbor Euclidean distances in both directions. Normalize by D, the input character OBJ's bounding-box diagonal. Reward=clip(exp(-40*mean_over_60_frames(Chamfer/D)),0,1).\nSampling uses a fixed seed per frame. Meshes without valid faces fall back to vertex sampling; without cKDTree the evaluator uses reduced sampling and NumPy distances. Compare geometry in the supplied coordinate frame without extra rigid alignment. Although the task requests 30 fps and identity/topology preservation, the implemented continuous score is geometric frame similarity, not additional manual-animation, topology-equality, or fps-weighted terms.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-131",
+    "archived_request_sha256": "d02f2cc38e576ae928300500973c9a6e7f56eaaa077ced635b434cea38e2421b",
+    "archived_criteria_sha256": "f3acf74c3bdb1539e573cf396c4239d116da43a87e12d5cd7c3a01213150f8ca",
+    "published_criteria_sha256": "f3acf74c3bdb1539e573cf396c4239d116da43a87e12d5cd7c3a01213150f8ca",
+    "task_description_sha256": "a82d960705d911c083a911ed6a8ee16757bfd5d57d4135f4227230e6071b51c8",
+    "instruction_file_sha256": "a82d960705d911c083a911ed6a8ee16757bfd5d57d4135f4227230e6071b51c8",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,6 +1,6 @@
 # Multiview character reconstruction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::visual_media__blender_character_reconstruction_from_multiview_01` · ALE
 
@@ -34,6 +34,23 @@ Requirements:
 - Write the required deliverables only under the designated `output/submission/` path.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Require nonempty final.blend, reconstructed_character.glb, reconstructed_character.obj, and modeling_report.md. The blend must open; imported OBJ must contain meshes/vertices and support rerendering with the prescribed cameras, material, and lighting. Critical failures yield zero.
+Geometry score G=exp(-14*d), where d is symmetric mean nearest-neighbor vertex distance divided by the reference bounding-box diagonal. The default sample limit is 6000 vertices, configurable by hidden evaluation settings. Render score V averages 0.7*SSIM+0.3*foreground_mask_IoU over views; grayscale background is 0.52 and foreground difference threshold is 0.06.
+Bounding-box score B=0.4*clip(1-center_offset/(4*center_limit),0,1)+0.6*mean_over_axes(clip(1-abs(extent_ratio-1)/0.35,0,1)). Reward=w_geometry*G+w_render*V+w_bbox*B.
+The original generated evaluation configuration specifies w_geometry=0.55, w_render=0.35, w_bbox=0.10, geometry_downsample_limit=6000, and pass_threshold=0.80. The provided scale_orientation_guide.json sets center_limit=0.05 world units, so the center-offset denominator 4*center_limit is 0.20. Configuration SHA-256: fd8f5936d10ac9cb0bc0453c134879b5d3d4c98d0259c64693217468df3d4e8b. The numerical parameters were read from the server package without exporting the hidden reference assets. The inspected entry point logs pass_threshold but returns continuous reward without thresholding it. GLB and report contents are not separately scored beyond the nonempty-file requirement.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json). [Verified scoring parameters](../../scoring_source_checks.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

@@ -1,6 +1,6 @@
 # Microscopy cell counting and quality control
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::microscopy-cell-count-qc-audit` · LHTB
 
@@ -43,6 +43,32 @@ Official/public references:
 - Broad Bioimage Benchmark Collection: https://bbbc.broadinstitute.org/
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Run public and hidden multichannel microscopy images and produce cell_counts.csv, channel_summary.json, qc_report.json, cell_regions.geojson, audit_summary.md, and JOURNAL.md. DAPI/FITC/TRITC cell counts must match exactly for each tile/channel; count_fraction is the fraction correct. qc_fraction is the fraction of tiles with the correct QC status.
+The hidden end-to-end group averages four terms: count_fraction, qc_fraction, an indicator that the number of GeoJSON features equals the reference DAPI nuclei count, and an indicator that all three channel totals are correct. This group does not directly compute polygon/pixel segmentation IoU.
+Hidden segmentation QC averages five checks: segmentation/focus/artifact/nested-manifest flags and completely correct QC statuses. If source code lacks any of cv2, connectedcomponents, laplacian, base64, or gzip, this group is halved. Tool-reference credit checks the required CellProfiler/OpenCV/scikit-image/Bio-Formats and HPA-or-BBBC mentions. Combine groups with the listed weights; hidden end-to-end has weight 0.79.
+
+Group weights (sum=1):
+- G_cli_schema: 0.005
+- G_public_basic: 0.005
+- G_public_counts: 0.005
+- G_hidden_wrapper_schema: 0.04
+- G_hidden_segmentation_qc: 0.08
+- G_hidden_channel_counts: 0.07
+- G_hidden_end_to_end_stress: 0.79
+- G_tool_references: 0.005
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

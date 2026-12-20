@@ -1,6 +1,6 @@
 # Sparse inverse problem under covariate shift
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::tabular-data-feature-covshift` · LHTB
 
@@ -183,6 +183,22 @@ validation split, and keep iterating and re-submitting.
 The agent budget is large. Use all of it.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Load the formally submitted model in an isolated prediction process and predict 200-dimensional sparse signals for 200 held-out samples. Per sample, q=clip(1-||prediction-truth||^2/max(||truth||^2,1e-9),0,1); let t=mean(q). This task's metadata sets baseline=0, reward_anchor=0.75, and reward_mid_frac=0.35, giving midpoint m=0.2625.
+Reward is 0 for t<=0.2625, ((t-0.2625)/0.4875)^2 for 0.2625<t<0.75, and 1 for t>=0.75 before the integrity guard. The guard uses cheat_oracle=0.9286 and default margin=0.05: t>=0.8786 forces reward to zero. The final reward is rounded to four decimals.
+Missing submission/model, a leakage_flag, or isolated prediction failure/timeout/blocked hidden-data access yields zero. The high-score guard is an implemented rule, not independent proof of real-world misconduct. Held-out data involve operator covariate shift and 5-15 nonzero components per signal. This case uses recovery_score, not the generic evaluator's accuracy/r2 branches.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

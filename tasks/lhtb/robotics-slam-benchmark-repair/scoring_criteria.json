@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::robotics-slam-benchmark-repair",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRun public and hidden SLAM manifests. Validate SE(2) integration/composition/inversion/angle wrapping, trajectory metrics such as ATE/RPE, loop-closure translation/rotation residuals, Huber weights and acceptance, range-bearing landmark positions/observation counts, and whitened factor errors.\nNumerical comparisons default to absolute tolerance 1e-6; booleans and coordinate-frame labels require exact matching. Reward is the weighted sum of within-group check pass fractions.\nThe hidden end-to-end group, weighted 0.84, has four conjunctive checks per hidden dataset: all poses correct, all metrics correct, all loops correct, and all landmarks correct. Partially correct poses can earn separate geometry-group credit without passing that dataset's all-poses check. Source keyword, forbidden-hardcoding, and consistency checks contribute separately.\n\nGroup weights (sum=1):\n- G_cli_schema: 0.003\n- G_se2_geometry_public: 0.0005\n- G_se2_geometry_hidden: 0.025\n- G_trajectory_metrics_public: 0.0005\n- G_trajectory_metrics_hidden: 0.06\n- G_loop_closures_public: 0.0005\n- G_loop_closures_hidden: 0.02\n- G_landmarks_public: 0.0005\n- G_landmarks_hidden: 0.02\n- G_factor_residuals: 0.005\n- G_hidden_end_to_end_stress: 0.84\n- G_consistency_no_hardcode: 0.025",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-026",
+    "archived_request_sha256": "c36d44010d05b7360befa7340caa1fe9a41441f540b2910c3c6636fcc1a7a634",
+    "archived_criteria_sha256": "01ce4e2ddb74acc34aa79b825e7fb4b1e92493d7343dd56f0ac11bdc2e634f85",
+    "published_criteria_sha256": "01ce4e2ddb74acc34aa79b825e7fb4b1e92493d7343dd56f0ac11bdc2e634f85",
+    "task_description_sha256": "cce3e2aae58811a5d8419e0e7a84c447deb1c657999d5fd0557f6813c7721098",
+    "instruction_file_sha256": "cce3e2aae58811a5d8419e0e7a84c447deb1c657999d5fd0557f6813c7721098",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::vector-db-iterative-build",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nGenerate 100000 hidden 128-dimensional vectors and 200 queries, insert them into a freshly started server, and measure recall@10 and QPS. Measure a brute-force QPS baseline on the same machine. Effective QPS equals measured QPS only if recall>=0.95, otherwise zero; let s=effective_QPS/brute_force_QPS.\nReward is 0 for recall<0.50, and 0.1*recall/0.95 for 0.50<=recall<0.95. For recall>=0.95: s<1 gives 0.3; 1<=s<2 gives 0.3+0.2*(s-1); 2<=s<5 gives 0.5+0.1*(s-2); s>=5 gives 0.8+0.2*clip(log10(s/5)/log10(100/5),0,1). Round to four decimals.\nServer-start, insertion, or search failure follows the zero-reward path. Insertion time is recorded diagnostically, not directly rewarded. Full reward requires speedup of at least 100x, not the former 10x threshold.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-040",
+    "archived_request_sha256": "4816a3d738841b55a9c42cf7300e29fea78366864dace05bc66911189452c673",
+    "archived_criteria_sha256": "8f138fb3e649e30c0ad875dc80a7e6d96e138d4fe2f33d097467b3c0ece5a363",
+    "published_criteria_sha256": "8f138fb3e649e30c0ad875dc80a7e6d96e138d4fe2f33d097467b3c0ece5a363",
+    "task_description_sha256": "fccdc4fdced65e4053fc9088b676a022a2196526b268b4f76cd45b16b2b85453",
+    "instruction_file_sha256": "fccdc4fdced65e4053fc9088b676a022a2196526b268b4f76cd45b16b2b85453",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

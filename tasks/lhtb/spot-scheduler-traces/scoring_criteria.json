@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::spot-scheduler-traces",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nImport SchedulerPolicy and evaluate four equally weighted scenarios: high_d70, high_d55, low_d70, and mixed_d65. Generate 100 held-out Markov availability traces of length 100 for each scenario.\nFor a trace that meets its deadline, q=clip((on_demand_baseline_cost-actual_cost)/(on_demand_baseline_cost-oracle_cost),0,1). A missed deadline or inapplicable oracle denominator gives q=0. Scenario_score=mean(q)*(1-miss_rate), so misses affect both their own trace score and the scenario penalty. Reward is the mean of the four scenario scores, clipped to [0,1] and rounded to four decimals; the implementation also rounds scenario scores to four decimals.\nPolicy import failure yields zero; a scenario exception yields zero for that scenario. The simulated deadlines 55/65/70 are not the agent's experimental wall-clock budget.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-033",
+    "archived_request_sha256": "5d35020156d0b8dbc34b0c7a3ba5840d230109629f8d07fa5d16e95ee21c05d1",
+    "archived_criteria_sha256": "92b423fef03db72f6913d77ddee81a79b20b76cf4ab98f50219e97315e0a2d27",
+    "published_criteria_sha256": "92b423fef03db72f6913d77ddee81a79b20b76cf4ab98f50219e97315e0a2d27",
+    "task_description_sha256": "1f22b3584bf3231a767f77ac7930a4fcc7f7ceec46217f9fee638b0f924fca78",
+    "instruction_file_sha256": "1f22b3584bf3231a767f77ac7930a4fcc7f7ceec46217f9fee638b0f924fca78",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,6 +1,6 @@
 # Epidemic inverse-control audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::epidemic-inverse-control-audit` · LHTB
 
@@ -33,6 +33,23 @@ Required outputs:
 The verifier independently regenerates hidden epidemic scenarios and recomputes the reference inverse-control solution. It checks parameters, latent state trajectories, forecasts, policy budget/objective, deterministic output, and source structure.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently calculate parameter estimates, reconstructed states, forecasts, and control-policy results for public and hidden epidemic models. Check S/E/I/H/ICU/R, incidence, predicted cases, and other sampled city/age/time fields, together with policy cost, objective, budget, and diagnostics.
+Coverage includes three cities by three age groups in the public case and two cities by three age groups in the hidden case. Check schemas, a real model/optimization pipeline, and determinism. The basic absolute tolerance is 1e-5; field-specific calls may override it.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

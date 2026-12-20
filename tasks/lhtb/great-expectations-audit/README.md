@@ -1,6 +1,6 @@
 # Data quality and financial reconciliation
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::great-expectations-audit` · LHTB
 
@@ -147,6 +147,23 @@ Do not include timestamps or random IDs.
 It must agree with both JSON reports.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Validate cleaned CSV schemas, sorting, referential integrity, public record counts, quarantine records/reasons, and independently recomputed reconciliation. Rerun actual Great Expectations validation and check consistency of its reports and summaries.
+Hidden tests change input paths and record counts to test generalization. Other checks cover real GX calls, complete artifacts, determinism, command entry points, and stable checksums rather than timestamp-dependent output. Correct public cleaning counts do not substitute for hidden-data correctness.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

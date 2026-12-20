@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::epidemic-inverse-control-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently calculate parameter estimates, reconstructed states, forecasts, and control-policy results for public and hidden epidemic models. Check S/E/I/H/ICU/R, incidence, predicted cases, and other sampled city/age/time fields, together with policy cost, objective, budget, and diagnostics.\nCoverage includes three cities by three age groups in the public case and two cities by three age groups in the hidden case. Check schemas, a real model/optimization pipeline, and determinism. The basic absolute tolerance is 1e-5; field-specific calls may override it.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-014",
+    "archived_request_sha256": "26f4df3f52a9d576df19e9c78e61e4d3a97162cff8292247bf534bec4a0974fe",
+    "archived_criteria_sha256": "7e9ae1d54361d9117c39313406052e3d984689429574a181aa5dba6bb7bee939",
+    "published_criteria_sha256": "7e9ae1d54361d9117c39313406052e3d984689429574a181aa5dba6bb7bee939",
+    "task_description_sha256": "c9d5ac8768955056b5e5903ebc8491272612d50959f9a97717b7099b845232d3",
+    "instruction_file_sha256": "c9d5ac8768955056b5e5903ebc8491272612d50959f9a97717b7099b845232d3",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,6 +1,6 @@
 # Sokoban level campaign
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::sokoban` · LHTB
 
@@ -132,6 +132,22 @@ push boxes onto targets count. Just keep playing through `sokoban` and solve as
 many levels as you can.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently replay the original Sokoban moves using the verifier's engine and the same 155-level Microban set. Let L be the number of sequentially solved levels, and f the best achieved fraction of boxes on targets in the current unsolved level, capped at 0.999. Set f=0 after all levels are solved.
+Reward r=round(min(round(L+f,4)/155,1),6). RESET preserves previously earned peak partial progress for the current level. Missing valid input yields zero. Solving one level satisfies the separate pass condition but does not replace the continuous reward.
+The recovered files do not establish a separate held-out level set: environment and verifier use the same levels. Do not invent direct time/reset-count penalties that are absent from this scorer.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

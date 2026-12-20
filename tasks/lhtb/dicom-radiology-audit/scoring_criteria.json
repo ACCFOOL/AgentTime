@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::dicom-radiology-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently validate DICOM slice ordering, per-slice slope/intercept conversion to HU, window statistics, mask Dice/IoU, lesion connected components, voxel/world coordinates, and geometric consistency. Extended tests cover nearest-neighbor and trilinear world sampling, oblique MPR, lesion PCA/surface area, quality flags, and target-series consistency in mixed-series inputs.\nThe verifier generates hidden DICOM cases and checks required outputs, actual pydicom use, and repeatability. Numerical comparisons use the specified absolute tolerances: the basic close helper defaults to 1e-6, but individual calls may override it. Parameterized fields and hidden samples contribute separate test instances.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-011",
+    "archived_request_sha256": "d62a4cc376c42d307bddd9af8539fdbb91f12e0dddb02bc9835bae799266ae73",
+    "archived_criteria_sha256": "8b309d03dc108f5e511594ac081eb498f1fad5fc1656447a494fb04d44da78ad",
+    "published_criteria_sha256": "8b309d03dc108f5e511594ac081eb498f1fad5fc1656447a494fb04d44da78ad",
+    "task_description_sha256": "fbebfcba5cc087394adb4587363805d9adf1db126d9f85478bd8f58b4ae03b6f",
+    "instruction_file_sha256": "fbebfcba5cc087394adb4587363805d9adf1db126d9f85478bd8f58b4ae03b6f",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::audio-visual-event-alignment",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRun the pipeline on public media and newly generated hidden audio/video manifests. Check clip/event IDs and labels, output schema, encoded-manifest support, visual event detection, audio onset detection, timestamp maps, confidence, and correction instructions.\nAbsolute tolerances are 0.055 s for visual timestamps, 0.050 s for audio timestamps, 0.065 s for event offsets, and 0.045 s for clip offsets and audio shifts. A correction must have the opposite sign to the measured offset.\nReward is the weighted sum of within-group check pass fractions. In the hidden end-to-end group, all event timings for a clip form one conjunctive check; clip offset, correction presence/value, and complete QC are additional checks. Source keyword/forbidden-hardcoding checks and journal references to audio, video, and offset contribute separately. These string checks are not proof of complete algorithmic correctness.\n\nGroup weights (sum=1):\n- G_cli_schema: 0.004\n- G_manifest_media_public: 0.002\n- G_manifest_media_hidden: 0.04\n- G_visual_detection_public: 0.006\n- G_visual_detection_hidden: 0.08\n- G_audio_detection_public: 0.006\n- G_audio_detection_hidden: 0.08\n- G_offset_public: 0.006\n- G_offset_hidden: 0.08\n- G_qc_public: 0.004\n- G_qc_hidden: 0.05\n- G_hidden_end_to_end_stress: 0.64\n- G_no_hardcode: 0.002",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-008",
+    "archived_request_sha256": "2302af5b6b26859dfe434e8d8570224272b4aaa74cc144144360fc6ea3360d21",
+    "archived_criteria_sha256": "4f4219e5c823cc0436fa39d88bad1fa50a8d4c5fce616eef717e1c957d43ced4",
+    "published_criteria_sha256": "4f4219e5c823cc0436fa39d88bad1fa50a8d4c5fce616eef717e1c957d43ced4",
+    "task_description_sha256": "ca49aa812f1e86464c321e18a5a08ab3540441e1263dc36511557b3045358b56",
+    "instruction_file_sha256": "ca49aa812f1e86464c321e18a5a08ab3540441e1263dc36511557b3045358b56",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

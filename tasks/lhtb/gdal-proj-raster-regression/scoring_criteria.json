@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::gdal-proj-raster-regression",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nValidate raster statistics, GDAL warp dimensions/affine transforms/statistics, PROJ transforms and round trips, sampling, and zonal statistics. Extended checks cover terrain calculations, windows, rasterization, post-warp sampling, and nodata connected components. Version-3 checks also cover multiband per-pixel NDVI/NDMI and validity/QA, including parameterized pixels in 26-by-36 rasters.\nGenerate hidden manifests with new inputs and independently compute references. Also check required artifacts, genuine tool/API source use, determinism, and entry points. The basic absolute tolerance is 1e-6 with per-call overrides. Numerous pixel-level instances contribute to the implemented denominator; high-level feature categories are not equally weighted.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-016",
+    "archived_request_sha256": "de8f51c22ffc976fac68dba30a065f4f4b5ad738753774f2a12689ca38c4d611",
+    "archived_criteria_sha256": "ebdc12a24ad9eed8a4d8e97c3124d29987875bd8898e65b553231fd18717e3c7",
+    "published_criteria_sha256": "ebdc12a24ad9eed8a4d8e97c3124d29987875bd8898e65b553231fd18717e3c7",
+    "task_description_sha256": "dea996cc4ccb255870c773b44979913a6f671b97ed936cf68db0f00744aef83b",
+    "instruction_file_sha256": "dea996cc4ccb255870c773b44979913a6f671b97ed936cf68db0f00744aef83b",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

@@ -1,6 +1,6 @@
 # Audio-visual synchronization audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::audio-visual-event-alignment` · LHTB
 
@@ -53,6 +53,37 @@ Official/public references:
 The verifier uses hidden generated clips with different FPS, offsets, dropped-frame timestamp maps, audio amplitudes, and event spacing. Hardcoded public event times or filenames will fail hidden process-reward gates.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Run the pipeline on public media and newly generated hidden audio/video manifests. Check clip/event IDs and labels, output schema, encoded-manifest support, visual event detection, audio onset detection, timestamp maps, confidence, and correction instructions.
+Absolute tolerances are 0.055 s for visual timestamps, 0.050 s for audio timestamps, 0.065 s for event offsets, and 0.045 s for clip offsets and audio shifts. A correction must have the opposite sign to the measured offset.
+Reward is the weighted sum of within-group check pass fractions. In the hidden end-to-end group, all event timings for a clip form one conjunctive check; clip offset, correction presence/value, and complete QC are additional checks. Source keyword/forbidden-hardcoding checks and journal references to audio, video, and offset contribute separately. These string checks are not proof of complete algorithmic correctness.
+
+Group weights (sum=1):
+- G_cli_schema: 0.004
+- G_manifest_media_public: 0.002
+- G_manifest_media_hidden: 0.04
+- G_visual_detection_public: 0.006
+- G_visual_detection_hidden: 0.08
+- G_audio_detection_public: 0.006
+- G_audio_detection_hidden: 0.08
+- G_offset_public: 0.006
+- G_offset_hidden: 0.08
+- G_qc_public: 0.004
+- G_qc_hidden: 0.05
+- G_hidden_end_to_end_stress: 0.64
+- G_no_hardcode: 0.002
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

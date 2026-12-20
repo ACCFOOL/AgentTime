@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::materials-phase-diagram-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRun public and hidden material-phase manifests. Check stable binary boundaries and exclusion of metastable rows, temperature-unit conversion, ternary phase regions, invariant reactions, lever-rule fractions, convex-hull stability/formation energy, and decomposition products.\nAbsolute tolerances include 2 K for ordinary binary boundaries, 1e-4 K for strict hidden boundaries/unit checks, 1e-6 for invariant temperatures, 1e-8 for invariant composition, 0.02 for lever fractions, 1e-6 for fraction sums, and 2e-4 for per-atom and formation energies. Phase labels, stability values, and decomposition strings use the implemented exact comparisons.\nReward is the weighted sum of within-group check pass fractions. Hidden end-to-end checks, weighted 0.70, cover boundaries, phase regions, hull entries, and reactions. Thermodynamic consistency, pycalphad/pymatgen/PhaseDiagram source mentions, forbidden hardcoding, and journal references to unit/convex issues contribute separately.\n\nGroup weights (sum=1):\n- G_cli_schema: 0.005\n- G_binary_boundaries_public: 0.001\n- G_binary_boundaries_hidden: 0.07\n- G_temperature_units_hidden: 0.04\n- G_ternary_sections_public: 0.001\n- G_ternary_sections_hidden: 0.04\n- G_invariant_reactions: 0.015\n- G_lever_rule: 0.01\n- G_convex_hull_public: 0.001\n- G_convex_hull_hidden: 0.05\n- G_decomposition_hidden: 0.03\n- G_hidden_end_to_end_stress: 0.7\n- G_thermo_consistency: 0.01\n- G_no_hardcode: 0.027",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-019",
+    "archived_request_sha256": "339b8b038f754f275b47ecf3287788de8ff4c746b2d882566b0f2b0241a144c1",
+    "archived_criteria_sha256": "fec34765195275babc096731bf2d8b889032b02910eaa69240c2ce2d052e8f2e",
+    "published_criteria_sha256": "fec34765195275babc096731bf2d8b889032b02910eaa69240c2ce2d052e8f2e",
+    "task_description_sha256": "c2a67366e7d328f2e3cec6f58e1b5b663e85feb1b337033bfaf7dce08a40bdc8",
+    "instruction_file_sha256": "c2a67366e7d328f2e3cec6f58e1b5b663e85feb1b337033bfaf7dce08a40bdc8",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

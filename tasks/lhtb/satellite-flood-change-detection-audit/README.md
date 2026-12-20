@@ -1,6 +1,6 @@
 # Satellite flood-change detection
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::satellite-flood-change-detection-audit` · LHTB
 
@@ -43,6 +43,31 @@ Official/public references:
 - scikit-image image segmentation: https://scikit-image.org/
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Run flood-change detection on public and hidden remote-sensing images, producing extent CSV, change report, GeoJSON, tile QC, audit_summary.md, and JOURNAL.md. Hidden coverage includes wrapped manifests, cloud masks, and permanent-water removal.
+For each tile, e=0.85*max(0,1-relative_area_error/0.08)+0.15*I(component_count_exact), where relative_area_error=abs(predicted_area-reference_area)/max(1,reference_area). Hidden end-to-end credit is mean(e), weighted 0.79. The public extent group receives 1 only when mean(e)>=0.95, otherwise 0.
+The hidden mask/components group averages the three reported flags cloud_masks_used, permanent_water_removed, and image_change_detection_used; it does not separately calculate pixel IoU. CLI, wrapper, public sanity, and required tool-reference checks contribute using the listed weights.
+
+Group weights (sum=1):
+- G_cli_schema: 0.01
+- G_public_sanity: 0.01
+- G_public_extent: 0.01
+- G_hidden_wrapper: 0.07
+- G_hidden_masks_components: 0.1
+- G_hidden_end_to_end_stress: 0.79
+- G_tool_references: 0.01
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

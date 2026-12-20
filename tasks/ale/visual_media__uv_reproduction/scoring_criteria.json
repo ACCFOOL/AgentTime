@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::visual_media__uv_reproduction",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes the task reward, not the A3 judge rating).\n\nReproduce the single-part singing-girl model's UV layout and textured material appearance. The required package is a UV-bearing singing.obj, material.mtl, and all referenced textures under the requested submission directory. Validate asset paths and loadability.\n\nThis benchmark uses the visual soft score as the task reward: r = soft_score. The visual score is the yes-ratio for three criteria: whether texture placement and orientation are correct; whether material appearance and the reference color palette are preserved; and whether obvious UV seams, stretching, or texture artifacts are sufficiently absent. Tiny lighting or seam differences may be acceptable; large misalignment, wrong orientation, or loss of color is not.\n\nNo programmatic-render weighted component or color-match hard gate is included in this scoring policy. Required deliverables remain those specified in TASK. These are scoring rules, not the hidden reference images, run-specific outputs, observed component scores, or final reward.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-132",
+    "archived_request_sha256": "47d689fad8b7de85c5bc92aac8988b39fe9c850dd38615eb27cb13094ac82a2b",
+    "archived_criteria_sha256": "bfecd71f1a300d543255fa9b9264ecfeb9cce3c6a0321e806066b8b245ecedd0",
+    "published_criteria_sha256": "bfecd71f1a300d543255fa9b9264ecfeb9cce3c6a0321e806066b8b245ecedd0",
+    "task_description_sha256": "9e367300a445f1aa08912115059f082c7297d3c903033e81bd118320f7554980",
+    "instruction_file_sha256": "9e367300a445f1aa08912115059f082c7297d3c903033e81bd118320f7554980",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

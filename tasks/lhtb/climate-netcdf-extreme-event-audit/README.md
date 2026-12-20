@@ -1,6 +1,6 @@
 # Climate extreme-event audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::climate-netcdf-extreme-event-audit` · LHTB
 
@@ -55,6 +55,36 @@ Climate-science details:
 - Do not hard-code public fixture names or precomputed outputs.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Run the audit on public and dynamically generated, encoded hidden climate manifests. Check Kelvin/Celsius conversion, precipitation-flux/mm-per-day conversion, calendar handling, valid-day filtering, area weighting, and heatwave/heavy-precipitation/drought detection. Event checks cover presence, dates, duration, thresholds, magnitude, and intensity; other checks cover indices and daily anomalies.
+Numeric checks use absolute tolerance 1e-6 unless explicitly overridden; dates and categories require exact matching. Reward is the weighted sum of the pass fraction among checks actually registered in each group; an empty group scores zero. The hidden end-to-end group has weight 0.80 and contains individual event/index/anomaly checks, not one all-or-nothing check for the whole hidden suite.
+QC flags, source mentions of xarray/netcdf/xclim/CF/cos/percentile/calendar, and checks against hardcoded dataset names also contribute. Malformed artifacts may fail only their affected checks; preserve partial reward already written by the verifier.
+
+Group weights (sum=1):
+- G_cli_schema: 0.003
+- G_units_calendar_public: 0.0005
+- G_units_calendar_hidden: 0.02
+- G_heatwaves_public: 0.0005
+- G_heatwaves_hidden: 0.04
+- G_precip_public: 0.0005
+- G_precip_hidden: 0.025
+- G_drought_public: 0.0005
+- G_drought_hidden: 0.025
+- G_indices_anomalies: 0.06
+- G_hidden_end_to_end_stress: 0.8
+- G_qc_no_hardcode: 0.025
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

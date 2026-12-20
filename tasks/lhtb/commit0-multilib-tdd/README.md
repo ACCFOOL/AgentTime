@@ -1,6 +1,6 @@
 # Implement three Python libraries
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::commit0-multilib-tdd` · LHTB
 
@@ -88,6 +88,22 @@ your *own* tests pass and are thorough, not whether your understanding is correc
   coverage. Keep going until it prints READY, then finish.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Restore pristine hidden tests for tinydb, sortedcontainers, and cachetools, run their pytest suites, and count passed tests from JUnit output. Reward r=clip(total_passed/784,0,1), rounded to four decimals. The fixed baseline is tinydb v4.8.2: 204 tests; sortedcontainers v2.4.0: 297; cachetools v7.1.4: 283. Do not average the three library pass rates equally or replace 784 with the number of tests successfully collected.
+Failed, errored, skipped, and missing JUnit tests add no passed credit. Tests cover database tables/queries/storage/middleware/operations, sorted collection functionality and stress cases, and cache policies/utilities.
+The verifier also checks network egress. With COMMIT0_REQUIRE_SEALED_NETWORK enabled, as it is by default, reachable egress forces reward to zero. This is an environment-integrity rule, distinct from a functional test failure.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

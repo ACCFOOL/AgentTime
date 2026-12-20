@@ -1,6 +1,6 @@
 # DICOM series audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::dicom-radiology-audit` · LHTB
 
@@ -180,6 +180,23 @@ Must contain `dataset` (copied verbatim from the manifest), `overall_pass`, and
 `slice_count` for the target series.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently validate DICOM slice ordering, per-slice slope/intercept conversion to HU, window statistics, mask Dice/IoU, lesion connected components, voxel/world coordinates, and geometric consistency. Extended tests cover nearest-neighbor and trilinear world sampling, oblique MPR, lesion PCA/surface area, quality flags, and target-series consistency in mixed-series inputs.
+The verifier generates hidden DICOM cases and checks required outputs, actual pydicom use, and repeatability. Numerical comparisons use the specified absolute tolerances: the basic close helper defaults to 1e-6, but individual calls may override it. Parameterized fields and hidden samples contribute separate test instances.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

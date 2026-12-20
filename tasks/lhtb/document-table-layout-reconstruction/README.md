@@ -1,6 +1,6 @@
 # Scanned-table reconstruction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::document-table-layout-reconstruction` · LHTB
 
@@ -44,6 +44,31 @@ Official/public references:
 - Camelot: https://camelot-py.readthedocs.io/
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Run the program on public and hidden scanned-page/table manifests. Required outputs are reconstructed tables in CSV/JSON/Markdown, layout_qc.json, audit_summary.md, and JOURNAL.md. Match cells by (document_id,table_id,row_index,col_index); normalize whitespace and casefold text, then require exact equality. Public reconstruction and hidden end-to-end scores are fractions of reference cells recovered correctly.
+Hidden inputs include rotated/skewed and cropped pages and wrapped manifests. The hidden wrapper group requires successful execution, all required artifacts, and exactly two tables in the output JSON. Hidden layout QC averages four checks: grid detection, token-to-cell assignment, at least two rotated/skewed pages detected, and at least one cropped page detected. Public sanity averages its three checks.
+The tool-reference check requires pubtables-1m, tablebank, icdar-table-competition, tesseract, opencv, pdfplumber, and camelot. Combine groups using the listed weights; hidden cell reconstruction has weight 0.89.
+
+Group weights (sum=1):
+- G_cli_schema: 0.005
+- G_public_sanity: 0.005
+- G_public_reconstruction: 0.005
+- G_hidden_wrapper_schema: 0.02
+- G_hidden_layout_qc: 0.07
+- G_hidden_end_to_end_stress: 0.89
+- G_tool_references: 0.005
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

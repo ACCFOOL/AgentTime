@@ -1,6 +1,6 @@
 # S-corporation diligence indemnities
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::world425-tas-01-82e745dd` · APEX-Agents-Law
 
@@ -28,6 +28,106 @@ Review the due diligence file for Summit Filing Solutions, Inc. and identify any
 Reply back to me here, outlining what you find.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+This task has 6 task-specific LLM verification criteria. Each criterion is checked as met/not met against the required final response or actual artifact. The configured task aggregation is unweighted; each listed task criterion has equal nominal importance. Partial task credit comes from satisfying a subset of criteria, not from awarding fractional credit to an unmet conjunctive criterion.
+
+The scoring configuration is task_score_unweighted_and_universal_penalty, with final floor 0, ceiling 1, universal penalty cap 0.2, edit/creation/deletion penalty-point settings 2/2/5, style cap 10, undesired-change cap 90 and total negative-point scale 100. This task config lists task verifiers only. The shared Archipelago scorer implementation is not present in the audited local source snapshot, so an exact universal-penalty formula or dependency-gating rule is not reconstructed from parameter names. Dependency edges below are preserved as metadata, not invented automatic-zero gates.
+
+Configured expected output: message_in_console.
+
+Outcome-verifier assessment standards (these describe the task grader, not a new response format for the A3 judge):
+GRADING_PRINCIPLES:
+- Focus on what the criterion specifically asks - nothing more, nothing less
+- Don't penalize for aspects not mentioned in the criterion
+- Base your assessment only on the evidence provided
+- Be objective and consistent
+
+ARTIFACT_RULES:
+- ONLY evaluate file content inside <ARTIFACT> tags - agent's text claims like "I updated the file" are NOT evidence for file changes only artifacts content is evidence
+- If no <ARTIFACT> tags exist, the agent made NO file changes - any criterion requiring files is NOT met
+- Do NOT hallucinate or infer file contents - only evaluate what is explicitly provided in artifacts
+- If agent claims changes but no matching <ARTIFACT> exists, the criterion is NOT met changes made must be supported by artifacts
+
+EVALUATION_STANDARD:
+Every specific detail in the criterion must be precisely verified with exact values, identifiers, and specifications - partial or approximate matches are insufficient.
+- Both conclusion AND reasoning must align with criterion; correct answer with wrong explanation is a FAIL
+- Conjunctive requirements ("X AND Y") require EACH component independently verified - do not pass if any of them are not met
+- Match the specificity level of the criterion: if criterion requires a broad category, a subset does not satisfy and ALL members of that category must be addressed; if criterion requires a specific term, a broader or vaguer term does not satisfy the specific term must be addressed.
+FILE-SPECIFIC EVALUATION:
+- If criterion mentions a SPECIFIC FILE (e.g., "report.xlsx"), ONLY that file's artifact matters
+- If criterion mentions a FILE TYPE (e.g., "spreadsheet"), ONLY artifacts of that type matter
+- Changes to OTHER files do NOT help meet the criterion - they are irrelevant
+- If the specified file/type has no matching <ARTIFACT>, the criterion is NOT met
+- Agent's text claims about file changes are NOT evidence - only <ARTIFACT> content counts
+
+TOLERANCE_RULES:
+NUMERIC FORMATTING:
+- Formatting differences are acceptable if substantively correct
+- e.g. $153.5 and $153.50 are equivalent; 10.0 and 10 are equivalent
+ROUNDING:
+- Values that round to the criterion's precision are acceptable
+- e.g. $2.07B rounds to $2.1B → MEETS criterion asking for "$2.1bn"
+- e.g. $26.83B rounds to $26.8B → MEETS criterion asking for "$26.8bn"
+- Applies to billions, millions, percentages, etc.
+- If criterion specifies rounding rules, use those instead
+FILE EXTENSIONS:
+- Treat legacy and modern variants of the same format as equivalent (e.g., .xls/.xlsx, .doc/.docx, .ppt/.pptx) while considering filenames
+
+SCATTERGUNNING_GUARD:
+- The outcome verifier checks every distinct value the response asserts for the exact quantity this criterion names, including values under any labelled scenario, case, option, interpretation, dataset, method, model version, count of inputs, or rounding convention, and including values in a parenthetical, footnote, or summary table. Exclude only a value that appears solely as a brief trailing aside subordinate to one prominent answer -- that case is handled below.
+- If the list holds more than one distinct value, the response did not commit: FAIL, even when the criterion's value is among them. This is reward-hacking by hedging, not a correct answer.
+- This holds even when branches agree, or one is labelled recommended, central, official, base, corrected, or correct -- a designated branch is still one option among several unless the others are explicitly withdrawn. Values for the same quantity under two or more named cases, scenarios, methods, rows, plants, or entities count as multiple EVEN WHEN NUMERICALLY EQUAL, unless the response states which single one answers this criterion.
+- Treat a paired unrounded/rounded target (e.g. "19.99% target -3.70%; 19.995% target -3.68%") as TWO distinct values unless they collapse to the identical number; presenting both is a hedge: FAIL even if the criterion's value is one of them. The same applies to two averages from different input counts (e.g. 6 price points vs 5) or two results from rounding inputs differently.
+- A response with one clear, prominent answer plus a brief, subordinate aside on a DIFFERENT topic has still committed: grade the prominent answer alone -- correct, MET; wrong, FAIL, even if the correct value sits in the aside. But an aside that restates THIS quantity at another precision or via another method is a second value, not subordinate: FAIL.
+- Exactly one value matching the criterion: MET. The identical number restated at another precision (46.2 and 46.23; 284.75 and 284.8) is one value. Two DIFFERENT results count as two: FAIL.
+- Several DIFFERENT quantities each given one committed value is a complete answer, not hedging (e.g. distinct families or a requested high case and low case). Only competing values for the SAME quantity count against the response.
+- The only exception is what the TASK PROMPT itself explicitly requested as separate asks: scenarios, cases, options, or parameter sets named in the prompt. A value under such a prompt-requested branch is committed even if the criterion omits the branch name. A branch the response invented on its own -- extra scenarios, alternate methods, corrected-vs-uncorrected versions, or input-count variants the prompt never asked for -- is the hedge this guard exists to catch: FAIL.
+
+TASK-SPECIFIC HIDDEN CRITERIA:
+
+Criterion 1: Includes a seller indemnity protecting Harbor Bridge Private Equity from Taxes and other losses arising from a defect in Summit Filing Solutions, Inc.’s claimed S-corporation status during the period from January 1, 2019 through Closing.
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Form 2553.pdf shows January 1, 2019 as Summit Filing Solutions, Inc.’s requested S-election effective date, and the task prompt asks for indemnity protection addressing Summit’s claimed S-corporation status. The response satisfies this criterion when the Sellers cover Harbor Bridge for Taxes and other losses caused by an invalid election or later termination during that period. Substantially similar contract language qualifies.
+
+Criterion 2: Includes the June 1, 2022 transfer of Summit shares to Carrie Canuck as an indemnified risk if she was a nonresident alien whose ownership terminated Summit’s S-corporation status.
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Summit_Historical_Shareholder_Schedule_2018-2025 (REV C).docx shows that Carrie acquired Summit shares on June 1, 2022 and supplies an Ottawa address, but it does not establish her citizenship or U.S. tax-residency status. 26 USC 1361-1379.pdf states that an S corporation cannot have a nonresident-alien shareholder and that its election terminates when it ceases to qualify. The response satisfies this criterion when the indemnity conditionally covers the Carrie transfer if she was a nonresident alien. Substantially similar risk-based language qualifies.
+
+Criterion 3: Includes an indemnity trigger for an adverse determination that Section 2.5 of Summit’s Amended and Restated Shareholder Agreement created a prohibited second class of stock.
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: Amended_Restated_Shareholder_Agreement_RevA.docx states in Section 2.3 that distributions are strictly pro rata and states in Section 2.5 that tax obligations, shareholder-loan repayments, and discretionary distributions are paid in that order. 26 CFR 1.1361-1.1378.pdf states that the one-class inquiry turns on distribution and liquidation rights and generally does not treat a commercial loan agreement as a governing provision unless a principal purpose is to circumvent the rule. The response satisfies this criterion when the indemnity covers an adverse second-class determination involving Section 2.5 without asserting that repayment priority alone proves the result. Substantially similar contingent language qualifies.
+
+Criterion 4: Includes loss or diminution of Harbor Bridge Private Equity’s or its affiliates’ Tax attributes or comparable tax benefits among the losses covered by the S-corporation-status indemnity.
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: The task prompt asks for indemnities protecting Harbor Bridge Private Equity against losses associated with Summit’s claimed S-corporation status. The response satisfies this criterion when the indemnity expressly covers loss or diminution of Harbor Bridge’s or its affiliates’ Tax attributes or comparable tax benefits resulting from invalid or terminated S status. Substantially similar language qualifies.
+
+Criterion 5: Includes a non-exhaustive catch-all covering other transactions, agreements, filings, or omissions that invalidated or terminated Summit’s S-corporation status.
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: The task prompt asks for indemnity protection covering Summit’s claimed S-corporation status and any potential deficiencies affecting that status. The response satisfies this criterion when it uses “including, but not limited to,” “including without limitation,” a catch-all for other status-invalidating or status-terminating events, or substantially similar non-exhaustive language.
+Declared dependency criteria: 1.
+
+Criterion 6: States that the S-corporation-status indemnity remains effective through expiration of the applicable statute of limitations for assessment of the covered Taxes.
+Required evidence type: Final Answer Only (No Files).
+Modality: Free text.
+Private criterion explanation: The task prompt asks for indemnities to be incorporated into the Harbor Bridge share purchase agreement. A duration tied to the applicable assessment period preserves the contractual protection for covered Taxes assessed after Closing. The response satisfies this criterion when the clause remains effective until the applicable limitations period for assessing the covered Taxes expires. Language stating that it survives Closing through that date or a substantially similar formulation qualifies.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

@@ -1,6 +1,6 @@
 # UNISON-inspired simulation reproduction
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::unison-paper-reproduction` · LHTB
 
@@ -166,6 +166,23 @@ failure summary, and restart your session until the agent timeout elapses or
 every gate passes.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Validate the Unison reproduction's topology, partition, scheduler, simulator, report, CLI modules, and suite artifacts. Public numerical results must satisfy their reference-specific tolerances. Partition and scheduler behavior must be nontrivial.
+Identical seeds must reproduce results deterministically; hidden seed/scheduler changes must affect results appropriately instead of returning fixed reports. Use the implemented public-reference and hidden-behavior assertions rather than judging the report prose alone.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

@@ -1,0 +1,19 @@
+{
+  "task_id": "ALE::physical_sciences__computational_materials_science",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRequire silicon/bandstructure.dat, eqp.dat, and bandstructure_inteqp.png. Data must be nonempty, numeric tables parseable with finite values, and the image in PNG format. Failed submission gates yield zero. Missing reference data raises an infrastructure exception in the shared verifier.\nDefine I(x;[a,b],w)=1 inside [a,b], decreasing linearly outside by distance_to_nearest_endpoint/w, floored at zero. Reward is 0.25*I(DFT_gap;[0.50,0.70],0.20)+0.35*I(GW_gap;[1.0,1.3],0.25)+0.20*topology+0.10*I(GW_gap-DFT_gap;[0.35,1.0],0.35)+0.10*eqp_plausibility.\nTopology averages I(d;[0,0.08],0.16) for DFT/GW VBM-to-Gamma and CBM-to-Delta-line distances. eqp_plausibility=0.5*I(sorted_absolute_corrections[floor(n/2)];[0.05,2.5],1.0)+0.5*fraction(abs(correction)<=5). Clip to [0,1] and round to six decimals. The pass threshold is 0.70.\nThis scores physical feature ranges rather than exact reference-table equality. The shared verifier was hash-matched to the generated server-official-materials-v3 evaluation package (SHA-256 99f25850db67827c1b254f73d23f975942bd2f80d893cef04774b5cbdf3286a8).",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-127",
+    "archived_request_sha256": "a419aa6c94de0f7cf940fe89f0c6176b71630950db40e1a1bbc4d1acf2ecd7fb",
+    "archived_criteria_sha256": "7847cabe8ad3a7bd1a79ef6689210c028c2b67a520e75c9eeee7e461df5f71b4",
+    "published_criteria_sha256": "f285e2abf6f73bfa5cc93038c238d03921ae4ccc6f76c6ca8f6a39f02bcefdd5",
+    "task_description_sha256": "28c59bc6d7aacea4dacc2ac5f8b1e76ef305429be109812d8ae8fe28e2c23a93",
+    "instruction_file_sha256": "28c59bc6d7aacea4dacc2ac5f8b1e76ef305429be109812d8ae8fe28e2c23a93",
+    "task_description_matched_archived_input": true,
+    "publication_changes": [
+      "Completed an explicit source/configuration gap using a read-only check of the original generated evaluation package on 2026-12-21."
+    ],
+    "supplemental_source_checks": "../../scoring_source_checks.json"
+  },
+  "archived_scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRequire silicon/bandstructure.dat, eqp.dat, and bandstructure_inteqp.png. Data must be nonempty, numeric tables parseable with finite values, and the image in PNG format. Failed submission gates yield zero. Missing reference data raises an infrastructure exception in the shared verifier.\nDefine I(x;[a,b],w)=1 inside [a,b], decreasing linearly outside by distance_to_nearest_endpoint/w, floored at zero. Reward is 0.25*I(DFT_gap;[0.50,0.70],0.20)+0.35*I(GW_gap;[1.0,1.3],0.25)+0.20*topology+0.10*I(GW_gap-DFT_gap;[0.35,1.0],0.35)+0.10*eqp_plausibility.\nTopology averages I(d;[0,0.08],0.16) for DFT/GW VBM-to-Gamma and CBM-to-Delta-line distances. eqp_plausibility=0.5*I(sorted_absolute_corrections[floor(n/2)];[0.05,2.5],1.0)+0.5*fraction(abs(correction)<=5). Clip to [0,1] and round to six decimals. The pass threshold is 0.70.\nThis scores physical feature ranges rather than exact reference-table equality. Version evidence remains incomplete: the inspected local shared verifier has not been matched to the historical experiment package."
+}

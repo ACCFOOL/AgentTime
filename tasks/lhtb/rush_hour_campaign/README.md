@@ -1,6 +1,6 @@
 # Rush Hour puzzle campaign
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::rush_hour_campaign` · LHTB
 
@@ -219,6 +219,22 @@ case-insensitive, but the recommended format is uppercase piece letters with no
 spaces inside each move, such as `"A+3"`.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Parse the final JSON from answer.txt (the entry point can fall back to answer_draft.txt) and independently replay four Rush Hour solutions. For each puzzle, q=0.10*min(legal_prefix_length/optimal_moves,1)+0.65*I(solved and moves<=max_moves)+0.25*I(solved and moves<=target_moves). Move parsing errors remove legal-prefix credit.
+The four puzzles have (optimal,target,max) move counts (50,60,76), (51,62,78), (58,72,88), and (60,74,90). answer_score=0.04*format_score+0.96*mean(q). Valid JSON between BEGIN_FINAL_JSON and END_FINAL_JSON gives format_score=1; fallback JSON parsing gives 0.6; an unparseable submission yields zero. A missing puzzle receives zero for that puzzle.
+The verifier checks answer/process logs for prohibited coding or automated solving. If a rule is triggered, final reward=min(answer_score,0.20); otherwise it equals answer_score. The 0.20 is a cap, not a multiplier.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

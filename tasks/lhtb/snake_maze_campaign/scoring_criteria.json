@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::snake_maze_campaign",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently replay the snake U/D/L/R/RESET log and retain the highest progress over the entire trajectory. For f foods eaten at that state, reward r=min(1,f*(f+1)/(60*61)), rounded to four decimals. Sixty foods gives full reward, with increasing marginal credit for later foods.\nMissing move input yields zero. Milestones are 5,10,15,20,25,30,36,42,50,60 foods. The separate pytest pass condition band>=3 means 15 foods, not full reward. Death or a final RESET does not erase an earlier peak.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-030",
+    "archived_request_sha256": "79b18813168ab4071a2e7b39104ee280c2f83dccd1f7a31e30db7446fe3f58e4",
+    "archived_criteria_sha256": "c8164f3881bf8836c029bd2bd521a3e1ca32f056e627d7f58de8258464fefd6f",
+    "published_criteria_sha256": "c8164f3881bf8836c029bd2bd521a3e1ca32f056e627d7f58de8258464fefd6f",
+    "task_description_sha256": "7c0cad3c21a7a36028365531a272d142c79e169959e46ae282c69f39477cba4f",
+    "instruction_file_sha256": "7c0cad3c21a7a36028365531a272d142c79e169959e46ae282c69f39477cba4f",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

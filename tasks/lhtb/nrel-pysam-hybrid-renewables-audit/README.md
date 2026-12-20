@@ -1,6 +1,6 @@
 # Hybrid renewable-energy audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::nrel-pysam-hybrid-renewables-audit` · LHTB
 
@@ -33,6 +33,23 @@ Required outputs:
 Hidden tests dynamically generate new locations, weather shapes, PV capacities, inverter settings, load profiles, and battery constraints. Static public-output solutions fail.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently generate public and hidden scenario references using PySAM. Check hourly PV samples (weather, AC/DC power, POA, temperature), annual energy/capacity factor, battery dispatch, grid imports/exports, energy balance, renewable share, self-consumption, battery cycles, and low-SOC hours.
+Compare scenario/time/field values in CSV/JSON outputs, scenario summaries, artifact completeness, actual PySAM execution, and determinism. Default numerical comparison is math.isclose(rel_tol=2e-6,abs_tol=2e-4); identifiers and text require exact matching. The recovered rules do not include an additional financial-return score.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

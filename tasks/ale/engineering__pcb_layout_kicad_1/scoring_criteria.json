@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::engineering__pcb_layout_kicad_1",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nRead the submitted PCB and run KiCad CLI DRC with all severities and exclusions. Seven structural checks cover Edge.Cuts, filled GND polygons on F.Cu and B.Cu, exactly four mounting holes, board span 1.575 by 1.26 inches within 0.005 inches, at least 20 segments, and at least two vias.\nIf DRC reports both zero violations and zero unconnected items, reward is 1 when all seven structural checks pass and 0.5 otherwise. Failing DRC gives zero. In real evaluation, unavailable DRC also gives zero. An administrative fixture-only structural fallback is not the formal agent scoring rule.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-123",
+    "archived_request_sha256": "c087d72a6ce74695304bf6e7c62a20ac6472e46b6e3af799c6a3ec63c6d90e84",
+    "archived_criteria_sha256": "2fbf6f6301067192d63576ef66fff1d7eba8a9ec47a08e18bed26d88b0a70232",
+    "published_criteria_sha256": "2fbf6f6301067192d63576ef66fff1d7eba8a9ec47a08e18bed26d88b0a70232",
+    "task_description_sha256": "c44719b65db1fd2f19c32dac7b3646ff47834508ea2b9da2bd0bc28b643893be",
+    "instruction_file_sha256": "c44719b65db1fd2f19c32dac7b3646ff47834508ea2b9da2bd0bc28b643893be",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

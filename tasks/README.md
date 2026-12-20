@@ -2,7 +2,9 @@
 
 [← AgentTime](../README.md) · [Execution environments](../docs/environments.md) · [Task construction](../docs/task-construction.md)
 
-AgentTime contains **82 tasks from six sources**. Every task page displays the complete original task instruction directly, followed by the actual input files, source download links and input-file contents. All 82 instructions were checked against the task descriptions used in A3 evaluation.
+AgentTime contains **82 tasks from six sources**. Every task page displays the complete original task instruction, followed immediately by **Scoring Criteria**, then the actual input files, source download links and input-file contents. All 82 instructions were checked against the task descriptions used in A3 evaluation.
+
+The scoring sections contain the task-specific criteria used in evaluation, including available formulas, weights, partial credit, submission gates and failure conditions. The full rubric text is retained. Each task also provides `scoring_criteria.json` with source provenance, and `task_input.json` includes `TASK.scoring_criteria`. These are evaluator-side criteria; `instruction.md` remains the original agent-visible task input. Task outcome scores are distinct from the A1–A5 time-awareness dimensions. Known implementation limits are stated in the relevant criteria rather than filled with assumed rules.
 
 ## Browse by Source
 

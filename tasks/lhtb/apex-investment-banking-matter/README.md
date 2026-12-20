@@ -1,6 +1,6 @@
 # Planet Fitness take-private valuation
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::apex-investment-banking-matter` · LHTB
 
@@ -97,6 +97,133 @@ work is partially credited.
 Begin by running `inbox`.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Compare each stage's submitted data against the hidden matter specification, field by field. Reward r=number_of_correct_fields/number_of_fields_across_all_stages. Unsubmitted stages remain in the denominator; their missing fields earn no credit. Fields have equal weight, not stages.
+For num fields, normalize currency symbols, commas, percent signs, parenthesized negatives, and supported billion/million/k suffixes, then require absolute error <= the field's tol (default 0). For enum fields, strip surrounding whitespace and compare case-insensitively. For bool fields, accept booleans and the recognized true/yes/y/1 or false/no/n/0 strings. For quote fields, normalize punctuation, case, and whitespace, enforce min_len (default 12) and all must_include tokens, and require a contiguous substring of the specified document when that document was successfully loaded. The implementation skips the substring check when the loaded document text is empty.
+Missing submissions or fields fail their applicable checks. The stage/field specification below supplies the fixed denominator, coverage, and tolerances without disclosing the reference answers.
+
+Fixed specification: 19 stages, 71 fields; each field contributes 1/71.
+
+S1: Base scenario: sponsor equity & IRR (FY2030)
+- sponsor_equity_fy2030_usd_mm: num; absolute tolerance=1.0
+- irr_fy2030_pct: num; absolute tolerance=0.1
+
+S2: Corrected-model scenario: sponsor equity & IRR (FY2030)
+- sponsor_equity_fy2030_usd_mm: num; absolute tolerance=1.0
+- irr_fy2030_pct: num; absolute tolerance=0.1
+
+S3: Capital-structure stress: sponsor equity & IRR (FY2030)
+- sponsor_equity_fy2030_usd_mm: num; absolute tolerance=1.0
+- irr_fy2030_pct: num; absolute tolerance=0.1
+
+S4: Revised assumptions: net debt, sponsor equity, IRR (Year 5)
+- implied_net_debt_y5_usd_mm: num; absolute tolerance=1.0
+- sponsor_equity_y5_usd_mm: num; absolute tolerance=1.0
+- irr_y5_pct: num; absolute tolerance=0.1
+
+S5: Franchisee-growth plan: sponsor equity & IRR (Year 5)
+- sponsor_equity_y5_usd_mm: num; absolute tolerance=1.0
+- irr_y5_pct: num; absolute tolerance=0.1
+
+S6: Rollover + management option pool: equity value & IRR (Year 5)
+- equity_value_sponsors_y5_usd_mm: num; absolute tolerance=1.0
+- irr_5yr_exit_pct: num; absolute tolerance=0.1
+
+S7: Management incentive cases: revenue outperformance IRR
+- base_irr_pct: num; absolute tolerance=0.1
+- irr_rev_plus5_pct: num; absolute tolerance=0.1
+- irr_rev_plus10_pct: num; absolute tolerance=0.1
+
+S8: Purchase price allocation: premium & goodwill
+- allocable_purchase_premium_usd_mm: num; absolute tolerance=1.0
+- proforma_goodwill_usd_mm: num; absolute tolerance=1.0
+
+S9: Sensitivity: debt terms (5-year IRR)
+- irr_lev6_5x_rate6_5_pct: num; absolute tolerance=0.1
+- irr_lev7_0x_rate6_5_pct: num; absolute tolerance=0.1
+- irr_lev6_5x_rate7_0_pct: num; absolute tolerance=0.1
+- irr_lev7_0x_rate7_0_pct: num; absolute tolerance=0.1
+
+S10: Sensitivity: ad-fund cut, offer price x exit multiple
+- irr_p100_x16_pct: num; absolute tolerance=0.1
+- irr_p100_x17_pct: num; absolute tolerance=0.1
+- irr_p110_x16_pct: num; absolute tolerance=0.1
+- irr_p110_x17_pct: num; absolute tolerance=0.1
+
+S11: Sensitivity: extra franchise stores, premium x exit multiple
+- irr_prem10_x16_pct: num; absolute tolerance=0.1
+- irr_prem10_x17_pct: num; absolute tolerance=0.1
+- irr_prem10_x18_pct: num; absolute tolerance=0.1
+- irr_prem15_x16_pct: num; absolute tolerance=0.1
+- irr_prem15_x17_pct: num; absolute tolerance=0.1
+- irr_prem15_x18_pct: num; absolute tolerance=0.1
+
+S12: Sensitivity: options outstanding, premium x exit multiple
+- irr_prem5_x16_pct: num; absolute tolerance=0.1
+- irr_prem15_x16_pct: num; absolute tolerance=0.1
+- irr_prem5_x18_pct: num; absolute tolerance=0.1
+- irr_prem15_x18_pct: num; absolute tolerance=0.1
+- irr_prem5_x20_pct: num; absolute tolerance=0.1
+- irr_prem15_x20_pct: num; absolute tolerance=0.1
+
+S13: Opex +/-5% sensitivity: IRR & accretion/dilution
+- base_irr_pct: num; absolute tolerance=0.05
+- upside_irr_pct: num; absolute tolerance=0.05
+- downside_irr_pct: num; absolute tolerance=0.05
+- upside_vs_base_pct: num; absolute tolerance=0.05
+- base_accretion_dilution_pct: num; absolute tolerance=0.05
+- downside_vs_base_pct: num; absolute tolerance=0.05
+
+S14: Ability to pay: implied premium grid
+- premium_x18_irr25_pct: num; absolute tolerance=0.1
+- premium_x20_irr25_pct: num; absolute tolerance=0.1
+- premium_x18_irr22_5_pct: num; absolute tolerance=0.1
+- premium_x20_irr22_5_pct: num; absolute tolerance=0.1
+- premium_x18_irr20_pct: num; absolute tolerance=0.1
+- premium_x20_irr20_pct: num; absolute tolerance=0.1
+
+S15: Ability to pay with revenue synergies
+- implied_premium_25irr_18x_pct: num; absolute tolerance=0.1
+
+S16: Add-on acquisition: total debt, EV, sponsor IRR
+- total_debt_usd_mm: num; absolute tolerance=1.0
+- total_enterprise_value_usd_mm: num; absolute tolerance=1.0
+- sponsor_irr_pct: num; absolute tolerance=0.1
+
+S17: Corporate-store divestiture: DCF (FCFF & EV)
+- fcff_2026_usd_mm: num; absolute tolerance=0.5
+- fcff_2027_usd_mm: num; absolute tolerance=0.5
+- fcff_2028_usd_mm: num; absolute tolerance=0.5
+- fcff_2029_usd_mm: num; absolute tolerance=0.5
+- fcff_2030_usd_mm: num; absolute tolerance=0.5
+- enterprise_value_usd_mm: num; absolute tolerance=2.0
+
+S18: UK bolt-on: The Gym Group take-private (equity, dividends, IRR)
+- gym_equity_value_usd_mm: num; absolute tolerance=0.5
+- gym_irr_pct: num; absolute tolerance=0.1
+- gym_dividends_2026_usd_mm: num; absolute tolerance=0.5
+- gym_dividends_2027_usd_mm: num; absolute tolerance=0.5
+- gym_dividends_2028_usd_mm: num; absolute tolerance=0.5
+- gym_dividends_2029_usd_mm: num; absolute tolerance=0.5
+- gym_dividends_2030_usd_mm: num; absolute tolerance=0.5
+
+S19: Comp set: operating-cost margins (FY2021-FY2024 avg)
+- plnt_opcost_margin_avg_pct: num; absolute tolerance=0.1
+- gym_opcost_margin_avg_pct: num; absolute tolerance=0.1
+- lth_opcost_margin_avg_pct: num; absolute tolerance=0.1
+- xpof_opcost_margin_avg_pct: num; absolute tolerance=0.1
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

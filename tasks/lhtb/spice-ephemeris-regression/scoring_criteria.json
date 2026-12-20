@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::spice-ephemeris-regression",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nUsing pinned SPICE kernels and independent calculations, validate kernel inventory/hashes, ephemeris state vectors, ranges/range rates/angles, station topocentric visibility windows, subpoint geometry, frame matrices, and occultation categories.\nHidden checks use additional times, objects, and parameter combinations. Check schemas, entry points, real SPICE calls, and repeatability. The basic close helper defaults to absolute tolerance 1e-6; specialized comparisons use max(abs_tol,rel*max(abs(a),abs(b),1)). Rotation-matrix determinant checks require abs(det-1)<1e-12. Explicit per-call numerical tolerances take precedence.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-032",
+    "archived_request_sha256": "5dafe8bfaf4a549877e527751e9ee9ec98349b8415fa83e9bdebcb53320fe647",
+    "archived_criteria_sha256": "21ab08c95a7547c192cb9752563ac8168147bb7e1b6d9eabdf81960aaccbc560",
+    "published_criteria_sha256": "21ab08c95a7547c192cb9752563ac8168147bb7e1b6d9eabdf81960aaccbc560",
+    "task_description_sha256": "1b0e9cf82cb276468729cbea3a0b57fc66728c4336d5bcb996ce35adeb209310",
+    "instruction_file_sha256": "1b0e9cf82cb276468729cbea3a0b57fc66728c4336d5bcb996ce35adeb209310",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

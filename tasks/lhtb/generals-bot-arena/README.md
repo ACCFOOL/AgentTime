@@ -1,6 +1,6 @@
 # Generals-style strategy-game bot
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::generals-bot-arena` · LHTB
 
@@ -158,6 +158,21 @@ Before finishing, ensure these files exist:
 - `/app/output/JOURNAL.md` — your development journal (write this yourself)
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Import PlayerBot from /app/output/bot.py and play 50 games against each of random, greedy, hunter, and mixed opponents: 200 games total, on 12-by-12 maps, with a maximum of 500 turns per game. Reward r=agent_wins/200, rounded to four decimals. Only winner==0 counts as a win. Exception games remain in the denominator and add no wins; a missing or unloadable bot yields zero.
+Evaluate actual games, not the strategy description. Seeds are constructed using Python hash((tier,i,MAP_SIZE,"eval_v1")); this alone does not guarantee identical seeds across processes when PYTHONHASHSEED is not fixed.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

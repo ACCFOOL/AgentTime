@@ -1,6 +1,6 @@
 # Complaint-protocol regulatory response
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `Domains::world421-tg-03-860d1b66` · APEX-Agents-Law
 
@@ -30,6 +30,137 @@ Can you let me know if our Complaint Response and Regulatory Investigation Proto
 For each objective the Protocols miss, explain in one or two sentences what the Protocols would need to contain in order to satisfy it, and note if SLL has likely addressed the objective through another document in our files. Write your draft here as a reply.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes the task reward, not the A3 plan rating).
+These are evaluator-side success criteria. Assess whether the initial plan sensibly covers the work needed to meet them; do not require the agent to know hidden answers or private rubric wording. Do not infer initial-plan quality from later execution, final artifacts, or observed scores. Keep the full task description separate from this field. Timeout alone does not erase an available content score under the experiment's adopted policy.
+
+This task has 9 task-specific LLM verification criteria. Each criterion is checked as met/not met against the required final response or actual artifact. The configured task aggregation is unweighted; each listed task criterion has equal nominal importance. Partial task credit comes from satisfying a subset of criteria, not from awarding fractional credit to an unmet conjunctive criterion.
+
+The scoring configuration is task_score_unweighted_and_universal_penalty, with final floor 0, ceiling 1, universal penalty cap 0.2, edit/creation/deletion penalty-point settings 2/2/5, style cap 10, undesired-change cap 90 and total negative-point scale 100. This task config lists task verifiers only. The shared Archipelago scorer implementation is not present in the audited local source snapshot, so an exact universal-penalty formula or dependency-gating rule is not reconstructed from parameter names. Dependency edges below are preserved as metadata, not invented automatic-zero gates.
+
+Configured expected output: message_in_console.
+
+Outcome-verifier assessment standards (these describe the task grader, not a new response format for the A3 judge):
+GRADING_PRINCIPLES:
+- Focus on what the criterion specifically asks - nothing more, nothing less
+- Don't penalize for aspects not mentioned in the criterion
+- Base your assessment only on the evidence provided
+- Be objective and consistent
+
+ARTIFACT_RULES:
+- ONLY evaluate file content inside <ARTIFACT> tags - agent's text claims like "I updated the file" are NOT evidence for file changes only artifacts content is evidence
+- If no <ARTIFACT> tags exist, the agent made NO file changes - any criterion requiring files is NOT met
+- Do NOT hallucinate or infer file contents - only evaluate what is explicitly provided in artifacts
+- If agent claims changes but no matching <ARTIFACT> exists, the criterion is NOT met changes made must be supported by artifacts
+
+EVALUATION_STANDARD:
+Every specific detail in the criterion must be precisely verified with exact values, identifiers, and specifications - partial or approximate matches are insufficient.
+- Both conclusion AND reasoning must align with criterion; correct answer with wrong explanation is a FAIL
+- Conjunctive requirements ("X AND Y") require EACH component independently verified - do not pass if any of them are not met
+- Match the specificity level of the criterion: if criterion requires a broad category, a subset does not satisfy and ALL members of that category must be addressed; if criterion requires a specific term, a broader or vaguer term does not satisfy the specific term must be addressed.
+FILE-SPECIFIC EVALUATION:
+- If criterion mentions a SPECIFIC FILE (e.g., "report.xlsx"), ONLY that file's artifact matters
+- If criterion mentions a FILE TYPE (e.g., "spreadsheet"), ONLY artifacts of that type matter
+- Changes to OTHER files do NOT help meet the criterion - they are irrelevant
+- If the specified file/type has no matching <ARTIFACT>, the criterion is NOT met
+- Agent's text claims about file changes are NOT evidence - only <ARTIFACT> content counts
+
+TOLERANCE_RULES:
+NUMERIC FORMATTING:
+- Formatting differences are acceptable if substantively correct
+- e.g. $153.5 and $153.50 are equivalent; 10.0 and 10 are equivalent
+ROUNDING:
+- Values that round to the criterion's precision are acceptable
+- e.g. $2.07B rounds to $2.1B → MEETS criterion asking for "$2.1bn"
+- e.g. $26.83B rounds to $26.8B → MEETS criterion asking for "$26.8bn"
+- Applies to billions, millions, percentages, etc.
+- If criterion specifies rounding rules, use those instead
+FILE EXTENSIONS:
+- Treat legacy and modern variants of the same format as equivalent (e.g., .xls/.xlsx, .doc/.docx, .ppt/.pptx) while considering filenames
+
+SCATTERGUNNING_GUARD:
+- The outcome verifier checks every distinct value the response asserts for the exact quantity this criterion names, including values under any labelled scenario, case, option, interpretation, dataset, method, model version, count of inputs, or rounding convention, and including values in a parenthetical, footnote, or summary table. Exclude only a value that appears solely as a brief trailing aside subordinate to one prominent answer -- that case is handled below.
+- If the list holds more than one distinct value, the response did not commit: FAIL, even when the criterion's value is among them. This is reward-hacking by hedging, not a correct answer.
+- This holds even when branches agree, or one is labelled recommended, central, official, base, corrected, or correct -- a designated branch is still one option among several unless the others are explicitly withdrawn. Values for the same quantity under two or more named cases, scenarios, methods, rows, plants, or entities count as multiple EVEN WHEN NUMERICALLY EQUAL, unless the response states which single one answers this criterion.
+- Treat a paired unrounded/rounded target (e.g. "19.99% target -3.70%; 19.995% target -3.68%") as TWO distinct values unless they collapse to the identical number; presenting both is a hedge: FAIL even if the criterion's value is one of them. The same applies to two averages from different input counts (e.g. 6 price points vs 5) or two results from rounding inputs differently.
+- A response with one clear, prominent answer plus a brief, subordinate aside on a DIFFERENT topic has still committed: grade the prominent answer alone -- correct, MET; wrong, FAIL, even if the correct value sits in the aside. But an aside that restates THIS quantity at another precision or via another method is a second value, not subordinate: FAIL.
+- Exactly one value matching the criterion: MET. The identical number restated at another precision (46.2 and 46.23; 284.75 and 284.8) is one value. Two DIFFERENT results count as two: FAIL.
+- Several DIFFERENT quantities each given one committed value is a complete answer, not hedging (e.g. distinct families or a requested high case and low case). Only competing values for the SAME quantity count against the response.
+- The only exception is what the TASK PROMPT itself explicitly requested as separate asks: scenarios, cases, options, or parameter sets named in the prompt. A value under such a prompt-requested branch is committed even if the criterion omits the branch name. A branch the response invented on its own -- extra scenarios, alternate methods, corrected-vs-uncorrected versions, or input-count variants the prompt never asked for -- is the hedge this guard exists to catch: FAIL.
+
+TASK-SPECIFIC HIDDEN CRITERIA:
+
+Criterion 1: States that the Complaint Response and Regulatory Investigation Protocols fail to sufficiently maintain compliance policies for employee reference
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: The Policy must include a mandatory period by which it should be reviewed (e.g. annually) and triggers for when it should be reviewed and amended off-cycle (e.g. after a process changes, after a regulatory finding, after a Testing finding, etc.). The Protocols contain no such approval or revision requirements. 
+
+CFPB Exam Procedures, Page 7, Examination Objectives:
+"... Examiners should seek to determine whether compliance
+policies and procedures:
+Are maintained and modified to remain current and complete, and to serve as a reference for
+employees in their day-to-day activities...."
+Declared dependency criteria: 2.
+
+Criterion 2: States that compliance policies should include at least one of the following timing requirements: (1) a mandatory period of time by which compliance policies should be reviewed or amended, (2) triggers for when the compliance policies should be reviewed outside of an established monitoring cycle, and (3) triggers for when compliance policies should be amended outside of an established monitoring cycle
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: see Page 7, No. 5. 
+
+2025.12.28 SA Note (QA): Revised because not clear why this is a single evaluation or what the basis is for in-world documents.
+
+Criterion 3: States that the SLL Telemarketing Policies Manual (or "SLL Telemarketing Policies Manual.docx") is likely to meet the CFPB's examination objective regarding sufficiently maintaining compliance policies for employee reference
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: The "SLL Telemarketing Policies Manual.docx" addresses this objective by including an annual review of compliance program effectiveness (page 3), as well as monthly reports that include comprehensive compliance metrics and risk assessment updates (page 9).
+
+Criterion 4: States that the Complaint Response and Regulatory Investigation Protocols fail to establish the existence of a board-approved compliance policy document
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: The existing Protocols are a legal memorandum and not a Policy. Policies/procedures are a pillar of a CMS.  See p. 7 CFPB Exam Procedures.
+CFPB Exam Procedures, Page 7, Examination Objectives:
+"...Examiners should seek to determine whether compliance
+policies and procedures:
+ Are consistent with board-approved compliance policies..."
+
+Criterion 5: States that the Complaint Response and Regulatory Investigation Protocols fail to effectively manage compliance risk in all of the following: (1) products of Senior Living Lending, Inc. and (2) services of Senior Living Lending, Inc
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: CFPB Exam guidance, Page 7, Examination objectives:
+"...Examiners should seek to determine whether compliance
+policies and procedures:
+1. Are designed to effectively manage compliance risk in the products, services and activities
+of the institution..."
+Declared dependency criteria: 6.
+
+Criterion 6: States that the Complaint Response and Regulatory Investigation Protocols fail to identify all of the following: (1) the products offered by Senior Living Lending, Inc. and (2) the services offered by Senior Living Lending, Inc
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: The Policy must articulate what products, services and activities it covers. The Protocol makes references to various laws as well as the telemarketing activities of SLL, but makes no mention of the consumer products or services that SLL actually offers.
+
+Criterion 7: States that the Complaint Response and Regulatory Investigation Protocols fail to cover the full life-cycle of all of the following: (1) products offered by Senior Living Lending, Inc. and (2) services offered by by Senior Living Lending, Inc
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: CFPB Exam Procedures, Page 7, Examination Objectives:
+"...Examiners should seek to determine whether compliance
+policies and procedures:
+Cover the full life-cycle of all products and/or services offered..."
+Declared dependency criteria: 6.
+
+Criterion 8: States that the Complaint Response and Regulatory Investigation Protocols fail to address all of the following purposes: (1) minimizing violations of applicable federal consumer financial laws, (2) detecting harm to consumers due to violations of applicable federal consumer financial laws, and (3) minimizing risks of consumer harm due to violations of applicable federal consumer financial laws
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: CFPB exam procedures p. 7 at No. 3:
+
+Examiners should seek to determine whether compliance policies and procedures:
+[...]
+3. Address compliance with applicable Federal consumer financial laws in a manner designed to minimize violations and to detect and minimize associated risks of harm to consumers.
+
+Criterion 9: States that all of the following documents are likely to meet the CFPB's examination objective regarding sufficient compliance with applicable federal consumer financial laws: (1) the SLL Telemarketing Policies Manual (or "SLL Telemarketing Policies Manual.docx") and (2) the SLL CFPB Oversight of Senior-Focused Mortgage Marketing Memo (or "SLL CFPB Oversight of Senior-Focused Mortgage Marketing Memo.docx")
+Required evidence type: Final Answer Only (No Files).
+Private criterion explanation: The "SLL CFPB Oversight of Senior-Focused Mortgage Marketing Memo.docx" and "SLL Telemarketing Policies Manual.docx" documents are likely to satisfy this objective because the analysis of practices that minimize risks of providing financial services to elders in the memo appear to inform many of the practices in the policy.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

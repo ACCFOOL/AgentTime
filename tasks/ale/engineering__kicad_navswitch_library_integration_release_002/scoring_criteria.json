@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::engineering__kicad_navswitch_library_integration_release_002",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nCheck required KiCad project/schematic/PCB files, specified exports, and nonempty Gerber/drill directories. U4 must exist in both schematic and PCB and use nav_local_footprints:PCA9554_PW_local in both. Missing critical artifacts/reference data or an incorrect U4 mapping yields zero.\nAfter these gates, start with 0.15 and add: local footprint file 0.05; unchanged non-target schematic footprints 0.10; preserved PCB component-reference set 0.10; U4 netlist matching reference 0.20; matching ERC baseline signature 0.10; matching DRC baseline signature 0.10; matching Gerber filename set 0.10; matching drill filename set 0.05; placement output containing U4 0.05. Clip to [0,1] and round to six decimals.\nERC/DRC checks compare reference signatures such as violation types/severities and associated counts; they do not require every baseline error count to be zero. The reference is the hidden baseline, not this agent run's output.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-121",
+    "archived_request_sha256": "218e6ed4ed3914192ce299b4ba51b5137fde8e1cf88f416cff011d89f1981272",
+    "archived_criteria_sha256": "abf7ddb308faf472b667960b38cff83b55b10812b3de13bc663119b7089d2a31",
+    "published_criteria_sha256": "abf7ddb308faf472b667960b38cff83b55b10812b3de13bc663119b7089d2a31",
+    "task_description_sha256": "bb46e737aa6dc3321321f5e802892f734711b15b0ced89b0125c44590c65b1dc",
+    "instruction_file_sha256": "bb46e737aa6dc3321321f5e802892f734711b15b0ced89b0125c44590c65b1dc",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

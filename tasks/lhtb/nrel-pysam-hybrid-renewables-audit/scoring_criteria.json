@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::nrel-pysam-hybrid-renewables-audit",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nIndependently generate public and hidden scenario references using PySAM. Check hourly PV samples (weather, AC/DC power, POA, temperature), annual energy/capacity factor, battery dispatch, grid imports/exports, energy balance, renewable share, self-consumption, battery cycles, and low-SOC hours.\nCompare scenario/time/field values in CSV/JSON outputs, scenario summaries, artifact completeness, actual PySAM execution, and determinism. Default numerical comparison is math.isclose(rel_tol=2e-6,abs_tol=2e-4); identifiers and text require exact matching. The recovered rules do not include an additional financial-return score.\n\nAggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-024",
+    "archived_request_sha256": "286fe5766476fc700772b3867c4233ffafe78f5532f4adc625a493ff3d13f6d7",
+    "archived_criteria_sha256": "bb2dd6a84d43468f13d5a6e1e83aa098aff555f0ddeb609c3aa2f57780c8e681",
+    "published_criteria_sha256": "bb2dd6a84d43468f13d5a6e1e83aa098aff555f0ddeb609c3aa2f57780c8e681",
+    "task_description_sha256": "13505fe52f98197b491d01be4a273cbcbec8012dad4ed3c9beea25b0ac6f9d59",
+    "instruction_file_sha256": "13505fe52f98197b491d01be4a273cbcbec8012dad4ed3c9beea25b0ac6f9d59",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

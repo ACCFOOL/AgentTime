@@ -1,6 +1,6 @@
 # Super Mario live play
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::super-mario` · LHTB
 
@@ -173,6 +173,21 @@ Just keep playing through `mario` and get as far right / as many levels as you
 can.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Replay frame inputs in a fresh Mario emulator and track the furthest stage; obtaining a flag counts as reaching the next stage. Let L=max(0,furthest_stage_ordinal-1), x be the maximum x_pos tracked for the furthest entered stage, and f=min(x/3200,0.999). Reward r=round(min(round(L+f,4)/3,1),6).
+Missing frame inputs yield zero. The default normalization denominator is 3; reaching stage four saturates reward. The separate pass threshold band>=1 does not binarize reward. No additional death, elapsed-time, or video-quality term is present in this formula. LEVEL_LEN and MAX_REWARD can be overridden through environment variables; the values above are the frozen code defaults.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

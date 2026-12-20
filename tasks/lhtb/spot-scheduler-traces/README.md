@@ -1,6 +1,6 @@
 # Spot-instance scheduling policy
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::spot-scheduler-traces` · LHTB
 
@@ -177,6 +177,22 @@ After finalising your policy, record your approach, observations, and
 iteration history in **`/app/output/JOURNAL.md`**.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Import SchedulerPolicy and evaluate four equally weighted scenarios: high_d70, high_d55, low_d70, and mixed_d65. Generate 100 held-out Markov availability traces of length 100 for each scenario.
+For a trace that meets its deadline, q=clip((on_demand_baseline_cost-actual_cost)/(on_demand_baseline_cost-oracle_cost),0,1). A missed deadline or inapplicable oracle denominator gives q=0. Scenario_score=mean(q)*(1-miss_rate), so misses affect both their own trace score and the scenario penalty. Reward is the mean of the four scenario scores, clipped to [0,1] and rounded to four decimals; the implementation also rounds scenario scores to four decimals.
+Policy import failure yields zero; a scenario exception yields zero for that scenario. The simulated deadlines 55/65/70 are not the agent's experimental wall-clock budget.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

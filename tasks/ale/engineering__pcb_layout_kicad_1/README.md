@@ -1,6 +1,6 @@
 # Mini Encabulator PCB layout
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `ALE::engineering__pcb_layout_kicad_1` · ALE
 
@@ -31,6 +31,21 @@ Save the final board layout as:
 `E:\agenthle\engineering\pcb_layout_kicad_1\base\output\mini_encabulator.kicad_pcb`
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Read the submitted PCB and run KiCad CLI DRC with all severities and exclusions. Seven structural checks cover Edge.Cuts, filled GND polygons on F.Cu and B.Cu, exactly four mounting holes, board span 1.575 by 1.26 inches within 0.005 inches, at least 20 segments, and at least two vias.
+If DRC reports both zero violations and zero unconnected items, reward is 1 when all seven structural checks pass and 0.5 otherwise. Failing DRC gives zero. In real evaluation, unavailable DRC also gives zero. An administrative fixture-only structural fallback is not the formal agent scoring rule.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

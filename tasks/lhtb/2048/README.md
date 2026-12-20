@@ -1,6 +1,6 @@
 # 2048 tile-merging game
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::2048` · LHTB
 
@@ -123,6 +123,21 @@ You cannot fake progress — only real merges that genuinely build a larger tile
 count. Just keep playing through `g2048` and build the biggest tile you can.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+The verifier independently replays the original U/D/L/R/RESET log with its pristine 2048 engine and retains peak progress over the trajectory. For each board, let m be its largest tile and b the number of milestones reached (64, 128, ..., 65536). Its raw value is v=b+min(0.999,(sum_of_tiles-m)/m). The task reward is r=round(min(round(max_over_trajectory(v),4)/11,1),6).
+Missing replayable input yields zero. RESET does not erase earlier peak progress. Reaching 2048 corresponds to milestone 6, not full reward. The separate pytest pass condition b>=1 does not binarize the continuous reward.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

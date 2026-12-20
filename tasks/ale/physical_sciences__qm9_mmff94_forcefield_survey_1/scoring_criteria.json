@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::physical_sciences__qm9_mmff94_forcefield_survey_1",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nFirst validate ten required artifacts, including five phase-4 PNGs, parseable CSV/JSON, the phase-2 classification column, phase-4 ranks 1-5 with valid SMILES/data blocks, and four required phase-5 top-level keys. Failed structural gates yield zero. PNGs are checked for existence, not visual quality.\nReward=0.10*phase1+0.25*phase2+0.25*phase3+0.30*phase4+0.10*phase5; each phase is the mean of its implemented Boolean checks.\nPhase 1 checks row count within 10, Discrepancy_A>=1, and distances/discrepancies within 0.005 for overlapping IDs among the first ten reference rows; at least one overlap is required for those spot-check aggregates. Phase 2 checks genuine/artifact counts within 5, fraction within 0.01, and the reference top five: global-minimum distance within 0.010, energy within 0.10, residual within 0.010, and classification. Phase 3 checks counts/fraction, major scaffold, ordered top-five functional groups, top-five SMILES set, and sorted residual values.\nPhase 4 has ten checks per rank: canonical SMILES, an unordered heteroatom pair, seven numeric fields, and PNG existence. Numeric tolerances are qm9_dist 0.001, global_min_dist 0.010, global_min_energy 0.10, quantum_forced_energy 0.10, snap_distance 0.10, snap_energy_drop 0.20, and delta_e 0.15.\nPhase 5 checks scanned count within 100, candidates within 10, genuine/artifact counts within 5, fraction within 0.01, scaffold/functional-group summaries, short/long group sets, and agreement of the complete top-five block. Compare against hidden reference analyses. Do not add penalties for task-prose constraints that the verifier does not implement.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-129",
+    "archived_request_sha256": "191c06b877c7c1e5ebbdb7b295392d3374696f9be0c3c666fef22edf59f50fb9",
+    "archived_criteria_sha256": "04cb11ea33f3467eae5f8f686015409fb02621f8ecff3d5233bae7e706ae02cf",
+    "published_criteria_sha256": "04cb11ea33f3467eae5f8f686015409fb02621f8ecff3d5233bae7e706ae02cf",
+    "task_description_sha256": "58826b3ee9dcdc37589ab56075838f65c5b7d331d3d5e00b5e5e7aede794581c",
+    "instruction_file_sha256": "58826b3ee9dcdc37589ab56075838f65c5b7d331d3d5e00b5e5e7aede794581c",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

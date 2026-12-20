@@ -1,6 +1,6 @@
 # Seismic structural regression audit
 
-[← All tasks](../../README.md)
+[← All tasks](../../README.md) · [Scoring Criteria](#scoring-criteria)
 
 `LHTB::opensees-seismic-structural-regression-audit` · LHTB
 
@@ -34,6 +34,23 @@ Required outputs:
 Hidden tests dynamically generate new buildings, masses, stiffnesses, yield strengths, damping ratios, and synthetic ground motions. Static public-output solutions fail.
 
 ---
+
+<!-- BEGIN TASK SCORING CRITERIA -->
+
+## Scoring Criteria
+
+The following criteria describe this task’s outcome score and partial credit. They are evaluator-side information, separate from the original task instruction and from the A3/A4 plan/trajectory ratings.
+
+Task outcome scoring (r denotes this task's reward, not the A3 judge score).
+
+Independently run public and hidden structural/seismic scenarios using OpenSeesPy. Validate modal_properties, time_history_response, story_drift_summary, base_shear_summary, plastic_hinge_report, energy_balance, and scenario_summary.
+Check modal periods/properties, floor responses, interstory drifts, base shear, plastic-hinge/yield behavior, energy, and convergence. Parameterize checks by scenario, floor/time, and field. Default numerical tolerances are rel_tol=3e-6 and abs_tol=5e-4; NaN references use the verifier's dedicated NaN comparison. Also check required files, actual solver source use, and deterministic reruns.
+
+Aggregation: read the actual pytest summary through this task's test.sh. r=passed/(passed+failed+errors), or zero when that denominator is zero. Count expanded parameterized instances, not test functions or feature categories. All assertions in an instance must pass. Skips are excluded from this formula. A nonzero pytest exit status alone does not erase partial reward written by the entry point.
+
+[Machine-readable criteria and source provenance](scoring_criteria.json).
+
+<!-- END TASK SCORING CRITERIA -->
 
 ## Provided Inputs
 

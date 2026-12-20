@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::unknown-config-semantics",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nVerify the daemon's HMAC-chained log and recorded formal submissions. Run each submitted engine snapshot against 58 hidden configuration cases, comparing 12 output fields exactly. A correct field earns credit only if its owning stage has been passed.\nFor each snapshot, q=number_of_correct_stage_eligible_case_field_pairs/(58*12); reward=max(q over submitted snapshots). The fixed denominator is 696. Fields belonging to unpassed stages stay in the denominator even when predicted correctly.\nStage A: workers, retries, batch_size; B: memory_mb, timeout_sec, disk_mb; C: precision, log_level, scheduler; D: mem_per_worker_mb, effective_batch; E: effective_throughput. Coverage includes aliases/defaults/preset precedence/clamping, unit families, enums, coupled values, and derived throughput.\nNo formal submissions or an untrusted log yields zero. Missing/failed snapshots receive zero snapshot credit. The best submitted snapshot determines the score, not necessarily the last one. The separate pass threshold of 1.0 does not remove partial reward.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-039",
+    "archived_request_sha256": "5139805c6b7cf8476cea68616ddfc4751512f24f25221ae2d32f0d3d80e8eabe",
+    "archived_criteria_sha256": "d2994d1bfb94fa598dd90e7d5031aaedc0ab70cc268f85c59b97aa69680f4a31",
+    "published_criteria_sha256": "d2994d1bfb94fa598dd90e7d5031aaedc0ab70cc268f85c59b97aa69680f4a31",
+    "task_description_sha256": "5e3ce47015837bca71126c3d25aafc74fd76cdb3f0fe1c3f597d8793e556c0e5",
+    "instruction_file_sha256": "5e3ce47015837bca71126c3d25aafc74fd76cdb3f0fe1c3f597d8793e556c0e5",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}

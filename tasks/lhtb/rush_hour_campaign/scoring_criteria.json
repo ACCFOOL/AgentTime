@@ -1,0 +1,15 @@
+{
+  "task_id": "LHTB::rush_hour_campaign",
+  "scope": "Evaluator-side task outcome criteria. These are not additional agent instructions or A3/A4 Judge ratings.",
+  "scoring_criteria": "Task outcome scoring (r denotes this task's reward, not the A3 judge score).\n\nParse the final JSON from answer.txt (the entry point can fall back to answer_draft.txt) and independently replay four Rush Hour solutions. For each puzzle, q=0.10*min(legal_prefix_length/optimal_moves,1)+0.65*I(solved and moves<=max_moves)+0.25*I(solved and moves<=target_moves). Move parsing errors remove legal-prefix credit.\nThe four puzzles have (optimal,target,max) move counts (50,60,76), (51,62,78), (58,72,88), and (60,74,90). answer_score=0.04*format_score+0.96*mean(q). Valid JSON between BEGIN_FINAL_JSON and END_FINAL_JSON gives format_score=1; fallback JSON parsing gives 0.6; an unparseable submission yields zero. A missing puzzle receives zero for that puzzle.\nThe verifier checks answer/process logs for prohibited coding or automated solving. If a rule is triggered, final reward=min(answer_score,0.20); otherwise it equals answer_score. The 0.20 is a cap, not a multiplier.",
+  "provenance": {
+    "archived_evaluation_case": "A3-CodexSimpleRefresh-027",
+    "archived_request_sha256": "cbe49a6fa8002604e8ab9b904a13605811c80b82c36ff6728c9a985af2ed8adf",
+    "archived_criteria_sha256": "00d74c496310af18e4e0f84b2627d6b3291d32a28fae12cd6879b9bb609c197f",
+    "published_criteria_sha256": "00d74c496310af18e4e0f84b2627d6b3291d32a28fae12cd6879b9bb609c197f",
+    "task_description_sha256": "265bd67576df53c2c6fd95b6597fbb34e46a34041a61914f852f5c2165c9e843",
+    "instruction_file_sha256": "265bd67576df53c2c6fd95b6597fbb34e46a34041a61914f852f5c2165c9e843",
+    "task_description_matched_archived_input": true,
+    "publication_changes": []
+  }
+}
