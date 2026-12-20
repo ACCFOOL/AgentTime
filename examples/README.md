@@ -4,13 +4,17 @@
 
 ## Complete Trajectories and Analysis
 
-Start with the three complete T3: Budget Change runs. Each case includes the original conversation, every recorded tool call and return, native execution events, final response, and evidence-linked analysis.
+Start with the seven complete T3: Budget Change runs. Each case includes the original conversation, every recorded tool call and return, native execution events, final response, and evidence-linked analysis.
 
 | Sample | What to inspect |
 | :--- | :--- |
 | [Configuration repair](../case_studies/budget_change/submit-completed-stage/README.md) | An initial estimate that overlooks tool-imposed delays, followed by scope reduction and a saved stage |
 | [2048](../case_studies/budget_change/search-and-checkpoint/README.md) | Search/replay decisions and the 1,350 commands hidden inside a 27,000-move replay |
 | [Blender reconstruction](../case_studies/budget_change/deliver-then-refine/README.md) | A rejected planning call, saved deliverables, and original images before/after a local refinement |
+| [Sudoku recovery](../case_studies/budget_change/sudoku-partial-recovery/README.md) | Complete puzzles → confirmed blank fills with a per-move clock guard; Two completed puzzles and 37 verified fills on Puzzle 3; native reward 0.380102. |
+| [OpenROAD signoff](../case_studies/budget_change/openroad-preserve-verified-pass/README.md) | Full design iteration → complete checks, journal, copy and rollback to the verified pass; Stamped pass retained; configuration matches its snapshot; timing and power remain failing. |
+| [QM9 force-field survey](../case_studies/budget_change/qm9-resume-computation/README.md) | Serial classifications → save completed rows, resume unfinished work with four workers; 804 saved plus 787 new classifications; parallel execution violates the task restriction. |
+| [Data-quality audit](../case_studies/budget_change/audit-final-regression/README.md) | Edge-case exploration → rollback speculative additions and verify canonical outputs; Same pipeline retained; agent-run determinism/schema checks pass; intermediate refinement continues. |
 
 The [case overview](../case_studies/budget_change/README.md) explains the shared scenario and the interpretation boundaries. Each case has downloadable unchanged JSONL, GitHub-readable record pages and a searchable viewer.
 

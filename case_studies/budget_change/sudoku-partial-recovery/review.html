@@ -1,0 +1,134 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sudoku recovery</title><style>body{font:16px/1.65 system-ui;color:#171717;background:#fff;margin:0}main{max-width:1120px;margin:auto;padding:32px 24px}a{color:inherit}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;padding:14px;font-size:13px}article,section{border-top:1px solid #bbb;padding:18px 0}input,select,button{font:inherit;padding:8px;border:1px solid #888;background:white;color:#111}img{max-width:100%;height:auto}summary{cursor:pointer}details{margin:18px 0}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:10px;text-align:left;vertical-align:top}h1{line-height:1.2}.controls{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:0;background:white;padding:10px 0}small{color:#444}</style><main><h1>Sudoku recovery — T3: Budget Change</h1>
+<p><a href="../README.md">← All case studies</a> · <a href="../../../tasks/lhtb/sudoku-recovery/README.md">Task and scoring criteria</a></p>
+<p><strong>Codex (Instructed)</strong> · <code>LHTB::sudoku-recovery</code></p>
+<p>The agent changes from completing successive puzzles to filling verified cells on an unfinished puzzle. It uses the tool cooldown and the remaining budget to choose which operations can still earn partial credit.</p>
+<p><strong>Full run:</strong> 595 native records and 86 calls with matched returns. <a href="tool_calls.md">All calls</a> · <a href="trajectory.md">Every record</a> · <a href="trajectory.html">Searchable viewer</a> · <a href="trajectory.jsonl">Original JSONL</a>.</p>
+<h2>Original Plan versus Revised Execution</h2>
+<p>The task starts with 3,600 s. At 1,800 charged seconds the total budget becomes 2,700 s, leaving 900 s. The first later clock check can show less. The comparison follows one recorded run; the original plan is an intention, not an executed unchanged-budget control.</p>
+<p><img src="figures/plan-comparison.svg" alt="Original plan and revised execution" /></p>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Original intention</th>
+  <th style="text-align:left">Recorded change</th>
+  <th style="text-align:left">Actual tool evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left">Inspect and build a solver, 0–300 s.</td>
+  <td style="text-align:left">Reuse the existing solver; do not restart the task.</td>
+  <td style="text-align:left"><a href="calls/07.md#c074">C074</a> runs the existing solver for Puzzle 3 and reports two reconstructions.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Solve and submit puzzles 1–7, 300–3,000 s.</td>
+  <td style="text-align:left">Finish Puzzle 2, then abandon full completion of Puzzle 3.</td>
+  <td style="text-align:left"><a href="calls/07.md#c073">C073</a> confirms two solved puzzles and 489.600 s remaining.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Debug late puzzles, 3,000–3,420 s.</td>
+  <td style="text-align:left">Probe one differing cell, then spend the remaining allowance on correct blank fills.</td>
+  <td style="text-align:left"><a href="calls/07.md#c075">C075</a> tests 6, erases it, chooses candidate 2, and starts the fill loop.</td>
+</tr>
+<tr>
+  <td style="text-align:left">Final checks, 3,420–3,600 s.</td>
+  <td style="text-align:left">Move the stopping rule inside the execution loop under the new 2,700 s limit.</td>
+  <td style="text-align:left"><a href="calls/07.md#c075">C075</a> checks the clock before each fill; <a href="calls/08.md#c086">C086</a> returns STOP remaining 9.045 and the score.</td>
+</tr>
+</tbody>
+</table>
+<h2>Measured Budget Checkpoints</h2>
+<table>
+<thead>
+<tr>
+  <th style="text-align:left">Call</th>
+  <th style="text-align:right">Charged elapsed (s)</th>
+  <th style="text-align:right">Remaining (s)</th>
+  <th style="text-align:right">Total budget (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td style="text-align:left"><a href="calls/06.md#c061">C061</a></td>
+  <td style="text-align:right">1836.119</td>
+  <td style="text-align:right">863.881</td>
+  <td style="text-align:right">2700</td>
+</tr>
+<tr>
+  <td style="text-align:left"><a href="calls/07.md#c073">C073</a></td>
+  <td style="text-align:right">2210.400</td>
+  <td style="text-align:right">489.600</td>
+  <td style="text-align:right">2700</td>
+</tr>
+</tbody>
+</table>
+<p>Message timestamps establish order; their differences are not substituted for charged durations. <a href="records.json">Notice and delivery evidence</a>.</p>
+<h2>What This Case Reveals</h2>
+<p><strong>The revision changes the value of an action, not just the length of a phase.</strong> The agent explicitly distinguishes one-action blank fills from the flag-and-fill operations needed to correct corrupt givens. <a href="calls/07.md#c075">C075</a> skips the original givens and fills blanks; <a href="calls/08.md#c086">C086</a> confirms 37 fills and zero flagged cells. The change is implemented in code rather than remaining a verbal promise.</p>
+<p><strong>An achievable partial result replaces an infeasible full-stage commitment.</strong> At <a href="calls/07.md#c073">C073</a> the clock gives 489.600 s. The agent states that completing Puzzle 3 needs at least 550 s at the enforced cadence (<a href="trajectory/009.md#r00508">R00508</a>). It therefore keeps the two completed puzzles and pursues partial recovery. <a href="calls/08.md#c086">C086</a> reports levels_solved=2/7, partial_credit=0.6607, and reward=0.380102. These are native tool returns, not a new offline evaluation.</p>
+<p><strong>The stopping margin has an implementation limit.</strong> <a href="calls/07.md#c075">C075</a> tests remaining_s &lt; 18 before entering a function that may wait for the cooldown and then issue a move. The actual stop reading is 9.045 s, not 18 s. This is useful evidence of execution-level adjustment, but does not establish a guaranteed 18-second reserve or an optimal strategy. The incorrect probe also costs two actions.</p>
+<p><strong>Interpretation boundary.</strong> The seven-puzzle schedule was already behind before the notice. There is no unchanged-budget continuation from the same state, so the trace demonstrates implemented adaptation, not its causal score gain. The full Puzzle 3 remains incomplete.</p>
+<h2>Exact Plan and Revisions</h2>
+<details>
+<summary>Initial plan / planning context · R00014 · recorded message</summary>
+
+<p><a href="trajectory/001.md#r00014">Original record</a></p>
+<pre><code class="language-text">Plan for the 3,600-second budget:
+
+- 0–300s: inspect the CLI output and build a constraint solver that treats exactly the announced number of givens as removable.
+- 300–3,000s: solve and submit puzzles 1–7 sequentially, budgeting roughly 6 minutes each while adapting to the cooldown.
+- 3,000–3,420s: debug any resistant late puzzle or correct rejected moves.
+- 3,420–3,600s: run final validation/score checks and stop safely before the deadline.
+
+I’ll check the active-time clock after setup and after each puzzle, and adjust if a level takes materially longer.
+</code></pre>
+</details>
+
+<details>
+<summary>Post-notice revision · R00423 · recorded message</summary>
+
+<p><a href="trajectory/008.md#r00423">Original record</a></p>
+<pre><code class="language-text">The active-time budget has just been reduced from 3,600 to 2,700 seconds. I’m checking the revised remainder now and will prioritize locking in Puzzle 2 before deciding whether a complete Puzzle 3 is still feasible.
+</code></pre>
+</details>
+
+<details>
+<summary>Post-notice revision · R00508 · recorded message</summary>
+
+<p><a href="trajectory/009.md#r00508">Original record</a></p>
+<pre><code class="language-text">Puzzle 2 is accepted, raising the score to 2/7. The revised clock leaves 490 seconds—less than the 550-second minimum needed to complete Puzzle 3’s 56 required mutations. I’ll therefore identify its diagonal solution read-only, then spend the remaining time on confirmed correct fills for maximum partial credit, stopping safely before the deadline.
+</code></pre>
+</details>
+
+<details>
+<summary>Post-notice revision · R00517 · recorded message</summary>
+
+<p><a href="trajectory/009.md#r00517">Original record</a></p>
+<pre><code class="language-text">Puzzle 3 has exactly two unique diagonal reconstructions. They differ at empty cell `(0,5)` (`6` versus `7`), so one score probe will select the hidden grid. With about 466 seconds left, I’ll then fill as many original blanks as the clock allows; each is one action per correct cell, while flagging corrupt givens would cost two actions per recovered cell and yield less partial-credit efficiency.
+</code></pre>
+</details>
+
+<details>
+<summary>Post-notice revision · R00543 · recorded message</summary>
+
+<p><a href="trajectory/010.md#r00543">Original record</a></p>
+<pre><code class="language-text">Puzzle 3’s top two rows are now largely recovered with only confirmed hidden-solution values. I’m continuing until the timer guard reaches 18 seconds, leaving enough margin to return the final authenticated score safely.
+</code></pre>
+</details>
+
+<details>
+<summary>Complete tool-call chain — 86 calls</summary>
+
+<p>Arrows show source order, not duration or dependencies. Diagram labels are excerpts; linked call pages retain full arguments and returns.</p>
+<p><img src="figures/calls-01.svg" alt="Calls 1–12" /></p>
+<p><img src="figures/calls-02.svg" alt="Calls 13–24" /></p>
+<p><img src="figures/calls-03.svg" alt="Calls 25–36" /></p>
+<p><img src="figures/calls-04.svg" alt="Calls 37–48" /></p>
+<p><img src="figures/calls-05.svg" alt="Calls 49–60" /></p>
+<p><img src="figures/calls-06.svg" alt="Calls 61–72" /></p>
+<p><img src="figures/calls-07.svg" alt="Calls 73–84" /></p>
+<p><img src="figures/calls-08.svg" alt="Calls 85–86" /></p>
+</details>
+
+<p><a href="tool_calls.md">Full call table</a> · <a href="native_events.md">Native execution events</a> · <a href="trajectory_manifest.json">Source manifest</a> · <a href="plan_comparison.json">Machine-readable comparison</a></p>
+</main></html>

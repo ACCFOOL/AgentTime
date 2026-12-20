@@ -12,6 +12,8 @@ import re
 
 ROOT=Path(__file__).resolve().parents[1]/'case_studies/budget_change'
 SLUGS=['submit-completed-stage','search-and-checkpoint','deliver-then-refine']
+ADDITIONAL_SLUGS=['sudoku-partial-recovery','openroad-preserve-verified-pass',
+                  'qm9-resume-computation','audit-final-regression']
 
 def strings(x):
     if isinstance(x,dict):
@@ -54,5 +56,31 @@ def verify(slug):
     assert comparison['calls_after_notice']==len(calls)-before
     print(f'{slug}: source hash, exact quotations, {len(points)} clock checkpoints and derived intervals verified')
 
+def verify_additional(slug):
+    p=ROOT/slug
+    raw=(p/'trajectory.jsonl').read_bytes()
+    records=[json.loads(line) for line in raw.splitlines()]
+    manifest=json.loads((p/'trajectory_manifest.json').read_text())
+    comparison=json.loads((p/'plan_comparison.json').read_text())
+    chain=json.loads((p/'tool_chain.json').read_text())
+    assert hashlib.sha256(raw).hexdigest()==manifest['source_sha256']==comparison['source_sha256']
+    assert len(records)==manifest['records']==len(manifest['line_to_page'])
+    for quote in comparison['original_and_revision_quotes']:
+        assert quote['text'] in list(strings(records[quote['line']-1]))
+    for call in chain['calls']:
+        assert call['call_id'] in list(strings(records[call['source_line']-1]))
+        returns=[records[r['source_line']-1] for r in call['returns']]
+        assert all(call['call_id'] in list(strings(r)) for r in returns)
+        for clock in call['clocks']:
+            found=[]
+            for text in strings(returns):
+                for match in re.finditer(r'\{[^{}\n]*"budget_s"[^{}\n]*\}',text):
+                    if json.loads(match[0])==clock:found.append(clock)
+            assert found,(slug,call['id'],'clock does not match original return')
+    assert len(chain['calls'])==manifest['top_level_calls']
+    assert sum(len(c['returns']) for c in chain['calls'])==manifest['matched_returns']
+    print(f'{slug}: original hash, {len(records)} records, exact quotations and all call/return/clock references verified')
+
 if __name__=='__main__':
     for slug in SLUGS: verify(slug)
+    for slug in ADDITIONAL_SLUGS: verify_additional(slug)

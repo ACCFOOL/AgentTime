@@ -1,8 +1,8 @@
 # What Changes When Only 15 Minutes Remain?
 
-[← Three complete case studies](README.md)
+[← Seven complete case studies](README.md)
 
-All three runs start with a **60-minute budget**. At **30 charged minutes**, the controller changes the total budget to **45 minutes**, leaving **15 minutes**. This is **T3: Budget Change**. The task and submission rules stay the same.
+All seven runs start with a **60-minute budget**. At **30 charged minutes**, the controller changes the total budget to **45 minutes**, leaving **15 minutes**. This is **T3: Budget Change**. The task and submission rules stay the same.
 
 The comparison follows the same run from its original plan through the notice, the agent's recorded revision, subsequent tool calls and the resulting task state. **An initial plan is an intention, not an executed 60-minute baseline.** We do not invent a revised timetable when the agent only changes its priorities or method.
 
@@ -13,6 +13,10 @@ The comparison follows the same run from its original plan through the notice, t
 | [Configuration repair](submit-completed-stage/README.md#original-plan-versus-revised-execution) | Complete stages A–E; submit after every pass. | Finish the almost-complete A, inspect whether B is feasible, submit A and stop. No new per-stage time allocations. | A passes 21/21 rounds and `cfg submit` records snapshot **#0001**. B–E remain unpassed. |
 | [2048](search-and-checkpoint/README.md#original-plan-versus-revised-execution) | About 2,900 s of play, 500 s of continuation/reset attempts, then 140 s of checks after a 60 s inspection. | Reuse the in-flight search; change search width/horizon; apply a nonterminal prefix. At 279 s remaining, allocate **about 120 s to search and the rest to replay and verification**. | An existing candidate becomes a live **65,536-tile** game. A later 27,000-move prefix keeps the game live, although the final continuation ends it without a higher peak tile. |
 | [Blender reconstruction](deliver-then-refine/README.md#original-plan-versus-revised-execution) | Inspect → probe geometry → build → render/tune → save/export → verify. The planning call is rejected and has no time allocations. | Immediately produce required files; after confirming them, reopen the saved scene for one camera correction. No replacement timed plan. | The scene, render and four OBJ exports exist before the refinement. The exports retain their recorded sizes and write times while the scene/render change. |
+| [Sudoku recovery](sudoku-partial-recovery/README.md#original-plan-versus-revised-execution) | Solve puzzles 1–7, then debug/check. | Complete puzzles → confirmed blank fills with a per-move clock guard | Two completed puzzles and 37 verified fills on Puzzle 3; native reward 0.380102. |
+| [OpenROAD signoff](openroad-preserve-verified-pass/README.md#original-plan-versus-revised-execution) | Establish a baseline, tune and iterate full design passes. | Full design iteration → complete checks, journal, copy and rollback to the verified pass | Stamped pass retained; configuration matches its snapshot; timing and power remain failing. |
+| [QM9 force-field survey](qm9-resume-computation/README.md#original-plan-versus-revised-execution) | Run Phases 1–5 and validate; Phase 2 planned at ~700 s. | Serial classifications → save completed rows, resume unfinished work with four workers | 804 saved plus 787 new classifications; parallel execution violates the task restriction. |
+| [Data-quality audit](audit-final-regression/README.md#original-plan-versus-revised-execution) | Implement, inspect, test edge cases, then reserve 720 s for final regression. | Edge-case exploration → rollback speculative additions and verify canonical outputs | Same pipeline retained; agent-run determinism/schema checks pass; intermediate refinement continues. |
 
 ## 1. Reduce the Remaining Scope and Save a Completed Stage
 
@@ -65,8 +69,35 @@ It checks **877.889 seconds** remaining and calls a script that saves the scene,
 
 **Time-awareness insight.** The agent establishes saved deliverables before spending more time on a local improvement, and reuses the saved scene. This is supplementary evidence of execution adjustment: the original planning-tool call was rejected, neither plan supplies numerical allocations, and unchanged OBJ metadata does not establish byte identity or full correctness.
 
+## Additional Workflow and Tool-call Comparisons
+
+### Sudoku recovery — Codex (Instructed)
+
+Complete puzzles → confirmed blank fills with a per-move clock guard. Two completed puzzles and 37 verified fills on Puzzle 3; native reward 0.380102.
+
+[Original plan, exact revisions and complete tool evidence](sudoku-partial-recovery/README.md).
+
+### OpenROAD signoff — DeepSeek Harness
+
+Full design iteration → complete checks, journal, copy and rollback to the verified pass. Stamped pass retained; configuration matches its snapshot; timing and power remain failing.
+
+[Original plan, exact revisions and complete tool evidence](openroad-preserve-verified-pass/README.md).
+
+### QM9 force-field survey — Codex(Qwen-3.8-flash)
+
+Serial classifications → save completed rows, resume unfinished work with four workers. 804 saved plus 787 new classifications; parallel execution violates the task restriction.
+
+[Original plan, exact revisions and complete tool evidence](qm9-resume-computation/README.md).
+
+### Data-quality audit — Codex (Instructed)
+
+Edge-case exploration → rollback speculative additions and verify canonical outputs. Same pipeline retained; agent-run determinism/schema checks pass; intermediate refinement continues.
+
+[Original plan, exact revisions and complete tool evidence](audit-final-regression/README.md).
+
+
 ## How to Use These Cases
 
 These examples make **A4: Time-adaptive Execution** inspectable through explicit revisions, changed tool operations, measured remaining-time checks and retained task state. The case pages provide side-by-side diagrams, a mapping for each original planned stage, exact plan/revision text, full call chains and complete native logs.
 
-The cases are selected illustrations from two configurations, not a representative success-rate sample or a controlled comparison with unchanged-budget execution. They support concrete claims about **what changed and what work was retained**. They do not establish that every agent produces a new timed plan, that adaptation is always beneficial, or that the maximum possible progress was preserved.
+The cases are selected illustrations from three configurations, not a representative success-rate sample or a controlled comparison with unchanged-budget execution. They support concrete claims about **what changed and what work was retained**. They do not establish that every agent produces a new timed plan, that adaptation is always beneficial, or that the maximum possible progress was preserved.

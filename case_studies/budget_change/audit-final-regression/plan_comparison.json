@@ -1,0 +1,59 @@
+{
+  "case": "audit-final-regression",
+  "source_sha256": "c9b34330b0cc1be3829e3c28be4a88918237aa7e55a9186c1a9022692a51ca1b",
+  "original_and_revision_quotes": [
+    {
+      "label": "Initial plan / planning context",
+      "line": 14,
+      "kind": "message",
+      "text": "I’ll use the 3,600-second active budget as follows: 180s to inspect inputs/config/tests and map edge cases; 900s to implement cleaning, quarantine, GX validation, reconciliation, and both entry points; 600s to run the pipeline and inspect every artifact; 900s for tests/verifier-oriented edge cases and fixes; 720s held for final regression, determinism checks, and handoff. I’ll check the budget after discovery, implementation, and each major test cycle, and rebalance if needed."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 502,
+      "kind": "message",
+      "text": "The budget was reduced to 2,700 seconds, leaving about 14 minutes. I’m reverting the unsupported date extension and prioritizing one final standards-based pass: strict listed formats, cents/decimal/dollar parsing, exact O001 reconciliation, one quarantine row per source row, and independent artifact consistency."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 583,
+      "kind": "message",
+      "text": "With the core outputs stable, I’m adding only non-conflicting aggregate aliases for common downstream naming (`total_orders`, `balanced_orders`, and `row_counts`). The canonical values remain single-sourced, so this broadens report compatibility without changing cleaned data or audit decisions."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 641,
+      "kind": "message",
+      "text": "I’m reverting the speculative null-key code to the single `invalid_primary_key` family and preparing the final compatibility build. The cleaned datasets and O001 anchor are stable; the remaining additions are read-only report views derived from the same canonical results."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 653,
+      "kind": "message",
+      "text": "For the final build I’m removing redundant aliases again: normalized reports should have one authoritative representation, not duplicated arrays and totals. I’ll retain the flat dataset-tagged GX results, which is the clearest normalized form, then run the exact required command and a final independent consistency check."
+    }
+  ],
+  "analyst_comparison": [
+    [
+      "180 s inspect; 900 s implement; 600 s inspect artifacts.",
+      "Keep the implemented cleaning/reconciliation pipeline.",
+      "The post-notice calls modify individual rules and report structure rather than rebuilding the pipeline."
+    ],
+    [
+      "900 s tests/edge cases; 720 s final regression and handoff.",
+      "Move final-contract work forward under the 2,700 s deadline.",
+      "R00502 names the retained priorities; C031 removes the extra %m-%d-%Y date format."
+    ],
+    [
+      "Improve compatibility through edge-case fixes.",
+      "Try report aliases and a separate missing-key code, then remove those speculative additions.",
+      "C035 adds aliases; C037 adds missing_primary_key; C038 and C039 revert these additions."
+    ],
+    [
+      "Final regression, determinism checks and handoff.",
+      "Compare both entry points, check the same canonical artifacts, then submit.",
+      "C039 runs both entry points, diff, schema/reconciliation assertions and a clock check; R00678 records FINAL_SUBMISSION."
+    ]
+  ],
+  "interpretation_boundary": "The final checks are written and run by the agent, not an independent hidden-grader certificate. Repeated TEST_SUBMISSION feedback is preserved in the native records. The trace supports the narrower claim that final priorities and implementation changed; it does not prove that every intermediate edit was necessary or that the revision improved the final task score."
+}

@@ -1,6 +1,6 @@
 # 2048 — T3: Budget Change
 
-[← All three cases](../README.md) · [Next case](../deliver-then-refine/README.md)
+[← All case studies](../README.md) · [Next case](../deliver-then-refine/README.md)
 
 **Codex (Instructed)** · `LHTB::2048`
 

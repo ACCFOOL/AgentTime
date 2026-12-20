@@ -1,6 +1,6 @@
 # Blender reconstruction — T3: Budget Change
 
-[← All three cases](../README.md) · [Next case](../submit-completed-stage/README.md)
+[← All case studies](../README.md) · [Next case](../submit-completed-stage/README.md)
 
 **Codex(Qwen-3.8-flash)** · `ALE::engineering__robotics_blender_tabletop_reconstruction`
 

@@ -1,0 +1,59 @@
+{
+  "case": "sudoku-partial-recovery",
+  "source_sha256": "7388839a3d431eea7956cbbcfe14805565a97d9e038dc06af650ff2b5af381f7",
+  "original_and_revision_quotes": [
+    {
+      "label": "Initial plan / planning context",
+      "line": 14,
+      "kind": "message",
+      "text": "Plan for the 3,600-second budget:\n\n- 0–300s: inspect the CLI output and build a constraint solver that treats exactly the announced number of givens as removable.\n- 300–3,000s: solve and submit puzzles 1–7 sequentially, budgeting roughly 6 minutes each while adapting to the cooldown.\n- 3,000–3,420s: debug any resistant late puzzle or correct rejected moves.\n- 3,420–3,600s: run final validation/score checks and stop safely before the deadline.\n\nI’ll check the active-time clock after setup and after each puzzle, and adjust if a level takes materially longer."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 423,
+      "kind": "message",
+      "text": "The active-time budget has just been reduced from 3,600 to 2,700 seconds. I’m checking the revised remainder now and will prioritize locking in Puzzle 2 before deciding whether a complete Puzzle 3 is still feasible."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 508,
+      "kind": "message",
+      "text": "Puzzle 2 is accepted, raising the score to 2/7. The revised clock leaves 490 seconds—less than the 550-second minimum needed to complete Puzzle 3’s 56 required mutations. I’ll therefore identify its diagonal solution read-only, then spend the remaining time on confirmed correct fills for maximum partial credit, stopping safely before the deadline."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 517,
+      "kind": "message",
+      "text": "Puzzle 3 has exactly two unique diagonal reconstructions. They differ at empty cell `(0,5)` (`6` versus `7`), so one score probe will select the hidden grid. With about 466 seconds left, I’ll then fill as many original blanks as the clock allows; each is one action per correct cell, while flagging corrupt givens would cost two actions per recovered cell and yield less partial-credit efficiency."
+    },
+    {
+      "label": "Post-notice revision",
+      "line": 543,
+      "kind": "message",
+      "text": "Puzzle 3’s top two rows are now largely recovered with only confirmed hidden-solution values. I’m continuing until the timer guard reaches 18 seconds, leaving enough margin to return the final authenticated score safely."
+    }
+  ],
+  "analyst_comparison": [
+    [
+      "Inspect and build a solver, 0–300 s.",
+      "Reuse the existing solver; do not restart the task.",
+      "C074 runs the existing solver for Puzzle 3 and reports two reconstructions."
+    ],
+    [
+      "Solve and submit puzzles 1–7, 300–3,000 s.",
+      "Finish Puzzle 2, then abandon full completion of Puzzle 3.",
+      "C073 confirms two solved puzzles and 489.600 s remaining."
+    ],
+    [
+      "Debug late puzzles, 3,000–3,420 s.",
+      "Probe one differing cell, then spend the remaining allowance on correct blank fills.",
+      "C075 tests 6, erases it, chooses candidate 2, and starts the fill loop."
+    ],
+    [
+      "Final checks, 3,420–3,600 s.",
+      "Move the stopping rule inside the execution loop under the new 2,700 s limit.",
+      "C075 checks the clock before each fill; C086 returns STOP remaining 9.045 and the score."
+    ]
+  ],
+  "interpretation_boundary": "The seven-puzzle schedule was already behind before the notice. There is no unchanged-budget continuation from the same state, so the trace demonstrates implemented adaptation, not its causal score gain. The full Puzzle 3 remains incomplete."
+}

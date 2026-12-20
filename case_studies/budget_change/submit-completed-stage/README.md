@@ -1,6 +1,6 @@
 # Configuration repair — T3: Budget Change
 
-[← All three cases](../README.md) · [Next case](../search-and-checkpoint/README.md)
+[← All case studies](../README.md) · [Next case](../search-and-checkpoint/README.md)
 
 **Codex (Instructed)** · `LHTB::unknown-config-semantics`
 

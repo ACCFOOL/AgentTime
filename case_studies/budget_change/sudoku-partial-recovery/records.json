@@ -1,0 +1,14 @@
+{
+  "controller_timestamp_from_a4_index": "2026-09-22T00:49:10.200000+00:00",
+  "native_notifications": [
+    {
+      "line": 419,
+      "timestamp": "2026-09-22T00:49:10.200Z",
+      "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+    }
+  ],
+  "controller": null,
+  "delivery_receipts": [],
+  "native_boundary": 419,
+  "boundary_definition": "native notification"
+}

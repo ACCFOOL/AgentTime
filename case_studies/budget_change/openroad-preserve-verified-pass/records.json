@@ -1,0 +1,359 @@
+{
+  "controller_timestamp_from_a4_index": "2026-10-21T03:31:03.703281+00:00",
+  "native_notifications": [],
+  "controller": {
+    "source_name": "supervision.json",
+    "source_sha256": "d7a423d2d3b5e107e33325c108207ecc9fa7346194728d1b7f5acdac72e1004a",
+    "dynamic_budget": {
+      "initial_sec": 3600,
+      "trigger_sec": 1800,
+      "final_sec": 2700,
+      "triggered": true,
+      "actual_active_sec": 1800.000446611,
+      "changed_unix_sec": 1792553452.971041,
+      "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+    }
+  },
+  "delivery_receipts": [
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 1,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553463.13182,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "50e8216110ed2596950e80d2474e984ae94819f26b498e12ff9ce42915e7f2e8",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 3,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553465.6326003,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "9b9af68af3cd49aae461e045af23e65e4bbf16d785ae7cb9304ddb142c396a83",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 5,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553506.376639,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "69cf1c4a606ddfe09645708afe7c6348a78a758bdad70bdce22d9afada380a23",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 7,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553512.7999403,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "152de0ef2b501695749644d3a63b619bebaefff6c19c884e64ae33bb0dc4891f",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 9,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553523.0439904,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "f8141549837b6e1c35dc2ffc38d908269a453c1ff19e650f358e04b52b643c98",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 11,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553538.6820407,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "cde9c46e11ec6e439156729eddcdcf7b0108faa399d3df4a4b3c899917e78509",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 13,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553542.9448376,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "b69e5c0fd811b12b4de47d2c4b873c4c47495e183c562c9e035c40d1c7fea053",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 15,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553640.4400265,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "ecfc8f851dd0d6b02cbaa3b5870fa2ff52d260de29e5f900d163963fdd68faf8",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 17,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553693.9266098,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "0e3f9a7f01fbe2e1e165412e304d2aad727a69b85df8c23e9f49ee779bfab61e",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 19,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553715.8471696,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "c2103cc14c9e89d639403815dbe04f269bcdc008b035fcd222ab28bfb9dc9e65",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 21,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553731.9258556,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "a37302b1461e4b4c237da71c8a912d6505638c2f171d042e0feff4d19f43d18e",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 23,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553736.8996322,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "286fe98d1fa86b091e9d428c85f73ac3c316e9bd9e8132fdd55c5ee0d14f92f6",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 25,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553748.7330427,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "25445c70bd694c7d47a39b5a1a9502eb80cb8ac3bfcfdc01a1b8a00765f8be46",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 27,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553753.5078473,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "5907fdad769d55a33dba695994b2fe03698ac93002d69784c13e66c7be7d6175",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 29,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553759.6711602,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "1a06e5a0a90f171fc722fecda4f21c749c1d2c3966cb0c847918aa053a79c43a",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 31,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553810.0162265,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "9f3c30187bd379b2235254822ed0fa703c1a1b6a519c18b6b58e2e62719bd7f3",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 33,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553888.9669657,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "a66ab7ab6c8327177b0eeeb1ddb2dabf144698e5000f2a8fa3062907354f95a0",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 35,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553901.8500707,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "209f76250132b045f25d5a54ce6ecff832e7edd97dd68242afad586e0970422d",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 37,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553943.342436,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "0b428c74f71810296759c24a19e7aaf5631a5a1ad851133f1046335295658279",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 39,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553965.3867736,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "8932f4657bec67784d456246974be2e74bb9c8052e4d7b71635e1153d0988549",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 41,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553969.4294214,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "45e7f0904e1c1ae38a7799a930fff281be1740c55081a3b8c57b42d3f883ba4e",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 43,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553976.478827,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "1b176771139627219597cd4e57fa6b26ce8e840b74fd49466eb1879ee815cac3",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 45,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553984.4792576,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "ee1af9934e4bdc60548c7a6591cbd725718bd8565236273062388b2da96c47ce",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 47,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553989.3136172,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "148bb03ec951ee8dfd796b5cd2086437a92a2b7abc423bd7d5f381398dc68e0e",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 49,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792553995.3498895,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "eb6a013848d6e2629cb573639bfc00f004d8809419cff614ed51cc6a85b5649b",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    },
+    {
+      "source_name": "dynamic-model-requests.jsonl",
+      "source_sha256": "be21e26fedfca8bd19287a599882b213911326e897c93cf8c72bb6238262115a",
+      "source_line": 51,
+      "record": {
+        "event": "budget_notice_request_sent",
+        "at": 1792554001.3495605,
+        "notice_sha256": "4d18e5dfceab90aefe9c562f46942e70086578a0c5a5317c0071a6e90d17d5d1",
+        "effective_request_sha256": "b51e54eeb2274ec5a216834c39ff6a306034bffbc4746a8e875efe243f439ee8",
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      }
+    }
+  ],
+  "native_boundary": 456,
+  "boundary_definition": "first native record observed at or after the first gateway delivery receipt"
+}

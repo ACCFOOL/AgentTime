@@ -9,7 +9,7 @@ AgentTime evaluates how LLM agents estimate, allocate, and use time while carryi
 | What to inspect | Where to find it |
 | :--- | :--- |
 | **What does each task require, and how is it scored?** | [All 82 task specifications](tasks/README.md), with original instructions, task-specific scoring criteria, inputs, required outputs, and task environments. |
-| **How does an agent respond when its budget changes?** | [Original plans versus revised execution](case_studies/budget_change/comparison.md): three concrete examples with side-by-side workflows, revised time allocations, retained progress, and full tool-call chains. |
+| **How does an agent respond when its budget changes?** | [Original plans versus revised execution](case_studies/budget_change/comparison.md): seven concrete examples with side-by-side workflows, revised time allocations, retained progress, and full tool-call chains. |
 | **How were the experiments executed?** | [Execution environments](docs/environments.md), covering containers and VMs, task software, tools, network access, and time accounting. |
 
 ## Tasks and Execution
@@ -18,7 +18,7 @@ The task collection draws from LHTB (40 tasks), ALE (12), BiomniBench-DA (6), He
 
 Experiments run in server-hosted containers and virtual machines, with models accessed through their configured APIs. Harbor coordinates the task environment, agent harness, time-budget controller, and verifier. Model access and task-network access are configured separately. Planning, inference, ordinary tool calls, and agent-run tests consume the execution budget; environment setup and controller-authorized verification are excluded.
 
-The three budget-change cases make time awareness concrete. In **configuration repair**, the agent reduces its planned scope and saves a completed stage. In **2048**, it changes search parameters and reserves time to apply the result. In **Blender reconstruction**, it produces the required files before further refinement. Each case connects the agent's statements to actual calls and returns, and discusses both the observed adjustment and its limitations. Full evidence is available in expandable sections within each case.
+The seven budget-change cases make time awareness concrete. In **configuration repair**, the agent reduces its planned scope and saves a completed stage. In **2048**, it changes search parameters and reserves time to apply the result. In **Blender reconstruction**, it produces the required files before further refinement. Each case connects the agent's statements to actual calls and returns, and discusses both the observed adjustment and its limitations. Full evidence is available in expandable sections within each case. Additional **Sudoku** and **OpenROAD** cases show action-level partial-credit choices and restoration of verified work. **QM9** and **data-quality audit** expose constraint violations and continued speculative edits, so adaptation is checked against actual execution rather than inferred from a promise to replan.
 
 ## Evaluation Scenarios and Dimensions
 
@@ -80,7 +80,7 @@ The default entry point prepares and runs a fixed-budget Codex job in Docker. It
 
 The code separates the CLI (`src/agenttime/`), execution runtime (`runtime/harbor/`), deployment adapters (`adapters/`), and instruction templates (`prompts/`). The [architecture documentation](docs/architecture.md) describes their responsibilities and interaction.
 
-This release includes execution code, all 82 task specifications and scoring criteria, environment records, selected trajectory excerpts, and the three detailed case studies. Task pages include original input files or specific source download links; the APEX world archives are pending public upload. Aggregate experimental results and executable metric/Judge pipelines are not included. Complete task packages and deployment dependencies must be configured before running experiments.
+This release includes execution code, all 82 task specifications and scoring criteria, environment records, selected trajectory excerpts, and the seven detailed case studies. Task pages include original input files or specific source download links; the APEX world archives are pending public upload. Aggregate experimental results and executable metric/Judge pipelines are not included. Complete task packages and deployment dependencies must be configured before running experiments.
 
 ## Citation
 

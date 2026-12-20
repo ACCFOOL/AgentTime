@@ -1,6 +1,6 @@
 # Evidence Guide
 
-[← Three case studies](README.md) · [Evaluation Protocol](../../docs/protocol.md)
+[← Seven case studies](README.md) · [Evaluation Protocol](../../docs/protocol.md)
 
 The case discussions explain the observed decisions. The files below let readers check those interpretations against the native records.
 
@@ -32,7 +32,7 @@ These are different views of the same runs, not additive call counts. One `exec`
 | `evidence.md`, `records.json` | Selected exact excerpts cited by the analysis and notification provenance |
 | `figures/` | Complete call-chain diagrams, collapsed by default in the case discussion |
 
-The root [index.html](index.html) combines all three reviews with a table of contents. HTML files are intended for local viewing after download or cloning; GitHub renders the Markdown case pages and SVG diagrams directly.
+The root [index.html](index.html) provides a table of contents for all seven reviews. HTML files are intended for local viewing after download or cloning; GitHub renders the Markdown case pages and SVG diagrams directly.
 
 ## Timing and Notification
 
@@ -52,7 +52,7 @@ The readable full-trajectory pages preserve every record and externalize origina
 
 Agent statements establish what the agent said or intended. Calls and returns establish executed operations and observed state. The case discussions distinguish these from our interpretation. They do not infer task correctness from a completion message alone, or claim that the budget change caused every subsequent action. There is no matched continuation from the same intermediate state under the original budget.
 
-These three complete selected trajectories and four earlier short excerpts are released, not the full benchmark trajectory collection. Agent-reported results in a final message are retained as source statements; no separate Judge ratings or aggregate experimental scores are injected. Task requirements and input-file availability are documented in the [task catalog](../../tasks/README.md).
+These seven complete selected trajectories and four earlier short excerpts are released, not the full benchmark trajectory collection. Agent-reported results in a final message are retained as source statements; no separate Judge ratings or aggregate experimental scores are injected. Task requirements and input-file availability are documented in the [task catalog](../../tasks/README.md).
 
 ## How the Additional Observations Were Checked
 
@@ -69,3 +69,7 @@ python scripts/verify_budget_change_cases.py
 ```
 
 Run this from the repository root. It reads the unchanged native returns, rather than treating the analysis tables as the source of truth. It verifies evidence fidelity, not the agents' task performance or the optimality of their decisions.
+
+## Additional Native Format
+
+The OpenROAD case uses DeepSeek Harness notifications. Its `tool/call` events define the 119 top-level calls, matched to `tool/result` by call ID. Tool-call blocks repeated inside assistant messages are not counted again. All 587 native records are still retained. Its timestamps are harness observation times, not charged durations. For the two additional ALE cases, `records.json` preserves gateway delivery receipts separately from the native source.
