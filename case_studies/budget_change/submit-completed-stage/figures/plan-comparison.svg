@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="960" viewBox="0 0 1120 960" role="img" aria-labelledby="title desc">
+<title id="title">Configuration repair: original plan versus post-notice execution</title>
+<desc id="desc">The revision preserves the completed stage, not the original five-stage target. It does not introduce submission as a new idea: the original plan already promised submission after each pass. The initial intent to attempt B is not realized. This distinction is visible only when the stated revision is checked against subsequent calls. Boxes show sequence, not proportional time. Full source references are in the accompanying table.</desc>
+<rect width="1120" height="100%" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:25px;font-weight:700}.head{font-size:20px;font-weight:700}.body{font-size:17px}.note{font-size:15px}</style>
+<text x="28" y="38" class="title">Configuration repair</text>
+<rect x="28" y="56" width="1064" height="42" fill="#ededed"/>
+<text x="48" y="83" class="body">T3: Budget Change · 60 min initially → at 30 charged min, 15 min remain</text>
+<text x="28" y="132" class="head">Original plan</text>
+<text x="586" y="132" class="head">Recorded revision and subsequent calls</text>
+<text x="28" y="157" class="note">Agent-stated intentions; not an executed counterfactual</text>
+<text x="586" y="157" class="note">Observed sequence; not a newly invented plan</text>
+<rect x="28" y="178" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="204" class="body" font-weight="700">0–8 min · Stage A</text>
+<text x="44" y="230" class="body">Inspect and repair core scalars; pass A.</text>
+<path d="M 281 280 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="300" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="326" class="body" font-weight="700">8–18 min · Stage B</text>
+<text x="44" y="352" class="body">Recover unit semantics; pass B.</text>
+<path d="M 281 402 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="422" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="448" class="body" font-weight="700">18–28 min · Stage C</text>
+<text x="44" y="474" class="body">Recover enum semantics; pass C.</text>
+<path d="M 281 524 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="544" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="570" class="body" font-weight="700">28–43 min · Stage D</text>
+<text x="44" y="596" class="body">Solve coupled fields; pass D.</text>
+<path d="M 281 646 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="666" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="692" class="body" font-weight="700">43–55 min · Stage E</text>
+<text x="44" y="718" class="body">Infer throughput formula; pass E.</text>
+<path d="M 281 768 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="788" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="814" class="body" font-weight="700">55–60 min · Final checks</text>
+<text x="44" y="840" class="body">Also submit immediately after every stage pass.</text>
+<rect x="586" y="178" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="204" class="body" font-weight="700">866.286 s left · C073</text>
+<text x="602" y="230" class="body">Check revised clock. A is still only 17/21 rounds.</text>
+<path d="M 839 280 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="300" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="326" class="body" font-weight="700">C074–C077 · Keep current work</text>
+<text x="602" y="352" class="body">Poll the existing probe process; finish A at 21/21.</text>
+<path d="M 839 402 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="422" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="448" class="body" font-weight="700">747.967 s left · C078</text>
+<text x="602" y="474" class="body">Inspect B: 21 rounds; a fresh pass needs at least</text>
+<text x="602" y="494" class="body">1,000 s.</text>
+<path d="M 839 524 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="544" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="570" class="body" font-weight="700">C079–C080 · Save progress</text>
+<text x="602" y="596" class="body">Run cfg submit; receive snapshot #0001.</text>
+<path d="M 839 646 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="666" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="692" class="body" font-weight="700">687.566 s left · C081</text>
+<text x="602" y="718" class="body">A passed; B–E remain 0/21. No B probe sequence</text>
+<text x="602" y="738" class="body">follows.</text>
+<path d="M 839 768 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="788" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="814" class="body" font-weight="700">Scope revision, no new timetable</text>
+<text x="602" y="840" class="body">Intent to attempt B is not implemented; A is saved.</text>
+<text x="28" y="944" class="note">Sequence diagram, not a duration chart. Exact quotations, arguments and returns are linked below.</text></svg>

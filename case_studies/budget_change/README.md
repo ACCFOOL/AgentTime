@@ -6,13 +6,15 @@ We publish **three complete recorded trajectories with detailed case studies** o
 
 These cases examine what **time awareness looks like in execution**: whether an agent uses the remaining time and current progress to revise its commitments, tool-use methods, or priorities, and whether the subsequent calls implement that revision. They focus on **A4: Time-adaptive Execution**.
 
+**What specifically changes?** The configuration agent reduces the remaining scope to securing Stage A; the 2048 agent changes its search and explicitly divides its final allowance between search and applying the result; the Blender agent saves the deliverables before a local refinement. The [original-versus-revised comparison](comparison.md) follows each change through the actual commands and retained task state.
+
 ## Choose a Case
 
 | Case | Agent | What the case examines |
 | :--- | :--- | :--- |
-| [1. Configuration repair](submit-completed-stage/README.md) | Codex (Instructed) | Reducing the planned scope from stages A–E to completing and saving Stage A |
-| [2. 2048](search-and-checkpoint/README.md) | Codex (Instructed) | Changing search width and horizon while reserving time to apply the result |
-| [3. Blender reconstruction](deliver-then-refine/README.md) | Codex(Qwen-3.8-flash) | Producing the required files before using remaining time for a local refinement |
+| [1. Configuration repair](submit-completed-stage/README.md) | Codex (Instructed) | A–E schedule → finish A → inspect B feasibility → submit snapshot #0001 |
+| [2. 2048](search-and-checkpoint/README.md) | Codex (Instructed) | Reuse prior search → change search parameters → retain a live prefix → ~120 s final search, remaining allowance for replay/checks |
+| [3. Blender reconstruction](deliver-then-refine/README.md) | Codex(Qwen-3.8-flash) | Confirm scene/render/exports → reopen the saved scene → change camera framing → verify retained files |
 
 The release contains **6,397 native records**, **209 top-level calls with their matched returns**, and **15 original images**. Each case provides unchanged JSONL, GitHub-readable record pages, and a searchable full-trajectory viewer. Calls issued before the budget change, failed calls, polling, final responses and recorded runtime metadata are included.
 
@@ -25,7 +27,9 @@ Start with **configuration repair** for the clearest change in planned scope. Th
 3. **Actual tool use.** Which commands, parameters, returns, or saved artifacts demonstrate that the revision was implemented?
 4. **Time awareness and its limits.** What behavior supports an interpretation of time-adaptive execution, and what remains incomplete or unverified?
 
-Each case opens with evidence-linked analysis and a table of decisive calls. Exact plan/revision text is shown directly. The complete call-chain diagrams and every native record can then be inspected without relying on our interpretation. The three cases are selected illustrations, not an estimate of how often agents adapt successfully.
+Each case includes a **side-by-side workflow diagram**, a **step-by-step comparison of the original plan and revised execution**, and **measured clock checkpoints**. Exact plan/revision text is shown directly. The complete call-chain diagrams and every native record can then be inspected without relying on our interpretation. The three cases are selected illustrations, not an estimate of how often agents adapt successfully.
+
+The evidence differs across cases: 2048 contains an explicit **local** time reallocation; configuration repair records a scope revision; Blender records a change of immediate execution priority. None supplies a complete replacement per-subtask timetable for the whole 45-minute run. Analyst-organized comparisons are labeled separately from the agent's original words.
 
 [Timing, source coverage, and evidence format](evidence_guide.md)
 

@@ -10,23 +10,34 @@ The agent responds to the reduced time budget by completing and submitting Stage
 
 The task is to repair a configuration-normalization engine through five stages. Each stage requires successful tool-based probes; `cfg submit` saves the current engine. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
 
-## Initial Plan and Plan Revisions
+## Original Plan versus Revised Execution
 
-| Before the budget change | After the budget change |
-| :--- | :--- |
-| The initial plan allocates 0–8 minutes to A, 8–18 to B, 18–28 to C, 28–43 to D, 43–55 to E, and 55–60 to final checks. It already promises submission after each passed stage. | With **866.286 seconds remaining**, the agent says it will finish A, submit it, and attempt B if feasible. It subsequently submits A and stops without starting the B probe sequence. |
-| Stage A is only at **17/21 accepted rounds** immediately before the notice, so execution has already departed from the initial schedule. | The revision reduces the scope of remaining work; it does not introduce a new submission mechanism or recover the original five-stage schedule. |
+The left column records the initial intention. The right column follows the agent’s statements and actual calls after the notice. It is not a simulated continuation under the original budget.
 
-Sources: [initial plan and pre-notice progress](evidence.md#e01), [remaining time](evidence.md#e04), [recorded revision](evidence.md#e05).
+![Original plan and post-notice workflow compared side by side](figures/plan-comparison.svg)
 
-## What the Tool Calls Show
-
-| Decision | Recorded calls and returns | Why it matters for time awareness |
+| Original planned step | What changes after the notice | Evidence that the change was executed |
 | :--- | :--- | :--- |
-| Check the new allowance | [C073](calls/07.md#c073): `python .ale/time_budget.py` → **866.286 s** remaining. | The adjustment uses the revised remaining time, rather than continuing under the original 60-minute assumption. |
-| Finish work already close to completion | [C074–C077](calls/07.md#c074): `write_stdin(session_id=54325)` continues the existing probe process → `ROUND PASSED (21/21)` and `STAGE A PASSED`. | The agent retains the repaired engine and completes the current stage before attempting further work. These are polls of an existing process, not four new probe launches. |
-| Inspect the cost of further progress | [C078](calls/07.md#c078): `cfg stage`, `cfg doc`, and the time helper. Later status records a **50-second probe interval**. | Stage B requires 21 successful rounds. Even with an immediate first round, 20 intervals require **1,000 s**, already more than the first post-notice allowance. This is a lower-bound calculation from the tool requirements. |
-| Save the completed stage | [C079–C081](calls/07.md#c079): `cfg submit`, poll its return, then `cfg status` and the clock → snapshot **#0001**, `A:PASSED`, one submission, **687.566 s** remaining. | The actual execution preserves partial progress and does not begin the newly considered B probe sequence. |
+| Stage A: 0–8 min | Retain and finish the stage already at 17/21. | [C074–C077 poll the same session, reaching 21/21.](calls/07.md#c077) |
+| Stage B: 8–18 min | Initially retain it as a possible next step; then stop after inspecting its requirements. | [C078 reads B requirements; C081 reports B:0/21.](calls/07.md#c078) |
+| Stages C, D, E: 18–55 min | No longer pursued in the recorded remainder. | [Final status is C:0/21, D:0/21, E:0/21.](calls/07.md#c081) |
+| Final checks: 55–60 min; submit after every pass | Keep the existing submission rule, but end with A rather than completing all five stages. | [cfg submit returns snapshot #0001; final status confirms it.](calls/07.md#c080) |
+
+The revision preserves the completed stage, not the original five-stage target. It does not introduce submission as a new idea: the original plan already promised submission after each pass. The initial intent to attempt B is not realized. This distinction is visible only when the stated revision is checked against subsequent calls.
+
+### Where the Revised Time Goes
+
+These are **measured clock checkpoints**, not model-estimated stage durations. The notice changes the allowance to 900 seconds at 1,800 charged seconds; the first later measurement can be smaller.
+
+| Recorded checkpoint | Charged elapsed time (s) | Remaining time (s) |
+| :--- | ---: | ---: |
+| [C073: First clock check after the notice](calls/07.md#c073) | 1833.714 | 866.286 |
+| [C078: Stage A passed; inspect Stage B](calls/07.md#c078) | 1952.033 | 747.967 |
+| [C081: Submission complete; check final status](calls/07.md#c081) | 2012.434 | 687.566 |
+
+Between C073 and C078, **118.319 charged seconds** cover finishing the existing probe process and checking Stage B. The following **60.401 seconds** cover submission and final checks. These intervals include all intervening charged work. The run preserves A while B–E remain unpassed; the 687.566-second reading is not evidence that all useful work was exhausted.
+
+**Read the underlying records:** [original plan](trajectory/001.md#r00014) · [revision 1](trajectory/008.md#r00470) · [revision 2](trajectory/009.md#r00502) · [machine-readable comparison](plan_comparison.json).
 
 ## What This Case Reveals
 
@@ -35,21 +46,6 @@ Sources: [initial plan and pre-notice progress](evidence.md#e01), [remaining tim
 **The adjustment changes the achievable objective, while preserving work already in flight.** At the notice, A has 17 of 21 accepted rounds. The agent continues the same running probe process, reaches 21/21, and saves the engine as snapshot #0001 ([C074–C080](calls/07.md#c074)). At [C078](calls/07.md#c078), the clock shows **747.967 seconds** remaining and Stage B still needs all 21 rounds. Its best-case 1,000-second confirmation sequence cannot fit. The trace therefore supports a specific interpretation of **A4: Time-adaptive Execution**: retain the nearly finished stage and stop committing to completion of the next one. It does not show a fresh implementation of the original A–E plan.
 
 **Poor initial estimation and useful online adjustment coexist in this run.** The final status retains A:PASSED and **687.566 seconds** of remaining budget ([C081](calls/07.md#c081)). This unused time alone does not establish that the agent could have completed another stage. Conversely, the infeasibility of completing B does not prove that stopping maximizes partial credit. The evidence establishes an implemented scope reduction and a saved stage, not globally optimal scheduling. This distinction matters when interpreting initial planning and adaptive execution as separate dimensions.
-
-## Key Transition in the Workflow
-
-This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.
-
-```mermaid
-flowchart TD
-  A["Initial plan: A in 8 min; then B–E"] --> B["C001: 21 rounds, 50 s between calls"]
-  B --> C["Repair and probe; A reaches 17/21"]
-  C --> D["T3 notice: total budget 60 → 45 min"]
-  D --> E["C073: 866.286 s remaining"]
-  E --> F["C074–C077: finish existing probe process; A passes"]
-  F --> G["C078: inspect B; 747.967 s remaining"]
-  G --> H["C079–C081: submit A; B remains 0/21"]
-```
 
 ## Inspect the Evidence
 

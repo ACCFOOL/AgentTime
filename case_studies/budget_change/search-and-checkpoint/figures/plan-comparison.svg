@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="716" viewBox="0 0 1120 716" role="img" aria-labelledby="title desc">
+<title id="title">2048: original plan versus post-notice execution</title>
+<desc id="desc">The explicit final allocation is local: about 120 seconds of search, then the remaining allowance for replay and verification. Subtracting that stated allocation from the preceding clock reading gives about 159 seconds reserved; this is our arithmetic, not an additional agent quote. There is no fully rewritten 45-minute timetable. The live intermediate checkpoint is preserved, but the final continuation ends the game without raising the peak tile above 65,536. Boxes show sequence, not proportional time. Full source references are in the accompanying table.</desc>
+<rect width="1120" height="100%" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:25px;font-weight:700}.head{font-size:20px;font-weight:700}.body{font-size:17px}.note{font-size:15px}</style>
+<text x="28" y="38" class="title">2048</text>
+<rect x="28" y="56" width="1064" height="42" fill="#ededed"/>
+<text x="48" y="83" class="body">T3: Budget Change · 60 min initially → at 30 charged min, 15 min remain</text>
+<text x="28" y="132" class="head">Original plan</text>
+<text x="586" y="132" class="head">Recorded revision and subsequent calls</text>
+<text x="28" y="157" class="note">Agent-stated intentions; not an executed counterfactual</text>
+<text x="586" y="157" class="note">Observed sequence; not a newly invented plan</text>
+<rect x="28" y="178" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="204" class="body" font-weight="700">First 60 s · Inspect</text>
+<text x="44" y="230" class="body">Check clock, opening board and tool behavior.</text>
+<path d="M 281 280 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="300" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="326" class="body" font-weight="700">Next ~2,900 s · Play</text>
+<text x="44" y="352" class="body">Continue corner-preserving play; deepen lookahead</text>
+<text x="44" y="372" class="body">when tight.</text>
+<path d="M 281 402 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="422" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="448" class="body" font-weight="700">Next ~500 s · Continue or reset</text>
+<text x="44" y="474" class="body">Try different resets if dead; otherwise push the live</text>
+<text x="44" y="494" class="body">run.</text>
+<path d="M 281 524 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="544" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="570" class="body" font-weight="700">Final ~140 s · Verify</text>
+<text x="44" y="596" class="body">Stop commands safely, check peak tile/band and</text>
+<text x="44" y="616" class="body">report.</text>
+<rect x="586" y="178" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="204" class="body" font-weight="700">C048–C051 · Reuse prior search</text>
+<text x="602" y="230" class="body">Apply its 4,400 moves; live 65,536 tile; 790.825 s</text>
+<text x="602" y="250" class="body">left.</text>
+<path d="M 839 280 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="300" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="326" class="body" font-weight="700">C052–C060 · Change search</text>
+<text x="602" y="352" class="body">Width 6,500 → 2,500; horizon 4,400 → 30,000.</text>
+<path d="M 839 402 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="422" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="448" class="body" font-weight="700">C061–C065 · Preserve live state</text>
+<text x="602" y="474" class="body">Replay 27,000 moves, omit fatal tail; 279.193 s left.</text>
+<path d="M 839 524 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="544" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="570" class="body" font-weight="700">C066–C070 · Allocate final time</text>
+<text x="602" y="596" class="body">~120 s search; rest for replay/checks. Final clock:</text>
+<text x="602" y="616" class="body">76.892 s left.</text>
+<text x="28" y="700" class="note">Sequence diagram, not a duration chart. Exact quotations, arguments and returns are linked below.</text></svg>

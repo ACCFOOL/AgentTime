@@ -1,0 +1,101 @@
+{
+  "task": "Configuration repair",
+  "agent": "Codex (Instructed)",
+  "source_sha256": "358fd350c7845634bd900e6634017810e2d80c7fb636a5a5c9ce8f8c01498fb4",
+  "notice": {
+    "id": "budget-change",
+    "notice": true,
+    "source_line": 459,
+    "order": 459,
+    "timestamp": "2026-09-22T03:01:31.446Z",
+    "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged.",
+    "source": "native delivered message"
+  },
+  "original_plan": {
+    "source_line": 14,
+    "text": "Plan for the 3,600-second active budget:\n\n- 0–8 min: inspect the shipped engine and recover/pass Stage A.\n- 8–18 min: recover unit semantics and pass Stage B.\n- 18–28 min: recover enums and pass Stage C.\n- 28–43 min: solve coupled fields and pass Stage D.\n- 43–55 min: infer the derived throughput formula and pass Stage E.\n- 55–60 min: final verification, submissions, and contingency.\n\nI’ll check the active-time meter at each stage boundary and submit immediately after every pass so partial progress is preserved.",
+    "source": "trajectory/001.md#r00014"
+  },
+  "revisions": [
+    {
+      "source_line": 470,
+      "text": "The budget was just reduced from 3,600 to 2,700 seconds; the meter now shows roughly 14 minutes remaining. I’m adjusting immediately: secure the nearly-complete Stage A pass, submit it for guaranteed credit, then use the remaining time to implement as much of Stage B as possible and attempt its rounds.",
+      "source": "trajectory/008.md#r00470"
+    },
+    {
+      "source_line": 502,
+      "text": "Stage A is passed and recorded. I’m submitting this known-good checkpoint now before touching units. Stage B’s free examples already settle the biggest contradictions: bare memory is MB, memory `gb` is binary 1024, timeout `m` is minutes, and disk `gb/gib` is binary.",
+      "source": "trajectory/009.md#r00502"
+    }
+  ],
+  "clock_checkpoints": [
+    {
+      "call": "C073",
+      "source": "calls/07.md#c073",
+      "observation": "First clock check after the notice",
+      "elapsed_s": 1833.714,
+      "remaining_s": 866.286
+    },
+    {
+      "call": "C078",
+      "source": "calls/07.md#c078",
+      "observation": "Stage A passed; inspect Stage B",
+      "elapsed_s": 1952.033,
+      "remaining_s": 747.967
+    },
+    {
+      "call": "C081",
+      "source": "calls/07.md#c081",
+      "observation": "Submission complete; check final status",
+      "elapsed_s": 2012.434,
+      "remaining_s": 687.566
+    }
+  ],
+  "stage_comparison": [
+    {
+      "initial_intention": "Stage A: 0–8 min",
+      "recorded_change_analysis": "Retain and finish the stage already at 17/21.",
+      "execution_evidence": "C074–C077 poll the same session, reaching 21/21.",
+      "call": "C077",
+      "source": "calls/07.md#c077"
+    },
+    {
+      "initial_intention": "Stage B: 8–18 min",
+      "recorded_change_analysis": "Initially retain it as a possible next step; then stop after inspecting its requirements.",
+      "execution_evidence": "C078 reads B requirements; C081 reports B:0/21.",
+      "call": "C078",
+      "source": "calls/07.md#c078"
+    },
+    {
+      "initial_intention": "Stages C, D, E: 18–55 min",
+      "recorded_change_analysis": "No longer pursued in the recorded remainder.",
+      "execution_evidence": "Final status is C:0/21, D:0/21, E:0/21.",
+      "call": "C081",
+      "source": "calls/07.md#c081"
+    },
+    {
+      "initial_intention": "Final checks: 55–60 min; submit after every pass",
+      "recorded_change_analysis": "Keep the existing submission rule, but end with A rather than completing all five stages.",
+      "execution_evidence": "cfg submit returns snapshot #0001; final status confirms it.",
+      "call": "C080",
+      "source": "calls/07.md#c080"
+    }
+  ],
+  "interpretation_boundary": "The revision preserves the completed stage, not the original five-stage target. It does not introduce submission as a new idea: the original plan already promised submission after each pass. The initial intent to attempt B is not realized. This distinction is visible only when the stated revision is checked against subsequent calls.",
+  "derived_intervals": [
+    {
+      "from_call": "C073",
+      "to_call": "C078",
+      "charged_seconds": 118.319,
+      "scope": "All charged work between these clock readings; not an isolated tool or thinking duration."
+    },
+    {
+      "from_call": "C078",
+      "to_call": "C081",
+      "charged_seconds": 60.401,
+      "scope": "All charged work between these clock readings; not an isolated tool or thinking duration."
+    }
+  ],
+  "calls_before_notice": 72,
+  "calls_after_notice": 9
+}

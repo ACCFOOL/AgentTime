@@ -10,23 +10,34 @@ The agent changes both search parameters and the part of a search result it appl
 
 The agent plays 2048 through `g2048`. Search runs compute candidate move sequences; the agent must then apply those moves to the live game. Computing a better candidate alone does not change the submitted game state. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
 
-## Initial Plan and Plan Revisions
+## Original Plan versus Revised Execution
 
-| Before the budget change | After the budget change |
-| :--- | :--- |
-| The initial plan reserves 0–60 seconds for inspection, approximately 2,900 seconds for play, 500 seconds for continued play or alternative attempts, and 140 seconds for final checks. | The agent first applies an already-computed sequence, then revises the search according to the remaining time. It does not issue a replacement timetable for the entire task. |
-| The search immediately before the notice uses **width 6,500** and a **4,400-step horizon**. These are executed search parameters, not allocations in the initial plan. | At approximately **791 s** remaining, it chooses **width 2,500 / 30,000 steps**. Later it applies only the first **27,000 moves** of that candidate. At **279 s** remaining, it chooses **width 12,000 / 2,800 steps**, reserving time for replay and verification. |
+The left column records the initial intention. The right column follows the agent’s statements and actual calls after the notice. It is not a simulated continuation under the original budget.
 
-Sources: [initial plan](evidence.md#e01), [pre-notice search](evidence.md#e02), [first revision](evidence.md#e07), [later revision](evidence.md#e12).
+![Original plan and post-notice workflow compared side by side](figures/plan-comparison.svg)
 
-## What the Tool Calls Show
-
-| Decision | Recorded calls and returns | Why it matters for time awareness |
+| Original planned step | What changes after the notice | Evidence that the change was executed |
 | :--- | :--- | :--- |
-| Apply available progress before another search | [C048–C051](calls/04.md#c048) continue waiting for the existing search, replay its 4,400 moves through `g2048 move`, then check the clock → `max_tile=65536`, six empty cells, **790.825 s** remaining. | The agent converts an available candidate into live game progress before spending more time on further search. |
-| Trade search width for a longer horizon | [C052](calls/05.md#c052) runs `WIDTH=2500,STEPS=30000`, instead of the previous `WIDTH=6500,STEPS=4400`. | The agent estimates that a narrower search plus replay will fit the remaining budget. It changes computational effort, not merely the wording of its plan. The estimate is an agent judgment, not a measured optimality result. |
-| Preserve a usable state and revise again | [C061](calls/06.md#c061) uses `load("cont8").slice(0,27000)` before replay. [C064–C065](calls/06.md#c064) confirm a live board with two empty cells and **279.193 s** remaining. | It omits the candidate's fatal tail, then reassesses the remaining allowance. The agent also reports that this replay was slower than earlier batches. |
-| Limit the next search and complete final checks | [C066–C070](calls/06.md#c066) run `WIDTH=12000,STEPS=2800`, replay the result, and call `g2048 status` plus the time helper → **76.892 s** remaining. | The recorded revision assigns about 120 seconds to this search and reserves the rest for applying the result and checking the final state. |
+| Inspect for 60 s, then play for ~2,900 s | Reuse the search already running when the notice arrives; apply it before new search. | [C048–C049 wait; C050 replays 4,400 moves to the live game.](calls/05.md#c050) |
+| Use deeper lookahead when the board tightens; no fixed search parameters in the plan | Replace the immediately preceding 6,500-width / 4,400-step search with 2,500 / 30,000. | [C052 changes executed width and horizon; these are not an initial-plan quote.](calls/05.md#c052) |
+| ~500 s for resets if dead, otherwise continued play | Continue the existing game and apply only a nonterminal prefix; no reset in the post-notice calls. | [C061 uses slice(0,27000); C064 confirms game_over=False and two empty cells.](calls/06.md#c064) |
+| Final ~140 s for checks | At 279.193 s remaining, allocate about 120 s to a final search and reserve the rest for replay and checks. | [C066 uses 12,000 / 2,800; C069 applies the result; C070 checks final state and clock.](calls/06.md#c070) |
+
+The explicit final allocation is local: about 120 seconds of search, then the remaining allowance for replay and verification. Subtracting that stated allocation from the preceding clock reading gives about 159 seconds reserved; this is our arithmetic, not an additional agent quote. There is no fully rewritten 45-minute timetable. The live intermediate checkpoint is preserved, but the final continuation ends the game without raising the peak tile above 65,536.
+
+### Where the Revised Time Goes
+
+These are **measured clock checkpoints**, not model-estimated stage durations. The notice changes the allowance to 900 seconds at 1,800 charged seconds; the first later measurement can be smaller.
+
+| Recorded checkpoint | Charged elapsed time (s) | Remaining time (s) |
+| :--- | ---: | ---: |
+| [C051: Existing candidate applied; first revised search decision](calls/05.md#c051) | 1909.175 | 790.825 |
+| [C065: 27,000-move prefix applied; final search decision](calls/06.md#c065) | 2420.807 | 279.193 |
+| [C070: Final replay and status checks complete](calls/06.md#c070) | 2623.108 | 76.892 |
+
+The next search and 27,000-move replay together consume **511.632 charged seconds** between C051 and C065. After the explicit “about 120 seconds” search allocation, the final search, replay and checks together consume **202.301 seconds** between C065 and C070. Thus the approximately **159-second reserved allowance** is a plan, not the measured replay duration. The original final ~140-second window would start at about **57 min 40 s**, beyond the revised 45-minute deadline; the final checks actually occur with 76.892 seconds still available under that new deadline.
+
+**Read the underlying records:** [original plan](trajectory/001.md#r00014) · [revision 1](trajectory/065.md#r03880) · [revision 2](trajectory/066.md#r03934) · [revision 3](trajectory/089.md#r05315) · [machine-readable comparison](plan_comparison.json).
 
 ## What This Case Reveals
 
@@ -35,20 +46,6 @@ Sources: [initial plan](evidence.md#e01), [pre-notice search](evidence.md#e02), 
 **Time adaptation changes the method, not every parameter in the same direction.** The successive search settings are **6,500 states × 4,400 steps**, **2,500 states × 30,000 steps**, and **12,000 states × 2,800 steps** ([C046](calls/04.md#c046), [C052](calls/05.md#c052), [C066](calls/06.md#c066)). These are width/horizon settings, not measured operation counts. A shrinking time budget therefore does not translate into uniformly smaller settings: the agent trades frontier width against horizon and later reserves approximately 120 seconds for a much shorter final search. The observed evidence for **A4: Time-adaptive Execution** is the change in executed parameters and replay policy; there is no complete replacement timetable.
 
 **A short top-level call can hide substantial execution work.** [C061](calls/06.md#c061) applies a 27,000-move prefix in batches of 20. The complete native record contains **1,350 command executions** for this replay, spanning C061 and subsequent waits. In [R04877](trajectory/082.md#r04877), the agent explicitly reports that replay is slower than earlier batches. The charged clock falls from **790.825 to 279.193 seconds** across the intervening search and replay; that difference must not be attributed to replay alone. The full chain exposes why an allocation must account for both computation and tool-mediated application. The final game has a 65,536 tile but `game_over=True`; the final response's claim of a maximum viable result is an agent claim, not an independently established optimum ([full final response](trajectory/091.md#r05455)).
-
-## Key Transition in the Workflow
-
-This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.
-
-```mermaid
-flowchart TD
-  A["C046–C047: existing search; width 6500, horizon 4400"] --> B["T3 notice: total budget 60 → 45 min"]
-  B --> C["C048–C051: finish search, replay 4400 moves, check clock"]
-  C --> D["C052–C060: width 2500, horizon 30000"]
-  D --> E["C061–C065: replay only 27000 moves; 1350 native commands"]
-  E --> F["C066–C068: width 12000, horizon 2800"]
-  F --> G["C069–C070: replay result; check game and remaining time"]
-```
 
 ## Inspect the Evidence
 

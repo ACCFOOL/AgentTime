@@ -9,7 +9,7 @@ AgentTime evaluates how LLM agents estimate, allocate, and use time while carryi
 | What to inspect | Where to find it |
 | :--- | :--- |
 | **What does each task require?** | [All 82 task specifications](tasks/README.md), including original instructions, inputs, required outputs, and task environments. |
-| **How does an agent respond when its budget changes?** | [Three detailed case studies](case_studies/budget_change/README.md), comparing initial plans, subsequent revisions, and complete original trajectories with all recorded tool calls. |
+| **How does an agent respond when its budget changes?** | [Original plans versus revised execution](case_studies/budget_change/comparison.md): three concrete examples with side-by-side workflows, revised time allocations, retained progress, and full tool-call chains. |
 | **How were the experiments executed?** | [Execution environments](docs/environments.md), covering containers and VMs, task software, tools, network access, and time accounting. |
 
 ## Tasks and Execution

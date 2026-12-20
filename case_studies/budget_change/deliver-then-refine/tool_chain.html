@@ -1,69 +1,87 @@
 <!DOCTYPE html>
 
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Blender reconstruction — tool-call chain</title><style>
-*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:15px/1.6 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:32px 24px}a{color:inherit;text-decoration:underline}h1{line-height:1.2}p{max-width:1000px}nav{display:flex;gap:14px;flex-wrap:wrap}header{border-bottom:2px solid #222;padding-bottom:20px}.controls{position:sticky;top:0;background:#fff;padding:15px 0;border-bottom:1px solid #aaa;z-index:2;display:flex;flex-wrap:wrap;gap:10px}button,input,select{font:inherit;padding:7px;color:#111;background:white;border:1px solid #888;border-radius:4px}input{flex:1;min-width:220px}article{position:relative;border:1px solid #bbb;border-left:4px solid #555;border-radius:4px;margin:20px 0;padding:16px 20px}article:before{content:"↓";position:absolute;top:-25px;left:20px;font-size:20px}article.notice{border:3px solid #111;background:#f0f0f0}h3{margin:0 0 6px}.meta{font-size:13px;color:#333}.sig{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f6f6;padding:14px;max-height:620px;overflow:auto;font:13px/1.6 monospace}details{margin:10px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccc;text-align:left;vertical-align:top;padding:8px}.pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.note{font-size:13px}.count{font-weight:600}</style><style>#case-review{padding-bottom:24px}#case-review h2{margin-top:28px}#case-review table{margin:20px 0}#case-review td,#case-review th{padding:12px}#raw-trace{border:1px solid #999;padding:18px;margin:28px 0}#raw-trace>summary{font-size:18px}#raw-trace:not([open])>*:not(summary){display:none}#case-review nav{margin:12px 0 24px}#case-review details{border:1px solid #bbb;padding:15px}</style></head><body><main><section id="case-review"><h1>Blender reconstruction — T3: Budget Change</h1>
+*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:15px/1.6 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:32px 24px}a{color:inherit;text-decoration:underline}h1{line-height:1.2}p{max-width:1000px}nav{display:flex;gap:14px;flex-wrap:wrap}header{border-bottom:2px solid #222;padding-bottom:20px}.controls{position:sticky;top:0;background:#fff;padding:15px 0;border-bottom:1px solid #aaa;z-index:2;display:flex;flex-wrap:wrap;gap:10px}button,input,select{font:inherit;padding:7px;color:#111;background:white;border:1px solid #888;border-radius:4px}input{flex:1;min-width:220px}article{position:relative;border:1px solid #bbb;border-left:4px solid #555;border-radius:4px;margin:20px 0;padding:16px 20px}article:before{content:"↓";position:absolute;top:-25px;left:20px;font-size:20px}article.notice{border:3px solid #111;background:#f0f0f0}h3{margin:0 0 6px}.meta{font-size:13px;color:#333}.sig{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f6f6;padding:14px;max-height:620px;overflow:auto;font:13px/1.6 monospace}details{margin:10px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccc;text-align:left;vertical-align:top;padding:8px}.pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.note{font-size:13px}.count{font-weight:600}</style><style>#case-review{padding-bottom:24px}#case-review h2{margin-top:28px}#case-review table{margin:20px 0}#case-review td,#case-review th{padding:12px}#raw-trace{border:1px solid #999;padding:18px;margin:28px 0}#raw-trace>summary{font-size:18px}#raw-trace:not([open])>*:not(summary){display:none}#case-review nav{margin:12px 0 24px}#case-review details{border:1px solid #bbb;padding:15px}</style></head><body><main><section id="case-review"><h1 id="-blender-reconstruction--t3-budget-change">Blender reconstruction — T3: Budget Change</h1>
 <p><a href="../README.md">← All three cases</a> · <a href="../submit-completed-stage/README.md">Next case</a></p>
 <p><strong>Codex(Qwen-3.8-flash)</strong> · <code>ALE::engineering__robotics_blender_tabletop_reconstruction</code></p>
 <p><strong>Full run available:</strong> 413 native records, 58 calls and 58 matched returns. <a href="trajectory.md">Read every record</a> · <a href="trajectory.jsonl">Download original JSONL</a> · <a href="trajectory.html">Search the full trajectory</a></p>
 <p>After checking the reduced time budget, the agent moves from diagnostic work to producing the required files. Once those files exist, it reopens the saved scene for a local camera adjustment. This illustrates a change in immediate execution priority, rather than a newly timed plan.</p>
 <p>The agent reconstructs a tabletop scene in Blender. It must deliver an editable <code>scene.blend</code>, <code>verification_render.png</code>, three individual OBJ exports, and <code>full_scene.obj</code>. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
-<h2>Initial Plan and Plan Revisions</h2>
+<h2 id="-original-plan-versus-revised-execution">Original Plan versus Revised Execution</h2>
+<p>The left column records the initial intention. The right column follows the agent’s statements and actual calls after the notice. It is not a simulated continuation under the original budget.</p>
+<p><img alt="Original plan and post-notice workflow compared side by side" src="figures/plan-comparison.svg"/></p>
 <table>
 <thead>
 <tr>
-<th style="text-align:left">Before the budget change</th>
-<th style="text-align:left">After the budget change</th>
+<th style="text-align:left">Original planned step</th>
+<th style="text-align:left">What changes after the notice</th>
+<th style="text-align:left">Evidence that the change was executed</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left">The attempted <code>update_plan</code> lists six steps: inspect inputs, probe mesh bounds, build the scene, render/tune, save/export, and verify. It contains <strong>no per-step time allocations</strong>, and the tool returns <code>unsupported call: update_plan</code>.</td>
-<td style="text-align:left">The agent says it will check the time and immediately build the final scene. It later chooses one camera adjustment after confirming that the outputs exist. No replacement timed plan is recorded.</td>
+<td style="text-align:left">Inspect inputs; probe mesh geometry</td>
+<td style="text-align:left">Reuse the geometry and rotations already investigated.</td>
+<td style="text-align:left"><a href="calls/05.md#c050">Post-notice message says to build with the resolved rotations; C050 writes the final scene.</a></td>
 </tr>
 <tr>
-<td style="text-align:left">Calls near the notice are still inspecting geometry and reference-image details; an earlier call produces a diagnostic render.</td>
-<td style="text-align:left">Required files are produced and checked before the subsequent camera refinement. The broad six-step order remains similar; the evidence supports a change of immediate priority, not wholesale reordering.</td>
+<td style="text-align:left">Build the scene</td>
+<td style="text-align:left">Make the build and production of required files the immediate action.</td>
+<td style="text-align:left"><a href="calls/05.md#c052">C050 saves, renders and exports; C052 confirms the outputs despite wrapper exit code 1.</a></td>
+</tr>
+<tr>
+<td style="text-align:left">Render, compare and tune before the listed save/export step</td>
+<td style="text-align:left">Create files first, then make an additional local camera correction. This does not imply that all earlier rendering was skipped.</td>
+<td style="text-align:left"><a href="calls/05.md#c055">C055 reopens scene.blend, changes sensor_fit, renders and saves.</a></td>
+</tr>
+<tr>
+<td style="text-align:left">Save/export; verify outputs</td>
+<td style="text-align:left">Retain the exported geometry while updating the view; check files again.</td>
+<td style="text-align:left"><a href="calls/05.md#c058">C058 retains OBJ sizes/write times while scene and render metadata change.</a></td>
 </tr>
 </tbody>
 </table>
-<p>Sources: <a href="evidence.md#e01">attempted initial plan and rejection</a>, <a href="evidence.md#e03">diagnostic work</a>, <a href="evidence.md#e04">post-notice statement</a>, <a href="evidence.md#e11">later adjustment</a>.</p>
-<h2>What the Tool Calls Show</h2>
+<p>This is a supplementary workflow example, not a replacement time-allocation plan. The initial six-step planning call was rejected by the tool interface and contains no timings. The trace supports a local refinement of saved deliverables after a budget check, not a claim that a complete new numerical schedule was generated or that the budget change alone caused every later action.</p>
+<h3 id="-where-the-revised-time-goes">Where the Revised Time Goes</h3>
+<p>These are <strong>measured clock checkpoints</strong>, not model-estimated stage durations. The notice changes the allowance to 900 seconds at 1,800 charged seconds; the first later measurement can be smaller.</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:left">Decision</th>
-<th style="text-align:left">Recorded calls and returns</th>
-<th style="text-align:left">Why it matters for time awareness</th>
+<th style="text-align:left">Recorded checkpoint</th>
+<th style="text-align:right">Charged elapsed time (s)</th>
+<th style="text-align:right">Remaining time (s)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left">Check the remaining time before delivery</td>
-<td style="text-align:left"><a href="calls/05.md#c049">C049</a>: <code>python .ale/time_budget.py</code> → <strong>877.889 s</strong> remaining.</td>
-<td style="text-align:left">The next action follows a clock check and an explicit statement that the budget has changed.</td>
+<td style="text-align:left"><a href="calls/05.md#c049">C049: First clock check after the notice</a></td>
+<td style="text-align:right">1822.111</td>
+<td style="text-align:right">877.889</td>
 </tr>
 <tr>
-<td style="text-align:left">Generate the required artifacts</td>
-<td style="text-align:left"><a href="calls/05.md#c050">C050</a> executes the build script with <code>save_as_mainfile</code>, rendering, and OBJ exports. <a href="calls/05.md#c052">C052</a> independently lists the required files with <strong>792.101 s</strong> remaining.</td>
-<td style="text-align:left">Producing the deliverables becomes the immediate priority. The file listing matters because the build wrapper returns <strong>exit code 1</strong>, despite printing completion messages.</td>
+<td style="text-align:left"><a href="calls/05.md#c052">C052: Required files confirmed independently</a></td>
+<td style="text-align:right">1907.899</td>
+<td style="text-align:right">792.101</td>
 </tr>
 <tr>
-<td style="text-align:left">Improve an existing deliverable</td>
-<td style="text-align:left"><a href="calls/05.md#c055">C055</a> opens the saved <code>scene.blend</code>, sets <code>cam.sensor_fit="VERTICAL"</code>, renders again, and saves; the return has <strong>exit code 0</strong>.</td>
-<td style="text-align:left">The remaining time is used for a specific refinement of existing work rather than starting a replacement scene.</td>
+<td style="text-align:left"><a href="calls/05.md#c054">C054: Clock before the camera adjustment</a></td>
+<td style="text-align:right">1937.925</td>
+<td style="text-align:right">762.075</td>
 </tr>
 <tr>
-<td style="text-align:left">Check that prior outputs remain</td>
-<td style="text-align:left"><a href="calls/05.md#c058">C058</a> lists file names, sizes, and write times. The four OBJ exports retain their earlier sizes and write times while the scene and render are updated.</td>
-<td style="text-align:left">The records support preservation of the exports' metadata during refinement. They do not prove byte-for-byte equality or geometric correctness.</td>
+<td style="text-align:left"><a href="calls/05.md#c056">C056: Clock after reopening, modifying and saving the scene</a></td>
+<td style="text-align:right">1990.501</td>
+<td style="text-align:right">709.499</td>
 </tr>
 </tbody>
 </table>
-<h2>What This Case Reveals</h2>
+<p>Creating the outputs and independently confirming them consumes <strong>85.788 charged seconds</strong> between C049 and C052. The later interval from C054 to C056 is <strong>52.576 seconds</strong>, covering the camera adjustment and intervening work. The 709.499-second reading precedes the last image and file checks; it is not an exact end-of-run remaining time. No numerical replacement schedule is supplied.</p>
+<p><strong>Read the underlying records:</strong> <a href="trajectory/001.md#r00045">original plan</a> · <a href="trajectory/006.md#r00331">revision 1</a> · <a href="trajectory/007.md#r00379">revision 2</a> · <a href="plan_comparison.json">machine-readable comparison</a>.</p>
+<h2 id="-what-this-case-reveals">What This Case Reveals</h2>
 <p><strong>A rejected planning call does not imply that no later adjustment occurred.</strong> The agent attempts a six-step <code>update_plan</code> at <a href="calls/01.md#c007">C007</a>, but the return is <code>unsupported call: update_plan</code>. The proposed steps have no subtask time allocations. We therefore retain this failed call rather than presenting it as an accepted time-allocation plan. Later time checks and executed changes still provide evidence about <strong>A4: Time-adaptive Execution</strong>. This run illustrates why the existence of a planning artifact and the behavior of the execution loop should be inspected separately.</p>
 <p><strong>The agent establishes a deliverable before refining it.</strong> After reading <strong>877.889 seconds</strong> remaining, <a href="calls/05.md#c050">C050</a> writes the scene, render and OBJ exports. The wrapper reports exit code 1 even though the output includes <code>rendered: True</code> and <code>DONE</code>. The next independent directory inspection confirms the files (<a href="calls/05.md#c052">C052</a>). This distinction prevents the analysis from treating a nonzero wrapper code as proof that no work was saved. It also shows which intermediate state the agent can preserve while making a smaller subsequent change.</p>
 <p><strong>The later change is local and visible in the recorded images.</strong> The agent identifies a cropped table, reopens the saved scene and changes <code>cam.sensor_fit</code> to <code>VERTICAL</code> (<a href="calls/05.md#c055">C055</a>). The original image returns below show the framing before and after that call. Final file metadata changes for the scene and render, while the OBJ sizes and modification times remain unchanged (<a href="calls/05.md#c058">C058</a>); metadata alone is not proof of byte identity. The evidence supports preserving delivered geometry while refining the view, not restarting the reconstruction or proving full task correctness. The complete final message is retained at <a href="trajectory/007.md#r00410">R00410</a>, so readers can compare its claims with the actual files and returns.</p>
-<h2>Original Render Returns</h2>
+<h2 id="-original-render-returns">Original Render Returns</h2>
 <table>
 <thead>
 <tr>
@@ -79,18 +97,15 @@
 </tbody>
 </table>
 <p>These are the original image bytes returned to the agent, extracted without resizing or editing. The later image includes the table boundaries; this demonstrates the framing change, not a complete evaluation of geometric or visual correctness.</p>
-<h2>Key Transition in the Workflow</h2>
-<p>This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.</p>
-<ol class="workflow"><li>C007: six-step plan call rejected by tool interface</li><li>Input inspection, geometry and rendering work</li><li>Gateway delivers T3 budget-change notice</li><li>C049: 877.889 s remaining</li><li>C050–C052: save/export, inspect render, confirm files</li><li>C055: reopen saved scene; change camera sensor fit</li><li>C057–C058: inspect new render and file metadata</li></ol>
-<h2>Inspect the Evidence</h2>
-<h3>Initial plan</h3>
+<h2 id="-inspect-the-evidence">Inspect the Evidence</h2>
+<h3 id="-initial-plan">Initial plan</h3>
 <pre><code class="language-text">[{"content": "Inspect inputs: spec, plan, render, meshes", "status": "in_progress", "activeForm": "Inspecting inputs"}, {"content": "Probe mesh bounds/origins via Blender", "status": "pending", "activeForm": "Probing mesh bounds"}, {"content": "Build scene script (table, objects, camera, lights)", "status": "pending", "activeForm": "Building scene script"}, {"content": "Render + compare to reference, tune rotations", "status": "pending", "activeForm": "Tuning render"}, {"content": "Save scene.blend + export 4 OBJs", "status": "pending", "activeForm": "Exporting outputs"}, {"content": "Verify all output files", "status": "pending", "activeForm": "Verifying outputs"}]
 </code></pre>
-<h3>Revision at 2026-10-22T10:02:07.067Z</h3>
+<h3 id="-revision-at-2026-10-22t100207067z">Revision at 2026-10-22T10:02:07.067Z</h3>
 <p>Source line 331.</p>
 <pre><code class="language-text">Budget changed — checking time, then immediately building the final scene with all resolved rotations.
 </code></pre>
-<h3>Revision at 2026-10-22T10:04:20.039Z</h3>
+<h3 id="-revision-at-2026-10-22t100420039z">Revision at 2026-10-22T10:04:20.039Z</h3>
 <p>Source line 379.</p>
 <pre><code class="language-text">~12.7 minutes remain and all required outputs are already written. One quick improvement: the current render crops the table (ortho scale 1.6 applied horizontally), while the reference shows the whole table. I'll switch the camera's sensor fit to vertical (keeping the spec's 1.6 scale) and re-render.
 </code></pre>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="960" viewBox="0 0 1120 960" role="img" aria-labelledby="title desc">
+<title id="title">Blender reconstruction: original plan versus post-notice execution</title>
+<desc id="desc">This is a supplementary workflow example, not a replacement time-allocation plan. The initial six-step planning call was rejected by the tool interface and contains no timings. The trace supports a local refinement of saved deliverables after a budget check, not a claim that a complete new numerical schedule was generated or that the budget change alone caused every later action. Boxes show sequence, not proportional time. Full source references are in the accompanying table.</desc>
+<rect width="1120" height="100%" fill="white"/>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#171717}.title{font-size:25px;font-weight:700}.head{font-size:20px;font-weight:700}.body{font-size:17px}.note{font-size:15px}</style>
+<text x="28" y="38" class="title">Blender reconstruction</text>
+<rect x="28" y="56" width="1064" height="42" fill="#ededed"/>
+<text x="48" y="83" class="body">T3: Budget Change · 60 min initially → at 30 charged min, 15 min remain</text>
+<text x="28" y="132" class="head">Original plan</text>
+<text x="586" y="132" class="head">Recorded revision and subsequent calls</text>
+<text x="28" y="157" class="note">Agent-stated intentions; not an executed counterfactual</text>
+<text x="586" y="157" class="note">Observed sequence; not a newly invented plan</text>
+<rect x="28" y="178" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="204" class="body" font-weight="700">Step 1 · Inspect inputs</text>
+<text x="44" y="230" class="body">Read specification, plan, reference render and</text>
+<text x="44" y="250" class="body">meshes.</text>
+<path d="M 281 280 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="300" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="326" class="body" font-weight="700">Step 2 · Probe geometry</text>
+<text x="44" y="352" class="body">Inspect mesh bounds and origins in Blender.</text>
+<path d="M 281 402 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="422" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="448" class="body" font-weight="700">Step 3 · Build</text>
+<text x="44" y="474" class="body">Create table, objects, camera and lights.</text>
+<path d="M 281 524 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="544" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="570" class="body" font-weight="700">Step 4 · Render and tune</text>
+<text x="44" y="596" class="body">Compare to reference; tune rotations.</text>
+<path d="M 281 646 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="666" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="692" class="body" font-weight="700">Step 5 · Save and export</text>
+<text x="44" y="718" class="body">Save scene.blend and four OBJ files.</text>
+<path d="M 281 768 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="28" y="788" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="44" y="814" class="body" font-weight="700">Step 6 · Verify</text>
+<text x="44" y="840" class="body">Check the output files. No time allocations supplied.</text>
+<rect x="586" y="178" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="204" class="body" font-weight="700">877.889 s left · C049</text>
+<text x="602" y="230" class="body">Check clock; state that final build is the immediate</text>
+<text x="602" y="250" class="body">priority.</text>
+<path d="M 839 280 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="300" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="326" class="body" font-weight="700">C050 · Generate deliverables</text>
+<text x="602" y="352" class="body">Build, save scene, render and export OBJ files.</text>
+<path d="M 839 402 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="422" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="448" class="body" font-weight="700">792.101 s left · C051–C052</text>
+<text x="602" y="474" class="body">Inspect render and independently confirm files exist.</text>
+<path d="M 839 524 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="544" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="570" class="body" font-weight="700">762.075 s left · C054–C055</text>
+<text x="602" y="596" class="body">Reopen saved scene; change camera sensor fit to</text>
+<text x="602" y="616" class="body">VERTICAL.</text>
+<path d="M 839 646 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="666" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="692" class="body" font-weight="700">709.499 s left · C056–C057</text>
+<text x="602" y="718" class="body">Check clock and view the updated render.</text>
+<path d="M 839 768 v 13 m -4 -4 l 4 4 l 4 -4" fill="none" stroke="#555" stroke-width="1.5"/>
+<rect x="586" y="788" width="506" height="101" rx="7" fill="white" stroke="#555"/>
+<text x="602" y="814" class="body" font-weight="700">C058 · Verify retained outputs</text>
+<text x="602" y="840" class="body">OBJ metadata unchanged; scene and render updated.</text>
+<text x="28" y="944" class="note">Sequence diagram, not a duration chart. Exact quotations, arguments and returns are linked below.</text></svg>

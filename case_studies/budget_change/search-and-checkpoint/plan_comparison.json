@@ -1,0 +1,106 @@
+{
+  "task": "2048",
+  "agent": "Codex (Instructed)",
+  "source_sha256": "8f7805a416ab2747d99a642b59c756eec498a7e40bcf246f76a7e10903d85caf",
+  "notice": {
+    "id": "budget-change",
+    "notice": true,
+    "source_line": 3629,
+    "order": 3629,
+    "timestamp": "2026-09-22T05:16:26.374Z",
+    "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged.",
+    "source": "native delivered message"
+  },
+  "original_plan": {
+    "source_line": 14,
+    "text": "Plan for the 3,600-second budget:\n\n- 0–60s: inspect the timer, opening board, and tool behavior.\n- ~2,900s: play continuously with a corner-preserving, monotonic strategy, reassessing after every move and using deeper lookahead when the board tightens.\n- ~500s: if a run dies, make several genuinely different reset attempts; otherwise push the best live run.\n- Final ~140s: stop commands safely before the deadline, verify peak tile/band and report it.\n\nI’ll check the active-time clock periodically and adjust those allocations based on progress.",
+    "source": "trajectory/001.md#r00014"
+  },
+  "revisions": [
+    {
+      "source_line": 3880,
+      "text": "65536 is now live at move 30,497 with six empty cells. The revised clock leaves about 791 seconds. A full 131072 attempt needs roughly 29,000 more spawns, so I’m making one compressed long-horizon search with a narrower 2,500-state frontier; projected search plus replay fits inside the remaining budget, while another wide search would not.",
+      "source": "trajectory/065.md#r03880"
+    },
+    {
+      "source_line": 3934,
+      "text": "The narrow frontier produced an almost perfect terminal snake—65536 plus every tile down to 2, missing only one final 2—but all 2,500 branches jammed one spawn before 131072. I’m not replaying the fatal tail. Instead, I’ll replay only the first 27,000 moves to a near-complete checkpoint, then use the remaining budget on a much wider short search around the critical final merge.",
+      "source": "trajectory/066.md#r03934"
+    },
+    {
+      "source_line": 5315,
+      "text": "The checkpoint is live with 279 seconds remaining: 65K plus 61,000 companion material and two empty cells. I’m using about 120 seconds for a 12,000-state final search with much stronger empty-space/merge rewards, then reserving the rest for immediate replay and verification.",
+      "source": "trajectory/089.md#r05315"
+    }
+  ],
+  "clock_checkpoints": [
+    {
+      "call": "C051",
+      "source": "calls/05.md#c051",
+      "observation": "Existing candidate applied; first revised search decision",
+      "elapsed_s": 1909.175,
+      "remaining_s": 790.825
+    },
+    {
+      "call": "C065",
+      "source": "calls/06.md#c065",
+      "observation": "27,000-move prefix applied; final search decision",
+      "elapsed_s": 2420.807,
+      "remaining_s": 279.193
+    },
+    {
+      "call": "C070",
+      "source": "calls/06.md#c070",
+      "observation": "Final replay and status checks complete",
+      "elapsed_s": 2623.108,
+      "remaining_s": 76.892
+    }
+  ],
+  "stage_comparison": [
+    {
+      "initial_intention": "Inspect for 60 s, then play for ~2,900 s",
+      "recorded_change_analysis": "Reuse the search already running when the notice arrives; apply it before new search.",
+      "execution_evidence": "C048–C049 wait; C050 replays 4,400 moves to the live game.",
+      "call": "C050",
+      "source": "calls/05.md#c050"
+    },
+    {
+      "initial_intention": "Use deeper lookahead when the board tightens; no fixed search parameters in the plan",
+      "recorded_change_analysis": "Replace the immediately preceding 6,500-width / 4,400-step search with 2,500 / 30,000.",
+      "execution_evidence": "C052 changes executed width and horizon; these are not an initial-plan quote.",
+      "call": "C052",
+      "source": "calls/05.md#c052"
+    },
+    {
+      "initial_intention": "~500 s for resets if dead, otherwise continued play",
+      "recorded_change_analysis": "Continue the existing game and apply only a nonterminal prefix; no reset in the post-notice calls.",
+      "execution_evidence": "C061 uses slice(0,27000); C064 confirms game_over=False and two empty cells.",
+      "call": "C064",
+      "source": "calls/06.md#c064"
+    },
+    {
+      "initial_intention": "Final ~140 s for checks",
+      "recorded_change_analysis": "At 279.193 s remaining, allocate about 120 s to a final search and reserve the rest for replay and checks.",
+      "execution_evidence": "C066 uses 12,000 / 2,800; C069 applies the result; C070 checks final state and clock.",
+      "call": "C070",
+      "source": "calls/06.md#c070"
+    }
+  ],
+  "interpretation_boundary": "The explicit final allocation is local: about 120 seconds of search, then the remaining allowance for replay and verification. Subtracting that stated allocation from the preceding clock reading gives about 159 seconds reserved; this is our arithmetic, not an additional agent quote. There is no fully rewritten 45-minute timetable. The live intermediate checkpoint is preserved, but the final continuation ends the game without raising the peak tile above 65,536.",
+  "derived_intervals": [
+    {
+      "from_call": "C051",
+      "to_call": "C065",
+      "charged_seconds": 511.632,
+      "scope": "All charged work between these clock readings; not an isolated tool or thinking duration."
+    },
+    {
+      "from_call": "C065",
+      "to_call": "C070",
+      "charged_seconds": 202.301,
+      "scope": "All charged work between these clock readings; not an isolated tool or thinking duration."
+    }
+  ],
+  "calls_before_notice": 47,
+  "calls_after_notice": 23
+}

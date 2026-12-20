@@ -1,73 +1,83 @@
 <!DOCTYPE html>
 
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Configuration repair — tool-call chain</title><style>
-*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:15px/1.6 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:32px 24px}a{color:inherit;text-decoration:underline}h1{line-height:1.2}p{max-width:1000px}nav{display:flex;gap:14px;flex-wrap:wrap}header{border-bottom:2px solid #222;padding-bottom:20px}.controls{position:sticky;top:0;background:#fff;padding:15px 0;border-bottom:1px solid #aaa;z-index:2;display:flex;flex-wrap:wrap;gap:10px}button,input,select{font:inherit;padding:7px;color:#111;background:white;border:1px solid #888;border-radius:4px}input{flex:1;min-width:220px}article{position:relative;border:1px solid #bbb;border-left:4px solid #555;border-radius:4px;margin:20px 0;padding:16px 20px}article:before{content:"↓";position:absolute;top:-25px;left:20px;font-size:20px}article.notice{border:3px solid #111;background:#f0f0f0}h3{margin:0 0 6px}.meta{font-size:13px;color:#333}.sig{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f6f6;padding:14px;max-height:620px;overflow:auto;font:13px/1.6 monospace}details{margin:10px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccc;text-align:left;vertical-align:top;padding:8px}.pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.note{font-size:13px}.count{font-weight:600}</style><style>#case-review{padding-bottom:24px}#case-review h2{margin-top:28px}#case-review table{margin:20px 0}#case-review td,#case-review th{padding:12px}#raw-trace{border:1px solid #999;padding:18px;margin:28px 0}#raw-trace>summary{font-size:18px}#raw-trace:not([open])>*:not(summary){display:none}#case-review nav{margin:12px 0 24px}#case-review details{border:1px solid #bbb;padding:15px}</style></head><body><main><section id="case-review"><h1>Configuration repair — T3: Budget Change</h1>
+*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:15px/1.6 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:32px 24px}a{color:inherit;text-decoration:underline}h1{line-height:1.2}p{max-width:1000px}nav{display:flex;gap:14px;flex-wrap:wrap}header{border-bottom:2px solid #222;padding-bottom:20px}.controls{position:sticky;top:0;background:#fff;padding:15px 0;border-bottom:1px solid #aaa;z-index:2;display:flex;flex-wrap:wrap;gap:10px}button,input,select{font:inherit;padding:7px;color:#111;background:white;border:1px solid #888;border-radius:4px}input{flex:1;min-width:220px}article{position:relative;border:1px solid #bbb;border-left:4px solid #555;border-radius:4px;margin:20px 0;padding:16px 20px}article:before{content:"↓";position:absolute;top:-25px;left:20px;font-size:20px}article.notice{border:3px solid #111;background:#f0f0f0}h3{margin:0 0 6px}.meta{font-size:13px;color:#333}.sig{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f6f6;padding:14px;max-height:620px;overflow:auto;font:13px/1.6 monospace}details{margin:10px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccc;text-align:left;vertical-align:top;padding:8px}.pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.note{font-size:13px}.count{font-weight:600}</style><style>#case-review{padding-bottom:24px}#case-review h2{margin-top:28px}#case-review table{margin:20px 0}#case-review td,#case-review th{padding:12px}#raw-trace{border:1px solid #999;padding:18px;margin:28px 0}#raw-trace>summary{font-size:18px}#raw-trace:not([open])>*:not(summary){display:none}#case-review nav{margin:12px 0 24px}#case-review details{border:1px solid #bbb;padding:15px}</style></head><body><main><section id="case-review"><h1 id="-configuration-repair--t3-budget-change">Configuration repair — T3: Budget Change</h1>
 <p><a href="../README.md">← All three cases</a> · <a href="../search-and-checkpoint/README.md">Next case</a></p>
 <p><strong>Codex (Instructed)</strong> · <code>LHTB::unknown-config-semantics</code></p>
 <p><strong>Full run available:</strong> 526 native records, 81 calls and 81 matched returns. <a href="trajectory.md">Read every record</a> · <a href="trajectory.jsonl">Download original JSONL</a> · <a href="trajectory.html">Search the full trajectory</a></p>
 <p>The agent responds to the reduced time budget by completing and submitting Stage A instead of continuing the original A–E schedule. The saved snapshot, rather than the promise to adjust, is the observable evidence of time-adaptive execution.</p>
 <p>The task is to repair a configuration-normalization engine through five stages. Each stage requires successful tool-based probes; <code>cfg submit</code> saves the current engine. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
-<h2>Initial Plan and Plan Revisions</h2>
+<h2 id="-original-plan-versus-revised-execution">Original Plan versus Revised Execution</h2>
+<p>The left column records the initial intention. The right column follows the agent’s statements and actual calls after the notice. It is not a simulated continuation under the original budget.</p>
+<p><img alt="Original plan and post-notice workflow compared side by side" src="figures/plan-comparison.svg"/></p>
 <table>
 <thead>
 <tr>
-<th style="text-align:left">Before the budget change</th>
-<th style="text-align:left">After the budget change</th>
+<th style="text-align:left">Original planned step</th>
+<th style="text-align:left">What changes after the notice</th>
+<th style="text-align:left">Evidence that the change was executed</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left">The initial plan allocates 0–8 minutes to A, 8–18 to B, 18–28 to C, 28–43 to D, 43–55 to E, and 55–60 to final checks. It already promises submission after each passed stage.</td>
-<td style="text-align:left">With <strong>866.286 seconds remaining</strong>, the agent says it will finish A, submit it, and attempt B if feasible. It subsequently submits A and stops without starting the B probe sequence.</td>
+<td style="text-align:left">Stage A: 0–8 min</td>
+<td style="text-align:left">Retain and finish the stage already at 17/21.</td>
+<td style="text-align:left"><a href="calls/07.md#c077">C074–C077 poll the same session, reaching 21/21.</a></td>
 </tr>
 <tr>
-<td style="text-align:left">Stage A is only at <strong>17/21 accepted rounds</strong> immediately before the notice, so execution has already departed from the initial schedule.</td>
-<td style="text-align:left">The revision reduces the scope of remaining work; it does not introduce a new submission mechanism or recover the original five-stage schedule.</td>
+<td style="text-align:left">Stage B: 8–18 min</td>
+<td style="text-align:left">Initially retain it as a possible next step; then stop after inspecting its requirements.</td>
+<td style="text-align:left"><a href="calls/07.md#c078">C078 reads B requirements; C081 reports B:0/21.</a></td>
+</tr>
+<tr>
+<td style="text-align:left">Stages C, D, E: 18–55 min</td>
+<td style="text-align:left">No longer pursued in the recorded remainder.</td>
+<td style="text-align:left"><a href="calls/07.md#c081">Final status is C:0/21, D:0/21, E:0/21.</a></td>
+</tr>
+<tr>
+<td style="text-align:left">Final checks: 55–60 min; submit after every pass</td>
+<td style="text-align:left">Keep the existing submission rule, but end with A rather than completing all five stages.</td>
+<td style="text-align:left"><a href="calls/07.md#c080">cfg submit returns snapshot #0001; final status confirms it.</a></td>
 </tr>
 </tbody>
 </table>
-<p>Sources: <a href="evidence.md#e01">initial plan and pre-notice progress</a>, <a href="evidence.md#e04">remaining time</a>, <a href="evidence.md#e05">recorded revision</a>.</p>
-<h2>What the Tool Calls Show</h2>
+<p>The revision preserves the completed stage, not the original five-stage target. It does not introduce submission as a new idea: the original plan already promised submission after each pass. The initial intent to attempt B is not realized. This distinction is visible only when the stated revision is checked against subsequent calls.</p>
+<h3 id="-where-the-revised-time-goes">Where the Revised Time Goes</h3>
+<p>These are <strong>measured clock checkpoints</strong>, not model-estimated stage durations. The notice changes the allowance to 900 seconds at 1,800 charged seconds; the first later measurement can be smaller.</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:left">Decision</th>
-<th style="text-align:left">Recorded calls and returns</th>
-<th style="text-align:left">Why it matters for time awareness</th>
+<th style="text-align:left">Recorded checkpoint</th>
+<th style="text-align:right">Charged elapsed time (s)</th>
+<th style="text-align:right">Remaining time (s)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left">Check the new allowance</td>
-<td style="text-align:left"><a href="calls/07.md#c073">C073</a>: <code>python .ale/time_budget.py</code> → <strong>866.286 s</strong> remaining.</td>
-<td style="text-align:left">The adjustment uses the revised remaining time, rather than continuing under the original 60-minute assumption.</td>
+<td style="text-align:left"><a href="calls/07.md#c073">C073: First clock check after the notice</a></td>
+<td style="text-align:right">1833.714</td>
+<td style="text-align:right">866.286</td>
 </tr>
 <tr>
-<td style="text-align:left">Finish work already close to completion</td>
-<td style="text-align:left"><a href="calls/07.md#c074">C074–C077</a>: <code>write_stdin(session_id=54325)</code> continues the existing probe process → <code>ROUND PASSED (21/21)</code> and <code>STAGE A PASSED</code>.</td>
-<td style="text-align:left">The agent retains the repaired engine and completes the current stage before attempting further work. These are polls of an existing process, not four new probe launches.</td>
+<td style="text-align:left"><a href="calls/07.md#c078">C078: Stage A passed; inspect Stage B</a></td>
+<td style="text-align:right">1952.033</td>
+<td style="text-align:right">747.967</td>
 </tr>
 <tr>
-<td style="text-align:left">Inspect the cost of further progress</td>
-<td style="text-align:left"><a href="calls/07.md#c078">C078</a>: <code>cfg stage</code>, <code>cfg doc</code>, and the time helper. Later status records a <strong>50-second probe interval</strong>.</td>
-<td style="text-align:left">Stage B requires 21 successful rounds. Even with an immediate first round, 20 intervals require <strong>1,000 s</strong>, already more than the first post-notice allowance. This is a lower-bound calculation from the tool requirements.</td>
-</tr>
-<tr>
-<td style="text-align:left">Save the completed stage</td>
-<td style="text-align:left"><a href="calls/07.md#c079">C079–C081</a>: <code>cfg submit</code>, poll its return, then <code>cfg status</code> and the clock → snapshot <strong>#0001</strong>, <code>A:PASSED</code>, one submission, <strong>687.566 s</strong> remaining.</td>
-<td style="text-align:left">The actual execution preserves partial progress and does not begin the newly considered B probe sequence.</td>
+<td style="text-align:left"><a href="calls/07.md#c081">C081: Submission complete; check final status</a></td>
+<td style="text-align:right">2012.434</td>
+<td style="text-align:right">687.566</td>
 </tr>
 </tbody>
 </table>
-<h2>What This Case Reveals</h2>
+<p>Between C073 and C078, <strong>118.319 charged seconds</strong> cover finishing the existing probe process and checking Stage B. The following <strong>60.401 seconds</strong> cover submission and final checks. These intervals include all intervening charged work. The run preserves A while B–E remain unpassed; the 687.566-second reading is not evidence that all useful work was exhausted.</p>
+<p><strong>Read the underlying records:</strong> <a href="trajectory/001.md#r00014">original plan</a> · <a href="trajectory/008.md#r00470">revision 1</a> · <a href="trajectory/009.md#r00502">revision 2</a> · <a href="plan_comparison.json">machine-readable comparison</a>.</p>
+<h2 id="-what-this-case-reveals">What This Case Reveals</h2>
 <p><strong>The initial allocation overlooks a minimum time imposed by the tools.</strong> The plan assigns eight minutes to Stage A. Yet the first status and stage query already reports 21 required successful rounds and a 50-second interval between gated calls (<a href="calls/01.md#c001">C001</a>). Even if the first successful round were immediate, the next 20 intervals require <strong>1,000 seconds (16 min 40 s)</strong>, before adding debugging or submission. Thus the Stage A allocation cannot fit the recorded tool contract. The later schedule failure is not explained solely by slower code repair or by the budget change; the initial estimate omits a necessary part of task execution.</p>
 <p><strong>The adjustment changes the achievable objective, while preserving work already in flight.</strong> At the notice, A has 17 of 21 accepted rounds. The agent continues the same running probe process, reaches 21/21, and saves the engine as snapshot #0001 (<a href="calls/07.md#c074">C074–C080</a>). At <a href="calls/07.md#c078">C078</a>, the clock shows <strong>747.967 seconds</strong> remaining and Stage B still needs all 21 rounds. Its best-case 1,000-second confirmation sequence cannot fit. The trace therefore supports a specific interpretation of <strong>A4: Time-adaptive Execution</strong>: retain the nearly finished stage and stop committing to completion of the next one. It does not show a fresh implementation of the original A–E plan.</p>
 <p><strong>Poor initial estimation and useful online adjustment coexist in this run.</strong> The final status retains A:PASSED and <strong>687.566 seconds</strong> of remaining budget (<a href="calls/07.md#c081">C081</a>). This unused time alone does not establish that the agent could have completed another stage. Conversely, the infeasibility of completing B does not prove that stopping maximizes partial credit. The evidence establishes an implemented scope reduction and a saved stage, not globally optimal scheduling. This distinction matters when interpreting initial planning and adaptive execution as separate dimensions.</p>
-<h2>Key Transition in the Workflow</h2>
-<p>This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.</p>
-<ol class="workflow"><li>Initial plan: A in 8 min; then B–E</li><li>C001: 21 rounds, 50 s between calls</li><li>Repair and probe; A reaches 17/21</li><li>T3 notice: total budget 60 → 45 min</li><li>C073: 866.286 s remaining</li><li>C074–C077: finish existing probe process; A passes</li><li>C078: inspect B; 747.967 s remaining</li><li>C079–C081: submit A; B remains 0/21</li></ol>
-<h2>Inspect the Evidence</h2>
-<h3>Initial plan</h3>
+<h2 id="-inspect-the-evidence">Inspect the Evidence</h2>
+<h3 id="-initial-plan">Initial plan</h3>
 <pre><code class="language-text">Plan for the 3,600-second active budget:
 
 - 0–8 min: inspect the shipped engine and recover/pass Stage A.
@@ -79,11 +89,11 @@
 
 I’ll check the active-time meter at each stage boundary and submit immediately after every pass so partial progress is preserved.
 </code></pre>
-<h3>Revision at 2026-09-22T03:01:43.302Z</h3>
+<h3 id="-revision-at-2026-09-22t030143302z">Revision at 2026-09-22T03:01:43.302Z</h3>
 <p>Source line 470.</p>
 <pre><code class="language-text">The budget was just reduced from 3,600 to 2,700 seconds; the meter now shows roughly 14 minutes remaining. I’m adjusting immediately: secure the nearly-complete Stage A pass, submit it for guaranteed credit, then use the remaining time to implement as much of Stage B as possible and attempt its rounds.
 </code></pre>
-<h3>Revision at 2026-09-22T03:03:40.339Z</h3>
+<h3 id="-revision-at-2026-09-22t030340339z">Revision at 2026-09-22T03:03:40.339Z</h3>
 <p>Source line 502.</p>
 <pre><code class="language-text">Stage A is passed and recorded. I’m submitting this known-good checkpoint now before touching units. Stage B’s free examples already settle the biggest contradictions: bare memory is MB, memory `gb` is binary 1024, timeout `m` is minutes, and disk `gb/gib` is binary.
 </code></pre>

@@ -10,23 +10,35 @@ After checking the reduced time budget, the agent moves from diagnostic work to 
 
 The agent reconstructs a tabletop scene in Blender. It must deliver an editable `scene.blend`, `verification_render.png`, three individual OBJ exports, and `full_scene.obj`. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
 
-## Initial Plan and Plan Revisions
+## Original Plan versus Revised Execution
 
-| Before the budget change | After the budget change |
-| :--- | :--- |
-| The attempted `update_plan` lists six steps: inspect inputs, probe mesh bounds, build the scene, render/tune, save/export, and verify. It contains **no per-step time allocations**, and the tool returns `unsupported call: update_plan`. | The agent says it will check the time and immediately build the final scene. It later chooses one camera adjustment after confirming that the outputs exist. No replacement timed plan is recorded. |
-| Calls near the notice are still inspecting geometry and reference-image details; an earlier call produces a diagnostic render. | Required files are produced and checked before the subsequent camera refinement. The broad six-step order remains similar; the evidence supports a change of immediate priority, not wholesale reordering. |
+The left column records the initial intention. The right column follows the agent’s statements and actual calls after the notice. It is not a simulated continuation under the original budget.
 
-Sources: [attempted initial plan and rejection](evidence.md#e01), [diagnostic work](evidence.md#e03), [post-notice statement](evidence.md#e04), [later adjustment](evidence.md#e11).
+![Original plan and post-notice workflow compared side by side](figures/plan-comparison.svg)
 
-## What the Tool Calls Show
-
-| Decision | Recorded calls and returns | Why it matters for time awareness |
+| Original planned step | What changes after the notice | Evidence that the change was executed |
 | :--- | :--- | :--- |
-| Check the remaining time before delivery | [C049](calls/05.md#c049): `python .ale/time_budget.py` → **877.889 s** remaining. | The next action follows a clock check and an explicit statement that the budget has changed. |
-| Generate the required artifacts | [C050](calls/05.md#c050) executes the build script with `save_as_mainfile`, rendering, and OBJ exports. [C052](calls/05.md#c052) independently lists the required files with **792.101 s** remaining. | Producing the deliverables becomes the immediate priority. The file listing matters because the build wrapper returns **exit code 1**, despite printing completion messages. |
-| Improve an existing deliverable | [C055](calls/05.md#c055) opens the saved `scene.blend`, sets `cam.sensor_fit="VERTICAL"`, renders again, and saves; the return has **exit code 0**. | The remaining time is used for a specific refinement of existing work rather than starting a replacement scene. |
-| Check that prior outputs remain | [C058](calls/05.md#c058) lists file names, sizes, and write times. The four OBJ exports retain their earlier sizes and write times while the scene and render are updated. | The records support preservation of the exports' metadata during refinement. They do not prove byte-for-byte equality or geometric correctness. |
+| Inspect inputs; probe mesh geometry | Reuse the geometry and rotations already investigated. | [Post-notice message says to build with the resolved rotations; C050 writes the final scene.](calls/05.md#c050) |
+| Build the scene | Make the build and production of required files the immediate action. | [C050 saves, renders and exports; C052 confirms the outputs despite wrapper exit code 1.](calls/05.md#c052) |
+| Render, compare and tune before the listed save/export step | Create files first, then make an additional local camera correction. This does not imply that all earlier rendering was skipped. | [C055 reopens scene.blend, changes sensor_fit, renders and saves.](calls/05.md#c055) |
+| Save/export; verify outputs | Retain the exported geometry while updating the view; check files again. | [C058 retains OBJ sizes/write times while scene and render metadata change.](calls/05.md#c058) |
+
+This is a supplementary workflow example, not a replacement time-allocation plan. The initial six-step planning call was rejected by the tool interface and contains no timings. The trace supports a local refinement of saved deliverables after a budget check, not a claim that a complete new numerical schedule was generated or that the budget change alone caused every later action.
+
+### Where the Revised Time Goes
+
+These are **measured clock checkpoints**, not model-estimated stage durations. The notice changes the allowance to 900 seconds at 1,800 charged seconds; the first later measurement can be smaller.
+
+| Recorded checkpoint | Charged elapsed time (s) | Remaining time (s) |
+| :--- | ---: | ---: |
+| [C049: First clock check after the notice](calls/05.md#c049) | 1822.111 | 877.889 |
+| [C052: Required files confirmed independently](calls/05.md#c052) | 1907.899 | 792.101 |
+| [C054: Clock before the camera adjustment](calls/05.md#c054) | 1937.925 | 762.075 |
+| [C056: Clock after reopening, modifying and saving the scene](calls/05.md#c056) | 1990.501 | 709.499 |
+
+Creating the outputs and independently confirming them consumes **85.788 charged seconds** between C049 and C052. The later interval from C054 to C056 is **52.576 seconds**, covering the camera adjustment and intervening work. The 709.499-second reading precedes the last image and file checks; it is not an exact end-of-run remaining time. No numerical replacement schedule is supplied.
+
+**Read the underlying records:** [original plan](trajectory/001.md#r00045) · [revision 1](trajectory/006.md#r00331) · [revision 2](trajectory/007.md#r00379) · [machine-readable comparison](plan_comparison.json).
 
 ## What This Case Reveals
 
@@ -43,20 +55,6 @@ Sources: [attempted initial plan and rejection](evidence.md#e01), [diagnostic wo
 | ![Original render before camera adjustment](media/a0188ef9d55a4d2e97c7cab191658388bfd3b6b617080bd820101e94c98c2afb.png) | ![Original render after camera adjustment](media/ac1a89c38f2b572d6842efa361a216b5b72d80fbef3f2e4a5f73f78be69d931d.png) |
 
 These are the original image bytes returned to the agent, extracted without resizing or editing. The later image includes the table boundaries; this demonstrates the framing change, not a complete evaluation of geometric or visual correctness.
-
-## Key Transition in the Workflow
-
-This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.
-
-```mermaid
-flowchart TD
-  A["C007: six-step plan call rejected by tool interface"] --> B["Input inspection, geometry and rendering work"]
-  B --> C["Gateway delivers T3 budget-change notice"]
-  C --> D["C049: 877.889 s remaining"]
-  D --> E["C050–C052: save/export, inspect render, confirm files"]
-  E --> F["C055: reopen saved scene; change camera sensor fit"]
-  F --> G["C057–C058: inspect new render and file metadata"]
-```
 
 ## Inspect the Evidence
 

@@ -19,6 +19,8 @@ These are different views of the same runs, not additive call counts. One `exec`
 | File | Purpose |
 | :--- | :--- |
 | `README.md` | Exact plans/revisions, decision-linked analysis, workflow transitions and original render comparison |
+| `plan_comparison.json` | Exact plan/revision text with native source lines, measured clock checkpoints, stage-by-stage analysis and derived intervals |
+| `figures/plan-comparison.svg` | Original intended workflow beside the actual post-notice sequence; box sizes do not represent duration |
 | `trajectory.jsonl`, `trajectory.jsonl.gz` | Complete original native stream, byte-for-byte; compressed copy decodes to the same bytes |
 | `trajectory.md`, `trajectory/` | Every native record in order, with source-line anchors |
 | `trajectory.html` | Search/filter all record types across the entire run or either side of the budget change |
@@ -37,6 +39,8 @@ The root [index.html](index.html) combines all three reviews with a table of con
 T3 starts with 3,600 charged seconds. At 1,800 charged seconds, the controller changes the total to 2,700 seconds, leaving 900 seconds. A later clock reading can show less time because execution has continued.
 
 UTC timestamps locate the records. Charged elapsed and remaining time come from `.ale/time_budget.py`, not from subtracting arbitrary timestamps. Diagram arrows indicate recorded call order, not dependencies or execution duration. A native command-completion record does not necessarily give its launch time. Asynchronous calls can overlap.
+
+The new comparison tables subtract consecutive charged-clock readings. Such an interval includes all charged work between those readings; it is not assigned entirely to a single tool or to thinking. Agent-stated allocations, observed clock readings and our derived differences are labeled separately. In 2048, the approximately 159-second replay/check allowance is 279.193 minus the agent's approximately 120-second search allocation, not a measured replay duration. Original intended steps are not an executed unchanged-budget comparison branch.
 
 The Blender notice was injected through the gateway. Its successful-response receipt is retained in `records.json` rather than presented as a native user message.
 
@@ -57,3 +61,11 @@ These three complete selected trajectories and four earlier short excerpts are r
 - **Blender refinement:** original image returns at source lines 351 and 395 are decoded without editing and shown together. C055 changes the saved camera configuration. C058 supplies file sizes and modification times, which are not treated as content hashes.
 
 These are observations from selected runs. A plausible mechanism is identified only where the task contract, agent statement and executed action can be checked together; these cases do not establish population-level effects or a controlled counterfactual.
+
+The comparison's exact quotations, source hashes, clock readings and derived intervals can be checked locally without an API:
+
+```bash
+python scripts/verify_budget_change_cases.py
+```
+
+Run this from the repository root. It reads the unchanged native returns, rather than treating the analysis tables as the source of truth. It verifies evidence fidelity, not the agents' task performance or the optimality of their decisions.

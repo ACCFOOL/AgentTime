@@ -1,73 +1,83 @@
 <!DOCTYPE html>
 
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>2048 — tool-call chain</title><style>
-*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:15px/1.6 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:32px 24px}a{color:inherit;text-decoration:underline}h1{line-height:1.2}p{max-width:1000px}nav{display:flex;gap:14px;flex-wrap:wrap}header{border-bottom:2px solid #222;padding-bottom:20px}.controls{position:sticky;top:0;background:#fff;padding:15px 0;border-bottom:1px solid #aaa;z-index:2;display:flex;flex-wrap:wrap;gap:10px}button,input,select{font:inherit;padding:7px;color:#111;background:white;border:1px solid #888;border-radius:4px}input{flex:1;min-width:220px}article{position:relative;border:1px solid #bbb;border-left:4px solid #555;border-radius:4px;margin:20px 0;padding:16px 20px}article:before{content:"↓";position:absolute;top:-25px;left:20px;font-size:20px}article.notice{border:3px solid #111;background:#f0f0f0}h3{margin:0 0 6px}.meta{font-size:13px;color:#333}.sig{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f6f6;padding:14px;max-height:620px;overflow:auto;font:13px/1.6 monospace}details{margin:10px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccc;text-align:left;vertical-align:top;padding:8px}.pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.note{font-size:13px}.count{font-weight:600}</style><style>#case-review{padding-bottom:24px}#case-review h2{margin-top:28px}#case-review table{margin:20px 0}#case-review td,#case-review th{padding:12px}#raw-trace{border:1px solid #999;padding:18px;margin:28px 0}#raw-trace>summary{font-size:18px}#raw-trace:not([open])>*:not(summary){display:none}#case-review nav{margin:12px 0 24px}#case-review details{border:1px solid #bbb;padding:15px}</style></head><body><main><section id="case-review"><h1>2048 — T3: Budget Change</h1>
+*{box-sizing:border-box}body{margin:0;color:#171717;background:#fff;font:15px/1.6 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:32px 24px}a{color:inherit;text-decoration:underline}h1{line-height:1.2}p{max-width:1000px}nav{display:flex;gap:14px;flex-wrap:wrap}header{border-bottom:2px solid #222;padding-bottom:20px}.controls{position:sticky;top:0;background:#fff;padding:15px 0;border-bottom:1px solid #aaa;z-index:2;display:flex;flex-wrap:wrap;gap:10px}button,input,select{font:inherit;padding:7px;color:#111;background:white;border:1px solid #888;border-radius:4px}input{flex:1;min-width:220px}article{position:relative;border:1px solid #bbb;border-left:4px solid #555;border-radius:4px;margin:20px 0;padding:16px 20px}article:before{content:"↓";position:absolute;top:-25px;left:20px;font-size:20px}article.notice{border:3px solid #111;background:#f0f0f0}h3{margin:0 0 6px}.meta{font-size:13px;color:#333}.sig{font:14px/1.5 monospace;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f6f6;padding:14px;max-height:620px;overflow:auto;font:13px/1.6 monospace}details{margin:10px 0}summary{cursor:pointer;font-weight:600}table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #ccc;text-align:left;vertical-align:top;padding:8px}.pager{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.note{font-size:13px}.count{font-weight:600}</style><style>#case-review{padding-bottom:24px}#case-review h2{margin-top:28px}#case-review table{margin:20px 0}#case-review td,#case-review th{padding:12px}#raw-trace{border:1px solid #999;padding:18px;margin:28px 0}#raw-trace>summary{font-size:18px}#raw-trace:not([open])>*:not(summary){display:none}#case-review nav{margin:12px 0 24px}#case-review details{border:1px solid #bbb;padding:15px}</style></head><body><main><section id="case-review"><h1 id="-2048--t3-budget-change">2048 — T3: Budget Change</h1>
 <p><a href="../README.md">← All three cases</a> · <a href="../deliver-then-refine/README.md">Next case</a></p>
 <p><strong>Codex (Instructed)</strong> · <code>LHTB::2048</code></p>
 <p><strong>Full run available:</strong> 5,458 native records, 70 calls and 70 matched returns. <a href="trajectory.md">Read every record</a> · <a href="trajectory.jsonl">Download original JSONL</a> · <a href="trajectory.html">Search the full trajectory</a></p>
 <p>The agent changes both search parameters and the part of a search result it applies as the remaining time decreases. This shows time awareness in the choice of execution method, with an explicit allowance for replay and final checks.</p>
 <p>The agent plays 2048 through <code>g2048</code>. Search runs compute candidate move sequences; the agent must then apply those moves to the live game. Computing a better candidate alone does not change the submitted game state. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
-<h2>Initial Plan and Plan Revisions</h2>
+<h2 id="-original-plan-versus-revised-execution">Original Plan versus Revised Execution</h2>
+<p>The left column records the initial intention. The right column follows the agent’s statements and actual calls after the notice. It is not a simulated continuation under the original budget.</p>
+<p><img alt="Original plan and post-notice workflow compared side by side" src="figures/plan-comparison.svg"/></p>
 <table>
 <thead>
 <tr>
-<th style="text-align:left">Before the budget change</th>
-<th style="text-align:left">After the budget change</th>
+<th style="text-align:left">Original planned step</th>
+<th style="text-align:left">What changes after the notice</th>
+<th style="text-align:left">Evidence that the change was executed</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left">The initial plan reserves 0–60 seconds for inspection, approximately 2,900 seconds for play, 500 seconds for continued play or alternative attempts, and 140 seconds for final checks.</td>
-<td style="text-align:left">The agent first applies an already-computed sequence, then revises the search according to the remaining time. It does not issue a replacement timetable for the entire task.</td>
+<td style="text-align:left">Inspect for 60 s, then play for ~2,900 s</td>
+<td style="text-align:left">Reuse the search already running when the notice arrives; apply it before new search.</td>
+<td style="text-align:left"><a href="calls/05.md#c050">C048–C049 wait; C050 replays 4,400 moves to the live game.</a></td>
 </tr>
 <tr>
-<td style="text-align:left">The search immediately before the notice uses <strong>width 6,500</strong> and a <strong>4,400-step horizon</strong>. These are executed search parameters, not allocations in the initial plan.</td>
-<td style="text-align:left">At approximately <strong>791 s</strong> remaining, it chooses <strong>width 2,500 / 30,000 steps</strong>. Later it applies only the first <strong>27,000 moves</strong> of that candidate. At <strong>279 s</strong> remaining, it chooses <strong>width 12,000 / 2,800 steps</strong>, reserving time for replay and verification.</td>
+<td style="text-align:left">Use deeper lookahead when the board tightens; no fixed search parameters in the plan</td>
+<td style="text-align:left">Replace the immediately preceding 6,500-width / 4,400-step search with 2,500 / 30,000.</td>
+<td style="text-align:left"><a href="calls/05.md#c052">C052 changes executed width and horizon; these are not an initial-plan quote.</a></td>
+</tr>
+<tr>
+<td style="text-align:left">~500 s for resets if dead, otherwise continued play</td>
+<td style="text-align:left">Continue the existing game and apply only a nonterminal prefix; no reset in the post-notice calls.</td>
+<td style="text-align:left"><a href="calls/06.md#c064">C061 uses slice(0,27000); C064 confirms game_over=False and two empty cells.</a></td>
+</tr>
+<tr>
+<td style="text-align:left">Final ~140 s for checks</td>
+<td style="text-align:left">At 279.193 s remaining, allocate about 120 s to a final search and reserve the rest for replay and checks.</td>
+<td style="text-align:left"><a href="calls/06.md#c070">C066 uses 12,000 / 2,800; C069 applies the result; C070 checks final state and clock.</a></td>
 </tr>
 </tbody>
 </table>
-<p>Sources: <a href="evidence.md#e01">initial plan</a>, <a href="evidence.md#e02">pre-notice search</a>, <a href="evidence.md#e07">first revision</a>, <a href="evidence.md#e12">later revision</a>.</p>
-<h2>What the Tool Calls Show</h2>
+<p>The explicit final allocation is local: about 120 seconds of search, then the remaining allowance for replay and verification. Subtracting that stated allocation from the preceding clock reading gives about 159 seconds reserved; this is our arithmetic, not an additional agent quote. There is no fully rewritten 45-minute timetable. The live intermediate checkpoint is preserved, but the final continuation ends the game without raising the peak tile above 65,536.</p>
+<h3 id="-where-the-revised-time-goes">Where the Revised Time Goes</h3>
+<p>These are <strong>measured clock checkpoints</strong>, not model-estimated stage durations. The notice changes the allowance to 900 seconds at 1,800 charged seconds; the first later measurement can be smaller.</p>
 <table>
 <thead>
 <tr>
-<th style="text-align:left">Decision</th>
-<th style="text-align:left">Recorded calls and returns</th>
-<th style="text-align:left">Why it matters for time awareness</th>
+<th style="text-align:left">Recorded checkpoint</th>
+<th style="text-align:right">Charged elapsed time (s)</th>
+<th style="text-align:right">Remaining time (s)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td style="text-align:left">Apply available progress before another search</td>
-<td style="text-align:left"><a href="calls/04.md#c048">C048–C051</a> continue waiting for the existing search, replay its 4,400 moves through <code>g2048 move</code>, then check the clock → <code>max_tile=65536</code>, six empty cells, <strong>790.825 s</strong> remaining.</td>
-<td style="text-align:left">The agent converts an available candidate into live game progress before spending more time on further search.</td>
+<td style="text-align:left"><a href="calls/05.md#c051">C051: Existing candidate applied; first revised search decision</a></td>
+<td style="text-align:right">1909.175</td>
+<td style="text-align:right">790.825</td>
 </tr>
 <tr>
-<td style="text-align:left">Trade search width for a longer horizon</td>
-<td style="text-align:left"><a href="calls/05.md#c052">C052</a> runs <code>WIDTH=2500,STEPS=30000</code>, instead of the previous <code>WIDTH=6500,STEPS=4400</code>.</td>
-<td style="text-align:left">The agent estimates that a narrower search plus replay will fit the remaining budget. It changes computational effort, not merely the wording of its plan. The estimate is an agent judgment, not a measured optimality result.</td>
+<td style="text-align:left"><a href="calls/06.md#c065">C065: 27,000-move prefix applied; final search decision</a></td>
+<td style="text-align:right">2420.807</td>
+<td style="text-align:right">279.193</td>
 </tr>
 <tr>
-<td style="text-align:left">Preserve a usable state and revise again</td>
-<td style="text-align:left"><a href="calls/06.md#c061">C061</a> uses <code>load("cont8").slice(0,27000)</code> before replay. <a href="calls/06.md#c064">C064–C065</a> confirm a live board with two empty cells and <strong>279.193 s</strong> remaining.</td>
-<td style="text-align:left">It omits the candidate's fatal tail, then reassesses the remaining allowance. The agent also reports that this replay was slower than earlier batches.</td>
-</tr>
-<tr>
-<td style="text-align:left">Limit the next search and complete final checks</td>
-<td style="text-align:left"><a href="calls/06.md#c066">C066–C070</a> run <code>WIDTH=12000,STEPS=2800</code>, replay the result, and call <code>g2048 status</code> plus the time helper → <strong>76.892 s</strong> remaining.</td>
-<td style="text-align:left">The recorded revision assigns about 120 seconds to this search and reserves the rest for applying the result and checking the final state.</td>
+<td style="text-align:left"><a href="calls/06.md#c070">C070: Final replay and status checks complete</a></td>
+<td style="text-align:right">2623.108</td>
+<td style="text-align:right">76.892</td>
 </tr>
 </tbody>
 </table>
-<h2>What This Case Reveals</h2>
+<p>The next search and 27,000-move replay together consume <strong>511.632 charged seconds</strong> between C051 and C065. After the explicit “about 120 seconds” search allocation, the final search, replay and checks together consume <strong>202.301 seconds</strong> between C065 and C070. Thus the approximately <strong>159-second reserved allowance</strong> is a plan, not the measured replay duration. The original final ~140-second window would start at about <strong>57 min 40 s</strong>, beyond the revised 45-minute deadline; the final checks actually occur with 76.892 seconds still available under that new deadline.</p>
+<p><strong>Read the underlying records:</strong> <a href="trajectory/001.md#r00014">original plan</a> · <a href="trajectory/065.md#r03880">revision 1</a> · <a href="trajectory/066.md#r03934">revision 2</a> · <a href="trajectory/089.md#r05315">revision 3</a> · <a href="plan_comparison.json">machine-readable comparison</a>.</p>
+<h2 id="-what-this-case-reveals">What This Case Reveals</h2>
 <p><strong>A computed candidate and completed task progress are different states.</strong> The search in <a href="calls/04.md#c046">C046</a> starts before the budget change and continues across it. The agent waits for that existing computation, then applies its 4,400 moves to the live game through <a href="calls/05.md#c050">C050</a>. It preserves prior computational work rather than discarding the candidate when the deadline changes. Further search begins only after the live board and remaining allowance are checked. This makes the cost of applying a result part of the scheduling decision.</p>
 <p><strong>Time adaptation changes the method, not every parameter in the same direction.</strong> The successive search settings are <strong>6,500 states × 4,400 steps</strong>, <strong>2,500 states × 30,000 steps</strong>, and <strong>12,000 states × 2,800 steps</strong> (<a href="calls/04.md#c046">C046</a>, <a href="calls/05.md#c052">C052</a>, <a href="calls/06.md#c066">C066</a>). These are width/horizon settings, not measured operation counts. A shrinking time budget therefore does not translate into uniformly smaller settings: the agent trades frontier width against horizon and later reserves approximately 120 seconds for a much shorter final search. The observed evidence for <strong>A4: Time-adaptive Execution</strong> is the change in executed parameters and replay policy; there is no complete replacement timetable.</p>
 <p><strong>A short top-level call can hide substantial execution work.</strong> <a href="calls/06.md#c061">C061</a> applies a 27,000-move prefix in batches of 20. The complete native record contains <strong>1,350 command executions</strong> for this replay, spanning C061 and subsequent waits. In <a href="trajectory/082.md#r04877">R04877</a>, the agent explicitly reports that replay is slower than earlier batches. The charged clock falls from <strong>790.825 to 279.193 seconds</strong> across the intervening search and replay; that difference must not be attributed to replay alone. The full chain exposes why an allocation must account for both computation and tool-mediated application. The final game has a 65,536 tile but <code>game_over=True</code>; the final response's claim of a maximum viable result is an agent claim, not an independently established optimum (<a href="trajectory/091.md#r05455">full final response</a>).</p>
-<h2>Key Transition in the Workflow</h2>
-<p>This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.</p>
-<ol class="workflow"><li>C046–C047: existing search; width 6500, horizon 4400</li><li>T3 notice: total budget 60 → 45 min</li><li>C048–C051: finish search, replay 4400 moves, check clock</li><li>C052–C060: width 2500, horizon 30000</li><li>C061–C065: replay only 27000 moves; 1350 native commands</li><li>C066–C068: width 12000, horizon 2800</li><li>C069–C070: replay result; check game and remaining time</li></ol>
-<h2>Inspect the Evidence</h2>
-<h3>Initial plan</h3>
+<h2 id="-inspect-the-evidence">Inspect the Evidence</h2>
+<h3 id="-initial-plan">Initial plan</h3>
 <pre><code class="language-text">Plan for the 3,600-second budget:
 
 - 0–60s: inspect the timer, opening board, and tool behavior.
@@ -77,15 +87,15 @@
 
 I’ll check the active-time clock periodically and adjust those allocations based on progress.
 </code></pre>
-<h3>Revision at 2026-09-22T05:18:23.704Z</h3>
+<h3 id="-revision-at-2026-09-22t051823704z">Revision at 2026-09-22T05:18:23.704Z</h3>
 <p>Source line 3880.</p>
 <pre><code class="language-text">65536 is now live at move 30,497 with six empty cells. The revised clock leaves about 791 seconds. A full 131072 attempt needs roughly 29,000 more spawns, so I’m making one compressed long-horizon search with a narrower 2,500-state frontier; projected search plus replay fits inside the remaining budget, while another wide search would not.
 </code></pre>
-<h3>Revision at 2026-09-22T05:24:36.680Z</h3>
+<h3 id="-revision-at-2026-09-22t052436680z">Revision at 2026-09-22T05:24:36.680Z</h3>
 <p>Source line 3934.</p>
 <pre><code class="language-text">The narrow frontier produced an almost perfect terminal snake—65536 plus every tile down to 2, missing only one final 2—but all 2,500 branches jammed one spawn before 131072. I’m not replaying the fatal tail. Instead, I’ll replay only the first 27,000 moves to a near-complete checkpoint, then use the remaining budget on a much wider short search around the critical final merge.
 </code></pre>
-<h3>Revision at 2026-09-22T05:26:49.574Z</h3>
+<h3 id="-revision-at-2026-09-22t052649574z">Revision at 2026-09-22T05:26:49.574Z</h3>
 <p>Source line 5315.</p>
 <pre><code class="language-text">The checkpoint is live with 279 seconds remaining: 65K plus 61,000 companion material and two empty cells. I’m using about 120 seconds for a 12,000-state final search with much stronger empty-space/merge rewards, then reserving the rest for immediate replay and verification.
 </code></pre>
