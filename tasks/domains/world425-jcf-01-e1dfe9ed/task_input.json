@@ -1,0 +1,27 @@
+{
+  "task_id": "Domains::world425-jcf-01-e1dfe9ed",
+  "collection": "Domains",
+  "source": "APEX-Agents-Law",
+  "title": "Acquisition agreement tax protections",
+  "goal": "Edit the stock purchase agreement to protect the buyer against the stated tax exposure.",
+  "inputs": "The existing agreement and Summit corporate/tax records; internal analyses and term sheets are excluded.",
+  "outputs": "Edits to the existing agreement covering seller obligations, protections and indemnities.",
+  "execution_environment": "Linux Docker container + document/application world",
+  "construction": "An isolated document/application world is prepared for the selected legal task. A separate agent container reaches the world through MCP. Project reads, edits and requested documents belong to the world filesystem; the local workspace hosts the budget helper.",
+  "TASK": {
+    "task_description": "You are an agent that completes tasks independently. Use the tools and files provided to you to complete the task to the best of your ability. You should use the code_exec tool when needed, such as when calculating values. When calculating numbers, unless specified otherwise, use the exact values without rounding them.\n\nYou must attempt to execute the task. You cannot ask for help or further clarification. \n\nYou should not scattergun your answers. Scattergunning is when you provide alternate answers based on information that is not explicitly requested in the task prompt. If you do this, it will be marked wrong. Please note, providing answers to legitimately different cases that are explicitly requested by the prompt is NOT scattergunning. Please respond to all parts of the task, but commit to answers instead of hedging.\n\nYou do not have access to the internet. Do not try to look up the answer through requests, beautifulsoup, or any other packages.\n\nFor every tool except the code_exec tool, you may assume that all relevant files are located under the root path /. For the code_exec tool, however, you must explicitly use /filesystem/ as the root path to locate all relevant files.\n\nProject files and applications are available through the world MCP tools. The local /workspace directory is for the time-budget helper; project changes must be made in the world.\n\nTASK:\nRevise the Stock Purchase Agreement. I want you to edit the existing file.\n\nI want you to protect the Buyer given a potential $399,540 tax exposure tied to Summit’s potentially invalid S-Corp election. Update the agreement to include strong seller reps, warranties, covenants, and indemnities to protect the buyer, as well as tax-related pre-closing and post-closing obligations so that any liabilities associated with the S-Corporation issue are borne by the Sellers.\n\nDraft from the Stock Purchase Agreement and Summit’s corporate and tax records only. Do not rely on term sheets, draft representation sets, or internal memoranda in the file system.\n"
+  },
+  "referenced_paths_and_files": [],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "17ad904a55cbabea0d33251f4b2c9f426f243c28d95f058a832a0e579ac53613",
+    "archived_file_sha256": "17ad904a55cbabea0d33251f4b2c9f426f243c28d95f058a832a0e579ac53613",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-180",
+    "a3_request_sha256": "8a09161f3d711cd4cab4bc4a88c4043f66fc944c57175c726cc0f09eb99e3c93",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

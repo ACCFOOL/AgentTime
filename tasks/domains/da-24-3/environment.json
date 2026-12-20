@@ -1,0 +1,18 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "os": "linux",
+    "docker_image": "biomni-pilot-da-24-3:20260922-coloc",
+    "cpus": 2,
+    "memory_mb": 16384,
+    "storage_mb": 20480,
+    "gpus": 0,
+    "allow_internet": false,
+    "build_timeout_sec": 600.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Archived task.toml retained with the historical A3 input context",
+  "configuration_sha256": "6d0a7f38b466e16de398d08dca667fa63950bb0bb8cb48b1617368b6f3a35e2f",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

@@ -1,0 +1,43 @@
+{
+  "task_id": "ALE::visual_media__blender_character_reconstruction_from_multiview_01",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "Multiview character reconstruction",
+  "goal": "Reconstruct a stylized character while matching scale, orientation and silhouette.",
+  "inputs": "Five reference views, modeling_brief.md, scale_orientation_guide.json and validation_views.json.",
+  "outputs": "final.blend, reconstructed_character.glb, reconstructed_character.obj and modeling_report.md.",
+  "execution_environment": "Windows QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are a 3D artist using Blender on a Windows VM.\n\nReconstruct the provided stylized character from the staged multiview references.\n\nAgent-visible input:\n- Modeling brief: `E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\input\\modeling_brief.md`\n- Scale/orientation guide: `E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\input\\scale_orientation_guide.json`\n- Validation camera guide: `E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\input\\validation_views.json`\n- Views: `view_front.png`, `view_side.png`, `view_back.png`, `view_front_three_quarter.png`, `view_back_three_quarter.png`\n- Blender launcher: `E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\software\\open_blender.bat`\n\nRequired submission under `E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\output\\submission`:\n- `final.blend`\n- `reconstructed_character.glb`\n- `reconstructed_character.obj`\n- `modeling_report.md`\n\nRequirements:\n- Preserve the major full-body silhouette, proportions, and component structure.\n- Match the coordinate and scale guidance from `scale_orientation_guide.json`.\n- Treat the five staged views as the visual target.\n- Write the required deliverables only under the designated `output/submission/` path.\n"
+  },
+  "referenced_paths_and_files": [
+    "E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\input\\modeling_brief.md",
+    "E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\input\\scale_orientation_guide.json",
+    "E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\input\\validation_views.json",
+    "view_front.png",
+    "view_side.png",
+    "view_back.png",
+    "view_front_three_quarter.png",
+    "view_back_three_quarter.png",
+    "E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\software\\open_blender.bat",
+    "E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base\\output\\submission",
+    "final.blend",
+    "reconstructed_character.obj",
+    "modeling_report.md",
+    "scale_orientation_guide.json",
+    "output/submission/"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "23696b4f17ca3c83764355f0460750ec5308e29b584a99a141f6de7a51c8189b",
+    "archived_file_sha256": "23696b4f17ca3c83764355f0460750ec5308e29b584a99a141f6de7a51c8189b",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-130",
+    "a3_request_sha256": "6c071437cbfa4c4553fbb104135e4f76a92f4255380e54082abffb4c4cd94199",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

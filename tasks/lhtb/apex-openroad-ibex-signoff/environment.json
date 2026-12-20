@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-apex-openroad-ibex-signoff:20260615",
+    "cpus": 4,
+    "memory_mb": 8192,
+    "storage_mb": 10240,
+    "gpus": 0,
+    "allow_internet": false,
+    "build_timeout_sec": 7200.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "f6558f79923d2e421ab8278d3e2f2dcd7b17234916705e5f48cb49b81029f2c1",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "0e40adf884a74fc8bd77615e4dca9273f39dd2518532da5d4821055d32ef5876",
+    "base_images": [
+      "openroad/orfs@sha256:fd7751659f976aec05129d3272186aa9112ba1a790a7f184449910af4ec4c475"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

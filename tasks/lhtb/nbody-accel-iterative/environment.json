@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-nbody-accel-iterative:20260615",
+    "cpus": 4,
+    "memory_mb": 8192,
+    "storage_mb": 4096,
+    "gpus": 0,
+    "allow_internet": false,
+    "build_timeout_sec": 300.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "637e679252c11f38a9c2b9f156cd58585307740f46ae8912b7bc5c30d87bf3df",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "683757f45cf49f922e6f04d3f50ea3887cddeaffbe0ba055290b7c7ced0a94be",
+    "base_images": [
+      "ubuntu:22.04"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

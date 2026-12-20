@@ -5,3 +5,5 @@ The Harbor source under runtime/harbor is derived from the local Harbor/LHTB exe
 The execution adapters and release entry point are provided with this repository. Third-party native model clients, VM images, task assets, hidden references and grader fixtures are not redistributed. Task names refer to their original benchmark sources. Short trajectory excerpts are selected agent-generated plans, progress messages and clock readings, not the full experimental dataset.
 
 The release excludes development-only framework indexes and task scaffolding templates. Generic framework components for agents not evaluated in AgentTime may remain as runtime dependencies; their presence is not a claim that those agents were evaluated.
+
+Task documentation release: tasks/ includes archived task instructions and input specifications from the six sources identified in tasks/catalog.csv. Task text retains source-specific notices and distribution terms; the repository code license does not relicense third-party task material. Environment recipes are documentation exports; complete input assets and build contexts are not included.

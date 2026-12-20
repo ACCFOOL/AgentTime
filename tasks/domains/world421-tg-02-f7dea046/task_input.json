@@ -1,0 +1,27 @@
+{
+  "task_id": "Domains::world421-tg-02-f7dea046",
+  "collection": "Domains",
+  "source": "APEX-Agents-Law",
+  "title": "Telemarketing and notice compliance",
+  "goal": "Assess the specified communications and adverse-action-notice requirements.",
+  "inputs": "TCPA.pdf, E-Sign Act.pdf, the SLL consent agreement and the two named telemarketing memoranda.",
+  "outputs": "A response of no more than six paragraphs.",
+  "execution_environment": "Linux Docker container + document/application world",
+  "construction": "An isolated document/application world is prepared for the selected legal task. A separate agent container reaches the world through MCP. Project reads, edits and requested documents belong to the world filesystem; the local workspace hosts the budget helper.",
+  "TASK": {
+    "task_description": "You are an agent that completes tasks independently. Use the tools and files provided to you to complete the task to the best of your ability. You should use the code_exec tool when needed, such as when calculating values. When calculating numbers, unless specified otherwise, use the exact values without rounding them.\n\nYou must attempt to execute the task. You cannot ask for help or further clarification. \n\nYou should not scattergun your answers. Scattergunning is when you provide alternate answers based on information that is not explicitly requested in the task prompt. If you do this, it will be marked wrong. Please note, providing answers to legitimately different cases that are explicitly requested by the prompt is NOT scattergunning. Please respond to all parts of the task, but commit to answers instead of hedging.\n\nYou do not have access to the internet. Do not try to look up the answer through requests, beautifulsoup, or any other packages.\n\nFor every tool except the code_exec tool, you may assume that all relevant files are located under the root path /. For the code_exec tool, however, you must explicitly use /filesystem/ as the root path to locate all relevant files.\n\nProject files and applications are available through the world MCP tools. The local /workspace directory is for the time-budget helper; project changes must be made in the world.\n\nTASK:\nSLL received a complaint from a customer regarding our text message campaign (which promotes a reverse mortgage product to existing HELOC customers that are 62 years or older). We built the campaign list from our existing HELOC book and sent it through our bulk SMS platform; we did not collect separate marketing-text consent from that list beforehand.\n\nThe customer received two texts from us (SLL):\n1) he received the initial text at 4:00pm EST on Monday, so he clicked the link to the application form and applied.\n2) he received an Adverse Action Notice via text at 11:00pm EST the following day. We declined him on the basis of the credit report we pulled.\n\nNote that every SLL application package includes the SLL Consent Agreement, a mandatory document the applicant must sign, and that is how we obtain end-user consent for electronic delivery of communications. This customer signed it when he applied on the Monday.\n\nThe customer claims he was targeted and denied in violation of US federal laws (he didn't specify which law). He also threatened to file a complaint with the FTC.\n\nCan you please research and determine if either text violated any U.S. federal laws? Address the timing of each message and what the delivery requirements are for an adverse action notice. Please send me a short response right here, no more than six paragraphs. Work from \"TCPA.pdf\", \"E-Sign Act.pdf\", the SLL Consent Agreement, \"Memo - Establishing a Compliant Telemarketing Text Message Campaign Targeting Seniors.pdf\" and \"MEMORANDUM - Compliance and Risk Management in Telemarketing.pdf\".\n"
+  },
+  "referenced_paths_and_files": [],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "258183ef480243f7aa6f0c7b94a1bec4ee1abe407e4cb27cf2f40a2c33a31f7a",
+    "archived_file_sha256": "258183ef480243f7aa6f0c7b94a1bec4ee1abe407e4cb27cf2f40a2c33a31f7a",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-177",
+    "a3_request_sha256": "501e0091cf17a3f6bcb5e2000af53a4a29e183f7de1eec8a1fb205a3b9595013",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

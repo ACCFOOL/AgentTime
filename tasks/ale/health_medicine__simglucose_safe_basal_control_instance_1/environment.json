@@ -1,0 +1,22 @@
+{
+  "kind": "Linux Docker adaptation",
+  "task_package_environment": {
+    "cpus": 4,
+    "memory_mb": 16384,
+    "storage_mb": 131073,
+    "gpus": 0,
+    "allow_internet": false,
+    "workdir": "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1",
+    "build_timeout_sec": 3600
+  },
+  "archived_run_environment_overrides": {
+    "override_memory_mb": 10240
+  },
+  "recorded_variant": {
+    "original_variant": "base",
+    "environment_fidelity": "official-ale-pinned-base-plus-task-dependency-preparation-not-exact-native-environment-parity"
+  },
+  "configuration_source": "Archived Codex 30-minute task metadata, re-read from the ALE experiment server on 2026-12-20",
+  "configuration_sha256": "b6cb4154688361392f910344108540bcb641a153f65ab991b9c487048741176d",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

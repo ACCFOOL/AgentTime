@@ -1,0 +1,22 @@
+{
+  "kind": "Windows QEMU VM",
+  "task_package_environment": {
+    "os": "windows",
+    "cpus": 4,
+    "memory_mb": 16384,
+    "storage_mb": 131072,
+    "gpus": 0,
+    "allow_internet": true,
+    "workdir": "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263"
+  },
+  "archived_run_environment_overrides": {
+    "override_memory_mb": 10240
+  },
+  "recorded_variant": {
+    "original_variant": "ptbxl_2263",
+    "original_snapshot": "cpu-free"
+  },
+  "configuration_source": "Archived Codex 30-minute task metadata, re-read from the ALE experiment server on 2026-12-20",
+  "configuration_sha256": "2ae76d66d29451a3f3dfcb9fea5329395e4c16e57faed15d3db4b28dbea6c595",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

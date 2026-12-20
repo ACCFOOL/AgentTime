@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-sokoban:20260615",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 10240,
+    "gpus": 0,
+    "allow_internet": false,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "e774f0949d852b300be203f01317b8a05fa01aa7438dd1cfae9b66ba2e57b665",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "4540fd88bc4660844b9e8d16e1af2d4995f3a7906d3782b10433c2d8b9ec4cc4",
+    "base_images": [
+      "python:3.11-slim"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

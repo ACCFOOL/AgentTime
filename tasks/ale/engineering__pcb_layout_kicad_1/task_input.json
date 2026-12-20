@@ -1,0 +1,31 @@
+{
+  "task_id": "ALE::engineering__pcb_layout_kicad_1",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "Mini Encabulator PCB layout",
+  "goal": "Design and route a board satisfying the specified enclosure, mounting and electrical constraints.",
+  "inputs": "The provided mini_encabulator schematic and KiCad launcher.",
+  "outputs": "mini_encabulator.kicad_pcb in the designated output directory.",
+  "execution_environment": "Windows QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are designing a KiCad PCB layout for a Mini Encabulator.\n\n## Input\n- Schematic: `E:\\agenthle\\engineering\\pcb_layout_kicad_1\\base\\input\\mini_encabulator.kicad_sch`\n- KiCad launcher: `E:\\agenthle\\engineering\\pcb_layout_kicad_1\\base\\software\\OpenKiCad.bat`\n\n## Your Task\n1. Open the schematic in KiCad and create a PCB layout from it.\n2. Import all assigned footprints from the schematic.\n3. Place all components for a compact board sized for an SN25 Polycase enclosure.\n4. Add exactly four M3 mounting holes on a 1.575 inch by 1.26 inch rectangular spacing pattern.\n5. Draw the board outline on `Edge.Cuts`.\n6. Route all electrical connections.\n7. Add GND copper zones on both `F.Cu` and `B.Cu`, fill them, and add ground stitching vias.\n8. Run KiCad DRC and resolve all errors and unconnected items.\n\n## Output\nSave the final board layout as:\n`E:\\agenthle\\engineering\\pcb_layout_kicad_1\\base\\output\\mini_encabulator.kicad_pcb`\n"
+  },
+  "referenced_paths_and_files": [
+    "E:\\agenthle\\engineering\\pcb_layout_kicad_1\\base\\input\\mini_encabulator.kicad_sch",
+    "E:\\agenthle\\engineering\\pcb_layout_kicad_1\\base\\software\\OpenKiCad.bat",
+    "E:\\agenthle\\engineering\\pcb_layout_kicad_1\\base\\output\\mini_encabulator.kicad_pcb"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "c44719b65db1fd2f19c32dac7b3646ff47834508ea2b9da2bd0bc28b643893be",
+    "archived_file_sha256": "c44719b65db1fd2f19c32dac7b3646ff47834508ea2b9da2bd0bc28b643893be",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-123",
+    "a3_request_sha256": "c087d72a6ce74695304bf6e7c62a20ac6472e46b6e3af799c6a3ec63c6d90e84",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

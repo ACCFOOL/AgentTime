@@ -1,0 +1,35 @@
+{
+  "task_id": "ALE::visual_media__human_mesh_animation_reproduction",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "Human-mesh animation reproduction",
+  "goal": "Rig and animate the provided mesh to match the reference motion.",
+  "inputs": "character.obj, character.mtl and reference.mp4.",
+  "outputs": "final.blend and exactly 60 OBJ frames, frame_0001.obj through frame_0060.obj, at 30 fps.",
+  "execution_environment": "Windows QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are a 3D artist using Blender 4.3 on a Windows VM.\n\nRig and animate the provided human mesh so it matches the motion shown in the reference video.\n\nAgent-visible inputs:\n- Mesh: `E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\input\\character.obj`\n- Material sidecar: `E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\input\\character.mtl`\n- Reference motion video: `E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\input\\reference.mp4`\n\nRequired submission:\n- Save the Blender scene to `E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\output\\submission\\final.blend`\n- Export exactly 60 OBJ frames to `E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\output\\submission\\mesh_seq`\n- Use frame names `frame_0001.obj` through `frame_0060.obj`\n\nRequirements:\n- Animate at 30 fps.\n- Export frames 1..60 inclusive.\n- Preserve the character identity, proportions, topology, and overall geometry while reproducing the motion.\n"
+  },
+  "referenced_paths_and_files": [
+    "E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\input\\character.obj",
+    "E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\input\\character.mtl",
+    "E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\input\\reference.mp4",
+    "E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\output\\submission\\final.blend",
+    "E:\\agenthle\\visual_media\\human_mesh_animation_reproduction\\base\\output\\submission\\mesh_seq",
+    "frame_0001.obj",
+    "frame_0060.obj"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "a82d960705d911c083a911ed6a8ee16757bfd5d57d4135f4227230e6071b51c8",
+    "archived_file_sha256": "a82d960705d911c083a911ed6a8ee16757bfd5d57d4135f4227230e6071b51c8",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-131",
+    "a3_request_sha256": "d02f2cc38e576ae928300500973c9a6e7f56eaaa077ced635b434cea38e2421b",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

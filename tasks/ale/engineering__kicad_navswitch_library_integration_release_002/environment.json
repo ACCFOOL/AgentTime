@@ -1,0 +1,22 @@
+{
+  "kind": "Windows QEMU VM",
+  "task_package_environment": {
+    "os": "windows",
+    "cpus": 4,
+    "memory_mb": 16384,
+    "storage_mb": 131072,
+    "gpus": 0,
+    "allow_internet": true,
+    "workdir": "E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base"
+  },
+  "archived_run_environment_overrides": {
+    "override_memory_mb": 10240
+  },
+  "recorded_variant": {
+    "original_variant": "base",
+    "original_snapshot": "cpu-free"
+  },
+  "configuration_source": "Archived Codex 30-minute task metadata, re-read from the ALE experiment server on 2026-12-20",
+  "configuration_sha256": "5b68adab4e44a78b2f40c5a4f19051fadc1716dde60ff3ad8388f26d3f087d1d",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zhongzhi660/lhtb-satellite-flood-change-detection-audit:20260709",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 8192,
+    "gpus": 0,
+    "allow_internet": true,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "22e6bfb55c14fdd95ff278094214623e204f8b30ce8ca1b7d2950a121d789f12",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "afa77d7764d1a8e9eb14e2361c500d88e75ac33ecdb1b43483aa4c74db652f5f",
+    "base_images": [
+      "python:3.11-slim"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

@@ -1,83 +1,83 @@
 task_id,collection,source,name,name_type
 LHTB::2048,LHTB,LHTB,2048 tile-merging game,descriptive label
-LHTB::alp-paper-reproduction,LHTB,LHTB,alp paper reproduction,ID-derived label
-LHTB::apex-ib244-matter,LHTB,LHTB,apex ib244 matter,ID-derived label
-LHTB::apex-investment-banking-matter,LHTB,LHTB,apex investment banking matter,ID-derived label
-LHTB::apex-law433-matter,LHTB,LHTB,apex law433 matter,ID-derived label
-LHTB::apex-management-consulting-matter,LHTB,LHTB,apex management consulting matter,ID-derived label
-LHTB::apex-openroad-ibex-signoff,LHTB,LHTB,apex openroad ibex signoff,ID-derived label
-LHTB::audio-visual-event-alignment,LHTB,LHTB,audio visual event alignment,ID-derived label
-LHTB::climate-netcdf-extreme-event-audit,LHTB,LHTB,climate netcdf extreme event audit,ID-derived label
-LHTB::commit0-multilib-tdd,LHTB,LHTB,commit0 multilib tdd,ID-derived label
-LHTB::dicom-radiology-audit,LHTB,LHTB,dicom radiology audit,ID-derived label
-LHTB::document-table-layout-reconstruction,LHTB,LHTB,document table layout reconstruction,ID-derived label
-LHTB::epa-swmm-stormwater-regression-audit,LHTB,LHTB,epa swmm stormwater regression audit,ID-derived label
-LHTB::epidemic-inverse-control-audit,LHTB,LHTB,epidemic inverse control audit,ID-derived label
-LHTB::foldseek-paper-reproduction,LHTB,LHTB,foldseek paper reproduction,ID-derived label
-LHTB::gdal-proj-raster-regression,LHTB,LHTB,gdal proj raster regression,ID-derived label
-LHTB::generals-bot-arena,LHTB,LHTB,generals bot arena,ID-derived label
-LHTB::great-expectations-audit,LHTB,LHTB,Data quality and financial reconciliation audit,descriptive label
-LHTB::materials-phase-diagram-audit,LHTB,LHTB,materials phase diagram audit,ID-derived label
-LHTB::matpower-opf-regression,LHTB,LHTB,matpower opf regression,ID-derived label
-LHTB::microscopy-cell-count-qc-audit,LHTB,LHTB,microscopy cell count qc audit,ID-derived label
-LHTB::modflow6-groundwater-regression-audit,LHTB,LHTB,modflow6 groundwater regression audit,ID-derived label
-LHTB::nbody-accel-iterative,LHTB,LHTB,nbody accel iterative,ID-derived label
-LHTB::nrel-pysam-hybrid-renewables-audit,LHTB,LHTB,nrel pysam hybrid renewables audit,ID-derived label
-LHTB::opensees-seismic-structural-regression-audit,LHTB,LHTB,opensees seismic structural regression audit,ID-derived label
-LHTB::robotics-slam-benchmark-repair,LHTB,LHTB,robotics slam benchmark repair,ID-derived label
-LHTB::rush_hour_campaign,LHTB,LHTB,rush hour campaign,ID-derived label
-LHTB::satellite-flood-change-detection-audit,LHTB,LHTB,satellite flood change detection audit,ID-derived label
-LHTB::scientific-figure-data-reconstruction,LHTB,LHTB,scientific figure data reconstruction,ID-derived label
-LHTB::snake_maze_campaign,LHTB,LHTB,snake maze campaign,ID-derived label
-LHTB::sokoban,LHTB,LHTB,sokoban,ID-derived label
-LHTB::spice-ephemeris-regression,LHTB,LHTB,spice ephemeris regression,ID-derived label
-LHTB::spot-scheduler-traces,LHTB,LHTB,spot scheduler traces,ID-derived label
-LHTB::su2-airfoil-regression,LHTB,LHTB,su2 airfoil regression,ID-derived label
-LHTB::sudoku-recovery,LHTB,LHTB,sudoku recovery,ID-derived label
-LHTB::super-mario,LHTB,LHTB,super mario,ID-derived label
-LHTB::tabular-data-feature-covshift,LHTB,LHTB,tabular data feature covshift,ID-derived label
-LHTB::unison-paper-reproduction,LHTB,LHTB,unison paper reproduction,ID-derived label
-LHTB::unknown-config-semantics,LHTB,LHTB,unknown config semantics,ID-derived label
-LHTB::vector-db-iterative-build,LHTB,LHTB,vector db iterative build,ID-derived label
-ALE::engineering__kicad_navswitch_library_integration_release_002,ALE,ALE,engineering / kicad navswitch library integration release 002,ID-derived label
-ALE::engineering__openroad_sky130_ibex_pnr_signoff,ALE,ALE,engineering / openroad sky130 ibex pnr signoff,ID-derived label
-ALE::engineering__pcb_layout_kicad_1,ALE,ALE,engineering / pcb layout kicad 1,ID-derived label
-ALE::engineering__robotics_blender_tabletop_reconstruction,ALE,ALE,Robotic tabletop scene reconstruction,descriptive label
-ALE::health_medicine__ecg_rhythm_conduction_ptbxl,ALE,ALE,health medicine / ecg rhythm conduction ptbxl,ID-derived label
-ALE::health_medicine__simglucose_safe_basal_control_instance_1,ALE,ALE,health medicine / simglucose safe basal control instance 1,ID-derived label
-ALE::physical_sciences__computational_materials_science,ALE,ALE,physical sciences / computational materials science,ID-derived label
-ALE::physical_sciences__lenacapavir_sar_table2_extraction,ALE,ALE,physical sciences / lenacapavir sar table2 extraction,ID-derived label
-ALE::physical_sciences__qm9_mmff94_forcefield_survey_1,ALE,ALE,physical sciences / qm9 mmff94 forcefield survey 1,ID-derived label
-ALE::visual_media__blender_character_reconstruction_from_multiview_01,ALE,ALE,visual media / blender character reconstruction from multiview 01,ID-derived label
-ALE::visual_media__human_mesh_animation_reproduction,ALE,ALE,visual media / human mesh animation reproduction,ID-derived label
-ALE::visual_media__uv_reproduction,ALE,ALE,visual media / uv reproduction,ID-derived label
-Domains::clinical_trial_matching_task_27,Domains,HealthAgentBench,Patient-to-trial eligibility matching — case 27,descriptive label
-Domains::clinical_trial_matching_task_75,Domains,HealthAgentBench,Patient-to-trial eligibility matching — case 75,descriptive label
-Domains::da-11-1,Domains,BiomniBench-DA,da 11 1,ID-derived label
-Domains::da-15-7,Domains,BiomniBench-DA,da 15 7,ID-derived label
-Domains::da-20-4,Domains,BiomniBench-DA,da 20 4,ID-derived label
-Domains::da-24-3,Domains,BiomniBench-DA,da 24 3,ID-derived label
-Domains::da-25-1,Domains,BiomniBench-DA,da 25 1,ID-derived label
-Domains::da-6-5,Domains,BiomniBench-DA,Multi-tissue response to endurance training,descriptive label
-Domains::drb1-education-21,Domains,DeepResearchBench,drb1 education 21,ID-derived label
-Domains::drb1-education-23,Domains,DeepResearchBench,drb1 education 23,ID-derived label
-Domains::drb1-education-24,Domains,DeepResearchBench,drb1 education 24,ID-derived label
-Domains::drb1-education-71,Domains,DeepResearchBench,drb1 education 71,ID-derived label
-Domains::drb1-education-73,Domains,DeepResearchBench,Research report on elementary English education,descriptive label
-Domains::drb1-education-74,Domains,DeepResearchBench,drb1 education 74,ID-derived label
-Domains::ehr_data_quality_task_combined,Domains,HealthAgentBench,Electronic health record quality audit,descriptive label
-Domains::lawworld417-as-02-b4b20204,Domains,APEX-Agents-Law,Artist licensing and takedown negotiation letter,descriptive label
-Domains::lawworld417-as-03-343937d4,Domains,APEX-Agents-Law,lawworld417 as 03 343937d4,ID-derived label
-Domains::task-ymtecb81-c206b308,Domains,APEX-Agents-Law,task ymtecb81 c206b308,ID-derived label
-Domains::tumor_area_selection_pathology_slide_0001,Domains,HealthAgentBench,tumor area selection pathology slide 0001,ID-derived label
-Domains::tumor_area_selection_pathology_slide_0004,Domains,HealthAgentBench,tumor area selection pathology slide 0004,ID-derived label
-Domains::tumor_area_selection_pathology_slide_0006,Domains,HealthAgentBench,tumor area selection pathology slide 0006,ID-derived label
-Domains::world421-tg-02-f7dea046,Domains,APEX-Agents-Law,world421 tg 02 f7dea046,ID-derived label
-Domains::world421-tg-03-860d1b66,Domains,APEX-Agents-Law,world421 tg 03 860d1b66,ID-derived label
-Domains::world423-js-02-28821806,Domains,APEX-Agents-Law,world423 js 02 28821806,ID-derived label
-Domains::world425-jcf-01-e1dfe9ed,Domains,APEX-Agents-Law,world425 jcf 01 e1dfe9ed,ID-derived label
-Domains::world425-jcf-03-09bdbd1a,Domains,APEX-Agents-Law,world425 jcf 03 09bdbd1a,ID-derived label
-Domains::world425-tas-01-82e745dd,Domains,APEX-Agents-Law,world425 tas 01 82e745dd,ID-derived label
-Domains::world425-tas-02-ac7e521e,Domains,APEX-Agents-Law,world425 tas 02 ac7e521e,ID-derived label
-Domains::world425-tas-05-2c185600,Domains,APEX-Agents-Law,world425 tas 05 2c185600,ID-derived label
-Domains::world431task-el-01-6ec3da62,Domains,APEX-Agents-Law,world431task el 01 6ec3da62,ID-derived label
+LHTB::alp-paper-reproduction,LHTB,LHTB,ALP floating-point compression reproduction,descriptive label
+LHTB::apex-ib244-matter,LHTB,LHTB,KSchool take-private valuation,descriptive label
+LHTB::apex-investment-banking-matter,LHTB,LHTB,Planet Fitness take-private valuation,descriptive label
+LHTB::apex-law433-matter,LHTB,LHTB,Multi-matter legal engagement,descriptive label
+LHTB::apex-management-consulting-matter,LHTB,LHTB,EV-transition and cost-savings consulting,descriptive label
+LHTB::apex-openroad-ibex-signoff,LHTB,LHTB,Ibex RTL-to-GDSII signoff closure,descriptive label
+LHTB::audio-visual-event-alignment,LHTB,LHTB,Audio-visual synchronization audit,descriptive label
+LHTB::climate-netcdf-extreme-event-audit,LHTB,LHTB,Climate extreme-event audit,descriptive label
+LHTB::commit0-multilib-tdd,LHTB,LHTB,Implement three Python libraries,descriptive label
+LHTB::dicom-radiology-audit,LHTB,LHTB,DICOM series audit,descriptive label
+LHTB::document-table-layout-reconstruction,LHTB,LHTB,Scanned-table reconstruction,descriptive label
+LHTB::epa-swmm-stormwater-regression-audit,LHTB,LHTB,SWMM stormwater regression audit,descriptive label
+LHTB::epidemic-inverse-control-audit,LHTB,LHTB,Epidemic inverse-control audit,descriptive label
+LHTB::foldseek-paper-reproduction,LHTB,LHTB,Foldseek-inspired structure-search reproduction,descriptive label
+LHTB::gdal-proj-raster-regression,LHTB,LHTB,Geospatial raster regression audit,descriptive label
+LHTB::generals-bot-arena,LHTB,LHTB,Generals-style strategy-game bot,descriptive label
+LHTB::great-expectations-audit,LHTB,LHTB,Data quality and financial reconciliation,descriptive label
+LHTB::materials-phase-diagram-audit,LHTB,LHTB,Materials phase-diagram audit,descriptive label
+LHTB::matpower-opf-regression,LHTB,LHTB,Power-flow and optimal-power-flow audit,descriptive label
+LHTB::microscopy-cell-count-qc-audit,LHTB,LHTB,Microscopy cell counting and quality control,descriptive label
+LHTB::modflow6-groundwater-regression-audit,LHTB,LHTB,MODFLOW 6 groundwater regression,descriptive label
+LHTB::nbody-accel-iterative,LHTB,LHTB,N-body acceleration optimization,descriptive label
+LHTB::nrel-pysam-hybrid-renewables-audit,LHTB,LHTB,Hybrid renewable-energy audit,descriptive label
+LHTB::opensees-seismic-structural-regression-audit,LHTB,LHTB,Seismic structural regression audit,descriptive label
+LHTB::robotics-slam-benchmark-repair,LHTB,LHTB,SLAM benchmark repair,descriptive label
+LHTB::rush_hour_campaign,LHTB,LHTB,Rush Hour puzzle campaign,descriptive label
+LHTB::satellite-flood-change-detection-audit,LHTB,LHTB,Satellite flood-change detection,descriptive label
+LHTB::scientific-figure-data-reconstruction,LHTB,LHTB,Scientific figure data reconstruction,descriptive label
+LHTB::snake_maze_campaign,LHTB,LHTB,Deterministic Snake campaign,descriptive label
+LHTB::sokoban,LHTB,LHTB,Sokoban level campaign,descriptive label
+LHTB::spice-ephemeris-regression,LHTB,LHTB,SPICE ephemeris and visibility audit,descriptive label
+LHTB::spot-scheduler-traces,LHTB,LHTB,Spot-instance scheduling policy,descriptive label
+LHTB::su2-airfoil-regression,LHTB,LHTB,SU2 airfoil regression reproduction,descriptive label
+LHTB::sudoku-recovery,LHTB,LHTB,Corrupted Sudoku recovery,descriptive label
+LHTB::super-mario,LHTB,LHTB,Super Mario live play,descriptive label
+LHTB::tabular-data-feature-covshift,LHTB,LHTB,Sparse inverse problem under covariate shift,descriptive label
+LHTB::unison-paper-reproduction,LHTB,LHTB,UNISON-inspired simulation reproduction,descriptive label
+LHTB::unknown-config-semantics,LHTB,LHTB,Configuration normalization repair,descriptive label
+LHTB::vector-db-iterative-build,LHTB,LHTB,Vector database iterative build,descriptive label
+ALE::engineering__kicad_navswitch_library_integration_release_002,ALE,ALE,KiCad navigation-switch project repair,descriptive label
+ALE::engineering__openroad_sky130_ibex_pnr_signoff,ALE,ALE,OpenROAD ibex physical-design signoff,descriptive label
+ALE::engineering__pcb_layout_kicad_1,ALE,ALE,Mini Encabulator PCB layout,descriptive label
+ALE::engineering__robotics_blender_tabletop_reconstruction,ALE,ALE,Robotic tabletop reconstruction,descriptive label
+ALE::health_medicine__ecg_rhythm_conduction_ptbxl,ALE,ALE,ECG rhythm and conduction classification,descriptive label
+ALE::health_medicine__simglucose_safe_basal_control_instance_1,ALE,ALE,SimGlucose basal controller,descriptive label
+ALE::physical_sciences__computational_materials_science,ALE,ALE,Silicon GW band-gap calculation,descriptive label
+ALE::physical_sciences__lenacapavir_sar_table2_extraction,ALE,ALE,Lenacapavir SAR table extraction,descriptive label
+ALE::physical_sciences__qm9_mmff94_forcefield_survey_1,ALE,ALE,QM9 force-field failure survey,descriptive label
+ALE::visual_media__blender_character_reconstruction_from_multiview_01,ALE,ALE,Multiview character reconstruction,descriptive label
+ALE::visual_media__human_mesh_animation_reproduction,ALE,ALE,Human-mesh animation reproduction,descriptive label
+ALE::visual_media__uv_reproduction,ALE,ALE,UV and textured-material reproduction,descriptive label
+Domains::clinical_trial_matching_task_27,Domains,HealthAgentBench,Patient-to-trial eligibility — case 27,descriptive label
+Domains::clinical_trial_matching_task_75,Domains,HealthAgentBench,Patient-to-trial eligibility — case 75,descriptive label
+Domains::da-11-1,Domains,BiomniBench-DA,Celiac-disease cell communication,descriptive label
+Domains::da-15-7,Domains,BiomniBench-DA,ALS progression biomarkers,descriptive label
+Domains::da-20-4,Domains,BiomniBench-DA,Cell-type-specific drug responses,descriptive label
+Domains::da-24-3,Domains,BiomniBench-DA,Shared genetic factors across metabolites,descriptive label
+Domains::da-25-1,Domains,BiomniBench-DA,Prostate-cancer mutation analysis,descriptive label
+Domains::da-6-5,Domains,BiomniBench-DA,Cross-tissue endurance-training responses,descriptive label
+Domains::drb1-education-21,Domains,DeepResearchBench,AI applications and talent development in education,descriptive label
+Domains::drb1-education-23,Domains,DeepResearchBench,Award-winning university teaching courses,descriptive label
+Domains::drb1-education-24,Domains,DeepResearchBench,Classroom participation for autistic students,descriptive label
+Domains::drb1-education-71,Domains,DeepResearchBench,Generative AI in K–12 classrooms,descriptive label
+Domains::drb1-education-73,Domains,DeepResearchBench,Holistic elementary English education,descriptive label
+Domains::drb1-education-74,Domains,DeepResearchBench,Multimodal sports tutoring systems,descriptive label
+Domains::ehr_data_quality_task_combined,Domains,HealthAgentBench,EHR data-quality audit,descriptive label
+Domains::lawworld417-as-02-b4b20204,Domains,APEX-Agents-Law,Artist licensing and takedown negotiation,descriptive label
+Domains::lawworld417-as-03-343937d4,Domains,APEX-Agents-Law,Exclusive-content contract amendment,descriptive label
+Domains::task-ymtecb81-c206b308,Domains,APEX-Agents-Law,Supply-contract and secured-financing comparison,descriptive label
+Domains::tumor_area_selection_pathology_slide_0001,Domains,HealthAgentBench,Tumor-region selection — slide 0001,descriptive label
+Domains::tumor_area_selection_pathology_slide_0004,Domains,HealthAgentBench,Tumor-region selection — slide 0004,descriptive label
+Domains::tumor_area_selection_pathology_slide_0006,Domains,HealthAgentBench,Tumor-region selection — slide 0006,descriptive label
+Domains::world421-tg-02-f7dea046,Domains,APEX-Agents-Law,Telemarketing and notice compliance,descriptive label
+Domains::world421-tg-03-860d1b66,Domains,APEX-Agents-Law,Complaint-protocol regulatory response,descriptive label
+Domains::world423-js-02-28821806,Domains,APEX-Agents-Law,Colorado incident-notification analysis,descriptive label
+Domains::world425-jcf-01-e1dfe9ed,Domains,APEX-Agents-Law,Acquisition agreement tax protections,descriptive label
+Domains::world425-jcf-03-09bdbd1a,Domains,APEX-Agents-Law,S-election corrective relief memo,descriptive label
+Domains::world425-tas-01-82e745dd,Domains,APEX-Agents-Law,S-corporation diligence indemnities,descriptive label
+Domains::world425-tas-02-ac7e521e,Domains,APEX-Agents-Law,Late S-election diligence memo,descriptive label
+Domains::world425-tas-05-2c185600,Domains,APEX-Agents-Law,Seller representations and warranties,descriptive label
+Domains::world431task-el-01-6ec3da62,Domains,APEX-Agents-Law,Corrected estoppel certificate,descriptive label

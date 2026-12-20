@@ -9,8 +9,9 @@
 | Fixed-budget command-line entry point | Included; requires a separately supplied task package and model configuration |
 | Harbor runtime with time-budget integration | Included |
 | Qwen, DeepSeek, ALE, and domain adapters | Source snapshots included; deployment-specific dependencies required |
-| Task catalog | All 82 task identifiers and display names included |
-| Task descriptions | Six task descriptions and a budget-change description included |
+| Task catalog | All 82 task pages with original instructions, input/output specifications and environment records |
+| Task descriptions | Full requirements for all 82 tasks, checked against historical A3 TASK descriptions; six introductory examples retained |
+| Environment documentation | Detailed host/container/VM/world architecture, per-task configuration extracts, 40 LHTB recipes and two domain base recipes |
 | Agent instructions | Manuscript templates, Instruction Without Planning, and recorded deployment variants included |
 | Trajectory examples | Four short excerpts; complete recorded tool-call sequences for three T3: Budget Change cases |
 | Full task assets and reference materials | Not included |
@@ -31,6 +32,7 @@ Private deployment paths have been replaced with `/srv/agenttime` and `/srv/agen
 | Core imports | Harbor job runner, configuration schema, and budget helper in the existing experiment environment |
 | Offline entry-point tests | Configuration creation, schema validation, overwrite refusal, missing-task rejection, and fixed-budget restrictions |
 | Task catalog | 82 unique identifiers; 40 LHTB, 12 ALE, and 30 domain tasks |
+| Task provenance | 82 archived instruction texts matched to historical A3 TASK descriptions; per-task source/configuration hashes |
 | Example provenance | Source hashes, retained record IDs, messages, timestamps, budget readings, exhaustive call/return pairing, and native-event coverage for the three T3 cases |
 | Publication contents | Credential patterns, private host identifiers, and unintended result/data files |
 

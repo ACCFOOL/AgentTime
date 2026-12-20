@@ -1,0 +1,22 @@
+{
+  "kind": "Linux QEMU VM",
+  "task_package_environment": {
+    "os": "linux",
+    "cpus": 4,
+    "memory_mb": 16384,
+    "storage_mb": 131072,
+    "gpus": 0,
+    "allow_internet": true,
+    "workdir": "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base"
+  },
+  "archived_run_environment_overrides": {
+    "override_memory_mb": 10240
+  },
+  "recorded_variant": {
+    "original_variant": "base",
+    "original_snapshot": "cpu-free-ubuntu"
+  },
+  "configuration_source": "Archived Codex 30-minute task metadata, re-read from the ALE experiment server on 2026-12-20",
+  "configuration_sha256": "f5f8ad95daebb512d1430f05e26814472cc14eaf16ab13939df3b524d59aff28",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

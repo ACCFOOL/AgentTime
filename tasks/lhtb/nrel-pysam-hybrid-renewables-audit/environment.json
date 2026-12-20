@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-nrel-pysam-hybrid-renewables-audit:20260615",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 8192,
+    "gpus": 0,
+    "allow_internet": true,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "af4bedf9b3c92e75e92b6699d64394e0ee946c6a01a0300ccd73342e55b8c6ad",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "5e00f5999e6dceb82e218f41d5c5d23ba8610dca57ee76dd90d0974e2a61741e",
+    "base_images": [
+      "zli12321/lhtb-fastapi-version-migration:20260615"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

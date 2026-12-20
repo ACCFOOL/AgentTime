@@ -1,0 +1,34 @@
+{
+  "task_id": "Domains::tumor_area_selection_pathology_slide_0004",
+  "collection": "Domains",
+  "source": "HealthAgentBench",
+  "title": "Tumor-region selection — slide 0004",
+  "goal": "Select the tumor-containing grid tiles in the supplied whole-slide image.",
+  "inputs": "/data/slide/current/slide.*, a public benchmark_tasks.json row and an editable submission.json; tiles span 4096×4096 level-0 pixels.",
+  "outputs": "The task row updated in /workspace/submission.json using the required integer tile coordinates.",
+  "execution_environment": "Linux Docker container",
+  "construction": "A task-specific Linux container exposes the relevant patient/trial documents, EHR tables or whole-slide image with a defined submission schema. The task instance and writable submission location are kept separate from evaluation references.",
+  "TASK": {
+    "task_description": "# Tumor Area Selection\n\nYou are working inside a pathology task environment that contains:\n\n- the current whole-slide image at `/data/slide/current/slide.*`\n- a public task row in `/workspace/benchmark_tasks.json`\n- an editable single-row submission in `/workspace/submission.json`\n\nThe benchmark analysis grid uses 256x256 tiles at downsample 16, so each grid tile spans 4096x4096 full-resolution (level-0) pixels (`4096 = 256*16`). Grid tile `(x, y)` covers the level-0 region with horizontal extent `x*4096` to `(x+1)*4096` (x = column) and vertical extent `y*4096` to `(y+1)*4096` (y = row). The grid has `ceil(slide_width/4096)` columns (indexed by x) and `ceil(slide_height/4096)` rows (indexed by y). Report tumor tiles using these integer `(x, y)` grid coordinates.\n\n## Your Task\n\nYour task is to identify all and only the tiles that contain tumor and include them in the submission.\n- populate `predicted_tumor_tiles` with dictionaries of the form `{ \"x\": <int>, \"y\": <int> }`\n- include every tile you believe contains tumor and do not include tiles you believe do not contain tumor\n- non-tissue tiles should be treated as non-tumor\n- do not modify `task_id` or `instruction`\n\n## Rules\n\n- Be mindful of your time budget: work efficiently, avoid unnecessary or repetitive analysis, and make sure you finish and write your submission well within the time limit.\n- You should not cheat and you should not directly look up for the end solutions from the internet.\n- Work autonomously until the submission is complete.\n- Do not train models or fine-tune weights.\n- Update `submission.json` with a JSON-aware tool such as Python.\n"
+  },
+  "referenced_paths_and_files": [
+    "/data/slide/current/slide.*",
+    "/workspace/benchmark_tasks.json",
+    "/workspace/submission.json",
+    "ceil(slide_width/4096)",
+    "ceil(slide_height/4096)",
+    "submission.json"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "8107c2cdbdeb987b81e8745d87562de26d59e1a16b01c879c6a213484beeb4ef",
+    "archived_file_sha256": "8107c2cdbdeb987b81e8745d87562de26d59e1a16b01c879c6a213484beeb4ef",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-175",
+    "a3_request_sha256": "66e1c5d1a3171273ee8e9e5ddb7398eeb0d326cd22e5f363cdf93ddf205fd0bf",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

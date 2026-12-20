@@ -1,0 +1,33 @@
+{
+  "task_id": "ALE::visual_media__uv_reproduction",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "UV and textured-material reproduction",
+  "goal": "Reproduce UV placement and the reference textured appearance.",
+  "inputs": "singing_raw.obj and reference renders; no input material sidecar.",
+  "outputs": "singing.obj, material.mtl and all referenced textures under submission/textures.",
+  "execution_environment": "Windows QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are a 3D artist using Blender.\n\nYour task is to reproduce the UV unwrap and textured material appearance of the provided model.\n\nOfficial input:\n- White model OBJ: `E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\input\\singing_raw.obj`\n- Optional input material sidecar: `None`\n- Reference renders: `E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\input\\reference_images`\n\nRequired submission:\n- `E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\output\\submission\\singing.obj`\n- `E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\output\\submission\\material.mtl`\n- textures referenced by your material under `E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\output\\submission\\textures`\n"
+  },
+  "referenced_paths_and_files": [
+    "E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\input\\singing_raw.obj",
+    "E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\input\\reference_images",
+    "E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\output\\submission\\singing.obj",
+    "E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\output\\submission\\material.mtl",
+    "E:\\agenthle\\visual_media\\uv_reproduction\\uv_reproduction_anime_singing_girl\\output\\submission\\textures"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "9e367300a445f1aa08912115059f082c7297d3c903033e81bd118320f7554980",
+    "archived_file_sha256": "9e367300a445f1aa08912115059f082c7297d3c903033e81bd118320f7554980",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-132",
+    "a3_request_sha256": "47d689fad8b7de85c5bc92aac8988b39fe9c850dd38615eb27cb13094ac82a2b",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-scientific-figure-data-reconstruction:20260729",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 8192,
+    "gpus": 0,
+    "allow_internet": true,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "0ac02995d9cb8c0a58e7799cdc3f9c892a3f305cf70c519ce13d8d7172b0ebdd",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "a2f95eb5b2255973b9877254ba32c446f71d3cca2466e0e97b7b116420d3957d",
+    "base_images": [
+      "python:3.11-slim"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

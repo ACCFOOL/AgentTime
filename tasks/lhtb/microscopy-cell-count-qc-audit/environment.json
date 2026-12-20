@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zhongzhi660/lhtb-microscopy-cell-count-qc-audit:20260709",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 8192,
+    "gpus": 0,
+    "allow_internet": true,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "a7c3615433f5c46dbf95843636902303c564561ee12cc7a8e698e782aaa9c836",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "07b565568a6635a1fcf098b4a0ecbf58eb05d4e4a7c7b821637049ec996f48ce",
+    "base_images": [
+      "python:3.11-slim"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

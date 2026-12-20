@@ -1,0 +1,40 @@
+{
+  "task_id": "ALE::engineering__openroad_sky130_ibex_pnr_signoff",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "OpenROAD ibex physical-design signoff",
+  "goal": "Complete RTL-to-GDSII signoff closure using the staged flow.",
+  "inputs": "A task brief, starter project and prepare_workspace.sh for ibex on sky130hd.",
+  "outputs": "The required output flow tree, JOURNAL.md and completed-pass evidence.",
+  "execution_environment": "Linux QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are working on Linux on an RTL-to-GDSII signoff-closure task for lowRISC ibex on sky130hd.\n\n## Task Root\n- `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base`\n\n## Visible Inputs\n- Task brief: `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/input/task_instructions.md`\n- Starter tree: `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project`\n- Workspace helper: `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/software/prepare_workspace.sh`\n\n## What You Should Do\n1. Read `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/input/task_instructions.md`.\n2. Create a writable workspace by running:\n   `bash /media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/software/prepare_workspace.sh`\n3. Work only inside `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/workspace`.\n4. Tune only the allowed files described in the staged task brief.\n5. When finished, copy the required deliverables into `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output`.\n\n## Final Deliverables\n- `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/config.mk`\n- `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/JOURNAL.md`\n- `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/flow/logs/sky130hd/ibex/base/config.mk.pass*` if any completed pass exists\n- `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/flow/logs/sky130hd/ibex/base/pass*.stamp` if any completed pass exists\n\nDo not modify files under `/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/input`.\n"
+  },
+  "referenced_paths_and_files": [
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/input/task_instructions.md",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/software/prepare_workspace.sh",
+    "bash /media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/software/prepare_workspace.sh",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/workspace",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/config.mk",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/JOURNAL.md",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/flow/logs/sky130hd/ibex/base/config.mk.pass*",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/output/flow/logs/sky130hd/ibex/base/pass*.stamp",
+    "/media/user/data/agenthle/engineering/openroad_sky130_ibex_pnr_signoff/base/input"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "24536be91b65451021faa62d62c889753f343e132f6e0a9ec6d598d32e505961",
+    "archived_file_sha256": "24536be91b65451021faa62d62c889753f343e132f6e0a9ec6d598d32e505961",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-122",
+    "a3_request_sha256": "b58ce0e5d77feef4f06e5a75e59eff0c63f805b8d1c36c363a8c875b10a7e5bf",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

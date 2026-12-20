@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-super-mario:20260615",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 10240,
+    "gpus": 0,
+    "allow_internet": true,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "68166c8d998f865ffb318b9b796640f961c5085ef3b1b37cdc68550a46b7a61d",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "ee73f2cf22528eecb152c75f898f7a9e6b24ce2413159c6b54dd69dc8c029351",
+    "base_images": [
+      "--platform=linux/amd64 python:3.10-slim"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

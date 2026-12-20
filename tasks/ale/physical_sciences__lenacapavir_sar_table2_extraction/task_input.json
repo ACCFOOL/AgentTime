@@ -1,0 +1,33 @@
+{
+  "task_id": "ALE::physical_sciences__lenacapavir_sar_table2_extraction",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "Lenacapavir SAR table extraction",
+  "goal": "Extract every Table 2 compound and reconstruct its full-molecule SMILES.",
+  "inputs": "A staged manuscript PDF plus PDF/editor/Python launchers.",
+  "outputs": "A CSV with exactly Ligand_ID, SMILES and EC50_MT4, one row per compound.",
+  "execution_environment": "Windows QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are a medicinal chemistry researcher extracting one SAR table from a staged paper PDF.\n\n## Your Task\nUse the provided manuscript PDF to extract every compound in **Table 2** and reconstruct a full-molecule SMILES string for each row.\n\n## Input Files\n- Manuscript PDF: `E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\input\\source_paper.pdf`\n\n## Software\n- PDF/browser shortcut: `E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\software\\Microsoft Edge.lnk`\n- Editor shortcut: `E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\software\\Visual Studio Code.lnk`\n- Python helper: `E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\software\\python.bat`\n\n## What You Must Do\n1. Open `E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\input\\source_paper.pdf`\n2. Go to Table 2, titled `SAR for R1 Analogs`\n3. Use the scaffold shown above the table together with each row's R1 drawing\n4. Reconstruct the full molecule for every compound row in Table 2\n5. Save one CSV exactly to:\n   `E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\output\\submission.csv`\n\n## Output Requirements\n- The file must be CSV\n- The columns must be exactly:\n  `Ligand_ID,SMILES,EC50_MT4`\n- Include one row for every compound listed in Table 2\n- `SMILES` must describe the full molecule, not only the R1 fragment\n- `EC50_MT4` should be the nM value reported in the table\n- Do not save extra files\n\n## Important Constraints\n- Use the staged paper PDF as your source of truth\n- Do not rely on web search or external answer sources\n"
+  },
+  "referenced_paths_and_files": [
+    "E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\input\\source_paper.pdf",
+    "E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\software\\Microsoft Edge.lnk",
+    "E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\software\\Visual Studio Code.lnk",
+    "E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\software\\python.bat",
+    "E:\\agenthle\\physical_sciences\\lenacapavir_sar_table2_extraction\\table2\\output\\submission.csv"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "fa0aa5e472ddd2472d3b271f7c88e029f03ecada3a170e00b1f1578ae2c65a51",
+    "archived_file_sha256": "fa0aa5e472ddd2472d3b271f7c88e029f03ecada3a170e00b1f1578ae2c65a51",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-128",
+    "a3_request_sha256": "2ea25a3c61b149b5bc344052a9b717622b55a0e81735031bdfdbc0fc69ee1bd6",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

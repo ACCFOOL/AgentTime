@@ -1,0 +1,37 @@
+{
+  "task_id": "ALE::health_medicine__ecg_rhythm_conduction_ptbxl",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "ECG rhythm and conduction classification",
+  "goal": "Produce multilabel rhythm/conduction predictions for the staged ECG slice.",
+  "inputs": "2,263 anonymized WFDB records, record_ids.csv, label_codebook.csv and template_output.csv.",
+  "outputs": "A prediction CSV using the required IDs, columns and binary label values.",
+  "execution_environment": "Windows QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are a computational precision health researcher working on staged ECG waveform data.\n\n## Variant\n`ptbxl_2263`: Single PTB-XL-derived rhythm/conduction benchmark slice with 2,263 anonymized ECG records.\n\n## Your Task\nBuild a multilabel classifier for rhythm and conduction findings from the staged WFDB ECG records.\n\n## Input Files\n- WFDB records directory: `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\records`\n- Required ECG ID list: `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\record_ids.csv`\n- Label glossary: `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\label_codebook.csv`\n- Output template: `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\template_output.csv`\n\n## Software\n- Task-local command prompt helper: `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\software\\open_input_cmd.bat`\n- Baseline package installer: `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\software\\install_baseline_python_packages.bat`\n- You may use the system `python` on the VM and install additional open-source Python packages if needed\n\n## What You Must Do\n1. Read the staged ECG records from `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\records`.\n2. Use `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\record_ids.csv` as the exact required output row set.\n3. Train or fit any CPU-feasible multilabel workflow you judge appropriate.\n4. Write one CSV exactly to:\n   `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\output\\predictions.csv`\n\n## Output Requirements\n- The file must be named exactly `predictions.csv`\n- The columns must be exactly:\n  `ecg_id, SR, STACH, SBRAD, SARRH, AFIB, AFLT, PACE, CLBBB, CRBBB, LAFB, 1AVB, IRBBB, NORM`\n- Include exactly the ECG IDs from `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\record_ids.csv`\n- Every label value must be binary: `0` or `1`\n- Do not save extra files into `E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\output`\n\n## Important Constraints\n- Treat this as a multilabel problem; labels are not guaranteed to be mutually exclusive\n- Use the staged task files as the source of truth for row set and schema\n"
+  },
+  "referenced_paths_and_files": [
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\records",
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\record_ids.csv",
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\label_codebook.csv",
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\input\\template_output.csv",
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\software\\open_input_cmd.bat",
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\software\\install_baseline_python_packages.bat",
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\output\\predictions.csv",
+    "predictions.csv",
+    "E:\\agenthle\\health_medicine\\ecg_rhythm_conduction_ptbxl\\ptbxl_2263\\output"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "461f593296d30eaf35c5a7e294fa13f46c80d0fdf9672a277d10d5a8c9bd23de",
+    "archived_file_sha256": "461f593296d30eaf35c5a7e294fa13f46c80d0fdf9672a277d10d5a8c9bd23de",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-125",
+    "a3_request_sha256": "ebfe095d695be5581b3f13171837941675dd95f6d0a6bf2a708208202fc4195d",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

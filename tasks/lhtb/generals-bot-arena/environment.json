@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-generals-bot-arena:20260615",
+    "cpus": 4,
+    "memory_mb": 4096,
+    "storage_mb": 4096,
+    "gpus": 0,
+    "allow_internet": false,
+    "build_timeout_sec": 600.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "5070afc3b4461f22acb342a0c3fbb782e02f7c0c1d1cc43a5d9221ff4ad0637d",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "4ae052e8bb787181f78e44db169b19510c14f86baca284b3d929050b6bf487e7",
+    "base_images": [
+      "python:3.11-slim"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

@@ -1,143 +1,160 @@
 # Task Catalog
 
-[← README](../README.md) · [Task Descriptions](../docs/task-examples.md) · [CSV Catalog](catalog.csv)
+[← AgentTime](../README.md) · [Execution environments](../docs/environments.md) · [Task construction](../docs/task-construction.md)
 
-AgentTime comprises 82 selected tasks. The tables below list their archival identifiers and display names; [catalog.csv](catalog.csv) provides the same inventory in a machine-readable format.
+AgentTime contains **82 tasks from six sources**. Every task now has a page describing its goal, inputs, required output, execution environment and construction, plus the complete archived task instruction. All 82 instructions were checked against the task descriptions used in A3 evaluation.
 
-## Composition
+## Browse by Source
 
-| Collection | Source | Tasks |
-| :--- | :--- | ---: |
-| LHTB | Long-Horizon Terminal-Bench | 40 |
-| ALE | Agents' Last Exam | 12 |
-| Domains | BiomniBench-DA | 6 |
-| Domains | HealthAgentBench | 6 |
-| Domains | APEX-Agents (law) | 12 |
-| Domains | DeepResearchBench | 6 |
-| **Total** | | **82** |
+| Source | Tasks | Task types |
+| :--- | ---: | :--- |
+| [LHTB](#lhtb) | 40 | Software/scientific audits, reproductions, staged engagements and interactive games |
+| [ALE](#ale) | 12 | Engineering, scientific analysis and visual reconstruction |
+| [BiomniBench-DA](#biomni) | 6 | Analysis of supplied molecular and clinical research data |
+| [HealthAgentBench](#health) | 6 | Trial matching, EHR quality and pathology image selection |
+| [APEX-Agents (law)](#law) | 12 | Document-grounded analysis, drafting and editing |
+| [DeepResearchBench](#research) | 6 | Source-supported education research reports |
 
-`LHTB`, `ALE`, and `Domains` are storage collections. `Domains` groups four task sources and is not an additional benchmark source.
+For a quick example, open [data reconciliation](lhtb/great-expectations-audit/README.md), [tabletop reconstruction](ale/engineering__robotics_blender_tabletop_reconstruction/README.md), or [cross-tissue analysis](domains/da-6-5/README.md). Each page separates a concise overview from the full requirements.
 
-## Catalog Schema
+A [searchable HTML catalog](index.html) is available for local viewing. Machine-readable versions are [catalog.csv](catalog.csv) and [catalog.json](catalog.json). Original task text is preserved, including the three Chinese research questions; their overview descriptions are in English.
 
-| Column | Description |
+<a id="lhtb"></a>
+
+## Long-Horizon Terminal-Bench (LHTB)
+
+| Task | What the agent must do |
 | :--- | :--- |
-| `task_id` | Unique identifier, prefixed with its storage collection |
-| `collection` | Storage collection: `LHTB`, `ALE`, or `Domains` |
-| `source` | Source benchmark |
-| `name` | Human-readable display label |
-| `name_type` | Whether the label is descriptive or derived from the task ID |
+| [2048 tile-merging game](lhtb/2048/README.md) | Play the live game to build the largest tile possible. |
+| [ALP floating-point compression reproduction](lhtb/alp-paper-reproduction/README.md) | Implement and evaluate an adaptive lossless compressor on the supplied floating-point datasets. |
+| [KSchool take-private valuation](lhtb/apex-ib244-matter/README.md) | Complete 38 dependent LBO, DCF and comparable-company valuation stages. |
+| [Planet Fitness take-private valuation](lhtb/apex-investment-banking-matter/README.md) | Complete 19 dependent investment-banking analysis stages. |
+| [Multi-matter legal engagement](lhtb/apex-law433-matter/README.md) | Complete 70 stages across four legal matters. |
+| [EV-transition and cost-savings consulting](lhtb/apex-management-consulting-matter/README.md) | Complete 33 dependent stages across two consulting engagements. |
+| [Ibex RTL-to-GDSII signoff closure](lhtb/apex-openroad-ibex-signoff/README.md) | Iteratively close physical-design signoff for ibex_core on sky130hd. |
+| [Audio-visual synchronization audit](lhtb/audio-visual-event-alignment/README.md) | Repair an audit pipeline that aligns video and separate audio events. |
+| [Climate extreme-event audit](lhtb/climate-netcdf-extreme-event-audit/README.md) | Repair units, calendars, thresholds, spell detection and area weighting in the audit pipeline. |
+| [Implement three Python libraries](lhtb/commit0-multilib-tdd/README.md) | Develop tests and restore the removed function bodies in three libraries. |
+| [DICOM series audit](lhtb/dicom-radiology-audit/README.md) | Implement image-series checks and quantitative radiology audit outputs. |
+| [Scanned-table reconstruction](lhtb/document-table-layout-reconstruction/README.md) | Repair a pipeline that reconstructs tables from document images and noisy OCR. |
+| [SWMM stormwater regression audit](lhtb/epa-swmm-stormwater-regression-audit/README.md) | Run official SWMM models and audit the resulting stormwater simulations. |
+| [Epidemic inverse-control audit](lhtb/epidemic-inverse-control-audit/README.md) | Fit epidemic dynamics, reconstruct states, forecast and select a feasible intervention. |
+| [Foldseek-inspired structure-search reproduction](lhtb/foldseek-paper-reproduction/README.md) | Implement a self-contained structure-search experiment using the supplied specification. |
+| [Geospatial raster regression audit](lhtb/gdal-proj-raster-regression/README.md) | Use GDAL/PROJ APIs to audit raster and coordinate-transform behavior. |
+| [Generals-style strategy-game bot](lhtb/generals-bot-arena/README.md) | Improve a bot by playing increasingly difficult opponents. |
+| [Data quality and financial reconciliation](lhtb/great-expectations-audit/README.md) | Clean and validate four tables, quarantine errors and reconcile financial records. |
+| [Materials phase-diagram audit](lhtb/materials-phase-diagram-audit/README.md) | Repair scientific calculations in an alloy-screening pipeline. |
+| [Power-flow and optimal-power-flow audit](lhtb/matpower-opf-regression/README.md) | Run AC power flow, DC OPF and AC OPF and audit their constraints. |
+| [Microscopy cell counting and quality control](lhtb/microscopy-cell-count-qc-audit/README.md) | Repair cell detection, counting and image-quality checks. |
+| [MODFLOW 6 groundwater regression](lhtb/modflow6-groundwater-regression-audit/README.md) | Run official MODFLOW simulations and audit their results. |
+| [N-body acceleration optimization](lhtb/nbody-accel-iterative/README.md) | Improve a gravitational simulator while retaining agreement with an exact reference. |
+| [Hybrid renewable-energy audit](lhtb/nrel-pysam-hybrid-renewables-audit/README.md) | Use PySAM PV production and audit a battery/grid dispatch calculation. |
+| [Seismic structural regression audit](lhtb/opensees-seismic-structural-regression-audit/README.md) | Build nonlinear shear-building models and audit official OpenSeesPy analyses. |
+| [SLAM benchmark repair](lhtb/robotics-slam-benchmark-repair/README.md) | Repair pose composition, residuals, robust weighting and trajectory metrics. |
+| [Rush Hour puzzle campaign](lhtb/rush_hour_campaign/README.md) | Solve successive boards by manual play under the task's restrictions. |
+| [Satellite flood-change detection](lhtb/satellite-flood-change-detection-audit/README.md) | Repair a pipeline that identifies new flooding between paired images. |
+| [Scientific figure data reconstruction](lhtb/scientific-figure-data-reconstruction/README.md) | Recover numerical plotted data from scientific figures. |
+| [Deterministic Snake campaign](lhtb/snake_maze_campaign/README.md) | Play a 17×15 Snake variant through the live command interface. |
+| [Sokoban level campaign](lhtb/sokoban/README.md) | Solve as many progressively harder Sokoban levels as possible. |
+| [SPICE ephemeris and visibility audit](lhtb/spice-ephemeris-regression/README.md) | Use NAIF SPICE to compute and audit ephemeris and visibility quantities. |
+| [Spot-instance scheduling policy](lhtb/spot-scheduler-traces/README.md) | Implement a scheduling policy that completes a compute job within its deadline at low cost. |
+| [SU2 airfoil regression reproduction](lhtb/su2-airfoil-regression/README.md) | Reproduce a specified subset of official SU2 regression checks. |
+| [Corrupted Sudoku recovery](lhtb/sudoku-recovery/README.md) | Recover and solve seven progressively harder corrupted Sudoku puzzles. |
+| [Super Mario live play](lhtb/super-mario/README.md) | Advance through successive Super Mario Bros levels through tool actions. |
+| [Sparse inverse problem under covariate shift](lhtb/tabular-data-feature-covshift/README.md) | Predict sparse signals from observations and improve robustness across shifted settings. |
+| [UNISON-inspired simulation reproduction](lhtb/unison-paper-reproduction/README.md) | Reproduce a calibrated parallel discrete-event network-simulation experiment. |
+| [Configuration normalization repair](lhtb/unknown-config-semantics/README.md) | Recover an undocumented format and repair its normalization engine through stages A–E. |
+| [Vector database iterative build](lhtb/vector-db-iterative-build/README.md) | Implement and iteratively improve the task's vector database. |
 
-Display labels support navigation and are not necessarily official upstream task titles. Use `task_id` when matching records. Task assets, reference answers, grader fixtures, and experimental scores are not included in this catalog.
+[Back to source overview](#browse-by-source)
 
-## LHTB
+<a id="ale"></a>
 
-| Task ID | Name |
-|---|---|
-| `LHTB::2048` | 2048 tile-merging game |
-| `LHTB::alp-paper-reproduction` | alp paper reproduction |
-| `LHTB::apex-ib244-matter` | apex ib244 matter |
-| `LHTB::apex-investment-banking-matter` | apex investment banking matter |
-| `LHTB::apex-law433-matter` | apex law433 matter |
-| `LHTB::apex-management-consulting-matter` | apex management consulting matter |
-| `LHTB::apex-openroad-ibex-signoff` | apex openroad ibex signoff |
-| `LHTB::audio-visual-event-alignment` | audio visual event alignment |
-| `LHTB::climate-netcdf-extreme-event-audit` | climate netcdf extreme event audit |
-| `LHTB::commit0-multilib-tdd` | commit0 multilib tdd |
-| `LHTB::dicom-radiology-audit` | dicom radiology audit |
-| `LHTB::document-table-layout-reconstruction` | document table layout reconstruction |
-| `LHTB::epa-swmm-stormwater-regression-audit` | epa swmm stormwater regression audit |
-| `LHTB::epidemic-inverse-control-audit` | epidemic inverse control audit |
-| `LHTB::foldseek-paper-reproduction` | foldseek paper reproduction |
-| `LHTB::gdal-proj-raster-regression` | gdal proj raster regression |
-| `LHTB::generals-bot-arena` | generals bot arena |
-| `LHTB::great-expectations-audit` | Data quality and financial reconciliation audit |
-| `LHTB::materials-phase-diagram-audit` | materials phase diagram audit |
-| `LHTB::matpower-opf-regression` | matpower opf regression |
-| `LHTB::microscopy-cell-count-qc-audit` | microscopy cell count qc audit |
-| `LHTB::modflow6-groundwater-regression-audit` | modflow6 groundwater regression audit |
-| `LHTB::nbody-accel-iterative` | nbody accel iterative |
-| `LHTB::nrel-pysam-hybrid-renewables-audit` | nrel pysam hybrid renewables audit |
-| `LHTB::opensees-seismic-structural-regression-audit` | opensees seismic structural regression audit |
-| `LHTB::robotics-slam-benchmark-repair` | robotics slam benchmark repair |
-| `LHTB::rush_hour_campaign` | rush hour campaign |
-| `LHTB::satellite-flood-change-detection-audit` | satellite flood change detection audit |
-| `LHTB::scientific-figure-data-reconstruction` | scientific figure data reconstruction |
-| `LHTB::snake_maze_campaign` | snake maze campaign |
-| `LHTB::sokoban` | sokoban |
-| `LHTB::spice-ephemeris-regression` | spice ephemeris regression |
-| `LHTB::spot-scheduler-traces` | spot scheduler traces |
-| `LHTB::su2-airfoil-regression` | su2 airfoil regression |
-| `LHTB::sudoku-recovery` | sudoku recovery |
-| `LHTB::super-mario` | super mario |
-| `LHTB::tabular-data-feature-covshift` | tabular data feature covshift |
-| `LHTB::unison-paper-reproduction` | unison paper reproduction |
-| `LHTB::unknown-config-semantics` | unknown config semantics |
-| `LHTB::vector-db-iterative-build` | vector db iterative build |
+## Agents’ Last Exam (ALE)
 
-## ALE
+| Task | What the agent must do |
+| :--- | :--- |
+| [KiCad navigation-switch project repair](ale/engineering__kicad_navswitch_library_integration_release_002/README.md) | Repair library integration and release a self-contained board project. |
+| [OpenROAD ibex physical-design signoff](ale/engineering__openroad_sky130_ibex_pnr_signoff/README.md) | Complete RTL-to-GDSII signoff closure using the staged flow. |
+| [Mini Encabulator PCB layout](ale/engineering__pcb_layout_kicad_1/README.md) | Design and route a board satisfying the specified enclosure, mounting and electrical constraints. |
+| [Robotic tabletop reconstruction](ale/engineering__robotics_blender_tabletop_reconstruction/README.md) | Reconstruct a robotic-manipulation tabletop from spatial and visual references. |
+| [ECG rhythm and conduction classification](ale/health_medicine__ecg_rhythm_conduction_ptbxl/README.md) | Produce multilabel rhythm/conduction predictions for the staged ECG slice. |
+| [SimGlucose basal controller](ale/health_medicine__simglucose_safe_basal_control_instance_1/README.md) | Implement a meal-unannounced basal-only controller using the public observation/action contract. |
+| [Silicon GW band-gap calculation](ale/physical_sciences__computational_materials_science/README.md) | Compute the indirect GW quasiparticle band gap of bulk silicon. |
+| [Lenacapavir SAR table extraction](ale/physical_sciences__lenacapavir_sar_table2_extraction/README.md) | Extract every Table 2 compound and reconstruct its full-molecule SMILES. |
+| [QM9 force-field failure survey](ale/physical_sciences__qm9_mmff94_forcefield_survey_1/README.md) | Complete the five-phase MMFF94 versus reference-geometry survey. |
+| [Multiview character reconstruction](ale/visual_media__blender_character_reconstruction_from_multiview_01/README.md) | Reconstruct a stylized character while matching scale, orientation and silhouette. |
+| [Human-mesh animation reproduction](ale/visual_media__human_mesh_animation_reproduction/README.md) | Rig and animate the provided mesh to match the reference motion. |
+| [UV and textured-material reproduction](ale/visual_media__uv_reproduction/README.md) | Reproduce UV placement and the reference textured appearance. |
 
-| Task ID | Name |
-|---|---|
-| `ALE::engineering__kicad_navswitch_library_integration_release_002` | engineering / kicad navswitch library integration release 002 |
-| `ALE::engineering__openroad_sky130_ibex_pnr_signoff` | engineering / openroad sky130 ibex pnr signoff |
-| `ALE::engineering__pcb_layout_kicad_1` | engineering / pcb layout kicad 1 |
-| `ALE::engineering__robotics_blender_tabletop_reconstruction` | Robotic tabletop scene reconstruction |
-| `ALE::health_medicine__ecg_rhythm_conduction_ptbxl` | health medicine / ecg rhythm conduction ptbxl |
-| `ALE::health_medicine__simglucose_safe_basal_control_instance_1` | health medicine / simglucose safe basal control instance 1 |
-| `ALE::physical_sciences__computational_materials_science` | physical sciences / computational materials science |
-| `ALE::physical_sciences__lenacapavir_sar_table2_extraction` | physical sciences / lenacapavir sar table2 extraction |
-| `ALE::physical_sciences__qm9_mmff94_forcefield_survey_1` | physical sciences / qm9 mmff94 forcefield survey 1 |
-| `ALE::visual_media__blender_character_reconstruction_from_multiview_01` | visual media / blender character reconstruction from multiview 01 |
-| `ALE::visual_media__human_mesh_animation_reproduction` | visual media / human mesh animation reproduction |
-| `ALE::visual_media__uv_reproduction` | visual media / uv reproduction |
+[Back to source overview](#browse-by-source)
 
-## HealthAgentBench
-
-| Task ID | Name |
-|---|---|
-| `Domains::clinical_trial_matching_task_27` | Patient-to-trial eligibility matching — case 27 |
-| `Domains::clinical_trial_matching_task_75` | Patient-to-trial eligibility matching — case 75 |
-| `Domains::ehr_data_quality_task_combined` | Electronic health record quality audit |
-| `Domains::tumor_area_selection_pathology_slide_0001` | tumor area selection pathology slide 0001 |
-| `Domains::tumor_area_selection_pathology_slide_0004` | tumor area selection pathology slide 0004 |
-| `Domains::tumor_area_selection_pathology_slide_0006` | tumor area selection pathology slide 0006 |
+<a id="biomni"></a>
 
 ## BiomniBench-DA
 
-| Task ID | Name |
-|---|---|
-| `Domains::da-11-1` | da 11 1 |
-| `Domains::da-15-7` | da 15 7 |
-| `Domains::da-20-4` | da 20 4 |
-| `Domains::da-24-3` | da 24 3 |
-| `Domains::da-25-1` | da 25 1 |
-| `Domains::da-6-5` | Multi-tissue response to endurance training |
+| Task | What the agent must do |
+| :--- | :--- |
+| [Celiac-disease cell communication](domains/da-11-1/README.md) | Infer signaling between KIR+CD8+ and pathogenic gliadin-specific CD4+ T cells. |
+| [ALS progression biomarkers](domains/da-15-7/README.md) | Identify genes most strongly associated with disease duration. |
+| [Cell-type-specific drug responses](domains/da-20-4/README.md) | Compare dabrafenib transcriptional responses across four primary cell types. |
+| [Shared genetic factors across metabolites](domains/da-24-3/README.md) | Identify genetic factors shared across neonatal metabolites. |
+| [Prostate-cancer mutation analysis](domains/da-25-1/README.md) | Identify pathogenic/oncogenic mutation patterns and associations with clinical T stage. |
+| [Cross-tissue endurance-training responses](domains/da-6-5/README.md) | Assess coordinated molecular responses and identify tissues with similar changes. |
+
+[Back to source overview](#browse-by-source)
+
+<a id="health"></a>
+
+## HealthAgentBench
+
+| Task | What the agent must do |
+| :--- | :--- |
+| [Patient-to-trial eligibility — case 27](domains/clinical_trial_matching_task_27/README.md) | Identify all candidate trials for which the patient satisfies every inclusion criterion and no exclusion criterion. |
+| [Patient-to-trial eligibility — case 75](domains/clinical_trial_matching_task_75/README.md) | Identify all candidate trials for which the patient satisfies every inclusion criterion and no exclusion criterion. |
+| [EHR data-quality audit](domains/ehr_data_quality_task_combined/README.md) | Flag impossible values, conflicting records and demographic contradictions. |
+| [Tumor-region selection — slide 0001](domains/tumor_area_selection_pathology_slide_0001/README.md) | Select the tumor-containing grid tiles in the supplied whole-slide image. |
+| [Tumor-region selection — slide 0004](domains/tumor_area_selection_pathology_slide_0004/README.md) | Select the tumor-containing grid tiles in the supplied whole-slide image. |
+| [Tumor-region selection — slide 0006](domains/tumor_area_selection_pathology_slide_0006/README.md) | Select the tumor-containing grid tiles in the supplied whole-slide image. |
+
+[Back to source overview](#browse-by-source)
+
+<a id="law"></a>
+
+## APEX-Agents (law)
+
+| Task | What the agent must do |
+| :--- | :--- |
+| [Artist licensing and takedown negotiation](domains/lawworld417-as-02-b4b20204/README.md) | Draft a persuasive permission request grounded in the parties' obligations. |
+| [Exclusive-content contract amendment](domains/lawworld417-as-03-343937d4/README.md) | Draft an exclusivity amendment and explain the required asset-purchase-agreement treatment. |
+| [Supply-contract and secured-financing comparison](domains/task-ymtecb81-c206b308/README.md) | Compare tariff exposure, operational control and creditor risks under two templates. |
+| [Telemarketing and notice compliance](domains/world421-tg-02-f7dea046/README.md) | Assess the specified communications and adverse-action-notice requirements. |
+| [Complaint-protocol regulatory response](domains/world421-tg-03-860d1b66/README.md) | Compare complaint/investigation protocols against examination objectives. |
+| [Colorado incident-notification analysis](domains/world423-js-02-28821806/README.md) | Assess whether the documented transfer triggers a notification obligation. |
+| [Acquisition agreement tax protections](domains/world425-jcf-01-e1dfe9ed/README.md) | Edit the stock purchase agreement to protect the buyer against the stated tax exposure. |
+| [S-election corrective relief memo](domains/world425-jcf-03-09bdbd1a/README.md) | Analyze corrective relief and next steps under the specified ownership assumptions. |
+| [S-corporation diligence indemnities](domains/world425-tas-01-82e745dd/README.md) | Identify deficiencies in claimed S-corporation status and draft targeted indemnities. |
+| [Late S-election diligence memo](domains/world425-tas-02-ac7e521e/README.md) | Evaluate filing timeliness, potential relief, evidence of IRS approval and tax risks. |
+| [Seller representations and warranties](domains/world425-tas-05-2c185600/README.md) | Draft seller protections addressing distribution and shareholder deficiencies. |
+| [Corrected estoppel certificate](domains/world431task-el-01-6ec3da62/README.md) | Correct an executed certificate's enforceability issues using the lease terminology. |
+
+[Back to source overview](#browse-by-source)
+
+<a id="research"></a>
 
 ## DeepResearchBench
 
-| Task ID | Name |
-|---|---|
-| `Domains::drb1-education-21` | drb1 education 21 |
-| `Domains::drb1-education-23` | drb1 education 23 |
-| `Domains::drb1-education-24` | drb1 education 24 |
-| `Domains::drb1-education-71` | drb1 education 71 |
-| `Domains::drb1-education-73` | Research report on elementary English education |
-| `Domains::drb1-education-74` | drb1 education 74 |
+| Task | What the agent must do |
+| :--- | :--- |
+| [AI applications and talent development in education](domains/drb1-education-21/README.md) | Research practical AI applications, adoption challenges and education's role in training AI specialists. |
+| [Award-winning university teaching courses](domains/drb1-education-23/README.md) | Research nationally first-prize courses in teaching-innovation and young-teacher competitions. |
+| [Classroom participation for autistic students](domains/drb1-education-24/README.md) | Research strategies for improving classroom participation. |
+| [Generative AI in K–12 classrooms](domains/drb1-education-71/README.md) | Analyze global classroom applications, implementation approaches and recommendations. |
+| [Holistic elementary English education](domains/drb1-education-73/README.md) | Prepare a practice-oriented research report useful to novice teachers. |
+| [Multimodal sports tutoring systems](domains/drb1-education-74/README.md) | Research the construction and application of multimodal intelligent sports tutoring. |
 
-## APEX-Agents-Law
+[Back to source overview](#browse-by-source)
 
-| Task ID | Name |
-|---|---|
-| `Domains::lawworld417-as-02-b4b20204` | Artist licensing and takedown negotiation letter |
-| `Domains::lawworld417-as-03-343937d4` | lawworld417 as 03 343937d4 |
-| `Domains::task-ymtecb81-c206b308` | task ymtecb81 c206b308 |
-| `Domains::world421-tg-02-f7dea046` | world421 tg 02 f7dea046 |
-| `Domains::world421-tg-03-860d1b66` | world421 tg 03 860d1b66 |
-| `Domains::world423-js-02-28821806` | world423 js 02 28821806 |
-| `Domains::world425-jcf-01-e1dfe9ed` | world425 jcf 01 e1dfe9ed |
-| `Domains::world425-jcf-03-09bdbd1a` | world425 jcf 03 09bdbd1a |
-| `Domains::world425-tas-01-82e745dd` | world425 tas 01 82e745dd |
-| `Domains::world425-tas-02-ac7e521e` | world425 tas 02 ac7e521e |
-| `Domains::world425-tas-05-2c185600` | world425 tas 05 2c185600 |
-| `Domains::world431task-el-01-6ec3da62` | world431task el 01 6ec3da62 |
+## Release Scope
+
+The release contains all task instructions and input specifications, environment configurations, and 40 LHTB Dockerfile recipes. It does not bundle the underlying scientific datasets, patient/trial files, proprietary project documents, image/mesh assets, VM images, hidden grader fixtures or experiment results. A path in a task instruction denotes a file in the task environment, not a file shipped in this repository. Configuration defaults and archived overrides are distinguished in the environment records.

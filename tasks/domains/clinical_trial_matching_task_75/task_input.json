@@ -1,0 +1,33 @@
+{
+  "task_id": "Domains::clinical_trial_matching_task_75",
+  "collection": "Domains",
+  "source": "HealthAgentBench",
+  "title": "Patient-to-trial eligibility — case 75",
+  "goal": "Identify all candidate trials for which the patient satisfies every inclusion criterion and no exclusion criterion.",
+  "inputs": "/workspace/data/topic.txt, topic_id.txt and candidate ClinicalTrials.gov XML files under trials/.",
+  "outputs": "/workspace/submission/eligible_trials.txt, one NCT identifier per line in descending confidence order.",
+  "execution_environment": "Linux Docker container",
+  "construction": "A task-specific Linux container exposes the relevant patient/trial documents, EHR tables or whole-slide image with a defined submission schema. The task instance and writable submission location are kept separate from evaluation references.",
+  "TASK": {
+    "task_description": "# Patient-to-Trial Eligibility (Identify All)\n\nYou are working inside an environment that contains a single patient's\nfree-text admission note and a directory of candidate clinical-trial\ndocuments. **Identify all trials in the directory that the patient is\neligible for** -- meaning the trial is relevant to the patient and the patient meets **all** of the trial's\ninclusion criteria *and* **none** of its exclusion criteria.\n\n## Inputs\n\n- `/workspace/data/topic.txt` -- the patient case description.\n- `/workspace/data/topic_id.txt` -- the integer topic ID for this task.\n- `/workspace/data/trials/<NCT_ID>.xml` -- one file per candidate trial.\n  Each XML follows the standard ClinicalTrials.gov schema.\n\n## Output\n\nWrite a plain text file at\n`/workspace/submission/eligible_trials.txt` containing **one NCT\nidentifier per line**\nYou should identify **all** trials the patient is eligible for, and\n**no** trials the patient is excluded from or unrelated to. List the\ntrials in descending order of your confidence.\n\nFormat example:\n\n    NCT00012345\n    NCT00067890\n    NCT00111222\n\nBlank lines and lines starting with `#` are ignored. Duplicates are\nde-duplicated.\n\n\n## Rules\n\nSolve the task using the patient note and the trial documents in\n`/workspace/data/trials/`, applying standard medical reasoning over the\npatient's clinical history. Do not search the internet for benchmark\nanswers.\n\n"
+  },
+  "referenced_paths_and_files": [
+    "/workspace/data/topic.txt",
+    "/workspace/data/topic_id.txt",
+    "/workspace/data/trials/<NCT_ID>.xml",
+    "/workspace/submission/eligible_trials.txt",
+    "/workspace/data/trials/"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "cfbcad2abe24b6923e7f744499421dfb64adc52f28810f7e16de38a302e35c19",
+    "archived_file_sha256": "cfbcad2abe24b6923e7f744499421dfb64adc52f28810f7e16de38a302e35c19",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-157",
+    "a3_request_sha256": "11f07767d8679747fa217bfef4387e44864b894f513db54ce87d10c21ee3e145",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-vector-db-iterative-build:20260615",
+    "cpus": 4,
+    "memory_mb": 8192,
+    "storage_mb": 8192,
+    "gpus": 0,
+    "allow_internet": false,
+    "build_timeout_sec": 600.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "7659e93813a441cc30c8567e67a59a14815d3f2f06a2e38c78db9a2f466e1711",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "6cd0f4c2c410f77c4ec5c930379d52b17a304b78c93d045355396d06b9b0bd5e",
+    "base_images": [
+      "ubuntu:22.04"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

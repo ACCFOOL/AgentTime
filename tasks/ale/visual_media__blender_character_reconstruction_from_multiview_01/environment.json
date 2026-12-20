@@ -1,0 +1,22 @@
+{
+  "kind": "Windows QEMU VM",
+  "task_package_environment": {
+    "os": "windows",
+    "cpus": 8,
+    "memory_mb": 32768,
+    "storage_mb": 131072,
+    "gpus": 0,
+    "allow_internet": true,
+    "workdir": "E:\\agenthle\\visual_media\\blender_character_reconstruction_from_multiview_01\\base"
+  },
+  "archived_run_environment_overrides": {
+    "override_memory_mb": 6144
+  },
+  "recorded_variant": {
+    "original_variant": "base",
+    "original_snapshot": "cpu-free"
+  },
+  "configuration_source": "Archived Codex 30-minute task metadata, re-read from the ALE experiment server on 2026-12-20",
+  "configuration_sha256": "1b6e12666b4ce393fa0311170015440207d4cc8a7e862ffd70abc6daa960c223",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

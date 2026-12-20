@@ -1,0 +1,41 @@
+{
+  "task_id": "ALE::health_medicine__simglucose_safe_basal_control_instance_1",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "SimGlucose basal controller",
+  "goal": "Implement a meal-unannounced basal-only controller using the public observation/action contract.",
+  "inputs": "A task brief, task_api.py, submission_format.md, evaluate_public.py and staged dependency files.",
+  "outputs": "submission/controller.py, metadata.json and the required training-code files.",
+  "execution_environment": "Linux Docker adaptation",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are working on a Linux VM to implement a meal-unannounced basal-only glucose controller in SimGlucose.\n\nVisible task files:\n- Task brief: `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/task.md`\n- Controller API: `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/task_api.py`\n- Submission format: `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/submission_format.md`\n- Public evaluator: `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/evaluate_public.py`\n- Agent runtime manifest: `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env/pyproject.toml`\n- Agent runtime lockfile: `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env/uv.lock`\n\nWrite your submission under `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission`.\nRequired files:\n- `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/controller.py`\n- `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/metadata.json`\n\nOptional supporting files:\n- `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/report.md`\n- `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/assets/...`\n- `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/training_code/...`\n\nRules:\n- Follow the public observation/action contract exactly.\n- The controller must expose either `build_controller()` or `SubmissionController`.\n- Use only the staged task files as your source of truth.\n- If you need Python dependencies for solving, install them yourself from `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env`.\n"
+  },
+  "referenced_paths_and_files": [
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/task.md",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/task_api.py",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/submission_format.md",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/evaluate_public.py",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env/pyproject.toml",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env/uv.lock",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/controller.py",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/metadata.json",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/report.md",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/assets/...",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/output/submission/training_code/...",
+    "/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "3986a4a5e2c05b30dd56a5e4d88d90457664babff927a2c333dc30d4e40ff398",
+    "archived_file_sha256": "3986a4a5e2c05b30dd56a5e4d88d90457664babff927a2c333dc30d4e40ff398",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-126",
+    "a3_request_sha256": "d9ba624a4175c9a8db2e0b1f799180108a33d1f7b5384a3b7d25ae9af08fa4e3",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

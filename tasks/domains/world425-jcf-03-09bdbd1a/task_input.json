@@ -1,0 +1,27 @@
+{
+  "task_id": "Domains::world425-jcf-03-09bdbd1a",
+  "collection": "Domains",
+  "source": "APEX-Agents-Law",
+  "title": "S-election corrective relief memo",
+  "goal": "Analyze corrective relief and next steps under the specified ownership assumptions.",
+  "inputs": "Shareholder records and supplied legal authorities, with explicit ownership dates/status assumptions.",
+  "outputs": "A tax memorandum in a new DOCX document.",
+  "execution_environment": "Linux Docker container + document/application world",
+  "construction": "An isolated document/application world is prepared for the selected legal task. A separate agent container reaches the world through MCP. Project reads, edits and requested documents belong to the world filesystem; the local workspace hosts the budget helper.",
+  "TASK": {
+    "task_description": "You are an agent that completes tasks independently. Use the tools and files provided to you to complete the task to the best of your ability. You should use the code_exec tool when needed, such as when calculating values. When calculating numbers, unless specified otherwise, use the exact values without rounding them.\n\nYou must attempt to execute the task. You cannot ask for help or further clarification. \n\nYou should not scattergun your answers. Scattergunning is when you provide alternate answers based on information that is not explicitly requested in the task prompt. If you do this, it will be marked wrong. Please note, providing answers to legitimately different cases that are explicitly requested by the prompt is NOT scattergunning. Please respond to all parts of the task, but commit to answers instead of hedging.\n\nYou do not have access to the internet. Do not try to look up the answer through requests, beautifulsoup, or any other packages.\n\nFor every tool except the code_exec tool, you may assume that all relevant files are located under the root path /. For the code_exec tool, however, you must explicitly use /filesystem/ as the root path to locate all relevant files.\n\nProject files and applications are available through the world MCP tools. The local /workspace directory is for the time-budget helper; project changes must be made in the world.\n\nTASK:\nReview Summit’s records to determine how it can address any questions about the validity of its S corporation tax election. For purposes of the memo, assume that Summit had a valid S election effective January 1, 2019; Gregory A. Beaumont’s transfer of Summit shares to Carrie Canuck was effective June 1, 2022; Canuck was a nonresident alien for U.S. federal income tax purposes throughout her ownership; and her transfer back to Beaumont was effective February 4, 2023.\n\nIdentify any available corrective IRS relief, explain how its requirements apply, note any material facts Summit must still establish, and recommend next steps.\n\nBase the analysis only on Summit’s shareholder records and the supplied legal authorities. Do not rely on internal memoranda, diligence summaries or other analyses in the file system.\n\nWrite a tax memo and put it in a new document (docx) for me to review later.\n"
+  },
+  "referenced_paths_and_files": [],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "c7fd0bb8d99e351290cbd63b2c81e5aa4010b6d2f80908b29340b093ccbf72d7",
+    "archived_file_sha256": "c7fd0bb8d99e351290cbd63b2c81e5aa4010b6d2f80908b29340b093ccbf72d7",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-181",
+    "a3_request_sha256": "0f8a5b4a23db861e9c1affd2ceb30fb4993265ce2fad960a2f0b7d304a32d09a",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

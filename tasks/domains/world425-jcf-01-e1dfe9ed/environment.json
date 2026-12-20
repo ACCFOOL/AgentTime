@@ -1,0 +1,15 @@
+{
+  "kind": "Linux Docker container + document/application world",
+  "task_package_environment": {
+    "docker_image": "apex-codex:20260923",
+    "cpus": 2,
+    "memory_mb": 2048,
+    "storage_mb": 20480,
+    "allow_internet": false
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Archived task.toml retained with the historical A3 input context",
+  "configuration_sha256": "d0800c1c09b2f3101c91068ca95539136589c58aabb88df7a5e7f42ebb5332fa",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

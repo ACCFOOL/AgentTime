@@ -1,0 +1,22 @@
+{
+  "kind": "Linux Docker adaptation",
+  "task_package_environment": {
+    "cpus": 8,
+    "memory_mb": 32768,
+    "storage_mb": 131080,
+    "gpus": 0,
+    "allow_internet": false,
+    "workdir": "/media/user/data/agenthle/physical_sciences/computational_materials_science",
+    "build_timeout_sec": 3600
+  },
+  "archived_run_environment_overrides": {
+    "override_memory_mb": 10240
+  },
+  "recorded_variant": {
+    "original_variant": "base",
+    "environment_fidelity": "official-ale-pinned-base-plus-task-dependency-preparation-not-exact-native-environment-parity"
+  },
+  "configuration_source": "Archived Codex 30-minute task metadata, re-read from the ALE experiment server on 2026-12-20",
+  "configuration_sha256": "db55657da11252e1c3f00fa5057a89a750455abbecf778140fef0742a14dd460",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

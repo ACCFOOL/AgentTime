@@ -37,7 +37,7 @@ The diagram describes execution and recording. Metric aggregation and LLM-judge 
 | ALE integration | [`adapters/ale/`](../adapters/ale/) | Coordinate guest tools, transport, VM/container execution, and verification |
 | Domain integrations | [`adapters/domains/`](../adapters/domains/) | Connect research and document worlds, specialized inputs, and task verification |
 | Instruction templates | [`prompts/`](../prompts/) | Document manuscript and historical instruction variants |
-| Task catalog | [`tasks/`](../tasks/) | Identify the 82 tasks and their source collections |
+| Task catalog | [`tasks/`](../tasks/) | Describe all 82 tasks, inputs, outputs, original instructions and environment configurations |
 | Selected trajectories | [`examples/`](../examples/) | Provide a small set of plans, budget checks, and progress messages |
 
 ## Run Lifecycle

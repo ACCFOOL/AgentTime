@@ -1,0 +1,15 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "healthagent6-path06:20260923",
+    "cpus": 2,
+    "memory_mb": 8192,
+    "storage_mb": 20480,
+    "allow_internet": false
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Archived task.toml retained with the historical A3 input context",
+  "configuration_sha256": "55bb300f3baeb07a8331734d4dfb4842454c825c8a863982f25648d730f34662",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance."
+}

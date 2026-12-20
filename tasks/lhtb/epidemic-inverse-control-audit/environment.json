@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-epidemic-inverse-control-audit:20260615",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 8192,
+    "gpus": 0,
+    "allow_internet": true,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "eb41a848700ecd2f986b85c0fd9ded068d39c38541d7c0e5db4cddc1240698e0",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "7bf328f32df5cd6f7d3aa30d7024d6152631ce8496db33af4268e0982a50bfc8",
+    "base_images": [
+      "zli12321/lhtb-fastapi-version-migration:20260615"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

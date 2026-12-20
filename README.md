@@ -10,7 +10,7 @@ AgentTime evaluates how LLM agents perceive time and regulate their plans and ac
 
 Tasks include data auditing, scientific analysis, 3D scene reconstruction, clinical-trial matching, legal document preparation, and research report writing. The benchmark records how agents carry out these tasks under different time budgets and instruction conditions.
 
-This release provides execution code, the complete task catalog, running instructions, four short trajectory excerpts, and three detailed budget-change case studies. Full task assets and experimental results are not included. Component availability and validation are documented in [Release Status](docs/release-status.md).
+This release provides execution code, complete requirements and input specifications for all **82 tasks**, per-task environment records, running instructions, four short trajectory excerpts, and three detailed budget-change case studies. Underlying task assets and experimental results are not included. Component availability and validation are documented in [Release Status](docs/release-status.md).
 
 ## Project Architecture
 
@@ -27,7 +27,7 @@ AgentTime/
 │   ├── ale/            # Guest tools, VM/container transport, verification
 │   └── domains/        # Specialized document and research environments
 ├── prompts/            # Agent instructions and recorded prompt variants
-├── tasks/              # 82-task catalog
+├── tasks/              # 82 task specifications, original instructions and environments
 ├── examples/           # Selected execution records and HTML viewer
 ├── case_studies/       # Plan, workflow, and tool-call comparisons
 ├── docs/               # Architecture, environments, tasks, and protocol
@@ -64,13 +64,13 @@ Model access and task-network access are configured separately. For example, LHT
 | DeepResearchBench | 6 |
 | **Total** | **82** |
 
-The [task catalog](tasks/README.md) lists every task ID and display name; [catalog.csv](tasks/catalog.csv) provides a machine-readable version. Each runnable task package specifies its task instruction, environment, assets, submission requirements, and verification procedure. Matched runs preserve the task requirements while varying the budget and agent configuration.
+The [task catalog](tasks/README.md) links every task to its goal, input specification, required outputs, complete original instruction, and environment record; [catalog.json](tasks/catalog.json) and [catalog.csv](tasks/catalog.csv) provide machine-readable indexes. The [task-construction guide](docs/task-construction.md) explains how these requirements are packaged for execution. Each runnable task package specifies its task instruction, environment, assets, submission requirements, and verification procedure. Matched runs preserve the task requirements while varying the budget and agent configuration.
 
 ### Task Descriptions
 
 For **data quality and reconciliation**, the agent cleans four transaction tables, quarantines invalid records, reconciles payments and refunds, and generates eight required reports and data files. For **robotic tabletop reconstruction**, it builds a Blender scene from a floor plan and reference image and saves the editable scene, a render, and object exports. For an **education research report**, it uses research tools and writes a source-supported Markdown report to the required submission path.
 
-[Task Descriptions](docs/task-examples.md) explains these tasks and the molecular-analysis, clinical-trial-matching, and legal-letter tasks in more detail. The descriptions follow the actual task requirements.
+[All 82 task specifications](tasks/README.md) provide the exact requirements and input descriptions used in the experiments. For a shorter introduction, [Task Descriptions](docs/task-examples.md) presents six representative tasks.
 
 ## Evaluation Scenarios and Dimensions
 

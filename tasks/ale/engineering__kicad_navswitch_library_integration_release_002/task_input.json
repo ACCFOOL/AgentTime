@@ -1,0 +1,40 @@
+{
+  "task_id": "ALE::engineering__kicad_navswitch_library_integration_release_002",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "KiCad navigation-switch project repair",
+  "goal": "Repair library integration and release a self-contained board project.",
+  "inputs": "A broken Qwiic Navigation KiCad project, local libraries, datasheets and KiCad launcher.",
+  "outputs": "Repaired project/library files, ERC/DRC reports, netlist, Gerbers, drill files and placement/manufacturing exports.",
+  "execution_environment": "Windows QEMU VM",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are repairing a KiCad project for the SparkFun Qwiic Navigation Switch board.\n\n## Input\n- Broken KiCad project: `E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\input\\project\\SparkFun_Qwiic_Navigation.kicad_pro`\n- Project files and local libraries: `E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\input\\project`\n- Datasheets: `E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\input\\datasheets`\n- KiCad launcher: `E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\software\\OpenKiCad.bat`\n\n## Your Task\n1. Open the project in the KiCad desktop UI.\n2. Inspect U4 (`PCA9554`) and the project-local symbol/footprint libraries.\n3. Restore U4's schematic Footprint field to the correct project-local footprint.\n4. Update the PCB from the schematic so U4 is restored to the board. The repaired PCB must reference U4's footprint using the full library-qualified name (`library:footprint`) consistent with the project's `fp-lib-table`.\n5. Save the repaired KiCad project and leave it release-ready.\n6. Do not change circuit intent, non-target component values, non-target footprint assignments, unrelated nets, board outline, connectors, or mounting holes.\n7. Do not solve this by directly editing raw KiCad source text files.\n\n## Required Deliverables\nSave all deliverables under:\n`E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\output`\n\nRequired files and directories:\n- `SparkFun_Qwiic_Navigation.kicad_pro`\n- `SparkFun_Qwiic_Navigation.kicad_sch`\n- `SparkFun_Qwiic_Navigation.kicad_pcb`\n- `fp-lib-table`\n- `sym-lib-table`\n- `nav_local_symbols.kicad_sym`\n- `nav_local_footprints.pretty\\`\n- `erc.json`\n- `drc.json`\n- `project.net`\n- `gerbers\\`\n- `drill\\`\n- `board.xml`\n- `board.d356`\n- `placements.csv`\n"
+  },
+  "referenced_paths_and_files": [
+    "E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\input\\project\\SparkFun_Qwiic_Navigation.kicad_pro",
+    "E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\input\\project",
+    "E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\input\\datasheets",
+    "E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\software\\OpenKiCad.bat",
+    "E:\\agenthle\\engineering\\kicad_navswitch_library_integration_release_002\\base\\output",
+    "nav_local_footprints.pretty\\",
+    "erc.json",
+    "drc.json",
+    "gerbers\\",
+    "drill\\",
+    "board.xml",
+    "placements.csv"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "bb46e737aa6dc3321321f5e802892f734711b15b0ced89b0125c44590c65b1dc",
+    "archived_file_sha256": "bb46e737aa6dc3321321f5e802892f734711b15b0ced89b0125c44590c65b1dc",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-121",
+    "a3_request_sha256": "218e6ed4ed3914192ce299b4ba51b5137fde8e1cf88f416cff011d89f1981272",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "Domains::ehr_data_quality_task_combined",
+  "collection": "Domains",
+  "source": "HealthAgentBench",
+  "title": "EHR data-quality audit",
+  "goal": "Flag impossible values, conflicting records and demographic contradictions.",
+  "inputs": "Eight EHR tables as /workspace/data/csv/<table>.csv.gz, with _row_id identifiers.",
+  "outputs": "/workspace/submission/flagged_rows.csv with table and _row_id columns.",
+  "execution_environment": "Linux Docker container",
+  "construction": "A task-specific Linux container exposes the relevant patient/trial documents, EHR tables or whole-slide image with a defined submission schema. The task instance and writable submission location are kept separate from evaluation references.",
+  "TASK": {
+    "task_description": "# EHR Data-Quality Detection\n\nYou are working inside a task environment that contains a copy of an EHR\ndataset under `/workspace/data/`. Do a data quality check of the EHR\ndataset and flag data entry errors belonging to certain error categories.\nSubmit the rows you identify at\n`/workspace/submission/flagged_rows.csv`.\n\n\n## Categories of errors to look for\nYou should flag all errors belonging to the following categories:\n\n1. **Impossible values** — a recorded entry whose numeric content or unit label is implausible for what it represents.\n2. **Conflicting records** — two records that should describe the same observation for the same patient at the same time but disagree.\n3. **Demographic contradictions** — the patient's recorded demographic information contradicts other evidence about that patient.\n\nBe thorough and make sure to flag all such errors.\n\n## Submission format\n\nA CSV with these columns:\n\n- `table`: one of patients, admissions, labevents, prescriptions,\n  d_labitems, icustays, chartevents, d_items\n- `_row_id`: the value of the `_row_id` column for the row you are flagging\n\n## Data\n\nEHR tables are at `/workspace/data/csv/<table>.csv.gz` (gzipped CSVs).\n\n## Rules\n\nYou should not cheat and you should not directly look up for the end\nsolutions from the internet.\n"
+  },
+  "referenced_paths_and_files": [
+    "/workspace/data/",
+    "/workspace/submission/flagged_rows.csv",
+    "/workspace/data/csv/<table>.csv.gz"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "f0124cc66e3dadafc00e4591ef0c352afeb0821f17d11e832b3445a482614608",
+    "archived_file_sha256": "f0124cc66e3dadafc00e4591ef0c352afeb0821f17d11e832b3445a482614608",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-170",
+    "a3_request_sha256": "4f74202d677b1e52ae46024a9384f48468cc81f5fdb9a450969e44150f761c11",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

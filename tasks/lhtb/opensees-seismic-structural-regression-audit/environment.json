@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-opensees-seismic-structural-regression-audit:20260615",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 8192,
+    "gpus": 0,
+    "allow_internet": true,
+    "build_timeout_sec": 1800.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "c56932259b061d8dbc7fa52bc3bd14d4a19a8b9f6a14d81585dd016da999a4ee",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "270307697a12af4ab63ced857b5c67447b5beac0389951a93abb716e7c38464c",
+    "base_images": [
+      "zli12321/lhtb-fastapi-version-migration:20260615"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}

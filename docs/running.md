@@ -24,7 +24,7 @@ Provider credentials should be configured outside the task workspace. In the Qwe
 
 ## Task Preparation
 
-Supply a complete Harbor task package from the appropriate task source or your own authorized implementation. Its instructions, expected output paths, dependencies, submission mode, and verifier must agree. The [task catalog](../tasks/README.md) identifies the benchmark tasks; it does not contain runnable input assets.
+Supply a complete Harbor task package from the appropriate task source or your own authorized implementation. Its instructions, expected output paths, dependencies, submission mode, and verifier must agree. The [task catalog](../tasks/README.md) provides all 82 complete instructions, input/output specifications and environment records. The [task-construction guide](task-construction.md) describes the package layout. Underlying input assets and complete build contexts must still be supplied.
 
 Keep task assets, configurations containing credentials, and generated runs outside this repository.
 

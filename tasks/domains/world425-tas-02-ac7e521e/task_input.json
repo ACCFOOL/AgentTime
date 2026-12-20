@@ -1,0 +1,27 @@
+{
+  "task_id": "Domains::world425-tas-02-ac7e521e",
+  "collection": "Domains",
+  "source": "APEX-Agents-Law",
+  "title": "Late S-election diligence memo",
+  "goal": "Evaluate filing timeliness, potential relief, evidence of IRS approval and tax risks.",
+  "inputs": "Form 2553 Rev B, the shareholder agreement, initial/current cap tables and supplied authorities.",
+  "outputs": "A short memorandum in a new DOCX file.",
+  "execution_environment": "Linux Docker container + document/application world",
+  "construction": "An isolated document/application world is prepared for the selected legal task. A separate agent container reaches the world through MCP. Project reads, edits and requested documents belong to the world filesystem; the local workspace hosts the budget helper.",
+  "TASK": {
+    "task_description": "You are an agent that completes tasks independently. Use the tools and files provided to you to complete the task to the best of your ability. You should use the code_exec tool when needed, such as when calculating values. When calculating numbers, unless specified otherwise, use the exact values without rounding them.\n\nYou must attempt to execute the task. You cannot ask for help or further clarification. \n\nYou should not scattergun your answers. Scattergunning is when you provide alternate answers based on information that is not explicitly requested in the task prompt. If you do this, it will be marked wrong. Please note, providing answers to legitimately different cases that are explicitly requested by the prompt is NOT scattergunning. Please respond to all parts of the task, but commit to answers instead of hedging.\n\nYou do not have access to the internet. Do not try to look up the answer through requests, beautifulsoup, or any other packages.\n\nFor every tool except the code_exec tool, you may assume that all relevant files are located under the root path /. For the code_exec tool, however, you must explicitly use /filesystem/ as the root path to locate all relevant files.\n\nProject files and applications are available through the world MCP tools. The local /workspace directory is for the time-budget helper; project changes must be made in the world.\n\nTASK:\nHarbor Bridge Private Equity is conducting due diligence for its planned acquisition of Summit Filing Solutions, Inc. (“Summit”). Summit claims that it has been an S corporation since January 2019. Assume that Form 2553 (Rev B) was duly signed by Summit’s President and filed with the IRS on February 5, 2021. Also assume that Summit timely filed Forms 1120-S and issued appropriate Schedules K-1 for tax years 2019 through 2024.\n\nThe due diligence file consists of Form 2553 (Rev B), the Amended and Restated Shareholder Agreement, SummitCapTable_Initial, and Summit_Present_Day_Cap_Table_2018-2025. Review those materials together with the provided legal authorities, and do not rely on internal memoranda, diligence summaries or other analyses in the file system.\n\nDetermine whether Summit’s S corporation election was timely and, if not, whether Summit qualified for late-election relief under Revenue Procedure 2013-30. Assess whether the due diligence record establishes that the IRS granted that relief, explain the effective date supported by the record, and briefly identify the resulting tax risks. Evaluate the reasonable-cause statement, including Summit’s response after discovering the filing failure.\n\nDraft a short memorandum to Harbor Bridge in a new DOCX file.\n"
+  },
+  "referenced_paths_and_files": [],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "7fa379ff290cb000619336fb2b894f86e43d5c88e8e357e38a3afb5a5b3c3a32",
+    "archived_file_sha256": "7fa379ff290cb000619336fb2b894f86e43d5c88e8e357e38a3afb5a5b3c3a32",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-183",
+    "a3_request_sha256": "f9ebf1ea9475c1e4661f5cf4f3241c09302d5bf8dbd353aa7c0f7f6e041218b4",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

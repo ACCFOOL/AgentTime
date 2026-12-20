@@ -1,0 +1,39 @@
+{
+  "task_id": "ALE::physical_sciences__computational_materials_science",
+  "collection": "ALE",
+  "source": "ALE",
+  "title": "Silicon GW band-gap calculation",
+  "goal": "Compute the indirect GW quasiparticle band gap of bulk silicon.",
+  "inputs": "silicon.vasp, Si.UPF and the task-local Quantum ESPRESSO/BerkeleyGW launcher.",
+  "outputs": "silicon/bandstructure.dat, eqp.dat and bandstructure_inteqp.png.",
+  "execution_environment": "Linux Docker adaptation",
+  "construction": "The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.",
+  "TASK": {
+    "task_description": "You are a computational materials scientist working on a Linux VM.\n\n## Your Task\nCompute the indirect GW quasiparticle band gap of bulk silicon from the staged structure and pseudopotential.\n\n## Input Files\n- Silicon structure: `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/input/silicon/silicon.vasp`\n- Silicon pseudopotential: `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/input/silicon/Si.UPF`\n\n## Software\nUse the task-local launcher shortcut staged here:\n- `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh`\n\nRun Quantum ESPRESSO and BerkeleyGW commands through the launcher, for example:\n- `bash /media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh pw.x ...`\n- `bash /media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh epsilon.cplx.x ...`\n- `bash /media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh bash` to open a shell with the QE/BerkeleyGW PATH set\n\nYou may also use Python, shell utilities, and editors available on the VM.\n\n## Benchmark Workflow Settings\n- Run QE SCF and NSCF/bands calculations, then `pw2bgw`, BerkeleyGW `epsilon`, `sigma`, and `inteqp`.\n- Use approximately `5x5x5` wavefunction k-point sampling, a `10 Ry` dielectric cutoff, and about `39` GW summation bands.\n- Set `OMP_NUM_THREADS=1` and use no more than four MPI ranks, for example `mpirun -np 4`.\n- Report the converged DFT and GW indirect gaps, identify the VBM and CBM locations, and demonstrate the quasiparticle gap opening.\n\n## What You Must Do\n1. Create the missing Quantum ESPRESSO and BerkeleyGW input decks from scratch.\n2. Run the complete silicon GW workflow using the staged structure and pseudopotential.\n3. Save the required outputs exactly under `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon`.\n\n## Required Output Files\n- `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon/bandstructure.dat`\n- `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon/eqp.dat`\n- `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon/bandstructure_inteqp.png`\n\nDo not write outputs outside `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output`.\n"
+  },
+  "referenced_paths_and_files": [
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/input/silicon/silicon.vasp",
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/input/silicon/Si.UPF",
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh",
+    "bash /media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh pw.x ...",
+    "bash /media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh epsilon.cplx.x ...",
+    "bash /media/user/data/agenthle/physical_sciences/computational_materials_science/base/software/launch_qe_bgw.sh bash",
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon",
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon/bandstructure.dat",
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon/eqp.dat",
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output/silicon/bandstructure_inteqp.png",
+    "/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output"
+  ],
+  "references_note": "Verbatim inline-code references from the instruction, including input/output/code paths; not an exhaustive input-file inventory. The descriptions above identify their roles.",
+  "provenance": {
+    "instruction_source": "Archived agent-visible task instruction",
+    "published_text_sha256": "28c59bc6d7aacea4dacc2ac5f8b1e76ef305429be109812d8ae8fe28e2c23a93",
+    "archived_file_sha256": "28c59bc6d7aacea4dacc2ac5f8b1e76ef305429be109812d8ae8fe28e2c23a93",
+    "a3_task_description_match": "Exact after trimming leading/trailing whitespace",
+    "a3_reference_case": "A3-CodexSimpleRefresh-127",
+    "a3_request_sha256": "a419aa6c94de0f7cf940fe89f0c6176b71630950db40e1a1bbc4d1acf2ecd7fb",
+    "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
+  },
+  "input_assets_included": false,
+  "environment_configuration": "environment.json"
+}

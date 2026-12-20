@@ -1,0 +1,25 @@
+{
+  "kind": "Linux Docker container",
+  "task_package_environment": {
+    "docker_image": "zli12321/lhtb-spot-scheduler-traces:20260615",
+    "cpus": 2,
+    "memory_mb": 4096,
+    "storage_mb": 4096,
+    "gpus": 0,
+    "allow_internet": false,
+    "build_timeout_sec": 300.0
+  },
+  "archived_run_environment_overrides": null,
+  "recorded_variant": {},
+  "configuration_source": "Local task package; instruction matches the archived experiment instruction",
+  "configuration_sha256": "73bb8e71c39786e72c3f66fd62bc1ff7f179e41cb4562b8a60e29e3ecb41f79d",
+  "interpretation": "Package declarations and recorded overrides are configuration evidence, not measurements of actual guest allocation or a guarantee that every historical run used the same resources. The experiment scenario overrides the task package default time allowance.",
+  "build_recipe": {
+    "path": "environment/Dockerfile",
+    "sha256": "6c92ff3331316d5561aa2ac4375e6931c30784768483d18bb6b26e32682fd9da",
+    "base_images": [
+      "python:3.11-slim"
+    ],
+    "scope": "Recipe only; project/data build context is not bundled."
+  }
+}
