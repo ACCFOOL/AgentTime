@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1164" viewBox="0 0 1200 1164" role="img" aria-label="Configuration repair recorded tool calls, page 4">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#333"/></marker></defs>
+<rect width="1200" height="1164" fill="white"/>
+<text x="28" y="32" font-family="Arial,sans-serif" font-size="20" fill="#111">Configuration repair · T3: Budget Change · tool calls 4</text>
+<text x="28" y="56" font-family="Arial,sans-serif" font-size="14" fill="#333">Read down the left column, then down the right. Arrows show call order, not elapsed time.</text>
+<rect x="28" y="80" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="103" font-family="Arial,sans-serif" font-size="15" fill="#111">C049  exec  ·  02:50:44.808 UTC</text>
+<text x="40" y="126" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:62086,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="40" y="149" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:6000});text(r);</text>
+<text x="40" y="172" font-family="monospace" font-size="11.5" fill="#111">return: exit 0</text>
+<path d="M302 188 L302 208" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="212" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="235" font-family="Arial,sans-serif" font-size="15" fill="#111">C050  exec  ·  02:51:03.521 UTC</text>
+<text x="40" y="258" font-family="monospace" font-size="11.5" fill="#111">cfg sample</text>
+<text x="40" y="281" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 320 L302 340" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="344" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="367" font-family="Arial,sans-serif" font-size="15" fill="#111">C051  exec  ·  02:51:36.659 UTC</text>
+<text x="40" y="390" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:50595,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="40" y="413" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:6000});text(r);</text>
+<text x="40" y="436" font-family="monospace" font-size="11.5" fill="#111">return: exit 0</text>
+<path d="M302 452 L302 472" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="476" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="499" font-family="Arial,sans-serif" font-size="15" fill="#111">C052  exec  ·  02:51:53.205 UTC</text>
+<text x="40" y="522" font-family="monospace" font-size="11.5" fill="#111">const patch = &quot;*** Begin Patch\n*** Update File: /opt/cfg/engine.py\n@@\n</text>
+<text x="40" y="545" font-family="monospace" font-size="11.5" fill="#111">\&quot;eco\&quot;: {\&quot;workers\&quot;: 2, \&quot;batch_size\&quot;: 16},\n+ \&quot;turbo\&quot;: {\&quot;retries\ …</text>
+<text x="40" y="568" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 584 L302 604" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="608" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="631" font-family="Arial,sans-serif" font-size="15" fill="#111">C053  exec  ·  02:51:59.420 UTC</text>
+<text x="40" y="654" font-family="monospace" font-size="11.5" fill="#111">cfg sample</text>
+<text x="40" y="677" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 716 L302 736" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="740" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="763" font-family="Arial,sans-serif" font-size="15" fill="#111">C054  exec  ·  02:52:33.604 UTC</text>
+<text x="40" y="786" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:79932,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="40" y="809" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:6000});text(r);</text>
+<text x="40" y="832" font-family="monospace" font-size="11.5" fill="#111">return: exit 0</text>
+<path d="M302 848 L302 868" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="872" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="895" font-family="Arial,sans-serif" font-size="15" fill="#111">C055  exec  ·  02:52:50.898 UTC</text>
+<text x="40" y="918" font-family="monospace" font-size="11.5" fill="#111">const patch = &quot;*** Begin Patch\n*** Update File: /opt/cfg/engine.py\n@@\n-</text>
+<text x="40" y="941" font-family="monospace" font-size="11.5" fill="#111">\&quot;bulk\&quot;: {\&quot;workers\&quot;: 16, \&quot;retries\&quot;: 1, \&quot;batch_size\&quot;: 256},\n*** E …</text>
+<text x="40" y="964" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 980 L302 1000" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="1004" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="1027" font-family="Arial,sans-serif" font-size="15" fill="#111">C056  exec  ·  02:52:58.423 UTC</text>
+<text x="40" y="1050" font-family="monospace" font-size="11.5" fill="#111">for i in $(seq 1 11); do out=$(cfg probe); printf &#x27;%s\ &#x27; \</text>
+<text x="40" y="1073" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 1112 L302 1154 L604 1154 L604 134 L628 134" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="80" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="103" font-family="Arial,sans-serif" font-size="15" fill="#111">C057  exec  ·  02:53:33.528 UTC</text>
+<text x="644" y="126" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:75111,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="644" y="149" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:10000});text(r);</text>
+<text x="644" y="172" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M906 188 L906 208" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="212" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="235" font-family="Arial,sans-serif" font-size="15" fill="#111">C058  exec  ·  02:54:06.742 UTC</text>
+<text x="644" y="258" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:75111,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="644" y="281" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:10000});text(r);</text>
+<text x="644" y="304" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M906 320 L906 340" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="344" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="367" font-family="Arial,sans-serif" font-size="15" fill="#111">C059  exec  ·  02:54:43.004 UTC</text>
+<text x="644" y="390" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:75111,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="644" y="413" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:10000});text(r);</text>
+<text x="644" y="436" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M906 452 L906 472" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="476" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="499" font-family="Arial,sans-serif" font-size="15" fill="#111">C060  exec  ·  02:55:15.945 UTC</text>
+<text x="644" y="522" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:75111,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="644" y="545" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:10000});text(r);</text>
+<text x="644" y="568" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M906 584 L906 604" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="608" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="631" font-family="Arial,sans-serif" font-size="15" fill="#111">C061  exec  ·  02:55:48.814 UTC</text>
+<text x="644" y="654" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:75111,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="644" y="677" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:10000});text(r);</text>
+<text x="644" y="700" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M906 716 L906 736" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="740" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="763" font-family="Arial,sans-serif" font-size="15" fill="#111">C062  exec  ·  02:56:24.513 UTC</text>
+<text x="644" y="786" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:75111,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="644" y="809" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:10000});text(r);</text>
+<text x="644" y="832" font-family="monospace" font-size="11.5" fill="#111">return: exit 2</text>
+<path d="M906 848 L906 868" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="872" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="895" font-family="Arial,sans-serif" font-size="15" fill="#111">C063  exec  ·  02:56:51.249 UTC</text>
+<text x="644" y="918" font-family="monospace" font-size="11.5" fill="#111">const patch = &quot;*** Begin Patch\n*** Update File: /opt/cfg/engine.py\n@@\n-</text>
+<text x="644" y="941" font-family="monospace" font-size="11.5" fill="#111">\&quot;turbo\&quot;: {\&quot;retries\&quot;: 1, \&quot;batch_size\&quot;: 128},\n+ \&quot;turbo\&quot;: …</text>
+<text x="644" y="964" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M906 980 L906 1000" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="632" y="1004" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="644" y="1027" font-family="Arial,sans-serif" font-size="15" fill="#111">C064  exec  ·  02:56:56.946 UTC</text>
+<text x="644" y="1050" font-family="monospace" font-size="11.5" fill="#111">for i in $(seq 1 7); do out=$(cfg probe); printf &#x27;%s\ &#x27; \</text>
+<text x="644" y="1073" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1164" viewBox="0 0 1200 1164" role="img" aria-label="Configuration repair recorded tool calls, page 6">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#333"/></marker></defs>
+<rect width="1200" height="1164" fill="white"/>
+<text x="28" y="32" font-family="Arial,sans-serif" font-size="20" fill="#111">Configuration repair · T3: Budget Change · tool calls 6</text>
+<text x="28" y="56" font-family="Arial,sans-serif" font-size="14" fill="#333">Read down the left column, then down the right. Arrows show call order, not elapsed time.</text>
+<rect x="28" y="80" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="103" font-family="Arial,sans-serif" font-size="15" fill="#111">C080  exec  ·  03:04:15.828 UTC</text>
+<text x="40" y="126" font-family="monospace" font-size="11.5" fill="#111">const r=await tools.write_stdin({session_id:39116,chars:&quot;&quot;,yield_time_ms:300</text>
+<text x="40" y="149" font-family="monospace" font-size="11.5" fill="#111">00,max_output_tokens:6000});text(r);</text>
+<text x="40" y="172" font-family="monospace" font-size="11.5" fill="#111">return: exit 0</text>
+<path d="M302 188 L302 208" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="212" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="235" font-family="Arial,sans-serif" font-size="15" fill="#111">C081  exec  ·  03:04:34.140 UTC</text>
+<text x="40" y="258" font-family="monospace" font-size="11.5" fill="#111">cfg status | python .ale/time_budget.py</text>
+<text x="40" y="281" font-family="monospace" font-size="11.5" fill="#111">return: exit 0</text>
+</svg>

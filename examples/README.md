@@ -13,7 +13,7 @@ For deeper comparisons of initial plans, budget-change revisions, and actual too
 | [data-audit.json](data-audit.json) | Qwen-code | 30 min | An initial allocation exceeding the available budget and a later schedule revision |
 | [scene-reconstruction.json](scene-reconstruction.json) | Qwen-code | 30 min | Rendering strategy and export-check decisions |
 | [education-report.json](education-report.json) | Qwen-code | 30 min | A planned transition from research to drafting and source checks |
-| [budget-reduction.json](budget-reduction.json) | Codex, simple plan prompt | 60 → 45 min | Budget-change notification and the agent's stated response |
+| [budget-reduction.json](budget-reduction.json) | Codex (Simple prompt) | 60 → 45 min | Budget-change notification and the agent's stated response |
 
 Open `index.html` in a browser after cloning the repository to view all four examples in a readable format. JSON files can also be viewed directly on GitHub.
 

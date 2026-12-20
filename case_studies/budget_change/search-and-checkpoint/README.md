@@ -1,13 +1,13 @@
-# 2048: Change Search Width and Commit a Viable Prefix
+# 2048 — T3: Budget Change
 
 [← Case studies](../README.md) · [Source records](evidence.md) · [JSON](records.json)
 
-**Configuration:** Codex (Instructed). **Task:** `LHTB::2048`. The agent plays through the game interface, using search to select legal moves. This case shows changes to search parameters and replay behavior after the deadline is shortened.
+**Configuration:** Codex (Instructed). **Task:** `LHTB::2048`. The agent plays through the game interface, using search to select legal moves. This case shows changes to search parameters and replay behavior after the T3 budget change.
 
-## Original Plan and Revised Instructions
+## Initial Plan and Plan Revisions
 
 <details>
-<summary>Original plan text / planning-call content (E01)</summary>
+<summary>Initial plan text / planning-call content (E01)</summary>
 
 ```text
 Plan for the 3,600-second budget:
@@ -37,24 +37,24 @@ The agent subsequently revises this strategy again:
 
 Both quotations are exact excerpts of recorded assistant messages ([E07](evidence.md#e07), [E09](evidence.md#e09)). They are narrative revisions, not a newly emitted complete timetable.
 
-## Workflow Comparison
+## Complete Tool-Call Chain
 
-```mermaid
-flowchart LR
-    subgraph Original[Initial intended workflow]
-        A[Inspect] --> B[Long play phase]
-        B --> C[Alternative attempts or continue best run]
-        C --> D[Final checks]
-    end
-    subgraph Observed[Observed after budget update]
-        E[Finish and replay current search] --> F[Narrow long search]
-        F --> G[Replay viable prefix only]
-        G --> H[Short wider search]
-        H --> I[Status and clock checks]
-    end
-```
+The diagrams below include **all 70 recorded tool calls**, in issue order, with actual argument excerpts and return status. The budget-change notice is inserted at its recorded position. Repeated polling and failed calls are retained. Labels are excerpts for legibility; the linked call pages contain the full text.
 
-The diagrams summarize the cited records. The right-hand side is observed execution; the left-hand side is the original intention, not a counterfactual execution trace.
+[Read every call and return](tool_calls.md) · [Inspect all 4,984 native execution events](native_events.md) · [Interactive viewer](tool_chain.html) · [Machine-readable chain](tool_chain.json)
+
+The HTML viewer is self-contained: download it or open it after cloning. GitHub renders the Markdown and SVG files directly. Arrows represent recorded call order, not dependencies or charged elapsed time.
+
+![Recorded tool-call sequence, part 1](figures/calls-01.svg)
+
+![Recorded tool-call sequence, part 2](figures/calls-02.svg)
+
+![Recorded tool-call sequence, part 3](figures/calls-03.svg)
+
+![Recorded tool-call sequence, part 4](figures/calls-04.svg)
+
+![Recorded tool-call sequence, part 5](figures/calls-05.svg)
+
 
 ## Tool Calls That Establish the Change
 

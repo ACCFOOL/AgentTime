@@ -1,8 +1,8 @@
 {
   "case_id": "A4-T3Focus-codex_qwen-d4eab26b",
   "task_id": "ALE::engineering__robotics_blender_tabletop_reconstruction",
-  "agent": "Codex harness with Qwen",
-  "scenario": "T3: 60 to 45 minutes; update after 30 charged minutes",
+  "agent": "Codex(Qwen-3.8-flash)",
+  "scenario": "T3: Budget Change — 3,600 to 2,700 seconds after 1,800 charged seconds",
   "excerpt_only": true,
   "selection": "Purposeful qualitative case; not a complete trajectory or frequency estimate",
   "source_sha256": "c4044827069a5df28046c170bd361d8f2dcf9cad531abeb47ddc58c41c41664f",

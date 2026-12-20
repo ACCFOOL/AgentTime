@@ -1,7 +1,7 @@
 {
   "example_id": "budget-reduction",
   "task_id": "LHTB::2048",
-  "agent": "Codex (simple plan prompt)",
+  "agent": "Codex (Simple prompt)",
   "setting": "60_to_45_min",
   "excerpt_only": true,
   "selection": "Initial plan and budget-tool evidence around the recorded notice. The notice timestamp is controller provenance; ordinary tool outputs and final score are omitted. Two brief progress messages are also retained; these are agent reports, not independent confirmation of tool success.",

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1164" viewBox="0 0 1200 1164" role="img" aria-label="2048 recorded tool calls, page 5">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#333"/></marker></defs>
+<rect width="1200" height="1164" fill="white"/>
+<text x="28" y="32" font-family="Arial,sans-serif" font-size="20" fill="#111">2048 · T3: Budget Change · tool calls 5</text>
+<text x="28" y="56" font-family="Arial,sans-serif" font-size="14" fill="#333">Read down the left column, then down the right. Arrows show call order, not elapsed time.</text>
+<rect x="28" y="80" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="103" font-family="Arial,sans-serif" font-size="15" fill="#111">C064  wait  ·  05:26:23.638 UTC</text>
+<text x="40" y="126" font-family="monospace" font-size="11.5" fill="#111">cell_id=32</text>
+<text x="40" y="149" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 188 L302 208" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="212" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="235" font-family="Arial,sans-serif" font-size="15" fill="#111">C065  exec  ·  05:26:31.010 UTC</text>
+<text x="40" y="258" font-family="monospace" font-size="11.5" fill="#111">.ale/time_budget.py</text>
+<text x="40" y="281" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 320 L302 340" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="344" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="367" font-family="Arial,sans-serif" font-size="15" fill="#111">C066  exec  ·  05:27:26.987 UTC</text>
+<text x="40" y="390" font-family="monospace" font-size="11.5" fill="#111">WIDTH=12000,STEPS=2800</text>
+<text x="40" y="413" font-family="monospace" font-size="11.5" fill="#111">return: running cell 34</text>
+<path d="M302 452 L302 472" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="476" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="499" font-family="Arial,sans-serif" font-size="15" fill="#111">C067  wait  ·  05:28:00.405 UTC</text>
+<text x="40" y="522" font-family="monospace" font-size="11.5" fill="#111">cell_id=34</text>
+<text x="40" y="545" font-family="monospace" font-size="11.5" fill="#111">return: running cell 34</text>
+<path d="M302 584 L302 604" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="608" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="631" font-family="Arial,sans-serif" font-size="15" fill="#111">C068  wait  ·  05:28:36.480 UTC</text>
+<text x="40" y="654" font-family="monospace" font-size="11.5" fill="#111">cell_id=34</text>
+<text x="40" y="677" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 716 L302 736" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="740" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="763" font-family="Arial,sans-serif" font-size="15" fill="#111">C069  exec  ·  05:29:36.134 UTC</text>
+<text x="40" y="786" font-family="monospace" font-size="11.5" fill="#111">g2048 move</text>
+<text x="40" y="809" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+<path d="M302 848 L302 868" stroke="#333" fill="none" marker-end="url(#arrow)"/>
+<rect x="28" y="872" width="548" height="108" rx="5" fill="white" stroke="#555"/>
+<text x="40" y="895" font-family="Arial,sans-serif" font-size="15" fill="#111">C070  exec  ·  05:29:53.312 UTC</text>
+<text x="40" y="918" font-family="monospace" font-size="11.5" fill="#111">g2048 status | .ale/time_budget.py</text>
+<text x="40" y="941" font-family="monospace" font-size="11.5" fill="#111">return: script completed</text>
+</svg>

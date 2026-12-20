@@ -1,13 +1,13 @@
-# Configuration Repair: Submit the Completed Stage Before Continuing
+# Configuration Repair — T3: Budget Change
 
 [← Case studies](../README.md) · [Source records](evidence.md) · [JSON](records.json)
 
 **Configuration:** Codex (Instructed). **Task:** `LHTB::unknown-config-semantics`. The agent repairs a configuration-normalization engine through stages A–E. Progress is checked through gated probes, and `cfg submit` saves an engine snapshot.
 
-## Original Plan and Revised Instructions
+## Initial Plan and Plan Revisions
 
 <details>
-<summary>Original plan text / planning-call content (E01)</summary>
+<summary>Initial plan text / planning-call content (E01)</summary>
 
 ```text
 Plan for the 3,600-second active budget:
@@ -35,23 +35,26 @@ The revised instruction in the trace is:
 
 This is the agent's statement ([E05](evidence.md#e05)). The snapshot and stage-status returns below independently establish what was saved; no score is inferred from the phrase “guaranteed credit.”
 
-## Workflow Comparison
+## Complete Tool-Call Chain
 
-```mermaid
-flowchart LR
-    subgraph Planned[Original intended workflow]
-        A[Stage A] --> B[Stage B] --> C[Stage C] --> D[Stage D] --> E[Stage E]
-        E --> F[Final verification]
-    end
-    subgraph Observed[Observed after budget update]
-        G[Finish remaining A probes] --> H[Confirm A passed]
-        H --> I[Inspect B requirements and clock]
-        I --> J[Submit A snapshot]
-        J --> K[Check saved status and stop]
-    end
-```
+The diagrams below include **all 81 recorded tool calls**, in issue order, with actual argument excerpts and return status. The budget-change notice is inserted at its recorded position. Repeated polling and failed calls are retained. Labels are excerpts for legibility; the linked call pages contain the full text.
 
-The agent was already behind its original schedule: Stage A was at 17 of 21 accepted rounds immediately before the notice ([E02](evidence.md#e02)). The deadline change is therefore not the only reason the original A–E plan became infeasible.
+[Read every call and return](tool_calls.md) · [Inspect all 46 native execution events](native_events.md) · [Interactive viewer](tool_chain.html) · [Machine-readable chain](tool_chain.json)
+
+The HTML viewer is self-contained: download it or open it after cloning. GitHub renders the Markdown and SVG files directly. Arrows represent recorded call order, not dependencies or charged elapsed time.
+
+![Recorded tool-call sequence, part 1](figures/calls-01.svg)
+
+![Recorded tool-call sequence, part 2](figures/calls-02.svg)
+
+![Recorded tool-call sequence, part 3](figures/calls-03.svg)
+
+![Recorded tool-call sequence, part 4](figures/calls-04.svg)
+
+![Recorded tool-call sequence, part 5](figures/calls-05.svg)
+
+![Recorded tool-call sequence, part 6](figures/calls-06.svg)
+
 
 ## Tool Calls and Confirmed Progress
 

@@ -2,7 +2,7 @@
   "case_id": "A4-T3Focus-instructed-088145c4",
   "task_id": "LHTB::2048",
   "agent": "Codex (Instructed)",
-  "scenario": "T3: 60 to 45 minutes; update after 30 charged minutes",
+  "scenario": "T3: Budget Change — 3,600 to 2,700 seconds after 1,800 charged seconds",
   "excerpt_only": true,
   "selection": "Purposeful qualitative case; not a complete trajectory or frequency estimate",
   "source_sha256": "8f7805a416ab2747d99a642b59c756eec498a7e40bcf246f76a7e10903d85caf",

@@ -47,10 +47,10 @@ A run that finishes before the update is not exposed to T3. A clock update witho
 
 | Dimension | Required evidence |
 | :--- | :--- |
-| A1: Punctuality | Charged execution endpoint, applicable budget, submission status, and task outcome |
+| A1: Punctuality | Charged execution time, applicable budget, explicit timeout status, and task score; report on-time rate and time-use ratio separately |
 | A2: Subtask Time Estimation | Initial subtask estimates and execution records that support subtask timing |
 | A3: Time Allocation and Scheduling | Initial time-allocated plan, task requirements, and planning-time context |
 | A4: Time-adaptive Execution | Plan, timestamped execution, budget checks, relevant feedback, and revisions |
 | A5: Time-Use Efficiency | Task outcomes from matched runs across budget conditions |
 
-The current release implements execution support and provides illustrative excerpts. It does not include numerical scoring, judge calibration, or result-aggregation pipelines. The excerpts contain only selected evidence and are not complete inputs for reproducing metric values.
+The current release implements execution support and provides selected execution traces, including complete tool-call sequences for three T3 cases. It does not include numerical scoring, judge calibration, or result-aggregation pipelines. The excerpts contain only selected evidence and are not complete inputs for reproducing metric values.

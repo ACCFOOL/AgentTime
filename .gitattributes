@@ -1,0 +1,3 @@
+# Native transcript excerpts preserve source padding and Windows line endings.
+# tool_chain.json is the canonical record of the source text.
+case_studies/budget_change/*/calls/*.md whitespace=-blank-at-eol

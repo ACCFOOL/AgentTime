@@ -12,9 +12,9 @@
 | Task catalog | All 82 task identifiers and display names included |
 | Task descriptions | Six task descriptions and a budget-change description included |
 | Agent instructions | Manuscript templates, Instruction Without Planning, and recorded deployment variants included |
-| Trajectory examples | Four short excerpts and three detailed budget-change case studies with selected native records |
+| Trajectory examples | Four short excerpts; complete recorded tool-call sequences for three T3: Budget Change cases |
 | Full task assets and reference materials | Not included |
-| Complete experimental trajectories and scores | Not included |
+| Full benchmark trajectory collection and experimental score tables | Not included |
 | Metric computation and LLM-judge pipelines | Not included |
 
 ## Source Provenance
@@ -31,7 +31,7 @@ Private deployment paths have been replaced with `/srv/agenttime` and `/srv/agen
 | Core imports | Harbor job runner, configuration schema, and budget helper in the existing experiment environment |
 | Offline entry-point tests | Configuration creation, schema validation, overwrite refusal, missing-task rejection, and fixed-budget restrictions |
 | Task catalog | 82 unique identifiers; 40 LHTB, 12 ALE, and 30 domain tasks |
-| Example provenance | Source hashes, retained record IDs, messages, timestamps, and budget readings |
+| Example provenance | Source hashes, retained record IDs, messages, timestamps, budget readings, exhaustive call/return pairing, and native-event coverage for the three T3 cases |
 | Publication contents | Credential patterns, private host identifiers, and unintended result/data files |
 
 ## Deployment Requirements

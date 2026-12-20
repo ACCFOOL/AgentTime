@@ -11,7 +11,7 @@ flowchart TD
     Config[Task package and run configuration] --> Runner[Harbor job and trial runner]
     Runner --> Env[Task environment: container or VM]
     Runner --> Clock[Charged-time controller]
-    Runner --> Harness[Codex, Qwen-code, or DeepSeek harness]
+    Runner --> Harness[Codex, Qwen-code, or DeepSeek Harness]
     Harness <--> Provider[Model API through configured route]
     Harness <--> Env
     Clock --> Harness

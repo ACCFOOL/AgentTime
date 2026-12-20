@@ -46,10 +46,10 @@ The agent prepares a detailed report on holistic elementary English education fo
 
 A [recorded 30-minute excerpt](../examples/education-report.json) includes an initial schedule and a later message announcing the transition to drafting.
 
-## Budget-Change Execution
+## T3: Budget Change
 
 Budget changes are applied to an otherwise separate task run. The agent initially receives 60 minutes; after 30 charged minutes, the total allowance is reduced to 45 minutes. The [2048 excerpt](../examples/budget-reduction.json) shows the controller notice, nearby clock checks, and the agent's response. The remaining allowance drops from 30 minutes to 15 minutes at the update.
 
 ## Scope
 
-These descriptions summarize task requirements. The linked trajectories are selected records and do not include complete execution histories or scores. Full input assets, reference materials, and experimental results are not distributed in this release.
+These descriptions summarize task requirements. The four short excerpts are selected records. The [T3 case studies](../case_studies/budget_change/README.md) additionally provide complete tool-call sequences for three selected runs. Full input assets, reference materials, and experimental results are not distributed in this release.

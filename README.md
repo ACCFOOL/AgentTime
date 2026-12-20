@@ -2,7 +2,7 @@
 
 **Benchmarking Time Awareness of LLM Agents in Long Horizon Tasks**
 
-[Architecture](docs/architecture.md) · [Runtime Environments](docs/environments.md) · [Tasks](tasks/README.md) · [Agent Instructions](docs/prompts.md) · [Execution Guide](docs/running.md)
+[Terminology](docs/terminology.md) · [Architecture](docs/architecture.md) · [Runtime Environments](docs/environments.md) · [Tasks](tasks/README.md) · [Agent Instructions](docs/prompts.md) · [Execution Guide](docs/running.md)
 
 ## Overview
 
@@ -23,7 +23,7 @@ AgentTime/
 ├── adapters/
 │   ├── qwen_flash/     # Qwen-code Flash deployment adapter
 │   ├── qwen_max/       # Qwen-code Max deployment adapter
-│   ├── deepseek/       # DeepSeek harness and budget hooks
+│   ├── deepseek/       # DeepSeek Harness and budget hooks
 │   ├── ale/            # Guest tools, VM/container transport, verification
 │   └── domains/        # Specialized document and research environments
 ├── prompts/            # Agent instructions and recorded prompt variants
@@ -88,7 +88,7 @@ In T3, the remaining allowance decreases from 30 to 15 minutes. Execution uses a
 
 | Dimension | Assessment |
 | :--- | :--- |
-| **A1: Punctuality** | Submission timing relative to the applicable budget and task outcome |
+| **A1: Punctuality** | On-time rate and time-use ratio for on-time runs below full task score |
 | **A2: Subtask Time Estimation** | Agreement between planned and observed subtask durations |
 | **A3: Time Allocation and Scheduling** | Alignment of the initial schedule with task priorities and dependencies |
 | **A4: Time-adaptive Execution** | Adjustment of execution as progress or remaining time diverges from the plan |
@@ -151,9 +151,9 @@ The default configuration uses Codex, a Docker environment, and explicit time-bu
 
 ## Budget-Change Case Studies
 
-[Adapting to a Shortened Time Budget](case_studies/budget_change/README.md) compares initial plans with post-notice revisions and actual tool calls in three tasks: 2048, staged configuration repair, and Blender reconstruction. Each case shows what work was already available, what changed after the deadline update, and which tool returns establish progress preservation.
+[T3: Budget Change](case_studies/budget_change/README.md) compares initial plans with post-notice revisions and actual tool calls in three tasks: 2048, staged configuration repair, and Blender reconstruction. Each case shows what work was already available, what changed after the deadline update, and which tool returns establish progress preservation.
 
-The case pages include before/after workflow diagrams, original plan text, changed tool parameters, and timestamped evidence. They also retain incomplete or unsuccessful aspects of execution.
+The case pages show every recorded top-level tool call in sequence, linked to its complete text arguments and matched return. They also include initial plans, plan revisions, and all native command/file events, including calls inside `exec`. Failed calls and repeated polling are retained. An offline HTML viewer supports searching and expanding the records.
 
 ## Selected Trajectories
 

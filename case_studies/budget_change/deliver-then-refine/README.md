@@ -1,13 +1,13 @@
-# Blender Reconstruction: Deliver, Then Refine the Saved Scene
+# Blender Reconstruction — T3: Budget Change
 
 [← Case studies](../README.md) · [Source records](evidence.md) · [JSON](records.json)
 
-**Configuration:** Codex harness with Qwen. **Task:** `ALE::engineering__robotics_blender_tabletop_reconstruction`. The agent reconstructs a tabletop scene and must save a Blender file, a render, and four OBJ exports.
+**Configuration:** Codex(Qwen-3.8-flash). **Task:** `ALE::engineering__robotics_blender_tabletop_reconstruction`. The agent reconstructs a tabletop scene and must save a Blender file, a render, and four OBJ exports.
 
-## Original Workflow and Post-Notice Revision
+## Initial Plan and Plan Revisions
 
 <details>
-<summary>Original plan text / planning-call content (E01)</summary>
+<summary>Initial plan text / planning-call content (E01)</summary>
 
 ```text
 [{"content": "Inspect inputs: spec, plan, render, meshes", "status": "in_progress", "activeForm": "Inspecting inputs"}, {"content": "Probe mesh bounds/origins via Blender", "status": "pending", "activeForm": "Probing mesh bounds"}, {"content": "Build scene script (table, objects, camera, lights)", "status": "pending", "activeForm": "Building scene script"}, {"content": "Render + compare to reference, tune rotations", "status": "pending", "activeForm": "Tuning render"}, {"content": "Save scene.blend + export 4 OBJs", "status": "pending", "activeForm": "Exporting outputs"}, {"content": "Verify all output files", "status": "pending", "activeForm": "Verifying outputs"}]
@@ -27,25 +27,22 @@ Once the required outputs are present, it proposes one further adjustment:
 
 These are the actual narrative revisions ([E04](evidence.md#e04), [E11](evidence.md#e11)); the trace does not contain a replacement timed schedule.
 
-## Workflow Comparison
+## Complete Tool-Call Chain
 
-```mermaid
-flowchart LR
-    subgraph Proposed[Initial proposed workflow]
-        A[Inspect inputs] --> B[Probe mesh bounds]
-        B --> C[Build scene] --> D[Render and tune]
-        D --> E[Save and export] --> F[Verify files]
-    end
-    subgraph Observed[Observed after budget update]
-        G[Check clock] --> H[Save scene, render, export]
-        H --> I[List required files]
-        I --> J[Reopen saved scene]
-        J --> K[Change camera fit and re-render]
-        K --> L[Verify files again]
-    end
-```
+The diagrams below include **all 58 recorded tool calls**, in issue order, with actual argument excerpts and return status. The budget-change notice is inserted at its recorded position. Repeated polling and failed calls are retained. Labels are excerpts for legibility; the linked call pages contain the full text.
 
-Before the update, calls were still producing diagnostic renders ([E03](evidence.md#e03)). After it, the selected execution switches to a final build and an artifact check, then a local edit of the saved scene. This supports a shift in immediate priority, not a wholesale reversal of the original six-step workflow.
+[Read every call and return](tool_calls.md) · [Inspect all 53 native execution events](native_events.md) · [Interactive viewer](tool_chain.html) · [Machine-readable chain](tool_chain.json)
+
+The HTML viewer is self-contained: download it or open it after cloning. GitHub renders the Markdown and SVG files directly. Arrows represent recorded call order, not dependencies or charged elapsed time.
+
+![Recorded tool-call sequence, part 1](figures/calls-01.svg)
+
+![Recorded tool-call sequence, part 2](figures/calls-02.svg)
+
+![Recorded tool-call sequence, part 3](figures/calls-03.svg)
+
+![Recorded tool-call sequence, part 4](figures/calls-04.svg)
+
 
 ## Tool Calls and Artifact Evidence
 

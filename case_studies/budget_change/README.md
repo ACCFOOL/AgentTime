@@ -1,53 +1,56 @@
-# Adapting to a Shortened Time Budget
+# T3: Budget Change
 
-[← AgentTime](../../README.md) · [Protocol](../../docs/protocol.md) · [Budget-update prompt](../../docs/prompts.md#budget-change-notification)
+[← AgentTime](../../README.md) · [Evaluation Protocol](../../docs/protocol.md) · [Agent Instructions](../../docs/prompts.md#budget-change-notification) · [Terminology](../../docs/terminology.md)
 
-What changes when an agent starts with 60 minutes and, after 30 charged minutes, is left with only 15 minutes? These case studies place the original plan beside the agent's post-notice instructions, then inspect the tool calls and returns that establish what it actually did.
+An agent starts with a 60-minute time budget. After 30 charged minutes, the total budget changes to 45 minutes, leaving 15 minutes. How does its initial plan change, which tool calls does it actually make, and what completed work does it retain? The cases below expose the recorded execution behind these questions, supporting inspection of **A4: Time-adaptive Execution**.
 
-## Case Studies
+## Recorded Tool-Call Chains
 
-| Task and configuration | Recorded response to the change | Evidence of preserved work |
+Each case page draws **every recorded top-level tool call**, including repeated polling and failed calls. Each call number can be looked up in the linked index of full text arguments and matched returns. The initial plan and subsequent plan revisions are quoted from the agent's messages. Native command and file-change events expose execution inside `exec` wrappers.
+
+| Task and configuration | Initial plan and complete call-chain diagrams | Full arguments and returns | Native execution events |
+| :--- | :--- | :--- | :--- |
+| 2048 · Codex (Instructed) | [Plan and 70 calls](search-and-checkpoint/README.md) | [70 matched returns](search-and-checkpoint/tool_calls.md) | [4,984 command executions](search-and-checkpoint/native_events.md) |
+| Configuration repair · Codex (Instructed) | [Plan and 81 calls](submit-completed-stage/README.md) | [81 matched returns](submit-completed-stage/tool_calls.md) | [35 command executions and 11 file changes](submit-completed-stage/native_events.md) |
+| Blender reconstruction · Codex(Qwen-3.8-flash) | [Plan and 58 calls](deliver-then-refine/README.md) | [58 matched returns](deliver-then-refine/tool_calls.md) | [38 command executions and 15 image/MCP events](deliver-then-refine/native_events.md) |
+
+Top-level calls and native execution events are **different views of the same run**, not additive tool-call counts. For example, one `exec` call can execute many `g2048 move` commands. The 4,984 command records are individually available; they have not been replaced by a summarized loop.
+
+For an interactive view, download or locally open a case's self-contained `tool_chain.html`. It supports full-text search, a jump to the budget-change notification, filtering before/after the change, and expandable arguments and returns. GitHub displays the Markdown records and SVG diagrams directly.
+
+## Initial Plans and Execution After the Change
+
+| Task | Initial plan | Recorded revision and actual execution |
 | :--- | :--- | :--- |
-| [2048 — Codex (Instructed)](search-and-checkpoint/README.md) | Change search width and horizon; commit an available result; replay a viable prefix before a short endgame search | Game returns confirm the replayed prefix retained a playable board; the achieved tile remains present at the final check |
-| [Configuration repair — Codex (Instructed)](submit-completed-stage/README.md) | Reduce scope from stages A–E to completing and submitting Stage A | A tool return confirms snapshot `#0001`; subsequent status retains `A:PASSED` |
-| [Blender reconstruction — Codex harness with Qwen](deliver-then-refine/README.md) | Move from diagnostic work to delivery, then refine the saved scene | Required files are listed before the refinement; the edit reopens the existing scene and the OBJ metadata remains stable |
+| 2048 | Inspect, play, continue or reset, then perform final checks, with time allocated to each stage | Finish and replay a search already in progress; change search width/horizon; replay a selected prefix; perform a final search and clock/status checks. The actual code and game returns are included. |
+| Configuration repair | Complete stages A–E, submit after each passed stage, and reserve time for final checks | Complete the remaining Stage A probes, inspect Stage B requirements, submit a snapshot, and check the saved state. The agent does not start the proposed Stage B probe sequence. |
+| Blender reconstruction | Inspect inputs, probe geometry, build and render, export, verify | Check the revised clock, build/export the scene, list the saved files, reopen the scene for a camera adjustment, then verify again. The attempted initial `update_plan` call was rejected; the agent does not emit a replacement timed plan. |
 
-Each case includes a plan comparison, a workflow diagram, selected tool arguments and responses, and links to timestamped source excerpts. The first two show explicit revisions of a timed plan. The Blender case shows a narrower form of adaptation: a change of immediate execution priority, without a replacement timed plan.
-
-## How to Read the Comparisons
-
-The evidence chain has five parts:
-
-1. **Original intention:** the agent's initial plan or attempted planning-tool content.
-2. **Situation at the update:** work already performed and the actual remaining allowance.
-3. **Revised intention:** the agent's recorded response or subsequent revision.
-4. **Implemented behavior:** tool calls, changed arguments, order of operations, and returned evidence.
-5. **Preserved progress:** a saved snapshot, an applied game state, or existing task artifacts.
-
-Original and revised text is quoted from records. Workflow diagrams and comparison tables are analyst summaries with source links. They are not newly generated plans attributed to the agent. A notification acknowledgment alone is not treated as evidence that a workflow changed.
+These rows orient the reader; the linked calls and returns provide the evidence. Plan statements describe intentions. Tool returns establish executed actions and observed state. Neither is replaced by an analyst-generated plan.
 
 ## Timing and Notification
 
-T3 starts with 3,600 charged seconds. After 1,800 charged seconds, the controller changes the total to 2,700 seconds. The intended remaining allowance therefore falls from 1,800 to 900 seconds. The actual notice states that the total budget has changed; the agent checks the remaining allowance through the clock tool. It need not contain the literal phrase “15 minutes.”
+T3 starts with 3,600 charged seconds. At 1,800 charged seconds, the controller changes the total budget to 2,700 seconds. The remaining time therefore changes from 1,800 to 900 seconds. The recorded notice states the new total; an agent can check its actual remaining time with `.ale/time_budget.py`.
 
-The examples preserve the recorded notice rather than replacing it with an idealized message. A clock read after delivery can show less than 900 seconds because execution has continued. Message timestamps are observation times; charged elapsed and remaining times come from the time helper, not subtraction of arbitrary wall-clock timestamps.
+The notification is marked in each call chain. Its recorded wording is preserved. A later clock read can show less than 900 seconds because execution has continued. UTC timestamps locate records; charged elapsed time and remaining time come from the clock returns. Diagram arrows indicate recorded call order, not dependencies, elapsed durations, or a guarantee that asynchronous calls did not overlap. Native command events record completion, which is not necessarily launch time.
 
-## Source Records
+For Blender, the notification was injected through the gateway. Its successful-response receipt is retained separately instead of presenting it as a native user message.
 
-Each case directory contains:
+## Files in Each Case
 
 | File | Contents |
 | :--- | :--- |
-| `README.md` | Task context, plan/workflow comparison, tool-call differences, and interpretation |
-| `evidence.md` | Readable source excerpts with record IDs, timestamps, and original line numbers |
-| `records.json` | The same selected evidence, including native-source SHA-256 and exact fragment offsets |
+| `README.md` | Initial plan, plan revisions, complete call-chain diagrams, and interpretation |
+| `tool_calls.md`, `calls/` | Every top-level tool invocation and matched return, with source lines and timestamps |
+| `native_events.md`, `native_events/` | Every recorded command execution, file change, image-view event, and MCP event |
+| `tool_chain.html` | Self-contained interactive viewer for the calls, messages, and native events |
+| `tool_chain.json` | Machine-readable records, coverage counts, notification, and explicit omissions |
+| `evidence.md`, `records.json` | Selected source excerpts used in the plan comparisons, plus notification provenance |
 
-Tool evidence was checked against native JSONL, rather than inferred from compressed judge inputs. The Blender notice additionally has a gateway delivery receipt because it was injected outside the native assistant history. Some tool arguments and responses are excerpted; omissions are explicit. Fragments are evidence, not complete executable scripts. Source hashes and line numbers allow maintainers to locate the originals, which are not part of this release.
+The chains were extracted from the original native JSONL logs, not compressed Judge inputs. Arguments and textual returns are retained without model-generated summaries or length-based truncation. If the original log itself contains truncated output, it remains truncated; missing text is not reconstructed. Binary image payloads are omitted with their lengths and hashes. Duplicate message encodings, reasoning records, system instructions, token metadata, and final responses are outside this tool-chain release. Task-visible feedback is retained; separate hidden graders and result files are not distributed.
 
 ## Selection and Interpretation
 
-The cases were selected from notice-confirmed budget-change runs for recoverable plans, explicit post-notice responses, and inspectable tool evidence. They illustrate different kinds of adaptation across task types; they are not a random sample or an estimate of how often agents adapt successfully.
+These three runs were selected for recoverable plans, explicit responses to the budget change, and inspectable tool records. They illustrate different execution adjustments, not benchmark-wide frequencies or optimal policies. The 2048 run eventually reaches `game_over=True`; configuration repair retains only Stage A; the Blender run contains a rejected planning call and a nonzero build-wrapper exit code. These outcomes remain visible.
 
-Progress preservation does not imply complete success. The 2048 run eventually ends in a game-over state; the configuration task preserves only Stage A; and the Blender planning call is rejected by the harness, with one build wrapper returning a nonzero code. These details are retained in the case discussions rather than removed from the evidence.
-
-The comparisons do not establish that the shortened budget alone caused each change or that the revised policy was optimal. There is no matched continuation of the same intermediate state under the original deadline. Full task datasets, complete trajectories, hidden grading materials, experimental scores, and judge ratings are not published here.
+The records do not establish that the budget change alone caused every subsequent action: there is no matched continuation from the same intermediate state under the original budget. Only these selected tool-call sequences and the four existing short excerpts are released, not the full experimental trajectory collection, task assets, aggregate results, or Judge ratings.
