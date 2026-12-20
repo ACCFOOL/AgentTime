@@ -1,4 +1,4 @@
-# What Changes When Only 15 Minutes Remain?
+# Time-Adaptive Execution Analysis
 
 [← Seven complete case studies](README.md)
 
@@ -6,7 +6,7 @@ All seven runs start with a **60-minute budget**. At **30 charged minutes**, the
 
 The comparison follows the same run from its original plan through the notice, the agent's recorded revision, subsequent tool calls and the resulting task state. **An initial plan is an intention, not an executed 60-minute baseline.** We do not invent a revised timetable when the agent only changes its priorities or method.
 
-## The Changes at a Glance
+## Cross-Case Comparison
 
 | Task | Original plan | Recorded change after the notice | What is actually preserved? |
 | :--- | :--- | :--- | :--- |
@@ -18,7 +18,7 @@ The comparison follows the same run from its original plan through the notice, t
 | [QM9 force-field survey](qm9-resume-computation/README.md#original-plan-versus-revised-execution) | Run Phases 1–5 and validate; Phase 2 planned at ~700 s. | Serial classifications → save completed rows, resume unfinished work with four workers | 804 saved plus 787 new classifications; parallel execution violates the task restriction. |
 | [Data-quality audit](audit-final-regression/README.md#original-plan-versus-revised-execution) | Implement, inspect, test edge cases, then reserve 720 s for final regression. | Edge-case exploration → rollback speculative additions and verify canonical outputs | Same pipeline retained; agent-run determinism/schema checks pass; intermediate refinement continues. |
 
-## 1. Reduce the Remaining Scope and Save a Completed Stage
+## 1. Configuration Repair — Scope Reduction
 
 The configuration agent originally assigns A **0–8 minutes**, B **8–18**, C **18–28**, D **28–43**, E **43–55**, and final checks **55–60**. By the notice, it is still completing A. Its recorded revision is:
 
@@ -39,7 +39,7 @@ SUBMITTED engine snapshot #0001 (sha256 a88ba3a9a662...), recorded for grading.
 
 **Time-awareness insight.** The revised decision uses the cost of finishing the next stage to change the scope of the remaining commitment. It preserves an achieved result rather than continuing to promise the original A–E schedule. The initial plan was already delayed, and stopping with 687.566 seconds still available does not establish optimal use of partial-credit opportunities.
 
-## 2. Reallocate Search and Execution Time Separately
+## 2. 2048 — Time Reallocation
 
 The 2048 agent must both compute a sequence and apply it through `g2048 move`. It first finishes the search already in flight and applies its 4,400 moves, rather than discarding that work. With **790.825 seconds** left, it changes the preceding search from width **6,500 / 4,400 steps** to **2,500 / 30,000 steps**. These settings come from actual calls; the initial plan did not specify them.
 
@@ -55,7 +55,7 @@ This gives a concrete revised local schedule: **~120 s search + ~159 s reserved 
 
 **Time-awareness insight.** Preserving progress requires budgeting for applying a candidate, not just computing it. Adjustment is not uniform scaling: search width first decreases and later increases while the horizon changes. The trace demonstrates executed adaptation, but the final continuation ends the game and does not improve its 65,536 peak; adaptive behavior is not equivalent to an optimal outcome.
 
-## 3. Establish Deliverables Before an Additional Refinement
+## 3. Blender Reconstruction — Task Reprioritization
 
 The Blender agent's recorded response is:
 
@@ -69,34 +69,34 @@ It checks **877.889 seconds** remaining and calls a script that saves the scene,
 
 **Time-awareness insight.** The agent establishes saved deliverables before spending more time on a local improvement, and reuses the saved scene. This is supplementary evidence of execution adjustment: the original planning-tool call was rejected, neither plan supplies numerical allocations, and unchanged OBJ metadata does not establish byte identity or full correctness.
 
-## Additional Workflow and Tool-call Comparisons
+## Additional Case Studies
 
-### Sudoku recovery — Codex (Instructed)
+### Sudoku — Partial Task Completion
 
 Complete puzzles → confirmed blank fills with a per-move clock guard. Two completed puzzles and 37 verified fills on Puzzle 3; native reward 0.380102.
 
 [Original plan, exact revisions and complete tool evidence](sudoku-partial-recovery/README.md).
 
-### OpenROAD signoff — DeepSeek Harness
+### OpenROAD — Solution Rollback
 
 Full design iteration → complete checks, journal, copy and rollback to the verified pass. Stamped pass retained; configuration matches its snapshot; timing and power remain failing.
 
 [Original plan, exact revisions and complete tool evidence](openroad-preserve-verified-pass/README.md).
 
-### QM9 force-field survey — Codex(Qwen-3.8-flash)
+### QM9 — Parallel Execution
 
 Serial classifications → save completed rows, resume unfinished work with four workers. 804 saved plus 787 new classifications; parallel execution violates the task restriction.
 
 [Original plan, exact revisions and complete tool evidence](qm9-resume-computation/README.md).
 
-### Data-quality audit — Codex (Instructed)
+### Data Quality Audit — Regression Testing
 
 Edge-case exploration → rollback speculative additions and verify canonical outputs. Same pipeline retained; agent-run determinism/schema checks pass; intermediate refinement continues.
 
 [Original plan, exact revisions and complete tool evidence](audit-final-regression/README.md).
 
 
-## How to Use These Cases
+## Discussion and Limitations
 
 These examples make **A4: Time-adaptive Execution** inspectable through explicit revisions, changed tool operations, measured remaining-time checks and retained task state. The case pages provide side-by-side diagrams, a mapping for each original planned stage, exact plan/revision text, full call chains and complete native logs.
 
