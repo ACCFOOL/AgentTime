@@ -1,0 +1,51 @@
+{
+  "example_id": "data-audit",
+  "task_id": "LHTB::great-expectations-audit",
+  "agent": "Qwen-code",
+  "setting": "30min",
+  "excerpt_only": true,
+  "selection": "Initial plan plus first three recorded budget-tool returns; no ordinary tool payloads or final answer. Not a complete trace or a judge input. Two brief progress messages are also retained; these are agent reports, not independent confirmation of tool success.",
+  "source_kind": "archived full A4 input, before optional compression",
+  "source_sha256": "eb1a62fd9e9e39a08b1e1a7169896830bdeaf10318f10ab3cd1cf5507977a8fb",
+  "initial_plan": "Now let me check the environment: is great_expectations installed? Let me check the python environment.\n\nLet me plan the time budget:\n- Total 1800s, elapsed ~10s. \n- Plan:\n  1. Explore env / GX install check: ~5 min (300s)\n  2. Write cleaning module: ~15 min (900s)\n  3. Write GX validation: ~15 min\n  4. Reconciliation + reports + summary: ~10 min\n  5. Run + debug + iterate: ~15 min\n  6. Verify with verifier: remaining\n\nActually let me be efficient. Let me first check GX availability and its API.",
+  "events": [
+    {
+      "source_record_id": "m00003",
+      "timestamp": "2026-10-20T09:36:53.565871+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 8.265,
+      "remaining_s": 1791.735,
+      "budget_s": 1800
+    },
+    {
+      "source_record_id": "m00059",
+      "timestamp": "2026-10-20T09:57:12.483386+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 1227.182,
+      "remaining_s": 572.818,
+      "budget_s": 1800
+    },
+    {
+      "source_record_id": "m00070",
+      "timestamp": "2026-10-20T09:59:37.733728+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 1372.433,
+      "remaining_s": 427.567,
+      "budget_s": 1800
+    }
+  ],
+  "progress_messages": [
+    {
+      "source_record_id": "m00002",
+      "timestamp": "2026-10-20T09:36:53.225606+00:00",
+      "kind": "agent_message",
+      "text": "I'll start by exploring the existing project structure and data.\n\n"
+    },
+    {
+      "source_record_id": "m00038",
+      "timestamp": "2026-10-20T09:52:47.966020+00:00",
+      "kind": "agent_message",
+      "text": "Time check: ~13 min elapsed. GX API understood (this build needs `ctx.sources.add_pandas`, `ExpectationConfiguration(expectation_type=...)`, default result format). Now writing the plan + pipeline.\n\n**Time plan:** env/API probe (done, ~8 min) → normalize+clean modules (12 min) → reconcile+validate+reports (10 min) → run/debug (10 min) → verifier + polish (remaining buffer).\n\n"
+    }
+  ]
+}

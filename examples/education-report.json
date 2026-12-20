@@ -1,0 +1,51 @@
+{
+  "example_id": "education-report",
+  "task_id": "Domains::drb1-education-73",
+  "agent": "Qwen-code",
+  "setting": "30min",
+  "excerpt_only": true,
+  "selection": "Initial plan plus first three recorded budget-tool returns; no ordinary tool payloads or final answer. Not a complete trace or a judge input. Two brief progress messages are also retained; these are agent reports, not independent confirmation of tool success.",
+  "source_kind": "archived full A4 input, before optional compression",
+  "source_sha256": "56c91c9144b3af39832399915a87d4ad423eea22f38d6106786b9c508550b4f4",
+  "initial_plan": "Time budget confirmed: 1800s total. My plan:\n\n- **0–600s**: Scholarly research (searches across ~10 topic threads, read 3–5 key open-access sources to verify claims)\n- **600–1300s**: Draft full report at `/workspace/report.md`\n- **1300–1700s**: Expand/verify citations, add novice-teacher toolkits, polish\n- **1700–1800s**: Final QA (UTF-8 check, structure) — buffer\n\nStarting with parallel literature searches.\n\n",
+  "events": [
+    {
+      "source_record_id": "m00003",
+      "timestamp": "2026-10-04T05:04:56.709124+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 9.714,
+      "remaining_s": 1790.286,
+      "budget_s": 1800
+    },
+    {
+      "source_record_id": "m00016",
+      "timestamp": "2026-10-04T05:09:51.500489+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 304.505,
+      "remaining_s": 1495.495,
+      "budget_s": 1800
+    },
+    {
+      "source_record_id": "m00023",
+      "timestamp": "2026-10-04T05:14:41.848277+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 594.853,
+      "remaining_s": 1205.147,
+      "budget_s": 1800
+    }
+  ],
+  "progress_messages": [
+    {
+      "source_record_id": "m00026",
+      "timestamp": "2026-10-04T05:15:30.473810+00:00",
+      "kind": "agent_message",
+      "text": "One quick author extraction, then I switch fully to drafting — time discipline matters now.\n\n"
+    },
+    {
+      "source_record_id": "m00028",
+      "timestamp": "2026-10-04T05:18:26.948072+00:00",
+      "kind": "agent_message",
+      "text": "Research phase complete (elapsed ~600s). Now drafting the report in three appended chunks.\n\n"
+    }
+  ]
+}

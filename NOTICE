@@ -1,0 +1,7 @@
+AgentTime initial code and examples release
+
+The Harbor source under runtime/harbor is derived from the local Harbor/LHTB execution checkout and includes AgentTime integration changes. Harbor is distributed under Apache License 2.0; its LICENSE is retained. Upstream project: https://github.com/harbor-framework/harbor . No upstream endorsement is implied.
+
+The execution adapters and release entry point are provided with this repository. Third-party native model clients, VM images, task assets, hidden references and grader fixtures are not redistributed. Task names refer to their original benchmark sources. Short trajectory excerpts are selected agent-generated plans, progress messages and clock readings, not the full experimental dataset.
+
+The release excludes development-only framework indexes and task scaffolding templates. Generic framework components for agents not evaluated in AgentTime may remain as runtime dependencies; their presence is not a claim that those agents were evaluated.

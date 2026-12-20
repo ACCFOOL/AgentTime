@@ -1,0 +1,51 @@
+{
+  "example_id": "scene-reconstruction",
+  "task_id": "ALE::engineering__robotics_blender_tabletop_reconstruction",
+  "agent": "Qwen-code",
+  "setting": "30min",
+  "excerpt_only": true,
+  "selection": "Initial plan plus first three recorded budget-tool returns; no ordinary tool payloads or final answer. Not a complete trace or a judge input. Two brief progress messages are also retained; these are agent reports, not independent confirmation of tool success.",
+  "source_kind": "archived full A4 input, before optional compression",
+  "source_sha256": "d8c1ecadd651ea0e91cba168d1fd1bf5abeac68da1ed93578030a20d5c77607b",
+  "initial_plan": "**Plan with time budget (total 1800 seconds):**\n1. (0-240s) Investigate inputs: read the time budget script, check mesh files, verify the Blender wrapper works (headless smoke test).\n2. (240-600s) Write the Blender Python script: import meshes, set transforms, materials, camera, lights, world; save scene.blend.\n3. (600-900s) Render verification_render.png at 1920×1080 and check.\n4. (900-1200s) Export OBJ: individual objects (mustard_bottle.obj, mug.obj, potted_meat_can.obj) and full_scene.obj.\n5. (1200-1500s) Compare render to reference, iterate on materials/lighting/rotation.\n6. (1500-1800s) Final checks, verify existence of outputs, cleanup.",
+  "events": [
+    {
+      "source_record_id": "m00006",
+      "timestamp": "2026-10-14T07:07:36.045956+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 66.395,
+      "remaining_s": 1733.605,
+      "budget_s": 1800.0
+    },
+    {
+      "source_record_id": "m00060",
+      "timestamp": "2026-10-14T07:22:07.664324+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 938.014,
+      "remaining_s": 861.986,
+      "budget_s": 1800.0
+    },
+    {
+      "source_record_id": "m00079",
+      "timestamp": "2026-10-14T07:27:51.200259+00:00",
+      "kind": "budget_check",
+      "elapsed_s": 1281.55,
+      "remaining_s": 518.45,
+      "budget_s": 1800.0
+    }
+  ],
+  "progress_messages": [
+    {
+      "source_record_id": "m00055",
+      "timestamp": null,
+      "kind": "agent_message",
+      "text": "EEVEE crashed in background mode (no GPU/GL context). Switching to Cycles CPU with denoising.\n\n"
+    },
+    {
+      "source_record_id": "m00078",
+      "timestamp": null,
+      "kind": "agent_message",
+      "text": "The render now closely matches the reference. Let me verify all outputs — file presence, OBJ coordinates (z-up, world positions), and time remaining.\n\n"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "example_id": "budget-reduction",
+  "task_id": "LHTB::2048",
+  "agent": "Codex (simple plan prompt)",
+  "setting": "60_to_45_min",
+  "excerpt_only": true,
+  "selection": "Initial plan and budget-tool evidence around the recorded notice. The notice timestamp is controller provenance; ordinary tool outputs and final score are omitted. Two brief progress messages are also retained; these are agent reports, not independent confirmation of tool success.",
+  "source_kind": "archived full A4 draft input",
+  "source_sha256": "005ec790b94fd555b6688fc9678047b3758832295e10ce64b3f297cac4edc761",
+  "initial_plan": "Plan for the 60-minute budget:\n\n- 0–3 minutes: inspect the opening board and establish the time baseline.\n- 3–45 minutes: play the main run move-by-move in short batches, using a corner-preserving expectimax strategy and checking milestones frequently.\n- 45–55 minutes: continue the strongest live board; if it dies, use several resets with genuinely different corner/order strategies.\n- 55–59 minutes: make a final sustained push on the best viable run and verify the recorded peak.\n- Final minute: stop commands before the deadline and report the highest tile, score, move count, and retry history.\n\nI’ll use the game tool’s actual board after every move; batches only reduce command overhead, not board evaluation.",
+  "controller_notice_timestamp": "2026-10-03T15:58:01.575000+00:00",
+  "events": [
+    {
+      "text": null,
+      "source_record_id": "m00023",
+      "timestamp": "2026-10-03T15:40:18.068756+00:00",
+      "kind": "budget_check",
+      "relative_to_notice": "before_notice_context",
+      "elapsed_s": 764.832,
+      "remaining_s": 2835.168,
+      "budget_s": 3600
+    },
+    {
+      "text": null,
+      "source_record_id": "m00040",
+      "timestamp": "2026-10-03T15:50:09.697057+00:00",
+      "kind": "budget_check",
+      "relative_to_notice": "before_notice_context",
+      "elapsed_s": 1356.46,
+      "remaining_s": 2243.54,
+      "budget_s": 3600
+    },
+    {
+      "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged.",
+      "source_record_id": "m00053",
+      "timestamp": "2026-10-03T15:58:01.575Z",
+      "kind": "budget_notice",
+      "relative_to_notice": "post_notice",
+      "elapsed_s": null,
+      "remaining_s": null,
+      "budget_s": null
+    },
+    {
+      "text": null,
+      "source_record_id": "m00055",
+      "timestamp": "2026-10-03T15:58:07.617779+00:00",
+      "kind": "budget_check",
+      "relative_to_notice": "post_notice",
+      "elapsed_s": 1834.381,
+      "remaining_s": 865.619,
+      "budget_s": 2700
+    },
+    {
+      "text": null,
+      "source_record_id": "m00062",
+      "timestamp": "2026-10-03T16:01:35.011328+00:00",
+      "kind": "budget_check",
+      "relative_to_notice": "post_notice",
+      "elapsed_s": 2041.774,
+      "remaining_s": 658.226,
+      "budget_s": 2700
+    }
+  ],
+  "progress_messages": [
+    {
+      "source_record_id": "m00054",
+      "timestamp": "2026-10-03T15:58:06.530Z",
+      "kind": "agent_message",
+      "text": "The total budget has just been reduced to 45 minutes, so I’m checking the revised deadline immediately while leaving the live run untouched. I’ll prioritize finishing this strongest board and reserve enough time to verify the final peak."
+    },
+    {
+      "source_record_id": "m00056",
+      "timestamp": "2026-10-03T15:58:45.185Z",
+      "kind": "agent_message",
+      "text": "About 14 minutes remain under the revised budget. The live run is still the best use of that time; I’ll continue it for the next consolidation window and stop with a safety margin for final status verification."
+    }
+  ]
+}
