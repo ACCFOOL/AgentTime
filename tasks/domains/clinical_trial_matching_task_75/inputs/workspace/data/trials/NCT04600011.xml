@@ -1,0 +1,382 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04600011</url>
+  </required_header>
+  <id_info>
+    <org_study_id>19050804-IRB01</org_study_id>
+    <nct_id>NCT04600011</nct_id>
+  </id_info>
+  <brief_title>Telerehabilitation for Parkinson's Disease</brief_title>
+  <acronym>TelerehabPD</acronym>
+  <official_title>A Novel Tele-Neurorehabilitation Program Aimed at Reducing Fall Risk in Parkinson's Disease Patients</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Rush University Medical Center</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Rush University Medical Center</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Our primary objective in this 10-week pilot study is to demonstrate the feasibility of using&#xD;
+      videoconferencing technology to provide Parkinson's Disease (PD) patients, alongside their&#xD;
+      supervising care partners, specialized physical and occupational therapy (PT/OT) focused on&#xD;
+      neurorehabilitation that ultimately aims to reduce fall risk. This therapy is similar to what&#xD;
+      a PD patient could receive in-person with neurologic-certified physical therapists and&#xD;
+      occupational therapists with significant experience working with PD patients and addressing&#xD;
+      their needs, but it is delivered through a virtual platform. Feasibility is defined by&#xD;
+      measures of adherence, retention, and safety.&#xD;
+&#xD;
+      The specialized PT and OT measurement tools and strategies used in this study are in-line&#xD;
+      with the most current formal evidence-based guidelines/recommendations available for therapy&#xD;
+      in PD: European Physiotherapy Guideline for Parkinson's Disease, Parkinson Evidence Database&#xD;
+      to Guide Effectiveness (PD-EDGE) Task Force and Guidelines for Occupational Therapy in&#xD;
+      Parkinson's Disease Rehabilitation.&#xD;
+&#xD;
+      The study duration is approximately 10 weeks of the primary telerehabilitation intervention&#xD;
+      and a 2 follow-up phone calls at the 3- and 6-month timepoints. There will be one baseline&#xD;
+      in-person evaluation and one final in-person evaluation following the completion of all&#xD;
+      televists. The enrollment target is up to 15-20 patient and care partner (P+CP) pairs,&#xD;
+      meaning 30-40 subjects total. There are no controls for this study.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Gait dysfunction, postural instability, and freezing-of-gait (FOG) ultimately develop in&#xD;
+      about 80% of PD patients, which lead to falls and advancing disability. This is significant&#xD;
+      because the consequences of falls are far-reaching: accelerating immobility due to heightened&#xD;
+      fear-of-falling, reducing quality of life and independence, and increasing healthcare&#xD;
+      utilization and costs. Thus, there is an urgent need to expand evidence- based outpatient&#xD;
+      neurologic-PT/OT services to community-dwelling PD patients to reduce fall risk.&#xD;
+&#xD;
+      This research proposal will address this unmet need by determining whether&#xD;
+      tele-neurorehabilitation is a care model that can be executed safety for PD patients to&#xD;
+      provide these services from well-trained therapists who are not easily accessible otherwise.&#xD;
+      This feasibility data is critical in the development of a novel tele-neurorehabilitation&#xD;
+      protocol and randomized-controlled efficacy trial thereafter.&#xD;
+&#xD;
+      The impact of the intended research is to demonstrate the feasibility and preliminary&#xD;
+      efficacy of this novel teleconferencing-based delivery of gait and balance&#xD;
+      exercises/strategies with guided instruction much like one would receive in-person but in the&#xD;
+      comfort of one's own home. By demonstrating the feasibility and preliminary efficacy of this&#xD;
+      pilot program, subsequent long-term goals are to apply for larger sources of funding to&#xD;
+      sustain the program. By leveraging the data gained from these studies it is anticipated the&#xD;
+      practice of telerehabilitation will be expanded and improved; and ultimately its efficacy to&#xD;
+      health care policy providers and insurers for potential reimbursement will be demonstrated.&#xD;
+&#xD;
+      The researchers intend to enroll 15-20 individuals with mild-moderate PD into our proposed&#xD;
+      novel telerehabilitation program, where patients will receive tele-PT/OT home visits and&#xD;
+      home-safety surveillance with neurologic-specialized therapists who are experienced with the&#xD;
+      core problem areas seen in PD patients. The intended clinical impact is to improve&#xD;
+      gait/balance function and postural stability, and thus reduce falls in patients with PD. With&#xD;
+      the remote telecommunications intervention, we aim to enable the additional clinical impact&#xD;
+      of expanding access to therapy for people with PD that otherwise would have significant&#xD;
+      difficulty obtaining this type of multiple-visit, individually-tailored, and specialized&#xD;
+      therapy care due to travel burden and cost.&#xD;
+&#xD;
+      References:&#xD;
+&#xD;
+        1. Marras C, Beck JC, Bower JH, et al. Prevalence of Parkinson's disease across North&#xD;
+           America. NPJ Parkinsons Dis. 2018 Jul 10;4:21.&#xD;
+&#xD;
+        2. Macht M, Kaussner Y, Moeller JC, et al. Predictors of freezing in Parkinson's disease: a&#xD;
+           survey of 6,620 patients. Mov Disord. 2007; 22:953-956.&#xD;
+&#xD;
+        3. Hely MA, Morris JG, Reid WG, et al. Sydney Multicenter Study of Parkinson's disease:&#xD;
+           non-L-dopa-responsive problems dominate at 15 years. Mov Disord. 2005; 20:190-199.&#xD;
+&#xD;
+        4. Poewe W. The natural history of Parkinson's disease. J Neurol. 2006 Dec;253 Suppl&#xD;
+           7:VII2-6.&#xD;
+&#xD;
+        5. Low V, Ben-Shlomo Y, Coward E, et al. Measuring the burden and mortality of&#xD;
+           hospitalization in Parkinson's disease: A cross-sectional analysis of the English&#xD;
+           Hospital Episodes Statistics database 2009-2013. Parkinsonism Relat Disord. 2015&#xD;
+           May;21(5):449-54.&#xD;
+&#xD;
+        6. Wielinski Cl, Erickson-Davis C, Wichmann R, et al. Falls and injuries resulting from&#xD;
+           falls among patients with Parkinson's disease and other Parkinsonian syndromes. Mov&#xD;
+           Disord. 2005;20:410-415.&#xD;
+&#xD;
+        7. Pressley JC, Louis ED, Tang MX, et al. The impact of comorbid disease and injuries on&#xD;
+           resource use and expenditures in parkinsonism. Neurology. 2003 Jan 14;60(1):87-93.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Recruiting</overall_status>
+  <start_date type="Actual">January 21, 2020</start_date>
+  <completion_date type="Anticipated">July 1, 2021</completion_date>
+  <primary_completion_date type="Anticipated">January 1, 2021</primary_completion_date>
+  <phase>Phase 2/Phase 3</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Non-Randomized</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <intervention_model_description>Pilot feasibility study, non-controlled</intervention_model_description>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Adherence Measure - 1:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>(1) The proportion of scheduled protocol-driven tele-PT and tele-OT visits that were completed.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Adherence Measure - 2:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>(2) The proportion of scheduled protocol-driven PT/OT exercises/activities that could be completed virtually as assessed by the instructing study therapist.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Adherence Measure - 3:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>(3) Qualitative categorization of limitations in performing tele-PT and tele-OT visits and PT/OT exercises/activities virtually into patient-related, technology-related, or environmentally-related limitations</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Retention Measures:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The proportion of patient and care partner (P+CP) pairs that enrolled and were able to complete the study, i.e. study drop-out rate.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Safety Measures:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The number and nature of adverse and serious adverse events that occurred due to participation in the study, and the proportion deemed a result of study-related interventions.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Goals Attainment Scale Score:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>Change in Goals Attainment Scale score (GAS) from baseline across the 10-week program and at the 3- and 6-month follow-ups (Visits 1, 3, 5, 6, Follow-up Call 1-2) for 3 patient-specific PT goals under the following categories: gait/balance, strengthening, and physical endurance, and 2 patient-specific OT goals under the category of activities-of-daily-living/home safety, defined at the baseline assessment.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Falls Diary;</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in falls frequency using the Falls Diary from baseline across the 10-week program and at the 3- and 6-month follow-ups (Visits 1, 3, 5, 6, Follow-up Call 1-2).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Activities-Specific Balance Scale:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in gait confidence from baseline using the Activities-Specific Balance Confidence scale (ABC scale) across the 10-week program and at the 3- and 6-month follow-ups (Visits 1, 2-6, Follow-Up Call 1-2)</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Five-Times Sit-to-Stand Test:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in postural stability from baseline using the Five-Times Sit-to-Stand test (FTSTS) across the 10-week program to be performed both in-person and virtually (Visits 1, 3, 5, 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>In-Person Objective Therapy Measure - 1:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in the following in-person assessment Mini-Balance Evaluation Systems Test (mini-BESTest) from baseline to post-intervention (Visits 1 and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>In-Person Objective Therapy Measure - 2:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in the following in-person assessment Rapid Turns Test (RTT) from baseline to post-intervention (Visits 1 and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>In-Person Objective Therapy Measure - 3:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in the following in-person assessment Timed Up and Go (TUG)from baseline to post-intervention (Visits 1 and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>In-Person Objective Therapy Measures - 4:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in the following in-person assessment Timed Up and Go-Cognitive (TUG-Cognitive) from baseline to post-intervention (Visits 1 and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>In-Person Objective Therapy Measure - 5:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in the following in-person assessment 10-Meter Walk Time (10MWT) from baseline to post-intervention (Visits 1 and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>In-Person Objective Therapy Measures - 6:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in the following in-person assessment 2-Minute Walk Distance Test (2MWT) from baseline to post-intervention (Visits 1 and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Rapid Turns Test:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in freezing-of-gait from baseline using the Rapid Turns Test (RTT) across the 10-week program to be performed both in-person and virtually (Visits 1, 3, 5, and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Parkinson's Disease Questionnaire-39:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The change in quality-of-life (QOL) using the Parkinson's Disease Questionnaire-39 (PDQ-39) from baseline to post-intervention (Visits 1 and 6).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Home Exercise Program:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>The proportion of patients who were able to adhere to their recommended home exercise program (HEP) in between study visits as assessed by weekly coordinator phone calls.</description>
+  </secondary_outcome>
+  <other_outcome>
+    <measure>APDM Mobility Lab Sensor Data:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>Change in measures of comprehensive gait, functional mobility, and postural sway analyses from baseline (Visit 1) to post-intervention (Visit 6) using the APDM Mobility LabTM six-inertial sensory system (APDMTM, Oregon) in the &quot;OFF&quot; medication state in a subset of 5-10 patients.</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>&quot;Telehealth Satisfaction Survey&quot;:</measure>
+    <time_frame>Through study completion of approximately 18 months.</time_frame>
+    <description>Qualitative assessment using Likert-based questions and qualitative assessment of the patient, care partner, and study therapists' satisfaction with and perspectives on tele-neurorehabilitation virtual home visits.</description>
+  </other_outcome>
+  <enrollment type="Anticipated">15</enrollment>
+  <condition>Parkinson Disease</condition>
+  <condition>Telemedicine</condition>
+  <intervention>
+    <intervention_type>Other</intervention_type>
+    <intervention_name>Physical and occupational therapy</intervention_name>
+    <description>Neurologic-specialized and -certified physical and occupational therapists will provide each participant with an initial in-person PT/OT evaluation/treatment session with oversight from a Movement Disorders Neurologist, followed by 4 &quot;virtual home visits&quot; with tele-PT/OT and care partner supervision every 2 weeks, and culminating with a final in-person evaluation, all with a focus on personalized training in core areas contributing to a patient's individual fall risk, much like in-person visits. Virtual home safety surveillance with the mobile virtual platform is an additional feature of this intervention that aims to optimize the home environment to reduce external factors contributing to fall risk.</description>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Subject Inclusion Criteria:&#xD;
+&#xD;
+          1. Subject's age is greater than or equal to 18.&#xD;
+&#xD;
+          2. Subject has a diagnosis of Idiopathic Parkinson's Disease according to established&#xD;
+             criteria and this has been confirmed by a Movement Disorders Neurologist.&#xD;
+&#xD;
+          3. Subject's Movement Disorders Neurologist believes he/she would benefit from&#xD;
+             specialized physical and occupational therapy to reduce fall risk.&#xD;
+&#xD;
+          4. Subject's Idiopathic Parkinson's Disease is Hoehn and Yahr stage 2 or 3 in the&#xD;
+             &quot;OFF&quot;-medication state (stage 2 defined by bilateral or midline symptoms with less&#xD;
+             than or equal to 2 steps back on the pull test with self-recovery; stage 3 is defined&#xD;
+             by more than 2 steps back on the pull test with or without self-recovery, or no steps&#xD;
+             back and requiring assistance to recover).&#xD;
+&#xD;
+          5. Subject demonstrates the ability to utilize the virtual platform at their initial&#xD;
+             in-person evaluation.&#xD;
+&#xD;
+          6. Subject has been on a stable medication regimen for the treatment of Idiopathic&#xD;
+             Parkinson's Disease for the month preceding the baseline in-person visit, and has the&#xD;
+             ability to maintain stable dosing for the duration of the 10-week primary&#xD;
+             intervention.&#xD;
+&#xD;
+          7. Subject has home Wi-Fi access for the tele-neurorehabilitation home visits and a&#xD;
+             personal tablet with Wi-Fi connectivity.&#xD;
+&#xD;
+        Care Partner Inclusion Criteria:&#xD;
+&#xD;
+          1. Care partner's age is greater than or equal to 18.&#xD;
+&#xD;
+          2. Care partner has been the primary caregiver for &gt;6 months and will remain so for at&#xD;
+             least 10 weeks to the study subject.&#xD;
+&#xD;
+          3. Care partner has the ability and desire to participate in all of the study visits with&#xD;
+             the study subject, including the tele-neurorehabilitation home visits.&#xD;
+&#xD;
+          4. Care partner has the ability and desire to provide stand-by assistance, but in the&#xD;
+             setting of a gait belt, to the study subject during tele-neurorehabilitation home&#xD;
+             visits.&#xD;
+&#xD;
+        Subject Exclusion Criteria:&#xD;
+&#xD;
+          1. Subject is non-English speaking.&#xD;
+&#xD;
+          2. Subject has only a provisional diagnosis of Idiopathic Parkinson's Disease or atypical&#xD;
+             features suggestive of an alternative diagnosis.&#xD;
+&#xD;
+          3. Subject has and additional significant neurologic diagnosis that may render him/her&#xD;
+             with neurologic deficits that may affect gait and balance.&#xD;
+&#xD;
+          4. Subject has another destabilizing chronic medical condition which may warrant frequent&#xD;
+             hospitalization or render the patient unable to participate in physical activity.&#xD;
+&#xD;
+          5. Subject requires more than just stand-by assistance for gait and balance.&#xD;
+&#xD;
+          6. Subject is reliant on mobility devices to walk (walkers, cane, walking sticks,&#xD;
+             motorized scooter, etc).&#xD;
+&#xD;
+          7. Subject is receiving physical therapy elsewhere during the month preceding the study&#xD;
+             and during the duration of the study.&#xD;
+&#xD;
+          8. Subject has no care partner available to participate in all of the study visits.&#xD;
+&#xD;
+          9. Subject is unable to follow direction or consent to research.&#xD;
+&#xD;
+         10. Subject is unable to commit to the study-related activities and/or schedule of events.&#xD;
+&#xD;
+        Care Partner Exclusion Criteria:&#xD;
+&#xD;
+          1. Care partner is non-English speaking.&#xD;
+&#xD;
+          2. Care partner is unable to follow direction or consent to research.&#xD;
+&#xD;
+          3. Care partner is unable to commit to the study-related activities and/or schedule of&#xD;
+             events.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Mitra Afshari, MD, MPH</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Rush University</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Mitra Afshari, MD, MPH</last_name>
+    <phone>312-563-1237</phone>
+    <email>mitra_afshari@rush.edu</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Nicole Pinakidis, BS</last_name>
+    <phone>312-563-4773</phone>
+    <email>Nicole_Pinakidis@rush.edu</email>
+  </overall_contact_backup>
+  <location>
+    <facility>
+      <name>Rush University Medical Center</name>
+      <address>
+        <city>Chicago</city>
+        <state>Illinois</state>
+        <zip>60612</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Mitra Afshari, MD, MPH</last_name>
+      <phone>312-563-1237</phone>
+      <email>mitra_afshari@rush.edu</email>
+    </contact>
+    <investigator>
+      <last_name>Mitra Afshari, MD</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>October 2020</verification_date>
+  <study_first_submitted>February 7, 2020</study_first_submitted>
+  <study_first_submitted_qc>October 18, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">October 23, 2020</study_first_posted>
+  <last_update_submitted>October 18, 2020</last_update_submitted>
+  <last_update_submitted_qc>October 18, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">October 23, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>Rush University Medical Center</investigator_affiliation>
+    <investigator_full_name>Mitra Afshari</investigator_full_name>
+    <investigator_title>Assistant Professor of Neurological Sciences</investigator_title>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Parkinson Disease</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

@@ -1,0 +1,21 @@
+{
+  "task_id": "Domains::world421-tg-03-860d1b66",
+  "files": [
+    {
+      "path": "filesystem.tar.gz",
+      "bytes": 107831619,
+      "sha256": "5bffaf94398563bda9c3725a749f0a8d9ee53cadfaa47fadced834c79485842f",
+      "publication_status": "not_uploaded_pending_approval"
+    },
+    {
+      "path": "apps_data.tar.gz",
+      "bytes": 14313,
+      "sha256": "1e701259f52383e22ed5155daaa434212151e5aa833469c6a38f2fa315eaba4d",
+      "publication_status": "not_uploaded_pending_approval"
+    }
+  ],
+  "notes": [
+    "This task starts with an existing document/application world. Its input is the initial filesystem and application data, not just the task question. The two original archives listed below contain that starting state; they are shared by tasks using the same world. Their file inventories have been verified, but the archives have not been publicly uploaded. They contain original inputs, not agent-produced answers or experimental results."
+  ],
+  "schemas": []
+}

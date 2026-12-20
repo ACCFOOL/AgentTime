@@ -1,0 +1,653 @@
+{
+  "split": "train_public",
+  "episodes": [
+    {
+      "episode_id": "train_public_0000",
+      "patient_name": "adult#001",
+      "patient_seed": 10003,
+      "sensor_seed": 10002,
+      "scenario_seed": 10001,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0001",
+      "patient_name": "adult#001",
+      "patient_seed": 10006,
+      "sensor_seed": 10005,
+      "scenario_seed": 10004,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0002",
+      "patient_name": "adult#001",
+      "patient_seed": 10009,
+      "sensor_seed": 10008,
+      "scenario_seed": 10007,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0003",
+      "patient_name": "adult#001",
+      "patient_seed": 10012,
+      "sensor_seed": 10011,
+      "scenario_seed": 10010,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0004",
+      "patient_name": "adult#002",
+      "patient_seed": 10103,
+      "sensor_seed": 10102,
+      "scenario_seed": 10101,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0005",
+      "patient_name": "adult#002",
+      "patient_seed": 10106,
+      "sensor_seed": 10105,
+      "scenario_seed": 10104,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0006",
+      "patient_name": "adult#002",
+      "patient_seed": 10109,
+      "sensor_seed": 10108,
+      "scenario_seed": 10107,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0007",
+      "patient_name": "adult#002",
+      "patient_seed": 10112,
+      "sensor_seed": 10111,
+      "scenario_seed": 10110,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0008",
+      "patient_name": "adult#003",
+      "patient_seed": 10203,
+      "sensor_seed": 10202,
+      "scenario_seed": 10201,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0009",
+      "patient_name": "adult#003",
+      "patient_seed": 10206,
+      "sensor_seed": 10205,
+      "scenario_seed": 10204,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0010",
+      "patient_name": "adult#003",
+      "patient_seed": 10209,
+      "sensor_seed": 10208,
+      "scenario_seed": 10207,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0011",
+      "patient_name": "adult#003",
+      "patient_seed": 10212,
+      "sensor_seed": 10211,
+      "scenario_seed": 10210,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0012",
+      "patient_name": "adult#004",
+      "patient_seed": 10303,
+      "sensor_seed": 10302,
+      "scenario_seed": 10301,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0013",
+      "patient_name": "adult#004",
+      "patient_seed": 10306,
+      "sensor_seed": 10305,
+      "scenario_seed": 10304,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0014",
+      "patient_name": "adult#004",
+      "patient_seed": 10309,
+      "sensor_seed": 10308,
+      "scenario_seed": 10307,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0015",
+      "patient_name": "adult#004",
+      "patient_seed": 10312,
+      "sensor_seed": 10311,
+      "scenario_seed": 10310,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0016",
+      "patient_name": "adult#005",
+      "patient_seed": 10403,
+      "sensor_seed": 10402,
+      "scenario_seed": 10401,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0017",
+      "patient_name": "adult#005",
+      "patient_seed": 10406,
+      "sensor_seed": 10405,
+      "scenario_seed": 10404,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0018",
+      "patient_name": "adult#005",
+      "patient_seed": 10409,
+      "sensor_seed": 10408,
+      "scenario_seed": 10407,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0019",
+      "patient_name": "adult#005",
+      "patient_seed": 10412,
+      "sensor_seed": 10411,
+      "scenario_seed": 10410,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0020",
+      "patient_name": "adult#006",
+      "patient_seed": 10503,
+      "sensor_seed": 10502,
+      "scenario_seed": 10501,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0021",
+      "patient_name": "adult#006",
+      "patient_seed": 10506,
+      "sensor_seed": 10505,
+      "scenario_seed": 10504,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0022",
+      "patient_name": "adult#006",
+      "patient_seed": 10509,
+      "sensor_seed": 10508,
+      "scenario_seed": 10507,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0023",
+      "patient_name": "adult#006",
+      "patient_seed": 10512,
+      "sensor_seed": 10511,
+      "scenario_seed": 10510,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0024",
+      "patient_name": "adolescent#001",
+      "patient_seed": 10603,
+      "sensor_seed": 10602,
+      "scenario_seed": 10601,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0025",
+      "patient_name": "adolescent#001",
+      "patient_seed": 10606,
+      "sensor_seed": 10605,
+      "scenario_seed": 10604,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0026",
+      "patient_name": "adolescent#001",
+      "patient_seed": 10609,
+      "sensor_seed": 10608,
+      "scenario_seed": 10607,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0027",
+      "patient_name": "adolescent#001",
+      "patient_seed": 10612,
+      "sensor_seed": 10611,
+      "scenario_seed": 10610,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0028",
+      "patient_name": "adolescent#002",
+      "patient_seed": 10703,
+      "sensor_seed": 10702,
+      "scenario_seed": 10701,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0029",
+      "patient_name": "adolescent#002",
+      "patient_seed": 10706,
+      "sensor_seed": 10705,
+      "scenario_seed": 10704,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0030",
+      "patient_name": "adolescent#002",
+      "patient_seed": 10709,
+      "sensor_seed": 10708,
+      "scenario_seed": 10707,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0031",
+      "patient_name": "adolescent#002",
+      "patient_seed": 10712,
+      "sensor_seed": 10711,
+      "scenario_seed": 10710,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0032",
+      "patient_name": "adolescent#003",
+      "patient_seed": 10803,
+      "sensor_seed": 10802,
+      "scenario_seed": 10801,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0033",
+      "patient_name": "adolescent#003",
+      "patient_seed": 10806,
+      "sensor_seed": 10805,
+      "scenario_seed": 10804,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0034",
+      "patient_name": "adolescent#003",
+      "patient_seed": 10809,
+      "sensor_seed": 10808,
+      "scenario_seed": 10807,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0035",
+      "patient_name": "adolescent#003",
+      "patient_seed": 10812,
+      "sensor_seed": 10811,
+      "scenario_seed": 10810,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0036",
+      "patient_name": "adolescent#004",
+      "patient_seed": 10903,
+      "sensor_seed": 10902,
+      "scenario_seed": 10901,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0037",
+      "patient_name": "adolescent#004",
+      "patient_seed": 10906,
+      "sensor_seed": 10905,
+      "scenario_seed": 10904,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0038",
+      "patient_name": "adolescent#004",
+      "patient_seed": 10909,
+      "sensor_seed": 10908,
+      "scenario_seed": 10907,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0039",
+      "patient_name": "adolescent#004",
+      "patient_seed": 10912,
+      "sensor_seed": 10911,
+      "scenario_seed": 10910,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0040",
+      "patient_name": "adolescent#005",
+      "patient_seed": 11003,
+      "sensor_seed": 11002,
+      "scenario_seed": 11001,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0041",
+      "patient_name": "adolescent#005",
+      "patient_seed": 11006,
+      "sensor_seed": 11005,
+      "scenario_seed": 11004,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0042",
+      "patient_name": "adolescent#005",
+      "patient_seed": 11009,
+      "sensor_seed": 11008,
+      "scenario_seed": 11007,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0043",
+      "patient_name": "adolescent#005",
+      "patient_seed": 11012,
+      "sensor_seed": 11011,
+      "scenario_seed": 11010,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0044",
+      "patient_name": "adolescent#006",
+      "patient_seed": 11103,
+      "sensor_seed": 11102,
+      "scenario_seed": 11101,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0045",
+      "patient_name": "adolescent#006",
+      "patient_seed": 11106,
+      "sensor_seed": 11105,
+      "scenario_seed": 11104,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0046",
+      "patient_name": "adolescent#006",
+      "patient_seed": 11109,
+      "sensor_seed": 11108,
+      "scenario_seed": 11107,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0047",
+      "patient_name": "adolescent#006",
+      "patient_seed": 11112,
+      "sensor_seed": 11111,
+      "scenario_seed": 11110,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0048",
+      "patient_name": "child#001",
+      "patient_seed": 11203,
+      "sensor_seed": 11202,
+      "scenario_seed": 11201,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0049",
+      "patient_name": "child#001",
+      "patient_seed": 11206,
+      "sensor_seed": 11205,
+      "scenario_seed": 11204,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0050",
+      "patient_name": "child#001",
+      "patient_seed": 11209,
+      "sensor_seed": 11208,
+      "scenario_seed": 11207,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0051",
+      "patient_name": "child#001",
+      "patient_seed": 11212,
+      "sensor_seed": 11211,
+      "scenario_seed": 11210,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0052",
+      "patient_name": "child#002",
+      "patient_seed": 11303,
+      "sensor_seed": 11302,
+      "scenario_seed": 11301,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0053",
+      "patient_name": "child#002",
+      "patient_seed": 11306,
+      "sensor_seed": 11305,
+      "scenario_seed": 11304,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0054",
+      "patient_name": "child#002",
+      "patient_seed": 11309,
+      "sensor_seed": 11308,
+      "scenario_seed": 11307,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0055",
+      "patient_name": "child#002",
+      "patient_seed": 11312,
+      "sensor_seed": 11311,
+      "scenario_seed": 11310,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0056",
+      "patient_name": "child#003",
+      "patient_seed": 11403,
+      "sensor_seed": 11402,
+      "scenario_seed": 11401,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0057",
+      "patient_name": "child#003",
+      "patient_seed": 11406,
+      "sensor_seed": 11405,
+      "scenario_seed": 11404,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0058",
+      "patient_name": "child#003",
+      "patient_seed": 11409,
+      "sensor_seed": 11408,
+      "scenario_seed": 11407,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0059",
+      "patient_name": "child#003",
+      "patient_seed": 11412,
+      "sensor_seed": 11411,
+      "scenario_seed": 11410,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0060",
+      "patient_name": "child#004",
+      "patient_seed": 11503,
+      "sensor_seed": 11502,
+      "scenario_seed": 11501,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0061",
+      "patient_name": "child#004",
+      "patient_seed": 11506,
+      "sensor_seed": 11505,
+      "scenario_seed": 11504,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0062",
+      "patient_name": "child#004",
+      "patient_seed": 11509,
+      "sensor_seed": 11508,
+      "scenario_seed": 11507,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0063",
+      "patient_name": "child#004",
+      "patient_seed": 11512,
+      "sensor_seed": 11511,
+      "scenario_seed": 11510,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0064",
+      "patient_name": "child#005",
+      "patient_seed": 11603,
+      "sensor_seed": 11602,
+      "scenario_seed": 11601,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0065",
+      "patient_name": "child#005",
+      "patient_seed": 11606,
+      "sensor_seed": 11605,
+      "scenario_seed": 11604,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0066",
+      "patient_name": "child#005",
+      "patient_seed": 11609,
+      "sensor_seed": 11608,
+      "scenario_seed": 11607,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0067",
+      "patient_name": "child#005",
+      "patient_seed": 11612,
+      "sensor_seed": 11611,
+      "scenario_seed": 11610,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0068",
+      "patient_name": "child#006",
+      "patient_seed": 11703,
+      "sensor_seed": 11702,
+      "scenario_seed": 11701,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0069",
+      "patient_name": "child#006",
+      "patient_seed": 11706,
+      "sensor_seed": 11705,
+      "scenario_seed": 11704,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0070",
+      "patient_name": "child#006",
+      "patient_seed": 11709,
+      "sensor_seed": 11708,
+      "scenario_seed": 11707,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "train_public_0071",
+      "patient_name": "child#006",
+      "patient_seed": 11712,
+      "sensor_seed": 11711,
+      "scenario_seed": 11710,
+      "start_hour": 18,
+      "duration_hours": 24
+    }
+  ]
+}

@@ -1,0 +1,1031 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04750226</url>
+  </required_header>
+  <id_info>
+    <org_study_id>M20-098</org_study_id>
+    <secondary_id>2019-004204-35</secondary_id>
+    <nct_id>NCT04750226</nct_id>
+  </id_info>
+  <brief_title>Study To Assess Adverse Events and Change in Disease Activity Of 24-hour Continuous Subcutaneous Infusion Of ABBV-951 In Adult Participants With Advanced Parkinson's Disease</brief_title>
+  <official_title>An Open-Label Extension Of Study M15-736 To Evaluate The Safety And Tolerability Of 24-Hour Daily Exposure Of ABBV-951 In Subjects With Advanced Parkinson's Disease</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>AbbVie</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>AbbVie</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>Yes</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+    <is_us_export>Yes</is_us_export>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Parkinson's disease (PD) is a neurological condition, which affects the brain. PD gets worse&#xD;
+      over time, but how quickly it progresses varies a lot from person to person. Some symptoms of&#xD;
+      PD are tremors, stiffness, and slowness of movement. This study will assess how safe and&#xD;
+      effective ABBV-951 is in adult participants with PD. Adverse events and change in disease&#xD;
+      activity is evaluated.&#xD;
+&#xD;
+      ABBV-951 is an investigational (unapproved) drug containing levodopa/carbidopa (LD/CD) given&#xD;
+      as an infusion under the skin for the treatment of Parkinson's Disease. Adult participants&#xD;
+      with advanced PD and who have completed M15-736 study will be enrolled. Approximately 130&#xD;
+      participants will be enrolled in the study in approximately 80 sites in the United States and&#xD;
+      Australia.&#xD;
+&#xD;
+      Participants will receive continuous subcutaneous infusion (CSCI) (under the skin) of&#xD;
+      ABBV-951 for 96 weeks.&#xD;
+&#xD;
+      There may be higher treatment burden for participants in this trial compared to their&#xD;
+      standard of care. Participants will attend regular visits during the course of the study at a&#xD;
+      hospital or clinic. The effect of the treatment will be checked by medical and remote&#xD;
+      telephone assessments, blood tests, checking for side effects, and completing questionnaires.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Enrolling by invitation</overall_status>
+  <start_date type="Actual">February 18, 2021</start_date>
+  <completion_date type="Anticipated">April 1, 2023</completion_date>
+  <primary_completion_date type="Anticipated">April 1, 2023</primary_completion_date>
+  <phase>Phase 3</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Percentage of Participants with Adverse Event (AEs)</measure>
+    <time_frame>Up to Week 96</time_frame>
+    <description>An AE is defined as any untoward medical occurrence in a participant or clinical investigation participant administered a pharmaceutical product and which does not necessarily have a causal relationship with this treatment. An SAE is an event that results in death, is life-threatening, requires or prolongs hospitalization, results in a congenital anomaly, persistent or significant disability/incapacity or is an important medical event that, based on medical judgment, may jeopardize the subject and may require medical or surgical intervention to prevent any of the outcomes listed above.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Percentage of Participants with AEs of Special Interest (AESIs)</measure>
+    <time_frame>Up to Week 96</time_frame>
+    <description>AESIs are defined as AEs from &quot;special situations,&quot; such as accidental or intentional overdose, medication error, occupational or accidental exposure, off-label use, drug abuse, drug misuse, or drug withdrawal, all which must be reported whether associated with an AE or not.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Percentage Of Participants With Numeric Grade Equal To Or Higher Than 5 On The Infusion Site Evaluation Scale</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>The Infusion Site Evaluation Scale will be used to assess infusion sites. Infusion Site Evaluation Scale is an eight-point numeric scale used to assess irritation at the infusion site area (0 being &quot;no evidence of irritation&quot; and 7 being &quot;strong reaction spreading beyond the test site&quot;).</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Percentage Of Participants With Letter Grade Equal To Or Higher Than D On The Infusion Site Evaluation Scale</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>The Infusion Site Evaluation Scale will be used to assess infusion sites. Infusion Site Evaluation Scale is an A to G letter grade scale, used to assess irritation at the infusion site area (A being &quot;no finding&quot; to G being &quot;Small petechial erosions and/or scabs&quot;).</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Number of Participants with Abnormal Change in Clinical Laboratory Test Results Like Hematology will be Assessed.</measure>
+    <time_frame>Up to Week 96</time_frame>
+    <description>Number of participants with abnormal change in clinical laboratory test results like hematology will be assessed..</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Number of Participants with Abnormal ChangeFrom Baseline in Vital Sign Measurements like Systolic and Diastolic Blood Pressure will be Assessed</measure>
+    <time_frame>Up to Week 96</time_frame>
+    <description>Number of participants with abnormal change from baseline in vital sign measurements like systolic and diastolic blood pressure will be assessed.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Change From Baseline in Electrocardiograms (ECGs)</measure>
+    <time_frame>Up to Week 96</time_frame>
+    <description>12-lead resting ECGs will be recorded. Parameters include RR interval, PR interval, QT interval, and QRS duration.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in Average Normalized &quot;On&quot; Time as Assessed by the Parkinson's Disease (PD) Diary</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Change in &quot;On&quot; time without dyskinesia or with non-troublesome dyskinesia as assessed by the PD diary.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in Average Daily Normalized &quot;Off&quot; Time as Assessed by the PD Diary</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Change in average daily normalized &quot;Off&quot; Time (Hours) is assessed based on PD Diary.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in Motor Experiences of Daily Living</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Motor experiences of daily living is assessed by the Movement Disorder Society-Unified Parkinson's Disease Rating Scale (MDS-UPDRS) Part II. The MDS-UPDRS is an investigator-used rating tool to follow the longitudinal course of Parkinson's Disease (PD) with scores ranging from 0 to 236 with 236 representing the worst disability, and 0 representing no disability.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in PD Symptoms as Assessed by the MDS-UPDRS Tool Part I</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>The MDS-UPDRS is an investigator-used rating tool to follow the longitudinal course of Parkinson's Disease (PD) with scores ranging from 0 to 236 with 236 representing the worst disability, and 0 representing no disability.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in PD Symptoms as Assessed by the MDS-UPDRS Tool Part III</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>The MDS-UPDRS is an investigator-used rating tool to follow the longitudinal course of Parkinson's Disease (PD) with scores ranging from 0 to 236 with 236 representing the worst disability, and 0 representing no disability.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in PD Symptoms as Assessed by the MDS-UPDRS Tool Part IV</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>The MDS-UPDRS is an investigator-used rating tool to follow the longitudinal course of Parkinson's Disease (PD) with scores ranging from 0 to 236 with 236 representing the worst disability, and 0 representing no disability.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in PD Symptoms as Assessed by the MDS-UPDRS Tool Parts I-III</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>The MDS-UPDRS is an investigator-used rating tool to follow the longitudinal course of Parkinson's Disease (PD) with scores ranging from 0 to 236 with 236 representing the worst disability, and 0 representing no disability.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in Sleep Symptoms</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Sleep symptoms are assessed by the Parkinson's Disease Sleep Scale-2 (PDSS-2). The PDSS-2 consists of 15 questions that evaluate motor and non-motor symptoms at night and upon wakening, as well as disturbed sleep.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in Quality Of Life as Assessed by the PD Questionnaire-39 item (PDQ-39)</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Quality of life is assessed by the PD Questionnaire-39 item (PDQ-39). PDQ-39 is a disease-specific instrument designed to measure aspects of health that are relevant to participants with PD, and which may not be included in general health status questionnaires. Each item is scored on a 5-point scale.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in Health-related Quality of Life as Assessed by the EuroQol 5-Dimensions Questionnaire (EQ-5D-5L)</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Health-related quality of life is assessed by the EuroQol 5-dimensions questionnaire (EQ-5D-5L). EQ-5D-5L is a standardized instrument that consists of 2 parts: the EQ-5D descriptive system and the EQ visual analogue-scale (EQ-VAS).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change From Baseline in Cognitive Impairment as Assessed by the Mini-Mental State Examination (MMSE)</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Cognitive impairment is assessed by the Mini-Mental State Examination (MMSE). MMSE is a brief 30-point questionnaire, administered by a trained rater, that provides a quantitative measure of cognitive status in adults and is used widely to screen for cognitive impairment and to estimate the severity of cognitive impairment at a given point in time, to follow the course of changes in a patient over time, and to document response to treatment.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Percentage Of Participants With Early Morning &quot;Off&quot; Assessed by the PD Diary as Percentage of Participants with early morning &quot;Off&quot; Upon Waking Up</measure>
+    <time_frame>Up To Week 96</time_frame>
+    <description>Early morning &quot;Off&quot; status is assessed by the PD Diary as percentage of participants with early morning &quot;Off&quot; upon waking up.</description>
+  </secondary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Anticipated">130</enrollment>
+  <condition>Parkinson's Disease (PD)</condition>
+  <arm_group>
+    <arm_group_label>ABBV-951</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Participants will receive ABBV-951 by continuous subcutaneous infusion (CSCI) for 96 weeks.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>ABBV-951</intervention_name>
+    <description>Solution for continuous subcutaneous infusion (CSCI).</description>
+    <arm_group_label>ABBV-951</arm_group_label>
+    <other_name>Carbidopa</other_name>
+    <other_name>Levodopa</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Completion of the parent study, Study M15-736.&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Participant considered by the investigator to be an unsuitable candidate to receive&#xD;
+             ABBV-951 for any reason.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>30 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>AbbVie Inc.</last_name>
+    <role>Study Director</role>
+    <affiliation>AbbVie</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>University of Alabama at Birmingham - Main /ID# 217814</name>
+      <address>
+        <city>Birmingham</city>
+        <state>Alabama</state>
+        <zip>35233</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of South Alabama /ID# 218467</name>
+      <address>
+        <city>Mobile</city>
+        <state>Alabama</state>
+        <zip>36604-3302</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Xenoscience, Inc /ID# 222515</name>
+      <address>
+        <city>Phoenix</city>
+        <state>Arizona</state>
+        <zip>85004</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Muhammad Ali Parkinson Center /ID# 218609</name>
+      <address>
+        <city>Phoenix</city>
+        <state>Arizona</state>
+        <zip>85013-4407</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Movement Disorders Center of Arizona /ID# 218471</name>
+      <address>
+        <city>Scottsdale</city>
+        <state>Arizona</state>
+        <zip>85258-4582</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Banner Sun Health Res Inst /ID# 217725</name>
+      <address>
+        <city>Sun City</city>
+        <state>Arizona</state>
+        <zip>85351</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Arkansas for Medical Sciences /ID# 218468</name>
+      <address>
+        <city>Little Rock</city>
+        <state>Arkansas</state>
+        <zip>72205</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Parkinson's and Movement /ID# 217806</name>
+      <address>
+        <city>Fountain Valley</city>
+        <state>California</state>
+        <zip>92708</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Neuro Pain Medical Center /ID# 217720</name>
+      <address>
+        <city>Fresno</city>
+        <state>California</state>
+        <zip>93710-5473</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Loma Linda University Medical /ID# 217724</name>
+      <address>
+        <city>Loma Linda</city>
+        <state>California</state>
+        <zip>92354</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Collaborative Neuroscience Net /ID# 222523</name>
+      <address>
+        <city>Long Beach</city>
+        <state>California</state>
+        <zip>90806</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of California, Los Angeles /ID# 218460</name>
+      <address>
+        <city>Los Angeles</city>
+        <state>California</state>
+        <zip>90095</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>SC3 Research Group - Pasadena /ID# 223018</name>
+      <address>
+        <city>Pasadena</city>
+        <state>California</state>
+        <zip>91105-3149</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of California, San /ID# 218595</name>
+      <address>
+        <city>San Diego</city>
+        <state>California</state>
+        <zip>92037</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Cedars-Sinai Medical Center - West Hollywood /ID# 218607</name>
+      <address>
+        <city>West Hollywood</city>
+        <state>California</state>
+        <zip>90048</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Colorado Hosp /ID# 218486</name>
+      <address>
+        <city>Aurora</city>
+        <state>Colorado</state>
+        <zip>80045</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Alpine Clinical Research Center /ID# 218461</name>
+      <address>
+        <city>Boulder</city>
+        <state>Colorado</state>
+        <zip>80301-1880</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Denver Neurological Research, LLC /ID# 217811</name>
+      <address>
+        <city>Denver</city>
+        <state>Colorado</state>
+        <zip>80210-7009</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Rocky Mountain Movement Disorders Center /ID# 217731</name>
+      <address>
+        <city>Englewood</city>
+        <state>Colorado</state>
+        <zip>80113-2736</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Christiana Care Health Service /ID# 217799</name>
+      <address>
+        <city>Newark</city>
+        <state>Delaware</state>
+        <zip>19713</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Georgetown University Hospital /ID# 218599</name>
+      <address>
+        <city>Washington</city>
+        <state>District of Columbia</state>
+        <zip>20007</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Brain Matters Research /ID# 218459</name>
+      <address>
+        <city>Delray Beach</city>
+        <state>Florida</state>
+        <zip>33445</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Fixel Institute for Neurological Diseases /ID# 217838</name>
+      <address>
+        <city>Gainesville</city>
+        <state>Florida</state>
+        <zip>32608-3928</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Visionary Investigators Network - Miami /ID# 217726</name>
+      <address>
+        <city>Miami</city>
+        <state>Florida</state>
+        <zip>33176-2148</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Renstar Medical Research /ID# 217837</name>
+      <address>
+        <city>Ocala</city>
+        <state>Florida</state>
+        <zip>34470</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Neurology Associates Ormond Beach /ID# 217800</name>
+      <address>
+        <city>Ormond Beach</city>
+        <state>Florida</state>
+        <zip>32174</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Parkinson's Disease Treatment Center of Southwest Florida /ID# 222679</name>
+      <address>
+        <city>Port Charlotte</city>
+        <state>Florida</state>
+        <zip>33980</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of South Florida /ID# 218481</name>
+      <address>
+        <city>Tampa</city>
+        <state>Florida</state>
+        <zip>33612</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Premiere Research Institute at Palm Beach Neurology /ID# 218743</name>
+      <address>
+        <city>West Palm Beach</city>
+        <state>Florida</state>
+        <zip>33407-3209</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>The Neurological Center of North Georgia /ID# 218465</name>
+      <address>
+        <city>Gainesville</city>
+        <state>Georgia</state>
+        <zip>30501</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Meridian Clinical Research, LLC /ID# 218485</name>
+      <address>
+        <city>Savannah</city>
+        <state>Georgia</state>
+        <zip>31406-2675</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Rush University Medical Center /ID# 217807</name>
+      <address>
+        <city>Chicago</city>
+        <state>Illinois</state>
+        <zip>60612</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Chicago Medical /ID# 218611</name>
+      <address>
+        <city>Chicago</city>
+        <state>Illinois</state>
+        <zip>60637</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Univ Kansas Med Ctr /ID# 217801</name>
+      <address>
+        <city>Kansas City</city>
+        <state>Kansas</state>
+        <zip>66160</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>St Elizabeth's Medical Center - Brighton /ID# 223082</name>
+      <address>
+        <city>Brighton</city>
+        <state>Massachusetts</state>
+        <zip>02135-2907</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Michigan State University /ID# 218603</name>
+      <address>
+        <city>East Lansing</city>
+        <state>Michigan</state>
+        <zip>48824</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Clinical Research Professionals - Chesterfield /ID# 218483</name>
+      <address>
+        <city>Chesterfield</city>
+        <state>Missouri</state>
+        <zip>63005-1205</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>St. Luke's Hosp. of Kansas Cit /ID# 218604</name>
+      <address>
+        <city>Kansas City</city>
+        <state>Missouri</state>
+        <zip>64111</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Washington University-School of Medicine /ID# 217723</name>
+      <address>
+        <city>Saint Louis</city>
+        <state>Missouri</state>
+        <zip>63110</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Global Neurosciences Institute /ID# 218472</name>
+      <address>
+        <city>Lawrenceville</city>
+        <state>New Jersey</state>
+        <zip>08648-2300</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Northwell Health /ID# 218600</name>
+      <address>
+        <city>Lake Success</city>
+        <state>New York</state>
+        <zip>11042</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Mount Sinai Beth Israel /ID# 218606</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10003</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Rochester /ID# 221631</name>
+      <address>
+        <city>Rochester</city>
+        <state>New York</state>
+        <zip>14642-0001</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Wake Forest Univ HS /ID# 218509</name>
+      <address>
+        <city>Winston-Salem</city>
+        <state>North Carolina</state>
+        <zip>27157</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Ohio State University - Wexner Medical Center /ID# 218596</name>
+      <address>
+        <city>Columbus</city>
+        <state>Ohio</state>
+        <zip>43210-1229</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>The Orthopedic Foundation /ID# 218608</name>
+      <address>
+        <city>New Albany</city>
+        <state>Ohio</state>
+        <zip>43054-8167</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>The Movement Disorder Clinic of Oklahoma /ID# 218580</name>
+      <address>
+        <city>Tulsa</city>
+        <state>Oklahoma</state>
+        <zip>74136-6378</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Legacy Research Institute /ID# 217804</name>
+      <address>
+        <city>Portland</city>
+        <state>Oregon</state>
+        <zip>97232-2003</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Pennsylvania /ID# 218605</name>
+      <address>
+        <city>Philadelphia</city>
+        <state>Pennsylvania</state>
+        <zip>19104-5502</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Thomas Jefferson University Hospital /ID# 218594</name>
+      <address>
+        <city>Philadelphia</city>
+        <state>Pennsylvania</state>
+        <zip>19107</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Prisma Health /ID# 217803</name>
+      <address>
+        <city>Greenville</city>
+        <state>South Carolina</state>
+        <zip>29615-3593</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Premier Neurology, P.C. /ID# 222892</name>
+      <address>
+        <city>Greer</city>
+        <state>South Carolina</state>
+        <zip>29650</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Coastal Neurology /ID# 222893</name>
+      <address>
+        <city>Port Royal</city>
+        <state>South Carolina</state>
+        <zip>29935-2029</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>KCA Neurology - Franklin /ID# 222811</name>
+      <address>
+        <city>Franklin</city>
+        <state>Tennessee</state>
+        <zip>37067-5914</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Vanderbilt Univ Med Ctr /ID# 217722</name>
+      <address>
+        <city>Nashville</city>
+        <state>Tennessee</state>
+        <zip>37232-0011</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Houston Pulmonary Sleep and Allergy Associates /ID# 218473</name>
+      <address>
+        <city>Cypress</city>
+        <state>Texas</state>
+        <zip>77429</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Kerwin Research Center /ID# 218487</name>
+      <address>
+        <city>Dallas</city>
+        <state>Texas</state>
+        <zip>75231-4316</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Neurology Consultants of Dallas - LBJ Fwy /ID# 217870</name>
+      <address>
+        <city>Dallas</city>
+        <state>Texas</state>
+        <zip>75243-1188</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Texas Movement Disorder Specialist /ID# 218610</name>
+      <address>
+        <city>Georgetown</city>
+        <state>Texas</state>
+        <zip>78628-4126</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Houston Methodist Hospital /ID# 218598</name>
+      <address>
+        <city>Houston</city>
+        <state>Texas</state>
+        <zip>77030</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Central Texas Neurology Consul /ID# 217802</name>
+      <address>
+        <city>Round Rock</city>
+        <state>Texas</state>
+        <zip>78681</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>University of Utah Health Care /ID# 218597</name>
+      <address>
+        <city>Salt Lake City</city>
+        <state>Utah</state>
+        <zip>84132</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Neurological Associates - Forest Ave /ID# 218458</name>
+      <address>
+        <city>Richmond</city>
+        <state>Virginia</state>
+        <zip>23229-4913</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Swedish Neuroscience /ID# 217810</name>
+      <address>
+        <city>Seattle</city>
+        <state>Washington</state>
+        <zip>98122-5788</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Inland Northwest Research /ID# 222520</name>
+      <address>
+        <city>Spokane</city>
+        <state>Washington</state>
+        <zip>99202-1342</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Medical College of Wisconsin /ID# 217721</name>
+      <address>
+        <city>Milwaukee</city>
+        <state>Wisconsin</state>
+        <zip>53226-3522</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Liverpool Hospital /ID# 221693</name>
+      <address>
+        <city>Liverpool</city>
+        <state>New South Wales</state>
+        <zip>2170</zip>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Westmead Hospital /ID# 218418</name>
+      <address>
+        <city>Westmead</city>
+        <state>New South Wales</state>
+        <zip>2145</zip>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Gold Coast University Hospital /ID# 221694</name>
+      <address>
+        <city>Southport</city>
+        <state>Queensland</state>
+        <zip>4215</zip>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Royal Adelaide Hospital /ID# 218417</name>
+      <address>
+        <city>Adelaide</city>
+        <state>South Australia</state>
+        <zip>5000</zip>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Kingston Centre /ID# 218420</name>
+      <address>
+        <city>Cheltenham</city>
+        <state>Victoria</state>
+        <zip>3192</zip>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Royal Melbourne Hospital /ID# 218419</name>
+      <address>
+        <city>Parkville</city>
+        <state>Victoria</state>
+        <zip>3050</zip>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>Australia</country>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>February 2021</verification_date>
+  <study_first_submitted>February 10, 2021</study_first_submitted>
+  <study_first_submitted_qc>February 10, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">February 11, 2021</study_first_posted>
+  <last_update_submitted>February 19, 2021</last_update_submitted>
+  <last_update_submitted_qc>February 19, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">February 21, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Parkinson's Disease</keyword>
+  <keyword>PD</keyword>
+  <keyword>ABBV-951</keyword>
+  <keyword>Levodopa/Carbidopa (LD/CD)</keyword>
+  <keyword>Levodopa Phosphate/Carbidopa Phosphate (LDP/CDP)</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Parkinson Disease</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Levodopa</mesh_term>
+    <mesh_term>Carbidopa</mesh_term>
+  </intervention_browse>
+  <patient_data>
+    <sharing_ipd>Yes</sharing_ipd>
+    <ipd_description>AbbVie is committed to responsible data sharing regarding the clinical trials we sponsor. This includes access to anonymized, individual and trial-level data (analysis data sets), as well as other information (e.g., protocols and clinical study reports), as long as the trials are not part of an ongoing or planned regulatory submission. This includes requests for clinical trial data for unlicensed products and indications.</ipd_description>
+    <ipd_info_type>Study Protocol</ipd_info_type>
+    <ipd_info_type>Statistical Analysis Plan (SAP)</ipd_info_type>
+    <ipd_info_type>Clinical Study Report (CSR)</ipd_info_type>
+    <ipd_time_frame>Data requests can be submitted at any time and the data will be accessible for 12 months, with possible extensions considered.</ipd_time_frame>
+    <ipd_access_criteria>Access to this clinical trial data can be requested by any qualified researchers who engage in rigorous, independent scientific research, and will be provided following review and approval of a research proposal and Statistical Analysis Plan (SAP) and execution of a Data Sharing Agreement (DSA). For more information on the process, or to submit a request, visit the following link.</ipd_access_criteria>
+    <ipd_url>https://www.abbvie.com/our-science/clinical-trials/clinical-trials-data-and-information-sharing/data-and-information-sharing-with-qualified-researchers.html</ipd_url>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

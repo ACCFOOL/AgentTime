@@ -35,6 +35,97 @@
     "a3_request_sha256": "bb0cb055ed2961124f78f4a287ec8475114a6a9dd702d45b93c05c76a537208d",
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
-  "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "input_assets_included": true,
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "input/export_spec.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/export_spec.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "e4a44bd328eccf056dd4fc0276ec7e3e6a2fdc39e4a5ddd0f5f3a8b493e4501d",
+      "local_path": "inputs/input/export_spec.json",
+      "sha256": "e4a44bd328eccf056dd4fc0276ec7e3e6a2fdc39e4a5ddd0f5f3a8b493e4501d",
+      "bytes": 249
+    },
+    {
+      "path": "input/floor_plan.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/floor_plan.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "23d813c2b863153ffae7e86985c7ab4cf0882fd350fa3416d2168828103333ac",
+      "local_path": "inputs/input/floor_plan.png",
+      "sha256": "23d813c2b863153ffae7e86985c7ab4cf0882fd350fa3416d2168828103333ac",
+      "bytes": 134707
+    },
+    {
+      "path": "input/meshes/006_mustard_bottle/texture_map.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/006_mustard_bottle/texture_map.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "1e0114f5ce3c98fbf7e14f7bd8c46a995b992d0a92b7370cb5fbd046e0e2c63d"
+    },
+    {
+      "path": "input/meshes/006_mustard_bottle/textured.mtl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/006_mustard_bottle/textured.mtl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e"
+    },
+    {
+      "path": "input/meshes/006_mustard_bottle/textured.obj",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/006_mustard_bottle/textured.obj",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "aa81d47a5c37431c7c0b602e78982091af97219bff03ad5a63dc0f7e94153b19"
+    },
+    {
+      "path": "input/meshes/010_potted_meat_can/texture_map.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/010_potted_meat_can/texture_map.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "f5f3957a6ed349a75b7e257dab544188bad4fcb85ecfe09d12cb16e2ec628337"
+    },
+    {
+      "path": "input/meshes/010_potted_meat_can/textured.mtl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/010_potted_meat_can/textured.mtl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e"
+    },
+    {
+      "path": "input/meshes/010_potted_meat_can/textured.obj",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/010_potted_meat_can/textured.obj",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "07c0d2c0dcc12c5e0e7ce7284c438c8077651aeec8ba1938f676aadfddc4f5ff"
+    },
+    {
+      "path": "input/meshes/025_mug/texture_map.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/025_mug/texture_map.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "1131a0ee591d59e0a77e55ff9d72aeac07af76a0f9ed09cbd01489498649ef1f"
+    },
+    {
+      "path": "input/meshes/025_mug/textured.mtl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/025_mug/textured.mtl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e"
+    },
+    {
+      "path": "input/meshes/025_mug/textured.obj",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/025_mug/textured.obj",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "2d40b407e9e97402de788bebaa703ff03d682da95318db5ff9bfa1aa083b3a57"
+    },
+    {
+      "path": "input/meshes/table.obj",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/table.obj",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "aa9b6eb11456f6b00b5c6f977921498d08a41bf12b6c127670a594e67cf4554d"
+    },
+    {
+      "path": "input/reference_render.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/reference_render.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "d44ab2c66c21f4dd53e7434b58c07a38a8f4c6091dbe8963487d24ee13ed16c0",
+      "local_path": "inputs/input/reference_render.png",
+      "sha256": "d44ab2c66c21f4dd53e7434b58c07a38a8f4c6091dbe8963487d24ee13ed16c0",
+      "bytes": 2291674
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

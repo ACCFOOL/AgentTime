@@ -1,0 +1,330 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT01894269</url>
+  </required_header>
+  <id_info>
+    <org_study_id>sysucc-HCC010</org_study_id>
+    <nct_id>NCT01894269</nct_id>
+  </id_info>
+  <brief_title>Chemoembolization With or Without Antiviral Therapy for Unresectable HBV-related HCC With Low HBV DNA Replication</brief_title>
+  <official_title>Chemoembolization With or Without Antiviral Therapy for Unresectable HBV-related Hepatocellular Carcinoma With Low HBV DNA Replication: Effectiveness and Safety. A Prospective and Randomized Clinical Trial</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Sun Yat-sen University</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Sun Yat-sen University</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Although it is commonly accepted that antiviral therapy should be commenced before or during&#xD;
+      hepatocellular carcinoma (HCC) treatment if the patients have high viral loads and elevated&#xD;
+      ALT or total bilirubin values with signs of cirrhosis, the dilemma exists when HBV DNA and&#xD;
+      liver function (such as ALT, AST, TBIL) remains low level. Whether antiviral therapy make&#xD;
+      sense or not in these patients with no signs of hepatitis or high viral replication remains&#xD;
+      unclear, especially for the relatively advanced stage HCC patients receiving TACE. Thus, the&#xD;
+      investigators carried out this prospective control study to compare the survivals for&#xD;
+      patients after TACE between with or without antiviral therapy.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      In highly endemic areas, hepatitis B virus (HBV) infection plays a primary role in the&#xD;
+      etiology of HCC and is frequently observed in HCC patients. Patients with HBV-related HCC&#xD;
+      usually have a history of chronic HBV infection. Chemotherapy for other malignancies has been&#xD;
+      associated with HBV reactivation. Furthermore, in end stage liver disease due to HBV, levels&#xD;
+      of HBV replication have been correlated with liver function. For TACE, reports on HBV&#xD;
+      reactivation have been inconsistent. Some studies have demonstrated HBV reactivation, some&#xD;
+      have not , and others have shown decreased HBV DNA levels . The exact mechanism by which this&#xD;
+      occurs is still unknown. Although anti-HBV therapy has been reported to suppress HBV&#xD;
+      reactivation in various clinical settings with immunosuppressive conditions, few reports were&#xD;
+      concerned with the TACE treatment of HBV-related HCC. Also, the long-term effects of&#xD;
+      antiviral therapy in relatively advanced HCC patients after HCC remains unclear.&#xD;
+&#xD;
+      Although it is commonly accepted that antiviral therapy should be commenced before or during&#xD;
+      HCC treatment if the patients have high viral loads and elevated ALT or total bilirubin&#xD;
+      values with signs of cirrhosis, the dilemma exists when HBV DNA and liver function (such as&#xD;
+      ALT, AST, TBIL) remains low level. Therefore, we would call for the establishment of clinical&#xD;
+      practice guidelines on the antiviral therapy in HBV-related HCC patients, especially a&#xD;
+      consensus on the indications to administer nucleosides analogs (NAs).&#xD;
+&#xD;
+      Thus , the purpose of the investigators' study is to prospectively study the efficacy of&#xD;
+      nucleosides analogs (NAs) in transcatheter arterial chemoembolization for nonresectable&#xD;
+      hepatocellular carcinoma with relatively low HBV DNA replication and Child-Pugh grade A based&#xD;
+      on multivariate analysis of prognostic factors. The HBV DNA and liver function parameters&#xD;
+      will be monitored closely. Once the reactivation occurs in the control group, antiviral&#xD;
+      therapy would be administered immediately. The study had a interim analysis to allow the&#xD;
+      trial to be stopped if significant differences were detected. The accumulated data were&#xD;
+      examined when half patient was enrolled in the clinical trial.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Unknown status</overall_status>
+  <last_known_status>Recruiting</last_known_status>
+  <start_date>July 2013</start_date>
+  <completion_date type="Anticipated">July 2016</completion_date>
+  <primary_completion_date type="Anticipated">July 2015</primary_completion_date>
+  <phase>Phase 4</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>overall survival</measure>
+    <time_frame>1 year</time_frame>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>HBV reactivation</measure>
+    <time_frame>1 year</time_frame>
+  </secondary_outcome>
+  <other_outcome>
+    <measure>HBV resistance to lamivudine or entecavir</measure>
+    <time_frame>1 year</time_frame>
+  </other_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Anticipated">200</enrollment>
+  <condition>Hepatocellular Carcinoma</condition>
+  <arm_group>
+    <arm_group_label>Anti-viral treatment</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Oral antiviral drugs will be commenced after TACE. That is: Lamivudine 100mg once daily; or Entecavir 0.5mg once daily.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Control</arm_group_label>
+    <arm_group_type>No Intervention</arm_group_type>
+    <description>No anti-viral therapy after TACE.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Lamivudine 100mg once daily; or Entecavir 0.5mg once daily.</intervention_name>
+    <description>In experimental group, Lamivudine 100mg once daily; or Entecavir 0.5mg once daily will be commenced after TACE.</description>
+    <arm_group_label>Anti-viral treatment</arm_group_label>
+    <other_name>lamivudine 100 mg tablets (GlaxoSmithKline);</other_name>
+    <other_name>Entecavir 0.5mg tablets (Bristol-Myers Squibb)</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+        Male or female patients from 18 to 75 years of age with a diagnosis of HCC. A diagnosis of&#xD;
+        HCC based on the diagnostic criteria for HCC used by the European Association for the Study&#xD;
+        of the Liver (EASL).&#xD;
+&#xD;
+        The patient has not been previously treated with surgery, radiation therapy, radiofrequency&#xD;
+        ablation, percutaneous ethanol or acetic acid injection, or cryoablation, or any other&#xD;
+        treatment with chemotherapeutic agents or sorafenib.&#xD;
+&#xD;
+        The patient has not been previously treated with any anti-viral agents, including&#xD;
+        interferon or nucleosides analogs (NAs).&#xD;
+&#xD;
+        Adults patients with a diagnosis of HCC which is not amenable to surgical resection ,local&#xD;
+        ablative therapy or any other radically cured treatment.&#xD;
+&#xD;
+        The MDT group of HCC agree to administer TACE in this patient.&#xD;
+&#xD;
+        Patients must have at least one tumor lesion that can be accurately measured according to&#xD;
+        EASL criteria.&#xD;
+&#xD;
+        No serious concurrent medical illness.&#xD;
+&#xD;
+        Unresectable TNM stage Ⅲ or Ⅳ disease.&#xD;
+&#xD;
+        Zubrod-ECOG-WHO performance status: 0 or 1. and the estimated survival more than 4 months.&#xD;
+&#xD;
+        Not pregnant or breast-feeding patients&#xD;
+&#xD;
+        No significant renal impairment (creatinine clearance &lt; 30 mL/minute) or patients on&#xD;
+        dialysis&#xD;
+&#xD;
+        No current infections requiring antibiotic therapy&#xD;
+&#xD;
+        Not on anticoagulation or suffering from a known bleeding disorder&#xD;
+&#xD;
+        No unstable coronary artery disease or recent MI&#xD;
+&#xD;
+        Ability to understand the protocol and to agree to and sign a written informed consent&#xD;
+        document&#xD;
+&#xD;
+        The following laboratory parameters at baseline:&#xD;
+&#xD;
+        Platelet count ≥ 70,000/µL&#xD;
+&#xD;
+        Hemoglobin ≥ 8.5 g/dL&#xD;
+&#xD;
+        Absolute neutrophil count (ANC) &gt;1,500/mm3&#xD;
+&#xD;
+        Total bilirubin ≤ 1.5 mg/dL Serum albumin ≥ 35 g/L&#xD;
+&#xD;
+        Serum creatinine ≤ 1.5 x upper limit of normal&#xD;
+&#xD;
+        PT prolong time less than 3 seconds&#xD;
+&#xD;
+        Cirrhotic status of Child-Pugh class A only&#xD;
+&#xD;
+        ALT&lt;2×upper limit of normal&#xD;
+&#xD;
+        Hepatitis B surface antigen positive&#xD;
+&#xD;
+        If hepatitis B e antigen positive, HBV DNA level &lt;2000IU/mL; If hepatitis B e antigen&#xD;
+        negative, HBV-DNA&lt;200IU/mL.&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+        - History of HIV or HCV infection.&#xD;
+&#xD;
+        History of organ allograft&#xD;
+&#xD;
+        Known or suspected allergy to the investigational agents or any agent given in association&#xD;
+        with this trial.&#xD;
+&#xD;
+        Evidence of bleeding diathesis.&#xD;
+&#xD;
+        Patients with clinically significant gastrointestinal bleeding within 30 days prior to&#xD;
+        study entry.&#xD;
+&#xD;
+        Any other hemorrhage/bleeding event &gt; CTCAE Grade 3 within 4 weeks of study entry.&#xD;
+&#xD;
+        Serious non-healing wound, ulcer, or bone fracture&#xD;
+&#xD;
+        Known central nervous system tumors including metastatic brain disease&#xD;
+&#xD;
+        Any event &gt; grade 2 National Cancer Institute [NCI]-Common Terminology Criteria for Adverse&#xD;
+        Events [CTCAE] version 3.0&#xD;
+&#xD;
+        Severe complication after TACE.&#xD;
+&#xD;
+        History of hepatotoxic medication within 8 wk prior to the current treatment.&#xD;
+&#xD;
+        History of corticosteroid administration.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>75 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Xiao-Jun Lin, MD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Sun Yat-sen University</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Xiang-Ming Lao, MD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Sun Yat-sen University</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Xiang-Ming Lao, MD</last_name>
+    <phone>8620-87343114</phone>
+    <email>laoxming@mail.sysu.edu.cn</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Xiao-Jun Lin, MD</last_name>
+    <phone>8620-87343017</phone>
+    <email>linxj@sysucc.org.cn</email>
+  </overall_contact_backup>
+  <location>
+    <facility>
+      <name>Sun Yat-sen University Cancer Center</name>
+      <address>
+        <city>Guangzhou</city>
+        <state>Guangdong</state>
+        <zip>510060</zip>
+        <country>China</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Xiang-Ming Lao, MD</last_name>
+      <phone>8620-87343114</phone>
+      <email>laoxming@mail.sysu.edu.cn</email>
+    </contact>
+  </location>
+  <location_countries>
+    <country>China</country>
+  </location_countries>
+  <reference>
+    <citation>Yang HI, Lu SN, Liaw YF, You SL, Sun CA, Wang LY, Hsiao CK, Chen PJ, Chen DS, Chen CJ; Taiwan Community-Based Cancer Screening Project Group. Hepatitis B e antigen and the risk of hepatocellular carcinoma. N Engl J Med. 2002 Jul 18;347(3):168-74.</citation>
+    <PMID>12124405</PMID>
+  </reference>
+  <reference>
+    <citation>de Franchis R, Hadengue A, Lau G, Lavanchy D, Lok A, McIntyre N, Mele A, Paumgartner G, Pietrangelo A, Rodés J, Rosenberg W, Valla D; EASL Jury. EASL International Consensus Conference on Hepatitis B. 13-14 September, 2002 Geneva, Switzerland. Consensus statement (long version). J Hepatol. 2003;39 Suppl 1:S3-25. Review.</citation>
+    <PMID>14708673</PMID>
+  </reference>
+  <reference>
+    <citation>Ho J, Wu PC, Kung TM. An autopsy study of hepatocellular carcinoma in Hong Kong. Pathology. 1981 Jul;13(3):409-16.</citation>
+    <PMID>6272177</PMID>
+  </reference>
+  <reference>
+    <citation>Lok AS, Lai CL, Wu PC, Wong VC, Yeoh EK, Lin HJ. Hepatitis B virus infection in Chinese families in Hong Kong. Am J Epidemiol. 1987 Sep;126(3):492-9.</citation>
+    <PMID>3618581</PMID>
+  </reference>
+  <reference>
+    <citation>Chen CJ, Yang HI, Su J, Jen CL, You SL, Lu SN, Huang GT, Iloeje UH; REVEAL-HBV Study Group. Risk of hepatocellular carcinoma across a biological gradient of serum hepatitis B virus DNA level. JAMA. 2006 Jan 4;295(1):65-73.</citation>
+    <PMID>16391218</PMID>
+  </reference>
+  <reference>
+    <citation>Liaw YF, Sung JJ, Chow WC, Farrell G, Lee CZ, Yuen H, Tanwandee T, Tao QM, Shue K, Keene ON, Dixon JS, Gray DF, Sabbat J; Cirrhosis Asian Lamivudine Multicentre Study Group. Lamivudine for patients with chronic hepatitis B and advanced liver disease. N Engl J Med. 2004 Oct 7;351(15):1521-31.</citation>
+    <PMID>15470215</PMID>
+  </reference>
+  <reference>
+    <citation>Shuqun C, Mengchao W, Han C, Feng S, Jiahe Y, Wenming C, Zhengfeng Y, Yuxiang Z, Peijun W. Antiviral therapy using lamivudine and thymosin alpha1 for hepatocellular carcinoma coexisting with chronic hepatitis B infection. Hepatogastroenterology. 2006 Mar-Apr;53(68):249-52.</citation>
+    <PMID>16608033</PMID>
+  </reference>
+  <reference>
+    <citation>Jang JW, Choi JY, Bae SH, Yoon SK, Chang UI, Kim CW, Cho SH, Han JY, Lee YS. A randomized controlled study of preemptive lamivudine in patients receiving transarterial chemo-lipiodolization. Hepatology. 2006 Feb;43(2):233-40.</citation>
+    <PMID>16440357</PMID>
+  </reference>
+  <reference>
+    <citation>Piao CY, Fujioka S, Iwasaki Y, Fujio K, Kaneyoshi T, Araki Y, Hashimoto K, Senoh T, Terada R, Nishida T, Kobashi H, Sakaguchi K, Shiratori Y. Lamivudine treatment in patients with HBV-related hepatocellular carcinoma--using an untreated, matched control cohort. Acta Med Okayama. 2005 Oct;59(5):217-24.</citation>
+    <PMID>16286955</PMID>
+  </reference>
+  <reference>
+    <citation>Lao XM, Wang D, Shi M, Liu G, Li S, Guo R, Yuan Y, Chen M, Li J, Zhang Y, Lin X. Changes in hepatitis B virus DNA levels and liver function after transcatheter arterial chemoembolization of hepatocellular carcinoma. Hepatol Res. 2011 Jun;41(6):553-63. doi: 10.1111/j.1872-034X.2011.00796.x. Epub 2011 Mar 29.</citation>
+    <PMID>21615643</PMID>
+  </reference>
+  <reference>
+    <citation>Lao XM, Luo G, Ye LT, Luo C, Shi M, Wang D, Guo R, Chen M, Li S, Lin X, Yuan Y. Effects of antiviral therapy on hepatitis B virus reactivation and liver function after resection or chemoembolization for hepatocellular carcinoma. Liver Int. 2013 Apr;33(4):595-604. doi: 10.1111/liv.12112. Epub 2013 Feb 13.</citation>
+    <PMID>23402625</PMID>
+  </reference>
+  <reference>
+    <citation>Lao XM, Xia HH, Lin XJ, Li SP. Antiviral therapy in patients with hepatitis B virus-related hepatocellular carcinoma: is it ready for universal application? J Viral Hepat. 2013 Dec;20(12):e148-9. doi: 10.1111/jvh.12147. Epub 2013 Jul 17.</citation>
+    <PMID>24304460</PMID>
+  </reference>
+  <verification_date>July 2013</verification_date>
+  <study_first_submitted>July 3, 2013</study_first_submitted>
+  <study_first_submitted_qc>July 3, 2013</study_first_submitted_qc>
+  <study_first_posted type="Estimate">July 10, 2013</study_first_posted>
+  <last_update_submitted>July 20, 2013</last_update_submitted>
+  <last_update_submitted_qc>July 20, 2013</last_update_submitted_qc>
+  <last_update_posted type="Estimate">July 23, 2013</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>Sun Yat-sen University</investigator_affiliation>
+    <investigator_full_name>Xiang-Ming Lao</investigator_full_name>
+    <investigator_title>MD</investigator_title>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Carcinoma</mesh_term>
+    <mesh_term>Carcinoma, Hepatocellular</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Lamivudine</mesh_term>
+    <mesh_term>Entecavir</mesh_term>
+  </intervention_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

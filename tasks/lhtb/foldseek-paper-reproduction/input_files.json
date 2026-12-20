@@ -1,0 +1,129 @@
+{
+  "task_id": "LHTB::foldseek-paper-reproduction",
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "local_path": "inputs/environment/Dockerfile",
+      "bytes": 305,
+      "sha256": "74c6f8324fdc5daa5425cacb6470486122c1d715701e169800c0bca80d27ab96"
+    },
+    {
+      "path": "environment/Singularity.def",
+      "local_path": "inputs/environment/Singularity.def",
+      "bytes": 411,
+      "sha256": "59e49b35670154580d81c8cbbd5ace2b5e45a83ccfaef9e96f1cd4f3f634a667"
+    },
+    {
+      "path": "environment/Singularity.from-fastapi.def",
+      "local_path": "inputs/environment/Singularity.from-fastapi.def",
+      "bytes": 474,
+      "sha256": "731ffe098fc7d282286e5fe4782f1cfc50785e9b9a8433ab3dbc1ba235729add"
+    },
+    {
+      "path": "environment/project/configs/sample_search.csv",
+      "local_path": "inputs/environment/project/configs/sample_search.csv",
+      "bytes": 493,
+      "sha256": "f9cdecbafdcf73bbe97ef87656cfcdae9ad8256b9ee4a808bb231af0188453c1"
+    },
+    {
+      "path": "environment/project/data/structures/d1asha_.pdb",
+      "local_path": "inputs/environment/project/data/structures/d1asha_.pdb",
+      "bytes": 100440,
+      "sha256": "b4ec14f5decc94b5363b3414db4d25e3e09039c7a6fbb585041730dcf3cc1fd8"
+    },
+    {
+      "path": "environment/project/data/structures/d1cg5a_.pdb",
+      "local_path": "inputs/environment/project/data/structures/d1cg5a_.pdb",
+      "bytes": 90396,
+      "sha256": "159bfec103a9b39fcd27d125d2409172d4fddac58248d68ce1ef10ebb148607f"
+    },
+    {
+      "path": "environment/project/data/structures/d1cg5b_.pdb",
+      "local_path": "inputs/environment/project/data/structures/d1cg5b_.pdb",
+      "bytes": 93474,
+      "sha256": "48542849377ac3f493f3c9ca7d448f841a72b263493a2e85c1c9dc87b3f4c27a"
+    },
+    {
+      "path": "environment/project/data/structures/d2w72b_.pdb",
+      "local_path": "inputs/environment/project/data/structures/d2w72b_.pdb",
+      "bytes": 91206,
+      "sha256": "fb20096b2cc9ca30e226386b3a56bcf550ecb508b865d992225021164a72ac76"
+    },
+    {
+      "path": "environment/project/data/structures/d3lb2a_.pdb",
+      "local_path": "inputs/environment/project/data/structures/d3lb2a_.pdb",
+      "bytes": 88290,
+      "sha256": "ed3266af534cf5b4ab8b45d7af6a8859aed5cb79950b72621ca433fd7e053c13"
+    },
+    {
+      "path": "environment/project/data/structures/d3mkbb_.pdb",
+      "local_path": "inputs/environment/project/data/structures/d3mkbb_.pdb",
+      "bytes": 86508,
+      "sha256": "e8f52a891875e9eeee48b95c07dbee6eeda704ecfbf184648e0df8577f9a502f"
+    },
+    {
+      "path": "environment/project/experiments/run_foldseek_suite.py",
+      "local_path": "inputs/environment/project/experiments/run_foldseek_suite.py",
+      "bytes": 489,
+      "sha256": "d83c8022a989826274932a647a5dcde5b17c041e0ada428f8f388b34022480af"
+    },
+    {
+      "path": "environment/project/pyproject.toml",
+      "local_path": "inputs/environment/project/pyproject.toml",
+      "bytes": 368,
+      "sha256": "dbebd25ed6655008099a772fdcf8cf1620b69b63a8ffca2a35205c68bc4c100b"
+    },
+    {
+      "path": "environment/project/src/foldseek_repro/__init__.py",
+      "local_path": "inputs/environment/project/src/foldseek_repro/__init__.py",
+      "bytes": 61,
+      "sha256": "0327c308e8be16537de187091cb06cf23afe77c4d7354b0f2d2409899431e8c0"
+    },
+    {
+      "path": "environment/project/src/foldseek_repro/benchmark.py",
+      "local_path": "inputs/environment/project/src/foldseek_repro/benchmark.py",
+      "bytes": 944,
+      "sha256": "08ded55ff0c6c9c032e9308a9c28fbf0b3e5e31f69a1f097ee63449a26ebd487"
+    },
+    {
+      "path": "environment/project/src/foldseek_repro/cli.py",
+      "local_path": "inputs/environment/project/src/foldseek_repro/cli.py",
+      "bytes": 612,
+      "sha256": "1b7819d6996224f62ecf58c5b57d6ff3e90b73ef51dcb67001606afeee19fbbe"
+    },
+    {
+      "path": "environment/project/src/foldseek_repro/codec.py",
+      "local_path": "inputs/environment/project/src/foldseek_repro/codec.py",
+      "bytes": 1048,
+      "sha256": "b9e373417dfd845f2cf10706e6b765fe9114d168b2b3b9a8dfb9b25c0c96a623"
+    },
+    {
+      "path": "environment/project/src/foldseek_repro/dataset.py",
+      "local_path": "inputs/environment/project/src/foldseek_repro/dataset.py",
+      "bytes": 2066,
+      "sha256": "02341238231571573d3d0e0a2a786068569e0e6c74cead9cabeee9c2c6900dd0"
+    },
+    {
+      "path": "environment/project/src/foldseek_repro/report.py",
+      "local_path": "inputs/environment/project/src/foldseek_repro/report.py",
+      "bytes": 1339,
+      "sha256": "9ba370d4ff7610470a0992a3654781ee8b829c13c6467d5d988a16a9e36c20c9"
+    }
+  ],
+  "notes": [
+    "These are the source environment definition, workspace code, data, rules and task-tool files. Generated output directories and package-build metadata are excluded from the input inventory. Every published file was checked against the task package on the LHTB experiment server. The Dockerfile records where they are placed inside the task environment. Files generated by initialization or by a live task tool are defined by this code rather than supplied as static datasets."
+  ],
+  "schemas": [
+    {
+      "path": "environment/project/configs/sample_search.csv",
+      "columns": [
+        "id",
+        "query_name",
+        "query_path",
+        "target_name",
+        "target_path"
+      ],
+      "rows": 6
+    }
+  ]
+}

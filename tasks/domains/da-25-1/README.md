@@ -1,32 +1,14 @@
 # Prostate-cancer mutation analysis
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#biomedical-analysis) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
 `Domains::da-25-1` · BiomniBench-DA
 
-Identify pathogenic/oncogenic mutation patterns and associations with clinical T stage.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | Four transcriptomic cohorts and TCGA mutation, expression and clinical tables. |
-| Required output | /app/trace.md and /app/answer.txt, including the requested visual analysis. |
-| Execution environment | Linux Docker container |
-| Declared package resources | cpus=2; memory_mb=16384; storage_mb=20480; gpus=0 |
-
-## How This Task Is Constructed
-
-The task question and data-file descriptions are packaged with staged scientific data in a Linux analysis container. Python/R dependencies are prepared locally. The agent creates an analysis trace and final answer, which are preserved for task evaluation.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 <!-- TASK_ID: da-25-1 -->
 
@@ -109,7 +91,23 @@ Write your final answer to the question above in plain text format.
 - This experiment restricts network access. Common Python and R analysis packages are pre-installed; use the available local packages and data.
 - **Do not search for or read the specific source paper, figures, or supplementary materials** that the dataset comes from. Solve the task directly from the provided data and domain knowledge.
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+Every data file in the selected original task package is listed below. Download links are pinned to source revision `e1c8ca5e11a620087bc48d97888eb69176a1f235`. Sizes and SHA-256 values were computed from the experiment server's original data files. The complete task description above specifies the scientific question and the meaning of the supplied data.
+
+There are **6 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `/app/data/GSE118435_RAW.tar` | [Download source file](https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/GSE118435_RAW.tar) | 28170240 |
+| `/app/data/GSE120741_Porto_ge_table.txt.gz` | [Download source file](https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/GSE120741_Porto_ge_table.txt.gz) | 7492027 |
+| `/app/data/GSE126078_CRPC.zip` | [Download source file](https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/GSE126078_CRPC.zip) | 69044102 |
+| `/app/data/data_clinical_patient_TCGA.txt` | [Open file](inputs/data/data_clinical_patient_TCGA.txt) | 387144 |
+| `/app/data/data_mrna_seq_v2_rsem_TCGA.txt` | [Download source file](https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/data_mrna_seq_v2_rsem_TCGA.txt) | 87308566 |
+| `/app/data/data_mutations_TCGA.txt` | [Download source file](https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/data_mutations_TCGA.txt) | 40061566 |
+
+## Execution Environment
+
+Linux Docker container. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

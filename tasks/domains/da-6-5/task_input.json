@@ -28,5 +28,15 @@
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
   "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "/app/data/paper_deg.xlsx",
+      "bytes": 34845424,
+      "sha256": "edbd4ded4f7c9de198c5f943e0e55d299f7de9ee252737c640801d625b53aa16",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-6-5/environment/data/paper_deg.xlsx"
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

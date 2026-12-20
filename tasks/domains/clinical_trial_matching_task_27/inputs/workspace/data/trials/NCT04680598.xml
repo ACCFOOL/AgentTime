@@ -1,0 +1,230 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04680598</url>
+  </required_header>
+  <id_info>
+    <org_study_id>SH-2</org_study_id>
+    <nct_id>NCT04680598</nct_id>
+  </id_info>
+  <brief_title>Comparison of HBV Reactivation Between Patients With High HBV-DNA and Low HBV-DNA Loads Undergoing PD-1 Inhibitor and Concurrent Antiviral Prophylaxis: a Prospective Observational Study</brief_title>
+  <official_title>Comparison of Hepatitis B Virus Reactivation Between Patients With High HBV-DNA and Low HBV-DNA Loads Undergoing Programmed Cell Death Protein-1 Inhibitor and Concurrent Antiviral Prophylaxis: a Prospective Observational Study</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Sun Yat-sen University</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Kaiping Central Hospital</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>Guangzhou No.12 People's Hospital</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>Sun Yat-sen University</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      rogrammed cell death protein-1 (PD-1) inhibitor is recommended to treat advanced&#xD;
+      hepatocellular carcinoma (HCC). However, the safety of PD-1 inhibitor in patients with a high&#xD;
+      HBV-DNA load is unknown because of the potential risk of hepatitis B virus (HBV)&#xD;
+      reactivation. This study was to compare the HBV reactivation between patients with low&#xD;
+      HBV-DNA loads and high HBV-DNA loads undergoing antiviral prophylaxis and PD-1 inhibitor.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Recruiting</overall_status>
+  <start_date type="Actual">December 25, 2020</start_date>
+  <completion_date type="Anticipated">January 31, 2022</completion_date>
+  <primary_completion_date type="Anticipated">January 31, 2022</primary_completion_date>
+  <study_type>Observational</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <observational_model>Cohort</observational_model>
+    <time_perspective>Prospective</time_perspective>
+  </study_design_info>
+  <primary_outcome>
+    <measure>HBV Reactivation rate</measure>
+    <time_frame>2 months</time_frame>
+    <description>HBV Reactivation rate was defined as one of the following according to the American Association for the Study of Liver Diseases (AASLD) 2018 hepatitis B guidelines: (i) a ≥2 log (100-fold) increase in HBV DNA compared to the baseline level, (ii) HBV DNA ≥3 log (1,000) IU/mL in a patient with previously undetectable level (since HBV DNA levels fluctuate)</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>HBV-associated hepatitis</measure>
+    <time_frame>2 months</time_frame>
+    <description>HBV-associated hepatitis was defined as HBV Reactivation plus an ALT increase to ≥3 times the baseline level and &gt;100 U/L according to the AASLD 2018 Hepatitis B Guidance</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>PD-1 inhibitor disruption due to hepatitis</measure>
+    <time_frame>2 months</time_frame>
+    <description>PD-1 inhibitor disruption due to hepatitis was defined as either premature termination or a delay of at least 7 days between PD-1 inhibitor cycles because of hepatitis.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>overall survival</measure>
+    <time_frame>12 months</time_frame>
+  </secondary_outcome>
+  <number_of_groups>2</number_of_groups>
+  <enrollment type="Anticipated">400</enrollment>
+  <condition>Hepatocellular Carcinoma</condition>
+  <arm_group>
+    <arm_group_label>high HBV-DNA group</arm_group_label>
+    <description>patients with HBV-DNA &gt;500 IU/ml</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>low HBV-DNA group</arm_group_label>
+    <description>patients with HBV-DNA≤500 IU/ml</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>PD-1 inhibitor</intervention_name>
+    <description>Patients received PD-1 inhibtor, such as pembrolizumab, toripalimab, nivolumab, sintilimab, camrelizumab</description>
+    <arm_group_label>high HBV-DNA group</arm_group_label>
+    <arm_group_label>low HBV-DNA group</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Antiviral Prophylaxis</intervention_name>
+    <description>Patient received concurrent antiviral prophylaxis, such as tenofovir, entecavir</description>
+    <arm_group_label>high HBV-DNA group</arm_group_label>
+    <arm_group_label>low HBV-DNA group</arm_group_label>
+  </intervention>
+  <eligibility>
+    <study_pop>
+      <textblock>
+        Eligible patients were divided into low HBV-DNA group (low group, ≤500 IU/ml) and high&#xD;
+        HBV-DNA group (high group, &gt;500 IU/ml) according to baseline HBV-DNA level. Baseline&#xD;
+        HBV-DNA was the HBV-DNA level within 2 weeks prior to initial PD-1 inhibitor therapy. For&#xD;
+        patients who had prior experience with antiviral therapy, the antiviral therapy would be&#xD;
+        continued. For patients who did not have prior experience with antiviral therapy, antiviral&#xD;
+        therapy would be administered after patients was confirmed with positive HBsAg or positive&#xD;
+        HBV-DNA level. Prior use of antiviral therapy was defined that patients have taken&#xD;
+        antiviral therapy for a period of time before they received PD-1 inhibitor therapy.&#xD;
+        Antiviral prophylaxis was defined as anti-HBV treatment administered before and during PD-1&#xD;
+        inhibitor therapy. Antiviral treatment was continued even though PD-1 inhibitor therapy was&#xD;
+        terminated.&#xD;
+      </textblock>
+    </study_pop>
+    <sampling_method>Non-Probability Sample</sampling_method>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  The diagnosis of HCC was based on the diagnostic criteria for HCC used by the European&#xD;
+             Association for the Study of the Liver (EASL)&#xD;
+&#xD;
+          -  Seropositive for hepatitis B surface antigen (HBsAg)&#xD;
+&#xD;
+          -  Received concurrent antiviral prophylaxis and at least one cycle of PD-1 inhibitor&#xD;
+             treatment. Prior use of antiviral therapy was allowed&#xD;
+&#xD;
+          -  Adherence to antiviral therapy&#xD;
+&#xD;
+          -  A life expectancy of 3 months or more&#xD;
+&#xD;
+          -  An Eastern Cooperative Oncology Group performance status (ECOG PS) of 0-2&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  other positive viral markers, including IgM antibodies to hepatitis A virus, the&#xD;
+             hepatitis C virus viral load, IgG antibodies to hepatitis D virus, IgM antibodies to&#xD;
+             hepatitis E virus&#xD;
+&#xD;
+          -  Antibodies to human immunodeficiency virus,&#xD;
+&#xD;
+          -  A lack of HBV DNA and liver function testing before the first immunotherapy and during&#xD;
+             the follow-up period.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>75 Years</maximum_age>
+  </eligibility>
+  <location>
+    <facility>
+      <name>Cancer Center Sun Yat-sen University</name>
+      <address>
+        <city>Guangzhou</city>
+        <state>Guangdong</state>
+        <zip>510060</zip>
+        <country>China</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Ming Shi, MD</last_name>
+      <phone>8620-87343115</phone>
+      <email>shiming@mail.sysu.edu.cn</email>
+    </contact>
+  </location>
+  <location>
+    <facility>
+      <name>Guangzhou Twelfth People 's Hospital</name>
+      <address>
+        <city>Guangzhou</city>
+        <state>Guangdong</state>
+        <zip>510620</zip>
+        <country>China</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Yuanmin Zhou, MD</last_name>
+      <phone>15521278919</phone>
+      <email>13430288977@139.com</email>
+    </contact>
+    <investigator>
+      <last_name>Jinghua Chen, MD</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+  </location>
+  <location>
+    <facility>
+      <name>Kaiping Central Hospital</name>
+      <address>
+        <city>Kaiping</city>
+        <state>Guangdong</state>
+        <zip>529300</zip>
+        <country>China</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Shijie Zhang, MD</last_name>
+      <phone>13717287622</phone>
+      <email>Shijie_9262511@163.com</email>
+    </contact>
+  </location>
+  <location_countries>
+    <country>China</country>
+  </location_countries>
+  <verification_date>December 2020</verification_date>
+  <study_first_submitted>December 17, 2020</study_first_submitted>
+  <study_first_submitted_qc>December 22, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">December 23, 2020</study_first_posted>
+  <last_update_submitted>January 12, 2021</last_update_submitted>
+  <last_update_submitted_qc>January 12, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">January 13, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>Sun Yat-sen University</investigator_affiliation>
+    <investigator_full_name>Shi Ming</investigator_full_name>
+    <investigator_title>Proffessor</investigator_title>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Carcinoma, Hepatocellular</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Antiviral Agents</mesh_term>
+  </intervention_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

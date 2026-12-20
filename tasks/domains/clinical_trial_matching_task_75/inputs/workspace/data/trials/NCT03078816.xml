@@ -1,0 +1,1307 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT03078816</url>
+  </required_header>
+  <id_info>
+    <org_study_id>123822A</org_study_id>
+    <nct_id>NCT03078816</nct_id>
+  </id_info>
+  <brief_title>Thalamic Deep Brain Stimulation for Secondary Dystonia in Children and Young Adults</brief_title>
+  <acronym>DBSVop</acronym>
+  <official_title>Thalamic Deep Brain Stimulation for Secondary Dystonia in Children and Young Adults</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>University of California, San Francisco</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>University of California, San Francisco</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>Yes</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Dystonia is a movement disorder seen in both children and adults that is characterized by&#xD;
+      &quot;sustained or intermittent muscle contractions causing abnormal, often repetitive, movements,&#xD;
+      postures, or both.&quot; Secondary dystonia is far more common in pediatric populations than&#xD;
+      primary dystonia, and far more recalcitrant to standard pharmacologic and surgical treatments&#xD;
+      including Deep Brain Stimulation (DBS). There exists a large unmet need to develop new&#xD;
+      therapeutics, treatment strategies, and outcome measures for pediatric secondary dystonia.&#xD;
+&#xD;
+      The investigators are proposing to investigate the ventralis oralis posterior nucleus (Vop)&#xD;
+      of the thalamus as a new target for DBS in secondary dystonia. Prior to the development of&#xD;
+      DBS, the main surgical treatment of dystonia was thalamotomy. Although there were many&#xD;
+      different targets in the thalamus, often done in staged procedures, the most common and&#xD;
+      successful targeted nuclei was the Vop, which is traditionally thought to be the pallidal&#xD;
+      receiving area. Previous lesioning of Vop produced improvements in dystonia but intolerable&#xD;
+      side effects, especially when implanted bilaterally. However, given that secondary dystonia&#xD;
+      patients were often reported to have superior results to primary dystonia it is reasonable to&#xD;
+      believe that if the side effects can be modulated, that targeting of the Vop nucleus with DBS&#xD;
+      could be a viable alternative to Globus Pallidus interna (GPi). Given that Deep Brain&#xD;
+      Stimulation is a treatment that is inherently adjustable, it is conceivable that settings on&#xD;
+      the Deep Brain Stimulation could be adjusted to allow for clinical benefit with minimal side&#xD;
+      effects. Indeed, there have been several scattered successful case reports attesting to this&#xD;
+      possibility.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Dystonia is a movement disorder seen in both children and adults that is characterized by&#xD;
+      &quot;sustained or intermittent muscle contractions causing abnormal, often repetitive, movements,&#xD;
+      postures, or both.&quot; Secondary dystonia has evolved to refer to dystonia resulting from damage&#xD;
+      to the nervous system or degenerative disease processes. While primary dystonia is generally&#xD;
+      thought to arise from genetic causes, secondary dystonias have a variety of causes including&#xD;
+      perinatal injuries (cerebral palsy), central nervous system infections, traumatic brain&#xD;
+      injuries, and many different metabolic, neurodegenerative, and mitochondrial conditions.&#xD;
+      Secondary dystonia is far more common in pediatric populations than primary dystonia, and far&#xD;
+      more recalcitrant to standard pharmacologic and surgical treatments including Deep Brain&#xD;
+      Stimulation. Given that most treatments for dystonia are developed for primary dystonia and&#xD;
+      then applied to secondary dystonia, it is not surprising that this effectiveness gap exists.&#xD;
+      Thus, there exists a large unmet need to develop new therapeutics, treatment strategies, and&#xD;
+      outcome measures for pediatric secondary dystonia.&#xD;
+&#xD;
+      Deep Brain Stimulation (DBS) is one such therapeutic intervention that has potential to&#xD;
+      improve secondary dystonia. DBS is a surgical treatment for several different movement&#xD;
+      disorders that evolved from functional stereotactic neurosurgery techniques initially used to&#xD;
+      lesion specific deep brain structures. While Essential Tremor and Idiopathic Parkinson's&#xD;
+      Disease have predictable and consistent response rates to DBS in carefully selected patients,&#xD;
+      response rates of dystonia have been much more inconsistent. One predictor of success has&#xD;
+      been the presence of DYT-1 mutation, the most common known genetic cause of primary dystonia.&#xD;
+      Success rates in DYT-1 dystonia are consistently high with reductions in dystonia typically&#xD;
+      greater than 80%. However, the results in secondary dystonia have been much more modest and&#xD;
+      inconsistent. A recent meta-analysis found that on average, dystonia symptoms as measured by&#xD;
+      common rating scales improve 23% following DBS for dystonic cerebral palsy (the most common&#xD;
+      cause of secondary dystonia), however there are frequent cases of non-responders.&#xD;
+      Additionally, there have been very few examination, radiological or laboratory predictors of&#xD;
+      good response to DBS, except for genetic confirmation of DYT-119. However, across both&#xD;
+      primary and secondary dystonia, younger age at the time of surgery (less than 21 years old)&#xD;
+      and shorter duration of symptoms (less than 15 years) have been shown to be the most likely&#xD;
+      predictive factors for a good postoperative outcome. This has led many to suggest that DBS&#xD;
+      should be offered earlier in the course of intractable dystonia, prior to the development of&#xD;
+      permanent complications such as orthopedic contractures. Thus, we are setting an upper age&#xD;
+      limit of 25 to account for the concern that earlier implantation leads to improved outcomes.&#xD;
+      The lower age limit of 7 reflects the fact that the current humanitarian exemption for DBS&#xD;
+      for dystonia currently goes down to age 7. Thus, there exists a need to both improve patient&#xD;
+      selection as well as application of DBS for secondary dystonia in children.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Completed</overall_status>
+  <start_date type="Actual">March 3, 2017</start_date>
+  <completion_date type="Actual">July 24, 2019</completion_date>
+  <primary_completion_date type="Actual">July 24, 2019</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Change From Baseline in Burke-Fahn-Marsden Dystonia Rating Scale</measure>
+    <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+    <description>Rating scale that measures movement and disability related to dystonia, range 0-120 motor, 0-30 disability , higher number indicates more severe dystonia&#xD;
+Change from Baseline in Burke-Fahn-Marsden Dystonia Rating Scale</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Percent Change in Pediatric Quality of Life Inventory (PedsQL)</measure>
+    <time_frame>baseline to 12 months postoperatively</time_frame>
+    <description>Quality of life measure, scored 0-100, larger scores indicate greater hinderance (ie. lower quality of life)</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Change in Barry Albright Dystonia Rating Scale</measure>
+    <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+    <description>Severity scale for secondary dystonia, range 0-32, higher scores indicates more severe dystonia</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Change in Blinded Burke-Fahn-Marsden Dystonia Rating Scale</measure>
+    <time_frame>change from baseline to 12 months postoperatively</time_frame>
+    <description>Rating scale that measures movement and disability related to dystonia, range 0-120 motor, 0-30 disability , higher number indicates more severe dystonia. These ratings were carried out retroactively by a neurologist who was unfamiliar with the four study participants and who had no knowledge of their unblinded scores.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Change in Modified Ashworth Scale - Upper Limbs</measure>
+    <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+    <description>Measure of spasticity, range 0-32, higher values indicate more spasticity</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in Diadochokinetic Syllable Rates</measure>
+    <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+    <description>Articulation, range (min 6- no upper limit), longer times indicate less articulation/more difficulty with speech</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Children's Memory Scale</measure>
+    <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+    <description>Will include the following subtests: Memory for Faces, Dot Locations, and Digit Span</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in Behavioral Assessment System, 3rd Edition: Self Report of Personality</measure>
+    <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+    <description>Mood and behavior assessment, main use as a screening tool for depression.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in Modified Ashworth Scale Spasticity Ratings - Lower Limbs</measure>
+    <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+    <description>This scale is used to measure spasticity, which is a velocity-dependent increase in muscle stretch reflexes associated with increased muscle tone as a component of upper motor neuron syndrome. It is scored 0-4 with higher scores indicating greater severity.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in Kaufman Brief Intelligence Test - Second Addition</measure>
+    <time_frame>baseline to 12 months postoperatively</time_frame>
+    <description>Kaufman Brief Intelligence Test Second Edition (KBIT-2) is a brief measure of verbal and nonverbal intelligence used with individuals ages 4 through 90 years, raw scores 0 - unlimited, with higher scores indicating higher ability.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in Burke-Fahn-Marsden Dystonia Disability Subscale</measure>
+    <time_frame>baseline to 12 months postoperatively</time_frame>
+    <description>This scale is a measurement of quality of life related to dystonia, with lower scores indicating greater quality of life and high scores indicating more hinderance. It is scored 0-100.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in Modified Unified Parkinson's Disease Rating Scale - Second Edition</measure>
+    <time_frame>baseline to 12 months posoperatively</time_frame>
+    <description>This scale is a measurement of quality of life related to dystonia, with lower scores indicating greater quality of life and high scores indicating more hinderance. It is scored 0-199</description>
+  </secondary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Actual">5</enrollment>
+  <condition>Dystonia</condition>
+  <arm_group>
+    <arm_group_label>DBS active</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>All participants will be enrolled in DBS placement and active stimulation. The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator - (Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator (Models 37602 and 37603)&#xD;
+DBS Lead - (Model 3387)&#xD;
+DBS Extension - (Models 37085/6)&#xD;
+Patient Programmer - (Model 37642)&#xD;
+Test Stimulator - (Model 3625)&#xD;
+N'Vision Clinician Programmer - (Model 8840)&#xD;
+N'Vision Software Application Card - (Model 8870)</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Activa PC Primary Cell Neurostimulator - (Model 37601)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Activa RC Rechargeable Neurostimulator - (Model 37612)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Activa SC Single Cell Neurostimulator (Models 37602/37603)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>DBS Lead - (Model 3387</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>DBS Extension - (Models 37085/6)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Patient Programmer - (Model 37642)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Test Stimulator - (Model 3625)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>N'Vision Clinician Programmer - (Model 8840)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>N'Vision Software Application Card - (Model 8870)</intervention_name>
+    <description>Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.</description>
+    <arm_group_label>DBS active</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          1. Ability to give informed consent or assent for the study&#xD;
+&#xD;
+          2. Dystonia symptoms that are sufficiently severe, in spite of best medical therapy, to&#xD;
+             warrant surgical implantation of deep brain stimulators according to standard clinical&#xD;
+             criteria&#xD;
+&#xD;
+          3. Age 7-25&#xD;
+&#xD;
+          4. Stable doses of anti-dystonia medications (such as levodopa, baclofen, or diazepam)&#xD;
+             for at least 30 days prior to baseline assessment&#xD;
+&#xD;
+          5. If patient receives botulinum toxin injections, patient should be on a stable&#xD;
+             injection regimen&#xD;
+&#xD;
+          6. Intact thalamic anatomy as determined by standard clinical MRI&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          1. Pregnancy or breast feeding&#xD;
+&#xD;
+          2. Major comorbidity increasing the risk of surgery (severe hypertension, severe&#xD;
+             diabetes, or need for chronic anticoagulation other than aspirin)&#xD;
+&#xD;
+          3. Inability to comply with study follow-up visits&#xD;
+&#xD;
+          4. Any prior intracranial surgery&#xD;
+&#xD;
+          5. Uncontrolled epilepsy&#xD;
+&#xD;
+          6. Immunocompromised&#xD;
+&#xD;
+          7. Has an active infection&#xD;
+&#xD;
+          8. Requires diathermy, electroconvulsive therapy (ECT) or transcranial magnetic&#xD;
+             stimulation (TMS) to treat a chronic condition&#xD;
+&#xD;
+          9. Has an existing implanted neurostimulator or cardiac pacemaker.&#xD;
+&#xD;
+         10. Dystonia caused by known genetic mutation in any DYT genes&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>7 Years</minimum_age>
+    <maximum_age>25 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Marta San Luciano Palenzuela, MD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>University of California, San Francisco</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>University of California San Francisco Hospital</name>
+      <address>
+        <city>San Francisco</city>
+        <state>California</state>
+        <zip>94158</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <reference>
+    <citation>Mink JW. Special concerns in defining, studying, and treating dystonia in children. Mov Disord. 2013 Jun 15;28(7):921-5. doi: 10.1002/mds.25548. Review.</citation>
+    <PMID>23893449</PMID>
+  </reference>
+  <reference>
+    <citation>Sironi VA. Origin and evolution of deep brain stimulation. Front Integr Neurosci. 2011 Aug 18;5:42. doi: 10.3389/fnint.2011.00042. eCollection 2011.</citation>
+    <PMID>21887135</PMID>
+  </reference>
+  <reference>
+    <citation>Franzini A, Cordella R, Messina G, Marras CE, Romito LM, Albanese A, Rizzi M, Nardocci N, Zorzi G, Zekaj E, Villani F, Leone M, Gambini O, Broggi G. Targeting the brain: considerations in 332 consecutive patients treated by deep brain stimulation (DBS) for severe neurological diseases. Neurol Sci. 2012 Dec;33(6):1285-303. doi: 10.1007/s10072-012-0937-9. Epub 2012 Jan 24.</citation>
+    <PMID>22271259</PMID>
+  </reference>
+  <reference>
+    <citation>Panov F, Gologorsky Y, Connors G, Tagliati M, Miravite J, Alterman RL. Deep brain stimulation in DYT1 dystonia: a 10-year experience. Neurosurgery. 2013 Jul;73(1):86-93; discussion 93. doi: 10.1227/01.neu.0000429841.84083.c8.</citation>
+    <PMID>23615098</PMID>
+  </reference>
+  <reference>
+    <citation>Cif L, Vasques X, Gonzalez V, Ravel P, Biolsi B, Collod-Beroud G, Tuffery-Giraud S, Elfertit H, Claustres M, Coubes P. Long-term follow-up of DYT1 dystonia patients treated by deep brain stimulation: an open-label study. Mov Disord. 2010 Feb 15;25(3):289-99. doi: 10.1002/mds.22802.</citation>
+    <PMID>20063427</PMID>
+  </reference>
+  <reference>
+    <citation>Air EL, Ostrem JL, Sanger TD, Starr PA. Deep brain stimulation in children: experience and technical pearls. J Neurosurg Pediatr. 2011 Dec;8(6):566-74. doi: 10.3171/2011.8.PEDS11153.</citation>
+    <PMID>22132914</PMID>
+  </reference>
+  <reference>
+    <citation>Koy A, Hellmich M, Pauls KA, Marks W, Lin JP, Fricke O, Timmermann L. Effects of deep brain stimulation in dyskinetic cerebral palsy: a meta-analysis. Mov Disord. 2013 May;28(5):647-54. doi: 10.1002/mds.25339. Epub 2013 Feb 13.</citation>
+    <PMID>23408442</PMID>
+  </reference>
+  <reference>
+    <citation>Vidailhet M, Jutras MF, Grabli D, Roze E. Deep brain stimulation for dystonia. J Neurol Neurosurg Psychiatry. 2013 Sep;84(9):1029-42. doi: 10.1136/jnnp-2011-301714. Epub 2012 Nov 15. Review.</citation>
+    <PMID>23154125</PMID>
+  </reference>
+  <reference>
+    <citation>Hyam JA, Owen SL, Kringelbach ML, Jenkinson N, Stein JF, Green AL, Aziz TZ. Contrasting connectivity of the ventralis intermedius and ventralis oralis posterior nuclei of the motor thalamus demonstrated by probabilistic tractography. Neurosurgery. 2012 Jan;70(1):162-9; discussion 169. doi: 10.1227/NEU.0b013e3182262c9a. Review.</citation>
+    <PMID>22158304</PMID>
+  </reference>
+  <reference>
+    <citation>Andrew J, Fowler CJ, Harrison MJ. Stereotaxic thalamotomy in 55 cases of dystonia. Brain. 1983 Dec;106 ( Pt 4):981-1000.</citation>
+    <PMID>6360306</PMID>
+  </reference>
+  <reference>
+    <citation>Burchiel KJ. Thalamotomy for movement disorders. Neurosurg Clin N Am. 1995 Jan;6(1):55-71. Review.</citation>
+    <PMID>7696875</PMID>
+  </reference>
+  <reference>
+    <citation>Cardoso F, Jankovic J, Grossman RG, Hamilton WJ. Outcome after stereotactic thalamotomy for dystonia and hemiballismus. Neurosurgery. 1995 Mar;36(3):501-7; discussion 507-8. Review.</citation>
+    <PMID>7753350</PMID>
+  </reference>
+  <reference>
+    <citation>Kim JP, Chang WS, Chang JW. The long-term surgical outcomes of secondary hemidystonia associated with post-traumatic brain injury. Acta Neurochir (Wien). 2012 May;154(5):823-30. doi: 10.1007/s00701-012-1306-4. Epub 2012 Feb 27.</citation>
+    <PMID>22367408</PMID>
+  </reference>
+  <reference>
+    <citation>Vidailhet M, Yelnik J, Lagrange C, Fraix V, Grabli D, Thobois S, Burbaud P, Welter ML, Xie-Brustolin J, Braga MC, Ardouin C, Czernecki V, Klinger H, Chabardes S, Seigneuret E, Mertens P, Cuny E, Navarro S, Cornu P, Benabid AL, Le Bas JF, Dormont D, Hermier M, Dujardin K, Blond S, Krystkowiak P, Destée A, Bardinet E, Agid Y, Krack P, Broussolle E, Pollak P; French SPIDY-2 Study Group. Bilateral pallidal deep brain stimulation for the treatment of patients with dystonia-choreoathetosis cerebral palsy: a prospective pilot study. Lancet Neurol. 2009 Aug;8(8):709-17. doi: 10.1016/S1474-4422(09)70151-6. Epub 2009 Jul 1.</citation>
+    <PMID>19576854</PMID>
+  </reference>
+  <reference>
+    <citation>Binder DK, Rau GM, Starr PA. Risk factors for hemorrhage during microelectrode-guided deep brain stimulator implantation for movement disorders. Neurosurgery. 2005 Apr;56(4):722-32; discussion 722-32.</citation>
+    <PMID>15792511</PMID>
+  </reference>
+  <reference>
+    <citation>Sillay KA, Larson PS, Starr PA. Deep brain stimulator hardware-related infections: incidence and management in a large series. Neurosurgery. 2008 Feb;62(2):360-6; discussion 366-7. doi: 10.1227/01.neu.0000316002.03765.33.</citation>
+    <PMID>18382313</PMID>
+  </reference>
+  <reference>
+    <citation>Horisawa S, Ochiai T, Goto S, Nakajima T, Takeda N, Fukui A, Hanada T, Kawamata T, Taira T. Safety and long-term efficacy of ventro-oral thalamotomy for focal hand dystonia: A retrospective study of 171 patients. Neurology. 2019 Jan 22;92(4):e371-e377. doi: 10.1212/WNL.0000000000006818. Epub 2018 Dec 26.</citation>
+    <PMID>30587520</PMID>
+  </reference>
+  <verification_date>September 2020</verification_date>
+  <study_first_submitted>April 26, 2016</study_first_submitted>
+  <study_first_submitted_qc>March 7, 2017</study_first_submitted_qc>
+  <study_first_posted type="Actual">March 13, 2017</study_first_posted>
+  <results_first_submitted>July 21, 2020</results_first_submitted>
+  <results_first_submitted_qc>September 14, 2020</results_first_submitted_qc>
+  <results_first_posted type="Actual">October 8, 2020</results_first_posted>
+  <last_update_submitted>September 14, 2020</last_update_submitted>
+  <last_update_submitted_qc>September 14, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">October 8, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Dystonia</mesh_term>
+    <mesh_term>Dystonic Disorders</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <provided_document_section>
+    <provided_document>
+      <document_type>Study Protocol and Statistical Analysis Plan</document_type>
+      <document_has_protocol>Yes</document_has_protocol>
+      <document_has_icf>No</document_has_icf>
+      <document_has_sap>Yes</document_has_sap>
+      <document_date>March 3, 2017</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/16/NCT03078816/Prot_SAP_000.pdf</document_url>
+    </provided_document>
+  </provided_document_section>
+
+  <clinical_results>
+
+    <participant_flow>
+      <group_list>
+        <group group_id="P1">
+          <title>DBS Active</title>
+          <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+        </group>
+      </group_list>
+      <period_list>
+        <period>
+          <title>Overall Study</title>
+          <milestone_list>
+            <milestone>
+              <title>STARTED</title>
+              <participants_list>
+                <participants group_id="P1" count="5"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="4"/>
+              </participants_list>
+            </milestone>
+            <milestone>
+              <title>NOT COMPLETED</title>
+              <participants_list>
+                <participants group_id="P1" count="1"/>
+              </participants_list>
+            </milestone>
+          </milestone_list>
+          <drop_withdraw_reason_list>
+            <drop_withdraw_reason>
+              <title>Withdrawal by Subject</title>
+              <participants_list>
+                <participants group_id="P1" count="1"/>
+              </participants_list>
+            </drop_withdraw_reason>
+          </drop_withdraw_reason_list>
+        </period>
+      </period_list>
+    </participant_flow>
+
+    <baseline>
+      <group_list>
+        <group group_id="B1">
+          <title>DBS Active</title>
+          <description>All participants will be enrolled in DBS placement and active stimulation. The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator - (Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator (Models 37602 and 37603)&#xD;
+DBS Lead - (Model 3387)&#xD;
+DBS Extension - (Models 37085/6)&#xD;
+Patient Programmer - (Model 37642)&#xD;
+Test Stimulator - (Model 3625)&#xD;
+N'Vision Clinician Programmer - (Model 8840)&#xD;
+N'Vision Software Application Card - (Model 8870)&#xD;
+Activa PC Primary Cell Neurostimulator - (Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+        </group>
+      </group_list>
+      <analyzed_list>
+        <analyzed>
+          <units>Participants</units>
+          <scope>Overall</scope>
+          <count_list>
+            <count group_id="B1" value="4"/>
+          </count_list>
+        </analyzed>
+      </analyzed_list>
+      <measure_list>
+        <measure>
+          <title>Age</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>&lt;=18 years</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="3"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Between 18 and 65 years</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="1"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>&gt;=65 years</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="0"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Age</title>
+          <units>years</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="14.5" lower_limit="9" upper_limit="19"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Sex: Female, Male</title>
+          <units>Participants</units>
+          <param>Count of Participants</param>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <title>Female</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="2"/>
+                  </measurement_list>
+                </category>
+                <category>
+                  <title>Male</title>
+                  <measurement_list>
+                    <measurement group_id="B1" value="2"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Race/Ethnicity, Customized</title>
+          <units>participants</units>
+          <param>Number</param>
+          <class_list>
+            <class>
+              <title>White/ not Hispanic</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="2"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>White/ hispanic</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="1"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+            <class>
+              <title>other/not hispanic</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="1"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+        <measure>
+          <title>Region of Enrollment</title>
+          <units>participants</units>
+          <param>Number</param>
+          <class_list>
+            <class>
+              <title>United States</title>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="B1" value="4"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </measure_list>
+    </baseline>
+
+    <outcome_list>
+      <outcome>
+        <type>Primary</type>
+        <title>Change From Baseline in Burke-Fahn-Marsden Dystonia Rating Scale</title>
+        <description>Rating scale that measures movement and disability related to dystonia, range 0-120 motor, 0-30 disability , higher number indicates more severe dystonia&#xD;
+Change from Baseline in Burke-Fahn-Marsden Dystonia Rating Scale</description>
+        <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change From Baseline in Burke-Fahn-Marsden Dystonia Rating Scale</title>
+          <description>Rating scale that measures movement and disability related to dystonia, range 0-120 motor, 0-30 disability , higher number indicates more severe dystonia&#xD;
+Change from Baseline in Burke-Fahn-Marsden Dystonia Rating Scale</description>
+          <units>change in points on a scale</units>
+          <param>Mean</param>
+          <dispersion>Standard Error</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="4"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="14.7" spread="11.8"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Primary</type>
+        <title>Percent Change in Pediatric Quality of Life Inventory (PedsQL)</title>
+        <description>Quality of life measure, scored 0-100, larger scores indicate greater hinderance (ie. lower quality of life)</description>
+        <time_frame>baseline to 12 months postoperatively</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Percent Change in Pediatric Quality of Life Inventory (PedsQL)</title>
+          <description>Quality of life measure, scored 0-100, larger scores indicate greater hinderance (ie. lower quality of life)</description>
+          <units>percent change</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="4"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="27" lower_limit="0" upper_limit="54.8"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Primary</type>
+        <title>Change in Barry Albright Dystonia Rating Scale</title>
+        <description>Severity scale for secondary dystonia, range 0-32, higher scores indicates more severe dystonia</description>
+        <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Barry Albright Dystonia Rating Scale</title>
+          <description>Severity scale for secondary dystonia, range 0-32, higher scores indicates more severe dystonia</description>
+          <units>average change of points on a scale</units>
+          <param>Mean</param>
+          <dispersion>Standard Error</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="4"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="0.25" spread="3.2"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Primary</type>
+        <title>Change in Blinded Burke-Fahn-Marsden Dystonia Rating Scale</title>
+        <description>Rating scale that measures movement and disability related to dystonia, range 0-120 motor, 0-30 disability , higher number indicates more severe dystonia. These ratings were carried out retroactively by a neurologist who was unfamiliar with the four study participants and who had no knowledge of their unblinded scores.</description>
+        <time_frame>change from baseline to 12 months postoperatively</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Blinded Burke-Fahn-Marsden Dystonia Rating Scale</title>
+          <description>Rating scale that measures movement and disability related to dystonia, range 0-120 motor, 0-30 disability , higher number indicates more severe dystonia. These ratings were carried out retroactively by a neurologist who was unfamiliar with the four study participants and who had no knowledge of their unblinded scores.</description>
+          <units>change in points on a scale</units>
+          <param>Mean</param>
+          <dispersion>Standard Error</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="4"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="4.12" spread="3.96"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Change in Modified Ashworth Scale - Upper Limbs</title>
+        <description>Measure of spasticity, range 0-32, higher values indicate more spasticity</description>
+        <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Modified Ashworth Scale - Upper Limbs</title>
+          <description>Measure of spasticity, range 0-32, higher values indicate more spasticity</description>
+          <units>percentage change in points on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="4"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="0.29" lower_limit="0" upper_limit="80.3"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Change in Diadochokinetic Syllable Rates</title>
+        <description>Articulation, range (min 6- no upper limit), longer times indicate less articulation/more difficulty with speech</description>
+        <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+        <population>Syllable rates collected from 2 out of the 4 participants as reported here.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Diadochokinetic Syllable Rates</title>
+          <description>Articulation, range (min 6- no upper limit), longer times indicate less articulation/more difficulty with speech</description>
+          <population>Syllable rates collected from 2 out of the 4 participants as reported here.</population>
+          <units>change in number utterances per 15 sec</units>
+          <param>Mean</param>
+          <dispersion>Standard Deviation</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="2"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="3.25" spread="4.75"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Children's Memory Scale</title>
+        <description>Will include the following subtests: Memory for Faces, Dot Locations, and Digit Span</description>
+        <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+        <population>The Children's Memory Scale was not administered.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Children's Memory Scale</title>
+          <description>Will include the following subtests: Memory for Faces, Dot Locations, and Digit Span</description>
+          <population>The Children's Memory Scale was not administered.</population>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="0"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Change in Behavioral Assessment System, 3rd Edition: Self Report of Personality</title>
+        <description>Mood and behavior assessment, main use as a screening tool for depression.</description>
+        <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+        <population>Behavioral Assessment System was able to be completed by only one of the four participants. Categorical description of &quot;atypicality&quot; is all that was reported for the baseline and 12 month follow-up on this participant (participant 4), and no quantitative score was recorded.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Behavioral Assessment System, 3rd Edition: Self Report of Personality</title>
+          <description>Mood and behavior assessment, main use as a screening tool for depression.</description>
+          <population>Behavioral Assessment System was able to be completed by only one of the four participants. Categorical description of &quot;atypicality&quot; is all that was reported for the baseline and 12 month follow-up on this participant (participant 4), and no quantitative score was recorded.</population>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="0"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Change in Modified Ashworth Scale Spasticity Ratings - Lower Limbs</title>
+        <description>This scale is used to measure spasticity, which is a velocity-dependent increase in muscle stretch reflexes associated with increased muscle tone as a component of upper motor neuron syndrome. It is scored 0-4 with higher scores indicating greater severity.</description>
+        <time_frame>Change from baseline to 12 months postoperatively</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Modified Ashworth Scale Spasticity Ratings - Lower Limbs</title>
+          <description>This scale is used to measure spasticity, which is a velocity-dependent increase in muscle stretch reflexes associated with increased muscle tone as a component of upper motor neuron syndrome. It is scored 0-4 with higher scores indicating greater severity.</description>
+          <units>percentage change in points on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="4"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="0.26" lower_limit="-29.6" upper_limit="58.7"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Change in Kaufman Brief Intelligence Test - Second Addition</title>
+        <description>Kaufman Brief Intelligence Test Second Edition (KBIT-2) is a brief measure of verbal and nonverbal intelligence used with individuals ages 4 through 90 years, raw scores 0 - unlimited, with higher scores indicating higher ability.</description>
+        <time_frame>baseline to 12 months postoperatively</time_frame>
+        <population>The Kaufman Brief Intelligence Test was only administered to 3 of the 4 participants.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Kaufman Brief Intelligence Test - Second Addition</title>
+          <description>Kaufman Brief Intelligence Test Second Edition (KBIT-2) is a brief measure of verbal and nonverbal intelligence used with individuals ages 4 through 90 years, raw scores 0 - unlimited, with higher scores indicating higher ability.</description>
+          <population>The Kaufman Brief Intelligence Test was only administered to 3 of the 4 participants.</population>
+          <units>change BL- 12 mo. raw score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Standard Deviation</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="3"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="6.67" spread="4.16"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Change in Burke-Fahn-Marsden Dystonia Disability Subscale</title>
+        <description>This scale is a measurement of quality of life related to dystonia, with lower scores indicating greater quality of life and high scores indicating more hinderance. It is scored 0-100.</description>
+        <time_frame>baseline to 12 months postoperatively</time_frame>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Burke-Fahn-Marsden Dystonia Disability Subscale</title>
+          <description>This scale is a measurement of quality of life related to dystonia, with lower scores indicating greater quality of life and high scores indicating more hinderance. It is scored 0-100.</description>
+          <units>percentage change in score on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="4"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="15.7" lower_limit="-9.1" upper_limit="53.8"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+      <outcome>
+        <type>Secondary</type>
+        <title>Change in Modified Unified Parkinson's Disease Rating Scale - Second Edition</title>
+        <description>This scale is a measurement of quality of life related to dystonia, with lower scores indicating greater quality of life and high scores indicating more hinderance. It is scored 0-199</description>
+        <time_frame>baseline to 12 months posoperatively</time_frame>
+        <population>Outcome data for this scale is only available for two of the four participants because the scale was not administered during the 12 month follow up visit for these two patients.</population>
+        <group_list>
+          <group group_id="O1">
+            <title>DBS Active</title>
+            <description>Participants will have DBS placement and active stimulation.The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator(Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator(Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator(Models 37602 and 37603)&#xD;
+DBS Lead(Model 3387)&#xD;
+DBS Extension(Models 37085/6)&#xD;
+Patient Programmer(Model 37642)&#xD;
+Test Stimulator(Model 3625)&#xD;
+N'Vision Clinician Programmer(Model 8840)&#xD;
+N'Vision Software Application Card(Model 8870) Activa PC Primary Cell Neurostimulator(Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+          </group>
+        </group_list>
+        <measure>
+          <title>Change in Modified Unified Parkinson's Disease Rating Scale - Second Edition</title>
+          <description>This scale is a measurement of quality of life related to dystonia, with lower scores indicating greater quality of life and high scores indicating more hinderance. It is scored 0-199</description>
+          <population>Outcome data for this scale is only available for two of the four participants because the scale was not administered during the 12 month follow up visit for these two patients.</population>
+          <units>percentage change in points on a scale</units>
+          <param>Mean</param>
+          <dispersion>Full Range</dispersion>
+          <analyzed_list>
+            <analyzed>
+              <units>Participants</units>
+              <scope>Measure</scope>
+              <count_list>
+                <count group_id="O1" value="2"/>
+              </count_list>
+            </analyzed>
+          </analyzed_list>
+          <class_list>
+            <class>
+              <category_list>
+                <category>
+                  <measurement_list>
+                    <measurement group_id="O1" value="19.25" lower_limit="15" upper_limit="23.5"/>
+                  </measurement_list>
+                </category>
+              </category_list>
+            </class>
+          </class_list>
+        </measure>
+      </outcome>
+    </outcome_list>
+
+    <reported_events>
+      <time_frame>Patients were monitored for two years following surgery.</time_frame>
+      <group_list>
+        <group group_id="E1">
+          <title>DBS Active</title>
+          <description>All participants will be enrolled in DBS placement and active stimulation. The following components will be used:&#xD;
+Activa PC Primary Cell Neurostimulator - (Model 37601)&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612)&#xD;
+Activa SC Single Cell Neurostimulator (Models 37602 and 37603)&#xD;
+DBS Lead - (Model 3387)&#xD;
+DBS Extension - (Models 37085/6)&#xD;
+Patient Programmer - (Model 37642)&#xD;
+Test Stimulator - (Model 3625)&#xD;
+N'Vision Clinician Programmer - (Model 8840)&#xD;
+N'Vision Software Application Card - (Model 8870)&#xD;
+Activa PC Primary Cell Neurostimulator - (Model 37601): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques. The device will deliver constant stimulation to the thalamus using settings programmed by study team.&#xD;
+Activa RC Rechargeable Neurostimulator - (Model 37612): Deep Brain Stimulator system will be implanted using standard neurosurgical techniques.</description>
+        </group>
+      </group_list>
+      <serious_events>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, all-cause mortality</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>Total, serious adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="0" subjects_at_risk="4"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </serious_events>
+      <other_events>
+        <frequency_threshold>5</frequency_threshold>
+        <default_assessment>Non-systematic Assessment</default_assessment>
+        <category_list>
+          <category>
+            <title>Total</title>
+            <event_list>
+              <event>
+                <sub_title>Total, other adverse events</sub_title>
+                <counts group_id="E1" subjects_affected="4" subjects_at_risk="4"/>
+              </event>
+            </event_list>
+          </category>
+          <category>
+            <title>Gastrointestinal disorders</title>
+            <event_list>
+              <event>
+                <sub_title>Diarrhea</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+            </event_list>
+          </category>
+          <category>
+            <title>General disorders</title>
+            <event_list>
+              <event>
+                <sub_title>teeth hurt</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>worsening hand movements</sub_title>
+                <counts group_id="E1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>drooling in sleep</sub_title>
+                <counts group_id="E1" events="2" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>full body jerks</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>fever or flu</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>attitude</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>viral illness</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>Weight Gain</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+              <event>
+                <sub_title>stool incontinence</sub_title>
+                <counts group_id="E1" events="1" subjects_affected="1" subjects_at_risk="4"/>
+              </event>
+            </event_list>
+          </category>
+        </category_list>
+      </other_events>
+    </reported_events>
+
+    <certain_agreements>
+      <pi_employee>All Principal Investigators ARE employed by the organization sponsoring the study.</pi_employee>
+      <restrictive_agreement>There is NOT an agreement between Principal Investigators and the Sponsor (or its agents) that restricts the PI's rights to discuss or publish trial results after the trial is completed. </restrictive_agreement>
+    </certain_agreements>
+    <point_of_contact>
+      <name_or_title>Aaron Viser</name_or_title>
+      <organization>UCSF Movement Disorders</organization>
+      <phone>415 353 9453</phone>
+      <email>aaron.viser@ucsf.edu</email>
+    </point_of_contact>
+  </clinical_results>
+</clinical_study>
+

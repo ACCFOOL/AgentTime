@@ -20,6 +20,7 @@
     "base_images": [
       "--platform=linux/amd64 python:3.10-slim"
     ],
-    "scope": "Recipe only; project/data build context is not bundled."
+    "scope": "Recipe and source environment context are included under inputs/environment/; generated output directories and package-build metadata are excluded.",
+    "context": "inputs/environment/"
   }
 }

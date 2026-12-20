@@ -32,5 +32,69 @@
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
   "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820724_MS01092019_counts.txt.gz",
+      "bytes": 10657215,
+      "sha256": "28f3d11549dcc2fd5bcf5c0fabae6b452475924c53237ab1e3afbe6b6162ec6c",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820724_MS01092019_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820725_MS08162018_counts.txt.gz",
+      "bytes": 9872472,
+      "sha256": "58daaef2db73edb897154af72f8b9da589582f32e0b7cab4db3daeab6683c44e",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820725_MS08162018_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820726_MS09102018_counts.txt.gz",
+      "bytes": 12332649,
+      "sha256": "4e45a1ee8aecef5a1a5cddacbb96b464d84f1cfc70fdbec1fdbd69897e6202b5",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820726_MS09102018_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820727_MS11132018_counts.txt.gz",
+      "bytes": 12118557,
+      "sha256": "c3d53b2765939b815dc3d80c483872021e1498f6ba596d95406520adf642091e",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820727_MS11132018_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820728_MS658_counts.txt.gz",
+      "bytes": 10633692,
+      "sha256": "92c96f81a6f11840307559dc75278b73824fcace9f9989bb2dba4c9846d0ef99",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820728_MS658_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820729_MS9020_counts.txt.gz",
+      "bytes": 9757930,
+      "sha256": "cf80a01bfc78b416e61014398d487b9cc95259d19d1f8899484435d9d16bd79b",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820729_MS9020_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820730_HC11_counts.txt.gz",
+      "bytes": 8997435,
+      "sha256": "713999ba4acc106660b13202db67fb6923ab7227ba07ea1648bd09d4d3359651",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820730_HC11_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820731_HC12_counts.txt.gz",
+      "bytes": 10269329,
+      "sha256": "11efbb2497418cf02d9f4444ccd11b5744d99e89fb7f92f9b7fb63b665721958",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820731_HC12_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820732_HC13_counts.txt.gz",
+      "bytes": 10808431,
+      "sha256": "ed4c9b2a218e24552fd0f902aeed15f4518687a847359ce290be0148915c1344",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820732_HC13_counts.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE193442_RAW/GSM5820733_HC14_counts.txt.gz",
+      "bytes": 10808967,
+      "sha256": "54d28d438052ef592dff87264956d2973a33372a1adb915f40b3b67ee1e093be",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-11-1/environment/data/GSE193442_RAW/GSM5820733_HC14_counts.txt.gz"
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

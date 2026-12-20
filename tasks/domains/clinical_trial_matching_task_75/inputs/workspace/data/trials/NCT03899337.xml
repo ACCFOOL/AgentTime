@@ -1,0 +1,692 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT03899337</url>
+  </required_header>
+  <id_info>
+    <org_study_id>RG_17-194</org_study_id>
+    <nct_id>NCT03899337</nct_id>
+  </id_info>
+  <brief_title>A Trial of CHOP-R Therapy, With or Without Acalabrutinib, in Patients With Newly Diagnosed Richter's Syndrome</brief_title>
+  <acronym>STELLAR</acronym>
+  <official_title>A Phase II, Randomised Study of CHOP-R in Combination With Acalabrutinib Compared to CHOP-R in Patients With Newly Diagnosed Richter's Syndrome and a Platform for Initial Investigations Into Activity of Novel Treatments in Relapsed/Refractory and Newly Diagnosed Richter's Syndrome.</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>University of Birmingham</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Bloodwise</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>Acerta Pharma, LLC</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>University of Birmingham</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+    <is_us_export>Yes</is_us_export>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      The STELLAR trial will assess the effect of acalabrutinib taken in combination with CHOP-R&#xD;
+      compared to taking CHOP-R alone in patients with newly diagnosed Richter's Syndrome (RS). It&#xD;
+      will also be a platform to test other new drugs that show potential for treating RS. Chronic&#xD;
+      lymphocytic Leukaemia (CLL) is the most common blood cancer in adults, usually in their 70s&#xD;
+      or older. In a few patients, CLL can transform from a slow-growing cancer into an aggressive&#xD;
+      lymphoma called Richter's Syndrome. RS is very difficult to treat and patients have a short&#xD;
+      life-expectancy - usually a few months after diagnosis. Treatment for Richter's Syndrome in&#xD;
+      the UK is CHOP (four chemotherapy drugs) plus rituximab ('R' - an antibody treatment). The&#xD;
+      CHOP-R treatment is given as a standard of care for RS but has limited benefit - it is often&#xD;
+      temporary to extend life. Richter's Syndrome returns in most patients who then die from this&#xD;
+      disease. The STELLAR trial will investigate if a new drug called acalabrutinib, which is&#xD;
+      effective used by itself in patients with relapsed CLL and also some with Richter's Syndrome,&#xD;
+      will improve outcomes for newly diagnosed patients with RS. Acalabrutinib blocks a protein in&#xD;
+      CLL which can stop the cancer growing.&#xD;
+&#xD;
+      Participants who have Richter's Syndrome and are suitable for CHOP-R will be recruited by&#xD;
+      specialised hospitals across the UK. People with another cancer, heart problems, or recent&#xD;
+      stroke cannot take part. Participants will have a lymph node biopsy, 3-4 bone marrow&#xD;
+      biopsies, blood samples, and PET-CT and CT scans. CHOP-R is given in a hospital every three&#xD;
+      weeks up to 6 times. All participants will receive CHOP-R; half will also receive&#xD;
+      acalabrutinib. When treatment with CHOP-R ends the patients who had acalabrutinib can&#xD;
+      continue to take it; patients who had CHOP-R alone may have acalabrutinib if their Richter's&#xD;
+      Syndrome returns after CHOP-R.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Trial Design:&#xD;
+&#xD;
+      STELLAR is a UK multi-centre trial for patients with newly-diagnosed Richter's Syndrome (RS),&#xD;
+      which is a rare and highly aggressive transformation of another blood cancer, chronic&#xD;
+      lymphocytic leukaemia (CLL). It has two parts: a randomised trial (the main component of the&#xD;
+      trial) which compares the current standard of care with an 'experimental' combination, and a&#xD;
+      platform for trialing single-arm studies investigating new drugs, or new combinations of&#xD;
+      drugs, for treating patients with newly-diagnosed Richter's Syndrome. The first novel&#xD;
+      treatment to be investigated in STELLAR is acalabrutinib which is a 'small molecule' drug&#xD;
+      that targets and blocks one of the pathways that causes the CLL (and by extension Richter's&#xD;
+      Syndrome) cancer cells to grow and multiply. Stopping the proliferation of cancer cells is a&#xD;
+      key aim of cancer treatments. There have been promising studies using acalabrutinib to treat&#xD;
+      patients with CLL and patients with Richter's Syndrome, but so far these are small and have&#xD;
+      not compared acalabrutinib, on its own or in a combination, with the current Standard of Care&#xD;
+      treatment for Richter's Syndrome: CHOP-R chemotherapy (cyclophosphamide, doxorubicin,&#xD;
+      vincristine, prednisolone and rituximab). In the STELLAR trial we will investigate if adding&#xD;
+      acalabrutinib to CHOP-R gives a better outcome for patients than CHOP-R alone. The sample&#xD;
+      sizes described below have been calculated by biostatisticians and are based on the known&#xD;
+      rates of progression, survival, and response rates for patients with Richter's Syndrome. The&#xD;
+      sample sizes given below will enable us to answer the research questions with the appropriate&#xD;
+      number of patients with a strong confidence interval.&#xD;
+&#xD;
+      In the randomised component of STELLAR, 60 eligible patients will be randomised 1:1 between&#xD;
+      the current standard of care for Richter's Syndrome (CHOP-R) and the experimental treatment&#xD;
+      of CHOP-R plus acalabrutinib such that 30 patients are in each of these two sets. The trial&#xD;
+      is not blinded so participants, clinic staff, and trial staff will know which treatment they&#xD;
+      receive after the patient has been randomised. Participants will have frequent assessments,&#xD;
+      which includes assessments after 4 and 6 cycles of treatment to see if the treatment is&#xD;
+      working, and all patients will be followed up for a minimum of 2 years. The primary aim of&#xD;
+      the randomised component is to see if adding acalabrutinib to CHOP-R improves the rate of&#xD;
+      progression free survival (PFS) for RS patients, i.e. if they are in remission from Richter's&#xD;
+      Syndrome for a longer period of time. It is important that this component is randomised so&#xD;
+      that the comparison of the two treatments will be fair and unbiased.&#xD;
+&#xD;
+      In the platform study part of STELLAR, single-arm cohorts (not randomised) will receive&#xD;
+      treatment which will test the activity of novel combinations or treatment. The platform may&#xD;
+      be expanded to test other promising treatments if any are identified whilst the randomised&#xD;
+      trial is open to recruitment. In the first platform study there are two cohorts which will&#xD;
+      answer two different research questions. The platform arms are not randomised or blinded&#xD;
+      because they are not comparable; it is rather that they help us to determine whether these&#xD;
+      treatments may be possible candidates for future therapies.&#xD;
+&#xD;
+        -  Cohort 1 (21-30 participants) will be made up of patients whose Richter's Syndrome has&#xD;
+           progressed (their disease has got worse) whilst being treated with CHOP-R (or CHOP +&#xD;
+           another immunotherapy treatment) alone or who have relapsed with Richter's Syndrome&#xD;
+           after completing treatment with CHOP-R. Entry to this cohort will be prioritised for&#xD;
+           patients who have taken part in the STELLAR randomised trial, but will be opened up to&#xD;
+           patients outside STELLAR if fewer than 21 patients from STELLAR take part. In this&#xD;
+           cohort we will investigate if giving acalabrutinib treatment on its own improves&#xD;
+           outcomes for patients who have got worse on or relapsed after the current standard of&#xD;
+           care (CHOP-R).&#xD;
+&#xD;
+        -  Cohort 2 (up to 15 patients) are anthracycline-naïve (they haven't received CHOP-R&#xD;
+           before) Richter's Syndrome patients, who have been diagnosed whilst being treated with&#xD;
+           ibrutinib (defined as a diagnosis within 4 weeks of the last dose of ibrutinib).&#xD;
+           Ibrutinib is the same class of drug as acalabrutinib, though acalabrutinib is a newer&#xD;
+           drug. Ibrutinib is often used to treat CLL and it is not known if patients who have been&#xD;
+           treated with ibrutinib will respond to treatment with acalabrutinib if they have&#xD;
+           Richter's Syndrome. Ibrutinib is becoming a routine treatment for CLL, so it is&#xD;
+           important to find out if acalabrutinib will help patients who do not respond to&#xD;
+           ibrutinib. These patients are not included in the randomised trial so that we can&#xD;
+           determine if acalabrutinib will work in these ibrutinib-treated patients.&#xD;
+&#xD;
+      Participants:&#xD;
+&#xD;
+      Participants will be identified at specialist haemato-oncology centres around the UK through&#xD;
+      multidisciplinary team meetings and consultant referral from other centres. Patients will be&#xD;
+      approached by their consultant and other, trained, members of the clinic team to introduce&#xD;
+      and discuss the trial. Patients will receive a patient information sheet and will be given at&#xD;
+      least 24 hours to review the information and ask any additional questions they may have.&#xD;
+&#xD;
+      Patients who have enrolled on STELLAR who are offered entry into Cohort 1 because their&#xD;
+      disease has worsened when treated with CHOP-R alone, will already be familiar with the trial&#xD;
+      processes and systems. They will need to know all of the new information about acalabrutinib&#xD;
+      (the treatment for Cohort 1) and will be provided with a separate patient information sheet,&#xD;
+      clinicians will aim to give patients at least 24 hours to review the information. Because&#xD;
+      these patients are already familiar with the trial and will need urgent treatment they may be&#xD;
+      permitted to consent on the same day that they have received the patient information sheet if&#xD;
+      they have all their questions answered and are happy to proceed.&#xD;
+&#xD;
+      Treatment:&#xD;
+&#xD;
+      Participants randomised to the standard of care arm will receive up to 6 cycles of CHOP-R&#xD;
+      where each cycle is 21 days. Participants will be treated in a hospital day unit on day 1 of&#xD;
+      each cycle and will have tablets to take at home on days 2 to 5. All participants will be&#xD;
+      formally assessed after 4 and 6 cycles of treatment. Participants who have achieved a&#xD;
+      response may continue on to a stem cell transplant if they are suitable. Participants who do&#xD;
+      not achieve a response will be offered entry in to the platform Cohort 1 to receive&#xD;
+      acalabrutinib monotherapy if they are eligible. Entry into Cohort 1 is not mandatory; the&#xD;
+      participant's doctor will discuss all possible treatment options with them.&#xD;
+&#xD;
+      Participants who consent and are registered to Cohort 1 will take 100 mg twice-daily of&#xD;
+      acalabrutinib at home as oral tablets. Treatment is continuous until disease progression,&#xD;
+      unacceptable toxicity or patient choice. Participants will be formally assessed at weeks 12&#xD;
+      and 24 to determine if they are responding to treatment.&#xD;
+&#xD;
+      Participants randomised to the experimental arm of STELLAR and registered to Cohort 2 will&#xD;
+      receive up to 6 cycles of CHOP-R where each cycle is 21 days. Participants will be treated in&#xD;
+      a hospital day unit on day 1 of each cycle and will have tablets to take at home on days 2 to&#xD;
+      5. Patients will then take 100 mg twice daily of acalabrutinib oral tablets at home on days&#xD;
+      6-21. All participants will be formally assessed after 4 and 6 cycles of treatment.&#xD;
+      Participants who have achieved a response will continue to take acalabrutinib at home at 100&#xD;
+      mg twice daily, continuously until disease progression, unacceptable toxicity or patient&#xD;
+      choice. These participants may continue on to a stem cell transplant if they are suitable. If&#xD;
+      these patients do not achieve a response, they will discontinue trial treatment.&#xD;
+&#xD;
+      In all cases, if patients do not respond to treatment or wish to withdraw from the trial they&#xD;
+      will be counselled by their medical team on the options available to them.&#xD;
+&#xD;
+      Assessments and visits:&#xD;
+&#xD;
+      Participants in the STELLAR trial will have frequent assessments in the first 4 to 6 months&#xD;
+      of the study so that they are monitored for toxicity and response to treatment. Most of the&#xD;
+      assessments for participants receiving CHOP-R (with or without acalabrutinib) would be done&#xD;
+      as part of their standard of care. Before entering the study each potential participant will&#xD;
+      undergo screening assessments in the 4 weeks before trial entry (date of randomisation or&#xD;
+      registration).&#xD;
+&#xD;
+      Screening assessments:&#xD;
+&#xD;
+      A physical and medical assessment by their doctor to record their: age, medical history,&#xD;
+      blood pressure, pulse, weight, any symptoms of their Richter's Syndrome, ECG (heart trace),&#xD;
+      and any other relevant information. Women who are could become pregnant have to have a&#xD;
+      pregnancy test. Blood samples are taken for local assessments (blood count and other&#xD;
+      haematology tests, biochemistry, virology, immunology) and also for research (these are&#xD;
+      'extra' samples that are not standard of care). Patients will also have a bone marrow&#xD;
+      assessment, a PET-CT scan, and a lymph node biopsy; these assessments would be done as part&#xD;
+      of the patients' standard of care.&#xD;
+&#xD;
+      Assessments during the trial:&#xD;
+&#xD;
+      All patients will have local assessments carried out whilst they receive CHOP-R, most of&#xD;
+      these assessments are standard of care. Patients will have extra assessments that will help&#xD;
+      us to answer the exploratory questions posed in the trial. Most of these extra assessments&#xD;
+      will be done at the same time as local assessments so that patients don't have lots of extra&#xD;
+      visits to the hospital. Patients in all cohorts will have: a physical assessment by their&#xD;
+      doctor to record their blood pressure, pulse, weight, and any symptoms or side effects they&#xD;
+      may have; blood samples are taken for local assessments, patients receiving acalabrutinib&#xD;
+      will have more blood samples taken for research at the same time as the local ones.&#xD;
+&#xD;
+      All patients will have a lymph node biopsy, bone marrow biopsy and PET-CT scan as part of&#xD;
+      their screening assessments. Some patients may have a bone marrow biopsy at the end of cycle&#xD;
+      6 (or week 24 for Cohort 1) which would be part of their standard of care. All patients will&#xD;
+      have a CT scan at the end of cycle 4 (week 12 for Cohort 1) and a PET-CT at the end of cycle&#xD;
+      6 (week 24 for Cohort 1). If a patient has disease progression they will have another PET-CT&#xD;
+      scan and lymph node biopsy, and some patients will have a bone marrow biopsy. All of these&#xD;
+      scans and biopsies would be part of the patient's standard of care.&#xD;
+&#xD;
+      As well as medical assessments, patients will complete validated Quality of Life&#xD;
+      questionnaires at trials visits. There are three multi item scales on fatigue, treatment side&#xD;
+      effects and disease symptoms, infection and social activities and future health worries.&#xD;
+      These questionnaires will be completed at clinic visits.&#xD;
+&#xD;
+      Follow Up:&#xD;
+&#xD;
+      All STELLAR patients will be followed-up for disease status and survival for at least 2 years&#xD;
+      from trial entry to determine the long-term effectiveness of the therapy.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Not yet recruiting</overall_status>
+  <start_date type="Anticipated">April 2019</start_date>
+  <completion_date type="Anticipated">December 2024</completion_date>
+  <primary_completion_date type="Anticipated">April 2024</primary_completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Randomised Component - Progression free survival (PFS)</measure>
+    <time_frame>Time from randomisation to the date of progression or death from any cause, whichever came first, assessed up to 24 months..</time_frame>
+    <description>Progression free survival (PFS) defined as the time from randomisation to the date of progression or death from any cause. Progression will be defined by the modified Cheson criteria (Appendix 1). Patients who are alive and progression free at the time of analysis will be censored at date last seen. Any participants who withdraw or are lost to follow-up will also be censored at date last seen.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Registration Arm - Cohort 1 - Overall Response</measure>
+    <time_frame>Response assessed at 24 weeks of treatment</time_frame>
+    <description>Overall response after 24 weeks of treatment based on the modified Cheson criteria (Appendix 1). Complete response (CR) and partial response (PR) are considered to be positive responses for assessment of this outcome. Participants who withdraw prior to the 6 month assessment or do not have the 6 month assessment will be considered non responders.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Registration Arm - Cohort 2 - Overall Response</measure>
+    <time_frame>Response assessed after 6 cycles of treatment. Each cycle is 21 days.</time_frame>
+    <description>Overall response after 6 cycles of treatment, defined by the modified Cheson criteria (Appendix 1). CR and PR are considered to be positive responses for assessment of this outcome. Participants who withdraw prior to the post-cycle-6 assessment or do not have the post-cycle-6 assessment will be considered non-responders.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Overall Survival</measure>
+    <time_frame>Time from trial entry to the date of death from any cause, whichever came first, assessed up to 24 months.</time_frame>
+    <description>Defined as time from date of randomisation (for randomised trial) or registration (to the relevant cohort for single-arm cohorts) to date of death from any cause.&#xD;
+Participants who are alive at the time of analysis will be censored at date last seen.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Overall Response after 6 cycles</measure>
+    <time_frame>Response assessed after 6 cycles of treatment. Each cycle is 21 days.</time_frame>
+    <description>Overall response (randomised component only) after cycle 6, defined by the modified Cheson criteria (Appendix 1). CR and PR are considered to be positive responses for assessment of this outcome. Participants who withdraw prior to the post-cycle-6 assessment or do not have the post-cycle-6 assessment will be considered non-responders.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Overall Response after 12 weeks</measure>
+    <time_frame>Response assessed after 12 weeks of treatment</time_frame>
+    <description>Overall response (cohorts 1 only) after 12 weeks, defined by the modified Cheson criteria (Appendix 1). CR and PR are considered to be positive responses for assessment of this outcome. Participants who withdraw prior to the 12-week assessment or do not have the 12- week assessment will be considered non-responders.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Progression Free Survival</measure>
+    <time_frame>Time from date of registration to date of progression or death from any cause, whichever came first, assessed up to 24 months.</time_frame>
+    <description>PFS (single-arm cohorts only) defined as the time from date of registration to date of progression or death from any cause. Progression will be defined by the modified Cheson criteria (Appendix 1). Participants who are alive and progression free at the time of analysis will be censored at date last seen. Any patients who withdraw or are lost to follow-up will also be censored at date last seen.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Quality of Life Questionnaire Outcomes</measure>
+    <time_frame>Analysed at the end of cycles 4 (week 12) and 6 (week 24)</time_frame>
+    <description>QoL, (assessed using ECOG performance status [Appendix 7]), and the CLL17 and NHLHG29 questionnaires (Appendix 2)) at the end of cycles 4 and 6 for participants receiving CHOP-R as part of their treatment (randomised cohorts and Cohort 2), and at 12 and 24 weeks for participants receiving acalabrutinib monotherapy (Cohort 1).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Exhibited Toxicity</measure>
+    <time_frame>Measured from start of treatment until 28 days after last dose</time_frame>
+    <description>Toxicity defined as the number of participants who experience one or more adverse event grade 3 or higher or serious adverse event of any grade.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of patients proceeding to allogeneic or autologous stem cell transplantation</measure>
+    <time_frame>Confirmation of partial or complete remission, assessed at the following time points: Randomised Trial/ Platform Study - Cohort 2: Post Cycle 4, Post Cycle 6 (where each cycle is 21 days); Platform Study - Cohort 1: Week 12, Week 24.</time_frame>
+    <description>Measured as proportion of patients proceeding to transplant on each treatment arm, at confirmation of partial or complete remission</description>
+  </secondary_outcome>
+  <number_of_arms>4</number_of_arms>
+  <enrollment type="Anticipated">105</enrollment>
+  <condition>Richter Syndrome</condition>
+  <arm_group>
+    <arm_group_label>Standard of Care Arm (CHOP-R)</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Arm in the randomised trial. CHOP-R chemoimmunotherapy will continue for up to 6 cycles (each cycle is 21 days), and will be given according to the following schedule:&#xD;
+Rituximab, 375 mg/m2, IV infusion, OD, 6 cycles, days of cycle: 1 Cyclophosphamide, 750 mg/m2, IV bolus, OD, 6 cycles, days of cycle: 1 Doxorubicin, 50 mg/m2, IV bolus, OD, 6 cycles, days of cycle: 1 Vincristine, 1.4 mg/m2, IV infusion, OD, 6 cycles, days of cycle: 1 Prednisolone, 40 mg/m2, PO, OD, 6 cycles, days of cycle: 1-5</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Experimental Arm (CHOP-R + Acalabrutinib)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Arm in the randomised trial. CHOP-R chemoimmunotherapy will continue for up to 6 cycles (each cycle is 21 days), and will be given according to the following schedule:&#xD;
+Rituximab, 375 mg/m2, IV infusion, OD, 6 cycles, days of cycle: 1 Cyclophosphamide, 750 mg/m2, IV bolus, OD, 6 cycles, days of cycle: 1 Doxorubicin, 50 mg/m2, IV bolus, OD, 6 cycles, days of cycle: 1 Vincristine, 1.4 mg/m2, IV infusion, OD, 6 cycles, days of cycle: 1 Prednisolone, 40 mg/m2, PO, OD, 6 cycles, days of cycle: 1-5&#xD;
+Acalabrutinib 100 mg, PO, BD will be taken on days 6-21, of each cycle - up to cycle 6. Acalabrutinib treatment will be continuous thereafter until disease progression toxicity, patient choice or death.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort 1 - Acalabrutinib Monotherapy - Platform Trial</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Registration arm in platform study. Patients registered to Cohort 1 will receive 100 mg acalabrutinib monotherapy, twice daily, continuously from day 1 until disease progression, toxicity, patient choice or death.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Cohort 2 - CHOP-R + Acalabrutinib - Platform Trial</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Registration arm in platform study. CHOP-R chemoimmunotherapy will continue for up to 6 cycles (each cycle is 21 days), and will be given according to the following schedule:&#xD;
+Rituximab, 375 mg/m2, IV infusion, OD, 6 cycles, days of cycle: 1 Cyclophosphamide, 750 mg/m2, IV bolus, OD, 6 cycles, days of cycle: 1 Doxorubicin, 50 mg/m2, IV bolus, OD, 6 cycles, days of cycle: 1 Vincristine, 1.4 mg/m2, IV infusion, OD, 6 cycles, days of cycle: 1 Prednisolone, 40 mg/m2, PO, OD, 6 cycles, days of cycle: 1-5&#xD;
+Acalabrutinib 100 mg, PO, BD will be taken on days 6-21, of each cycle - up to cycle 6. Acalabrutinib treatment will be continuous thereafter until disease progression toxicity, patient choice or death.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Acalabrutinib</intervention_name>
+    <description>100mg capsule, PO, BD</description>
+    <arm_group_label>Cohort 1 - Acalabrutinib Monotherapy - Platform Trial</arm_group_label>
+    <arm_group_label>Cohort 2 - CHOP-R + Acalabrutinib - Platform Trial</arm_group_label>
+    <arm_group_label>Experimental Arm (CHOP-R + Acalabrutinib)</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Cyclophosphamide</intervention_name>
+    <description>750mg/m^2, IV bolus</description>
+    <arm_group_label>Cohort 2 - CHOP-R + Acalabrutinib - Platform Trial</arm_group_label>
+    <arm_group_label>Experimental Arm (CHOP-R + Acalabrutinib)</arm_group_label>
+    <arm_group_label>Standard of Care Arm (CHOP-R)</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Doxorubicin</intervention_name>
+    <description>50mg/m^2, IV bolus</description>
+    <arm_group_label>Cohort 2 - CHOP-R + Acalabrutinib - Platform Trial</arm_group_label>
+    <arm_group_label>Experimental Arm (CHOP-R + Acalabrutinib)</arm_group_label>
+    <arm_group_label>Standard of Care Arm (CHOP-R)</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Vincristine</intervention_name>
+    <description>1.4mg/m^2, IV infusion</description>
+    <arm_group_label>Cohort 2 - CHOP-R + Acalabrutinib - Platform Trial</arm_group_label>
+    <arm_group_label>Experimental Arm (CHOP-R + Acalabrutinib)</arm_group_label>
+    <arm_group_label>Standard of Care Arm (CHOP-R)</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Prednisolone</intervention_name>
+    <description>40mg/m^2, PO, OD</description>
+    <arm_group_label>Cohort 2 - CHOP-R + Acalabrutinib - Platform Trial</arm_group_label>
+    <arm_group_label>Experimental Arm (CHOP-R + Acalabrutinib)</arm_group_label>
+    <arm_group_label>Standard of Care Arm (CHOP-R)</arm_group_label>
+    <other_name>Pevanti</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Rituximab</intervention_name>
+    <description>375mg/m^2, IV infusion</description>
+    <arm_group_label>Cohort 2 - CHOP-R + Acalabrutinib - Platform Trial</arm_group_label>
+    <arm_group_label>Experimental Arm (CHOP-R + Acalabrutinib)</arm_group_label>
+    <arm_group_label>Standard of Care Arm (CHOP-R)</arm_group_label>
+    <other_name>Mabthera</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Entry criteria for randomised trial component (standard of care and experimental arms):&#xD;
+&#xD;
+        Inclusion criteria for the randomised trial component:&#xD;
+&#xD;
+          -  Suitable for anthracycline-containing chemo-immunotherapy.&#xD;
+&#xD;
+          -  Patients with CLL and newly diagnosed biopsy proven DLBCL-type RS.&#xD;
+&#xD;
+          -  ECOG performance status of 0, 1, 2 or 3.&#xD;
+&#xD;
+          -  Age 16 years and over.&#xD;
+&#xD;
+          -  Signed written informed consent prior to performing any study-specific procedures.&#xD;
+&#xD;
+        Exclusion criteria for the randomised trial component:&#xD;
+&#xD;
+          -  Prior therapy with CHOP or any anthracycline containing treatment at any time prior to&#xD;
+             randomisation. (Please note that pre-treatment with prednisolone up to 2mg/kg is&#xD;
+             allowed for up to 14 days prior to the start of treatment).&#xD;
+&#xD;
+          -  Ibrutinib-exposed CLL patients who have been newly diagnosed with RS within four weeks&#xD;
+             of their last dose of ibrutinib. (Ibrutinib-exposed CLL patients who discontinue&#xD;
+             ibrutinib due to toxicity or progressive CLL and later (more than four weeks) develop&#xD;
+             RS are not excluded from the randomised trial component).&#xD;
+&#xD;
+          -  Previous acalabrutinib exposure. (Prior exposure to other Bruton tyrosine kinase&#xD;
+             (BTK), phosphoinositide-3-kinase (PI3K), or BCL-2 inhibitors is permitted, with the&#xD;
+             exception of patients who have progressed on ibrutinib - see exclusion criterion&#xD;
+             above).&#xD;
+&#xD;
+          -  Known central nervous system (CNS) involvement of CLL or DLBCL.&#xD;
+&#xD;
+          -  Any other active malignancy that requires active treatment, with the exception of&#xD;
+             basal cell carcinoma, in-situ cervical cancer, and non-invasive squamous cell&#xD;
+             carcinoma of the skin.&#xD;
+&#xD;
+          -  Chronic or ongoing active infectious disease requiring systemic treatment such as, but&#xD;
+             not limited to, chronic renal infection, chronic chest infection with bronchiectasis,&#xD;
+             tuberculosis, and active hepatitis&#xD;
+&#xD;
+          -  Positive serology for Hepatitis B (HB) defined as a positive test for HB surface&#xD;
+             antigen (HBsAg). In addition, if negative for HBsAg but HB core antibody (HBcAb)&#xD;
+             positive (regardless of HBsAb status), a HBV deoxyribonucleic acid (DNA) test will be&#xD;
+             performed and if positive the patient will be excluded.&#xD;
+&#xD;
+          -  Known human immunodeficiency virus (HIV) positive.&#xD;
+&#xD;
+          -  Patients with active bleeding or history of bleeding diathesis (e.g. haemophilia, von&#xD;
+             Willebrand disease).&#xD;
+&#xD;
+          -  Patients receiving therapeutic anticoagulation with warfarin or equivalent (e.g.&#xD;
+             phenprocoumon).&#xD;
+&#xD;
+          -  Uncorrected prolonged prothrombin time (PT) or an activated partial thromboplastin&#xD;
+             time (APTT) &gt; 2 x the upper limit of normal (ULN).&#xD;
+&#xD;
+          -  Major surgery within 30 days prior to randomisation and/or inadequate recovery (at&#xD;
+             Investigators discretion) from any prior major surgery, toxicity or complications.&#xD;
+&#xD;
+          -  Patients with malabsorption syndrome or medical conditions significantly affecting&#xD;
+             gastrointestinal function.&#xD;
+&#xD;
+          -  Clinically significant cardiac disease including unstable angina, uncontrolled&#xD;
+             congestive heart failure, and unstable arrhythmias requiring therapy, with the&#xD;
+             exception of extra systoles or minor conduction abnormalities. Stable and controlled&#xD;
+             atrial fibrillation is not an exclusion.&#xD;
+&#xD;
+          -  Significant concurrent, uncontrolled severe medical condition including, but not&#xD;
+             limited to, renal, hepatic, haematological, gastrointestinal, endocrine, pulmonary,&#xD;
+             neurological, cerebral or psychiatric disease.&#xD;
+&#xD;
+          -  History of significant cerebrovascular disease in the 6 months prior to randomisation,&#xD;
+             including intracranial haemorrhage.&#xD;
+&#xD;
+          -  Known or suspected hypersensitivity to components of the investigational products&#xD;
+&#xD;
+          -  Patients who have received treatment with any non-marketed drug substance or&#xD;
+             experimental therapy within 4 weeks prior to proposed start of treatment unless&#xD;
+             discussed and approved by the Chief Investigator or Clinical Coordinator via the&#xD;
+             Trials Office.&#xD;
+&#xD;
+          -  Current participation in any other interventional clinical study.&#xD;
+&#xD;
+          -  Patients known or suspected of not being able to comply with a study protocol (e.g.&#xD;
+             due to alcoholism, drug dependency or psychological disorder).&#xD;
+&#xD;
+          -  Breast feeding women or women with a positive pregnancy test at screening.&#xD;
+&#xD;
+          -  Women of childbearing potential and men not willing to use highly effective&#xD;
+             contraception during study and for 12 months after last dose of study therapy. Highly&#xD;
+             effective contraception is defined as abstinence, hormonal birth control, intrauterine&#xD;
+             devices, vasectomy/surgical sterilisation.&#xD;
+&#xD;
+        Entry criteria for single-arm relapsed Cohort 1:&#xD;
+&#xD;
+        Inclusion criteria for Cohort 1 (progressive RS following chemo-immunotherapy):&#xD;
+&#xD;
+          -  Patients with relapsed/refractory RS who received anthracycline based chemotherapy&#xD;
+             with anti-CD20 monoclonal antibody If fewer than the expected number of patients from&#xD;
+             the randomised component enter into Cohort 1, patients from outside STELLAR with&#xD;
+             relapsed/refractory RS following chemo-immunotherapy (anthracycline based chemotherapy&#xD;
+             with anti-CD20 monoclonal antibody) will be able to join this cohort if they meet the&#xD;
+             eligibility criteria. The Trials Office will alert sites by email if any slots are&#xD;
+             released for patients outside of STELLAR, these must be booked with the Trials Office&#xD;
+             prior to registration.&#xD;
+&#xD;
+          -  ECOG performance status of 0, 1, 2 or 3.&#xD;
+&#xD;
+          -  Age 16 years and over.&#xD;
+&#xD;
+          -  Signed written informed consent prior to performing any study-specific procedures.&#xD;
+&#xD;
+        Exclusion criteria for Cohort 1 (progressive RS following chemo-immunotherapy):&#xD;
+&#xD;
+          -  Previous acalabrutinib exposure. (Prior exposure to other Bruton tyrosine kinase&#xD;
+             (BTK), phosphoinositide-3-kinase (PI3K), or BCL-2 inhibitors is permitted).&#xD;
+&#xD;
+          -  Known central nervous system (CNS) involvement of CLL or DLBCL.&#xD;
+&#xD;
+          -  Any other active malignancy that requires active treatment, with the exception of&#xD;
+             basal cell carcinoma, in-situ cervical cancer, and non-invasive squamous cell&#xD;
+             carcinoma of the skin.&#xD;
+&#xD;
+          -  Chronic or ongoing active infectious disease requiring systemic treatment such as, but&#xD;
+             not limited to, chronic renal infection, chronic chest infection with bronchiectasis,&#xD;
+             tuberculosis, and active hepatitis&#xD;
+&#xD;
+          -  Positive serology for Hepatitis B (HB) defined as a positive test for HB surface&#xD;
+             antigen (HBsAg). In addition, if negative for HBsAg but HB core antibody (HBcAb)&#xD;
+             positive (regardless of HBsAb status), a HBV deoxyribonucleic acid (DNA) test will be&#xD;
+             performed and if positive the patient will be excluded.&#xD;
+&#xD;
+          -  Known human immunodeficiency virus (HIV) positive.&#xD;
+&#xD;
+          -  Patients with active bleeding or history of bleeding diathesis (e.g. haemophilia, von&#xD;
+             Willebrand disease).&#xD;
+&#xD;
+          -  Patients receiving therapeutic anticoagulation with warfarin or equivalent (e.g.&#xD;
+             phenprocoumon).&#xD;
+&#xD;
+          -  Uncorrected prolonged prothrombin time (PT) or an activated partial thromboplastin&#xD;
+             time (APTT) &gt; 2 x the upper limit of normal (ULN).&#xD;
+&#xD;
+          -  Major surgery within 30 days prior to registration and/or inadequate recovery (at&#xD;
+             Investigators discretion) from any prior major surgery, toxicity or complications.&#xD;
+&#xD;
+          -  Patients with malabsorption syndrome or medical conditions significantly affecting&#xD;
+             gastrointestinal function.&#xD;
+&#xD;
+          -  Clinically significant cardiac disease including unstable angina, uncontrolled&#xD;
+             congestive heart failure, and unstable arrhythmias requiring therapy, with the&#xD;
+             exception of extra systoles or minor conduction abnormalities. Stable and controlled&#xD;
+             atrial fibrillation is not an exclusion.&#xD;
+&#xD;
+          -  Significant concurrent, uncontrolled severe medical condition including, but not&#xD;
+             limited to, renal, hepatic, haematological, gastrointestinal, endocrine, pulmonary,&#xD;
+             neurological, cerebral or psychiatric disease.&#xD;
+&#xD;
+          -  History of significant cerebrovascular disease in the 6 months prior to registration,&#xD;
+             including intracranial haemorrhage.&#xD;
+&#xD;
+          -  Known or suspected hypersensitivity to components of the investigational products&#xD;
+&#xD;
+          -  Patients who have received treatment with any non-marketed drug substance or&#xD;
+             experimental therapy within 4 weeks prior to proposed start of treatment unless&#xD;
+             discussed and approved by the Chief Investigator or Clinical Coordinator via the&#xD;
+             Trials Office.&#xD;
+&#xD;
+          -  Current participation in any other interventional clinical study.&#xD;
+&#xD;
+          -  Patients known or suspected of not being able to comply with a study protocol (e.g.&#xD;
+             due to alcoholism, drug dependency or psychological disorder).&#xD;
+&#xD;
+          -  Breast feeding women or women with a positive pregnancy test at screening.&#xD;
+&#xD;
+          -  Women of childbearing potential and men not willing to use highly effective&#xD;
+             contraception during study and for 12 months after last dose of study therapy. Highly&#xD;
+             effective contraception is defined as abstinence, hormonal birth control, intrauterine&#xD;
+             devices, vasectomy/surgical sterilisation.&#xD;
+&#xD;
+        Entry criteria for single arm Cohort 2&#xD;
+&#xD;
+        Inclusion criteria for Cohort 2 (anthracycline-naïve RS patients, diagnosed while on&#xD;
+        ibrutinib):&#xD;
+&#xD;
+          -  Ibrutinib-exposed CLL patients who have developed biopsy-proven DLBCL-type RS within&#xD;
+             four weeks of last dose of ibrutinib.&#xD;
+&#xD;
+          -  No previous anthracycline treatment and suitable for anthracycline-containing&#xD;
+             chemo-immunotherapy.&#xD;
+&#xD;
+          -  Patients with CLL and newly diagnosed biopsy proven DLBCL-type RS.&#xD;
+&#xD;
+          -  ECOG performance status of 0, 1, 2 or 3.&#xD;
+&#xD;
+          -  Age 16 years and over.&#xD;
+&#xD;
+          -  Signed written informed consent prior to performing any study-specific procedures.&#xD;
+&#xD;
+        Exclusion criteria for Cohort 2 (anthracycline-naïve RS patients, diagnosed while on&#xD;
+        ibrutinib):&#xD;
+&#xD;
+          -  Prior therapy with CHOP or any anthracycline containing treatment at any time prior to&#xD;
+             registration. (Please note that pre-treatment with prednisolone up to 2mg/kg is&#xD;
+             allowed for up to 14 days prior to the start of treatment).&#xD;
+&#xD;
+          -  Previous acalabrutinib exposure. (Prior exposure to other Bruton tyrosine kinase&#xD;
+             (BTK), phosphoinositide-3-kinase (PI3K), or BCL-2 inhibitors is permitted)&#xD;
+&#xD;
+          -  Known central nervous system (CNS) involvement of CLL or DLBCL.&#xD;
+&#xD;
+          -  Any other active malignancy that requires active treatment, with the exception of&#xD;
+             basal cell carcinoma, in-situ cervical cancer, and non-invasive squamous cell&#xD;
+             carcinoma of the skin.&#xD;
+&#xD;
+          -  Chronic or ongoing active infectious disease requiring systemic treatment such as, but&#xD;
+             not limited to, chronic renal infection, chronic chest infection with bronchiectasis,&#xD;
+             tuberculosis, and active hepatitis&#xD;
+&#xD;
+          -  Positive serology for Hepatitis B (HB) defined as a positive test for HB surface&#xD;
+             antigen (HBsAg). In addition, if negative for HBsAg but HB core antibody (HBcAb)&#xD;
+             positive (regardless of HBsAb status), a HBV deoxyribonucleic acid (DNA) test will be&#xD;
+             performed and if positive the patient will be excluded.&#xD;
+&#xD;
+          -  Known human immunodeficiency virus (HIV) positive.&#xD;
+&#xD;
+          -  Patients with active bleeding or history of bleeding diathesis (e.g. haemophilia, von&#xD;
+             Willebrand disease).&#xD;
+&#xD;
+          -  Patients receiving therapeutic anticoagulation with warfarin or equivalent (e.g.&#xD;
+             phenprocoumon).&#xD;
+&#xD;
+          -  Uncorrected prolonged prothrombin time (PT) or an activated partial thromboplastin&#xD;
+             time (APTT) &gt; 2 x the upper limit of normal (ULN).&#xD;
+&#xD;
+          -  Major surgery within 30 days prior to registration and/or inadequate recovery (at&#xD;
+             Investigators discretion) from any prior major surgery, toxicity or complications.&#xD;
+&#xD;
+          -  Patients with malabsorption syndrome or medical conditions significantly affecting&#xD;
+             gastrointestinal function.&#xD;
+&#xD;
+          -  Clinically significant cardiac disease including unstable angina, uncontrolled&#xD;
+             congestive heart failure, and unstable arrhythmias requiring therapy, with the&#xD;
+             exception of extra systoles or minor conduction abnormalities. Stable and controlled&#xD;
+             atrial fibrillation is not an exclusion.&#xD;
+&#xD;
+          -  Significant concurrent, uncontrolled severe medical condition including, but not&#xD;
+             limited to, renal, hepatic, haematological, gastrointestinal, endocrine, pulmonary,&#xD;
+             neurological, cerebral or psychiatric disease.&#xD;
+&#xD;
+          -  History of significant cerebrovascular disease in the 6 months prior to registration,&#xD;
+             including intracranial haemorrhage.&#xD;
+&#xD;
+          -  Known or suspected hypersensitivity to components of the investigational products&#xD;
+&#xD;
+          -  Patients who have received treatment with any non-marketed drug substance or&#xD;
+             experimental therapy within 4 weeks prior to proposed start of treatment unless&#xD;
+             discussed and approved by the Chief Investigator or Clinical Coordinator via the&#xD;
+             Trials Office.&#xD;
+&#xD;
+          -  Current participation in any other interventional clinical study.&#xD;
+&#xD;
+          -  Patients known or suspected of not being able to comply with a study protocol (e.g.&#xD;
+             due to alcoholism, drug dependency or psychological disorder).&#xD;
+&#xD;
+          -  Breast feeding women or women with a positive pregnancy test at screening.&#xD;
+&#xD;
+          -  Women of childbearing potential and men not willing to use highly effective&#xD;
+             contraception during study and for 12 months after last dose of study therapy. Highly&#xD;
+             effective contraception is defined as abstinence, hormonal birth control, intrauterine&#xD;
+             devices, vasectomy/surgical sterilisation.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_contact>
+    <last_name>Sophie Cramp, MSc</last_name>
+    <phone>+44 (0)121 371 7867</phone>
+    <email>STELLAR@trials.bham.ac.uk</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Francesca Yates, PhD</last_name>
+    <phone>+44 (0)121 371 7867</phone>
+    <email>STELLAR@trials.bham.ac.uk</email>
+  </overall_contact_backup>
+  <verification_date>March 2019</verification_date>
+  <study_first_submitted>March 20, 2019</study_first_submitted>
+  <study_first_submitted_qc>March 31, 2019</study_first_submitted_qc>
+  <study_first_posted type="Actual">April 2, 2019</study_first_posted>
+  <last_update_submitted>March 31, 2019</last_update_submitted>
+  <last_update_submitted_qc>March 31, 2019</last_update_submitted_qc>
+  <last_update_posted type="Actual">April 2, 2019</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Chronic Lymphocytic Leukaemia</keyword>
+  <keyword>Richter's Transformation</keyword>
+  <keyword>Richter's Syndrome</keyword>
+  <keyword>CHOP-R</keyword>
+  <keyword>Acalabrutinib</keyword>
+  <keyword>Diffuse Large B Cell Lymphoma</keyword>
+  <keyword>non-Hodgkin Lymphoma</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Syndrome</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Prednisolone</mesh_term>
+    <mesh_term>Cyclophosphamide</mesh_term>
+    <mesh_term>Rituximab</mesh_term>
+    <mesh_term>Doxorubicin</mesh_term>
+    <mesh_term>Vincristine</mesh_term>
+  </intervention_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

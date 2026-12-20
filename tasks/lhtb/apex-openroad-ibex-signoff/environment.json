@@ -20,6 +20,7 @@
     "base_images": [
       "openroad/orfs@sha256:fd7751659f976aec05129d3272186aa9112ba1a790a7f184449910af4ec4c475"
     ],
-    "scope": "Recipe only; project/data build context is not bundled."
+    "scope": "Recipe and source environment context are included under inputs/environment/; generated output directories and package-build metadata are excluded.",
+    "context": "inputs/environment/"
   }
 }

@@ -1,0 +1,156 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT01970891</url>
+  </required_header>
+  <id_info>
+    <org_study_id>NMES_PD_S_FOG</org_study_id>
+    <nct_id>NCT01970891</nct_id>
+  </id_info>
+  <brief_title>Electrical Stimulation for the Relief of Freezing of Gait (FOG) in Parkinson's Patients</brief_title>
+  <official_title>Electrical Stimulation for the Relief of Freezing of Gait (FOG)</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>National University of Ireland, Galway, Ireland</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>University Hospital of Limerick</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>National University of Ireland, Galway, Ireland</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Potential for electrical stimulation to ameliorate Freezing of Gait (FOG)&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      The purpose of this study is to investigate the potential for an electrical stimulation&#xD;
+      intervention to ameliorate Freezing of Gait (FOG) and related gait disturbances in&#xD;
+      Parkinson's patients.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Active, not recruiting</overall_status>
+  <start_date type="Actual">October 1, 2013</start_date>
+  <completion_date type="Anticipated">November 30, 2020</completion_date>
+  <primary_completion_date type="Anticipated">November 30, 2020</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <intervention_model_description>Sensory electrical stimulation for the amelioration of FoG through the continuous delivery of stimulation.</intervention_model_description>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Percentage of Time in FoG PTF</measure>
+    <time_frame>At time of intervention (seconds)</time_frame>
+    <description>We hypothesise that the delivery of continuous sensory electrical stimulation will reduce the percentage of time in FoG.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Number of FoG episodes occurring</measure>
+    <time_frame>At time of intervention (seconds)</time_frame>
+    <description>We hypothesise that the delivery of continuous sensory electrical stimulation will reduce the Number of FoG episodes Occurring (NFO).</description>
+  </primary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Actual">12</enrollment>
+  <condition>Parkinson's Disease</condition>
+  <arm_group>
+    <arm_group_label>Freezing of Gait amelioration</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Effect of neuromuscular stimulation device will be assessed on Freezing of Gait amelioration</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>neuromuscular stimulation device</intervention_name>
+    <description>Effect of neuromuscular stimulation device at specific muscle sites will be examined for freezing of gait amelioration.</description>
+    <arm_group_label>Freezing of Gait amelioration</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  A diagnosis of idiopathic Parkinson's Disease (PD) (UK, PD Brain Bank Criteria)&#xD;
+&#xD;
+          -  A Hoehn and Yahr stage of 2 - 4&#xD;
+&#xD;
+          -  Exhibiting Freezing of Gait or another gait abnormality in the ON state.&#xD;
+&#xD;
+          -  An ability to mobilise independently with or without a walker or walking cane for the&#xD;
+             purpose of research when in the 'ON' state&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  A serious cognitive impairment (MMSE&lt;24)&#xD;
+&#xD;
+          -  Pregnant or currently involved in another clinical trial.&#xD;
+&#xD;
+          -  Pacemakers&#xD;
+&#xD;
+          -  On opioid or neuropathic pain medication&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>40 Years</minimum_age>
+    <maximum_age>85 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Gearóid Ó Laighin, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>National University of Ireland Galway</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Participants' home in the Mid-West region of Ireland</name>
+      <address>
+        <city>Limerick</city>
+        <zip>IRL</zip>
+        <country>Ireland</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>Ireland</country>
+  </location_countries>
+  <verification_date>September 2020</verification_date>
+  <study_first_submitted>October 19, 2013</study_first_submitted>
+  <study_first_submitted_qc>October 22, 2013</study_first_submitted_qc>
+  <study_first_posted type="Estimate">October 28, 2013</study_first_posted>
+  <last_update_submitted>September 16, 2020</last_update_submitted>
+  <last_update_submitted_qc>September 16, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">September 18, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>National University of Ireland, Galway, Ireland</investigator_affiliation>
+    <investigator_full_name>Gearoid O Laighin</investigator_full_name>
+    <investigator_title>Professor</investigator_title>
+  </responsible_party>
+  <keyword>Freezing of Gait</keyword>
+  <keyword>Gait</keyword>
+  <keyword>Comfort</keyword>
+  <keyword>Pain tolerance</keyword>
+  <keyword>Pain</keyword>
+  <keyword>Sensory threshold</keyword>
+  <keyword>Motor threshold</keyword>
+  <keyword>Pain threshold</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Parkinson Disease</mesh_term>
+  </condition_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

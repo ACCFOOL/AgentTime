@@ -5,3 +5,6 @@ case_studies/budget_change/*/calls/*.md whitespace=-blank-at-eol
 # Archived task requirements are source text, including their original padding.
 tasks/*/*/instruction.md whitespace=-blank-at-eol,-blank-at-eof
 tasks/*/*/README.md whitespace=-blank-at-eol
+
+# Preserve original task input bytes, including source line endings.
+tasks/**/inputs/** -text whitespace=-blank-at-eol,-blank-at-eof

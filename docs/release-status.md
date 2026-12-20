@@ -14,7 +14,8 @@
 | Environment documentation | Detailed host/container/VM/world architecture, per-task configuration extracts, 40 LHTB recipes and two domain base recipes |
 | Agent instructions | Manuscript templates, Instruction Without Planning, and recorded deployment variants included |
 | Trajectory examples | Four short excerpts; complete recorded tool-call sequences for three T3: Budget Change cases |
-| Full task assets and reference materials | Not included |
+| Original task inputs | Original workspace/input files and specific external download links are provided per task; APEX archive upload is pending approval |
+| Hidden reference answers and grader fixtures | Not included |
 | Full benchmark trajectory collection and experimental score tables | Not included |
 | Metric computation and LLM-judge pipelines | Not included |
 

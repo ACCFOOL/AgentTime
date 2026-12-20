@@ -1,0 +1,292 @@
+{
+  "coordinate_space": "blender_world_space",
+  "coordinate_convention": {
+    "scene_up_axis": "+Z",
+    "scene_front_direction": "-Y",
+    "scene_right_direction": "+X",
+    "reference_asset_export_note": "reconstructed_character.glb follows glTF export convention (+Y-up in asset representation) but is evaluated here in Blender world space after import alignment."
+  },
+  "render_resolution": [
+    2048,
+    2048
+  ],
+  "render_engine": "BLENDER_EEVEE_NEXT",
+  "color_management": {
+    "view_transform": "Standard",
+    "look": "None",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "background_color": [
+    0.52,
+    0.52,
+    0.52,
+    1.0
+  ],
+  "background_strength": 0.35,
+  "material_override_policy": {
+    "mode": "global_clay_override",
+    "material_name": "ValidationClay",
+    "base_color_rgba": [
+      0.78,
+      0.78,
+      0.78,
+      1.0
+    ],
+    "roughness": 0.72,
+    "specular_ior_level": 0.25,
+    "reason": "Geometry and silhouette validation rather than texture fidelity."
+  },
+  "lighting_settings": {
+    "lights": [
+      {
+        "name": "Validation_Key",
+        "type": "AREA",
+        "position": [
+          9.000022,
+          -13.000032,
+          15.000037
+        ],
+        "rotation_euler": [
+          1.029765,
+          -0.0,
+          0.605545
+        ],
+        "energy": 1600.0,
+        "size": 8.00002
+      },
+      {
+        "name": "Validation_Fill",
+        "type": "AREA",
+        "position": [
+          -10.000025,
+          -8.00002,
+          11.000027
+        ],
+        "rotation_euler": [
+          1.165139,
+          -0.0,
+          -0.896055
+        ],
+        "energy": 700.0,
+        "size": 9.000022
+      },
+      {
+        "name": "Validation_Rim",
+        "type": "AREA",
+        "position": [
+          0.0,
+          15.000037,
+          14.000034
+        ],
+        "rotation_euler": [
+          1.055248,
+          0.0,
+          3.141593
+        ],
+        "energy": 500.0,
+        "size": 10.000025
+      }
+    ]
+  },
+  "object_center_used_for_cameras": [
+    0.0,
+    0.0,
+    5.000012
+  ],
+  "global_orthographic_scale": 10.800027,
+  "camera_distance": 40.000099,
+  "existing_scene_cameras_used": false,
+  "per_view_cameras": [
+    {
+      "view_name": "front",
+      "output_image_path": "view_front.png",
+      "camera_name": "Validation_front",
+      "camera_position": [
+        0.0,
+        -40.000099,
+        5.000012
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        0.0
+      ],
+      "look_at_target": [
+        0.0,
+        0.0,
+        5.000012
+      ],
+      "up_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "camera_type": "ORTHO",
+      "clip_range": [
+        0.01,
+        160.000397
+      ],
+      "agent_visible_input": true,
+      "hidden_validation": false,
+      "render_resolution": [
+        2048,
+        2048
+      ],
+      "orthographic_scale": 10.800027
+    },
+    {
+      "view_name": "side",
+      "output_image_path": "view_side.png",
+      "camera_name": "Validation_side",
+      "camera_position": [
+        40.000099,
+        0.0,
+        5.000012
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        1.570796
+      ],
+      "look_at_target": [
+        0.0,
+        0.0,
+        5.000012
+      ],
+      "up_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "camera_type": "ORTHO",
+      "clip_range": [
+        0.01,
+        160.000397
+      ],
+      "agent_visible_input": true,
+      "hidden_validation": false,
+      "render_resolution": [
+        2048,
+        2048
+      ],
+      "orthographic_scale": 10.800027
+    },
+    {
+      "view_name": "back",
+      "output_image_path": "view_back.png",
+      "camera_name": "Validation_back",
+      "camera_position": [
+        0.0,
+        40.000099,
+        5.000012
+      ],
+      "camera_rotation_euler": [
+        -1.570796,
+        3.141593,
+        -0.0
+      ],
+      "look_at_target": [
+        0.0,
+        0.0,
+        5.000012
+      ],
+      "up_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "camera_type": "ORTHO",
+      "clip_range": [
+        0.01,
+        160.000397
+      ],
+      "agent_visible_input": true,
+      "hidden_validation": false,
+      "render_resolution": [
+        2048,
+        2048
+      ],
+      "orthographic_scale": 10.800027
+    },
+    {
+      "view_name": "front_three_quarter",
+      "output_image_path": "view_front_three_quarter.png",
+      "camera_name": "Validation_front_three_quarter",
+      "camera_position": [
+        28.284342,
+        -28.284342,
+        5.000012
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        0.785398
+      ],
+      "look_at_target": [
+        0.0,
+        0.0,
+        5.000012
+      ],
+      "up_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "camera_type": "ORTHO",
+      "clip_range": [
+        0.01,
+        160.000397
+      ],
+      "agent_visible_input": true,
+      "hidden_validation": false,
+      "render_resolution": [
+        2048,
+        2048
+      ],
+      "orthographic_scale": 10.800027
+    },
+    {
+      "view_name": "back_three_quarter",
+      "output_image_path": "view_back_three_quarter.png",
+      "camera_name": "Validation_back_three_quarter",
+      "camera_position": [
+        28.284342,
+        28.284342,
+        5.000012
+      ],
+      "camera_rotation_euler": [
+        1.570796,
+        -0.0,
+        2.356195
+      ],
+      "look_at_target": [
+        0.0,
+        0.0,
+        5.000012
+      ],
+      "up_vector": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "camera_type": "ORTHO",
+      "clip_range": [
+        0.01,
+        160.000397
+      ],
+      "agent_visible_input": true,
+      "hidden_validation": false,
+      "render_resolution": [
+        2048,
+        2048
+      ],
+      "orthographic_scale": 10.800027
+    }
+  ],
+  "notes": [
+    "The five PNG files in this directory were regenerated directly from these recorded camera parameters.",
+    "No external post-processing, brightness enhancement, denoising, or gamma correction was applied after Blender rendered the images.",
+    "A neutral clay material override and gray background were used because these validation renders are intended to emphasize geometry and silhouette."
+  ]
+}

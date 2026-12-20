@@ -1,0 +1,46 @@
+{
+  "task_id": "Domains::da-25-1",
+  "files": [
+    {
+      "path": "/app/data/GSE118435_RAW.tar",
+      "bytes": 28170240,
+      "sha256": "00555ed38ca0e71b5fed8fdd40f086830856a97f6a6d7dad66925968eadfdf3f",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/GSE118435_RAW.tar"
+    },
+    {
+      "path": "/app/data/GSE120741_Porto_ge_table.txt.gz",
+      "bytes": 7492027,
+      "sha256": "e8bcc2275c4294ad18b720415bcadd1d20d55827ab1f569e9939543c4932d7f0",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/GSE120741_Porto_ge_table.txt.gz"
+    },
+    {
+      "path": "/app/data/GSE126078_CRPC.zip",
+      "bytes": 69044102,
+      "sha256": "64cb7b7cf5e7086eebdc4a63d5ebeeb64205e380669cd1f41c9b88f12ef73d01",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/GSE126078_CRPC.zip"
+    },
+    {
+      "path": "/app/data/data_clinical_patient_TCGA.txt",
+      "bytes": 387144,
+      "sha256": "d92c57f33e55ca867a3697caf51efc254bffa1740ec1f8952544a6998c42d611",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/data_clinical_patient_TCGA.txt",
+      "local_path": "inputs/data/data_clinical_patient_TCGA.txt"
+    },
+    {
+      "path": "/app/data/data_mrna_seq_v2_rsem_TCGA.txt",
+      "bytes": 87308566,
+      "sha256": "c390efe12c1fe30bfd1f245ac8da8cecdbb0ad5bb2ad50eea7ab4ac18f06c832",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/data_mrna_seq_v2_rsem_TCGA.txt"
+    },
+    {
+      "path": "/app/data/data_mutations_TCGA.txt",
+      "bytes": 40061566,
+      "sha256": "b182d28f28f4a4e642801eb7602e8993ded7de6a8ae37a79158193ef9132dcbf",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-25-1/environment/data/data_mutations_TCGA.txt"
+    }
+  ],
+  "notes": [
+    "Every data file in the selected original task package is listed below. Download links are pinned to source revision `e1c8ca5e11a620087bc48d97888eb69176a1f235`. Sizes and SHA-256 values were computed from the experiment server's original data files. The complete task description above specifies the scientific question and the meaning of the supplied data."
+  ],
+  "schemas": []
+}

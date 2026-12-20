@@ -1,0 +1,16 @@
+{
+  "task_id": "ALE::engineering__pcb_layout_kicad_1",
+  "files": [
+    {
+      "path": "input/mini_encabulator.kicad_sch",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/pcb_layout_kicad_1/base/input/mini_encabulator.kicad_sch",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "2802f7ebcc344ed60131ca865faff49968c7e7a2e8359689a71e47c0b7f85b4a"
+    }
+  ],
+  "notes": [
+    "The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.",
+    "The manifest distinguishes historical expected hashes from external source versions. Use the recorded hash to verify a downloaded file before reproducing the archived setup."
+  ],
+  "schemas": []
+}

@@ -1,32 +1,14 @@
 # Patient-to-trial eligibility — case 27
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#health-data-tasks) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
 `Domains::clinical_trial_matching_task_27` · HealthAgentBench
 
-Identify all candidate trials for which the patient satisfies every inclusion criterion and no exclusion criterion.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | /workspace/data/topic.txt, topic_id.txt and candidate ClinicalTrials.gov XML files under trials/. |
-| Required output | /workspace/submission/eligible_trials.txt, one NCT identifier per line in descending confidence order. |
-| Execution environment | Linux Docker container |
-| Declared package resources | cpus=2; memory_mb=2048; storage_mb=20480 |
-
-## How This Task Is Constructed
-
-A task-specific Linux container exposes the relevant patient/trial documents, EHR tables or whole-slide image with a defined submission schema. The task instance and writable submission location are kept separate from evaluation references.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 # Patient-to-Trial Eligibility (Identify All)
 
@@ -69,8 +51,26 @@ Solve the task using the patient note and the trial documents in
 patient's clinical history. Do not search the internet for benchmark
 answers.
 
+---
 
+## Provided Inputs
 
-</details>
+The workspace files below are copied from the original prepared task, before agent execution. These are actual task inputs, not generated examples.
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+There are **455 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+[Open the complete file list (455 files)](INPUTS.md). Every file has an individual access link; the list is not a sample.
+
+### Input contents
+
+The following files are shown in full, without summarization. All remaining files are accessible through the complete inventory above.
+
+#### `/workspace/data/topic.txt`
+
+```txt
+A 53-year-old man presents with chronic HCV infection for the past 2 years. His past medical history is only significant for inguinal hernia surgery when he was 20 years old. He is on IFN (100 mg/week) plus RBV (400 mg/day) combination therapy for the past 9 months. Direct antiviral drugs were added to his treatment 6 months ago. His medical record shows previous positive HCV RNA tests as well as positive enzyme immunoassay for anti-HCV-antibodies. The recent biopsy was negative for hepatocellular carcinoma and was only remarkable for chronic inflammation compatible with a chronic viral hepatitis. There is no evidence of alcoholic liver disease, bleeding from esophageal varices, hemochromatosis, autoimmune hepatitis or metabolic liver disease. He is an alert male with no acute distress. His BP: 130/75, HR: 90/min and BMI: 27. His abdomen is soft with no ascites or tenderness. The lower extremities are normal with no edema.
+```
+
+## Execution Environment
+
+Linux Docker container. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

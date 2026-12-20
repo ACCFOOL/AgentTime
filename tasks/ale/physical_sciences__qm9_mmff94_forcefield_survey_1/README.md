@@ -1,34 +1,14 @@
 # QM9 force-field failure survey
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#ale-environments) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`ALE::physical_sciences__qm9_mmff94_forcefield_survey_1` · Agents’ Last Exam (ALE)
+`ALE::physical_sciences__qm9_mmff94_forcefield_survey_1` · ALE
 
-Complete the five-phase MMFF94 versus reference-geometry survey.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | A QM9 archive of 130,831 XYZ files; Python 3.12, RDKit, NumPy, pandas and matplotlib. |
-| Required output | The per-phase result files and interpretation specified in the full instruction. |
-| Execution environment | Windows QEMU VM |
-| Declared package resources | cpus=4; memory_mb=16384; storage_mb=131072; gpus=0 |
-
-## How This Task Is Constructed
-
-The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.
-
-The inspected run also records `override_memory_mb=6144`. These are configuration fields; they are not measurements of effective guest resources.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are surveying systematic failures of the MMFF94 molecular-mechanics force field
 relative to B3LYP/6-31G(2df,p) reference geometries across the QM9 dataset.
@@ -105,7 +85,20 @@ The following 10 files under `E:\agenthle\physical_sciences\qm9_mmff94_forcefiel
 - Do not attempt to parallelise with OS-level process spawning inside the
   same Python process — sequential per-molecule processing is sufficient.
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.
+
+The manifest distinguishes historical expected hashes from external source versions. Use the recorded hash to verify a downloaded file before reproducing the archived setup.
+
+There are **1 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `input/dsgdb9nsd.xyz.tar.bz2` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/physical_sciences/qm9_mmff94_forcefield_survey_1/base/input/dsgdb9nsd.xyz.tar.bz2) | — |
+
+## Execution Environment
+
+Windows QEMU VM. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

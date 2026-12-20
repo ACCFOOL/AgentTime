@@ -1,0 +1,14 @@
+label,description
+NORM,normal ECG - no significant abnormality
+SR,"sinus rhythm (background, present in ~50% of subset)"
+STACH,sinus tachycardia (any degree noted by annotator)
+SBRAD,sinus bradycardia (any degree noted by annotator)
+SARRH,sinus arrhythmia (noted by annotator)
+AFIB,atrial fibrillation [ALL confirmed in PTB-XL]
+AFLT,atrial flutter [ALL confirmed in PTB-XL]
+PACE,pacemaker rhythm
+CLBBB,complete left bundle branch block
+CRBBB,complete right bundle branch block
+LAFB,left anterior fascicular block
+1AVB,first-degree AV block (PR >200ms)
+IRBBB,incomplete right bundle branch block

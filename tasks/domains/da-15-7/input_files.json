@@ -1,0 +1,69 @@
+{
+  "task_id": "Domains::da-15-7",
+  "files": [
+    {
+      "path": "/app/data/Cervical_Spinal_Cord_gene_counts.tsv.gz",
+      "bytes": 8444867,
+      "sha256": "3de7312579e44e3f4f6edb4d7519eb95cf0d2287fd688a07a58d892b837ec0e5",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Cervical_Spinal_Cord_gene_counts.tsv.gz"
+    },
+    {
+      "path": "/app/data/Cervical_Spinal_Cord_gene_tpm.tsv.gz",
+      "bytes": 8084174,
+      "sha256": "789a921839c2a09bd0ff40180aaf3e8cd05e04adfe745ee62d30bcb330f263f2",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Cervical_Spinal_Cord_gene_tpm.tsv.gz"
+    },
+    {
+      "path": "/app/data/Cervical_Spinal_Cord_metadata.tsv.gz",
+      "bytes": 18915,
+      "sha256": "69955241fea37f2c580bb739f5dfe2383213a6924d7b015cbb82bb70df4b3a3d",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Cervical_Spinal_Cord_metadata.tsv.gz"
+    },
+    {
+      "path": "/app/data/Lumbar_Spinal_Cord_gene_counts.tsv.gz",
+      "bytes": 7644488,
+      "sha256": "7772cad46db962f75ab2e7aef8e771e71eeb344f506e8c71aa844250cb3cf7a6",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Lumbar_Spinal_Cord_gene_counts.tsv.gz"
+    },
+    {
+      "path": "/app/data/Lumbar_Spinal_Cord_gene_tpm.tsv.gz",
+      "bytes": 7186426,
+      "sha256": "87866b10a34c41eae821a2aa2fbcbaed465ebdd5669b973961caa34a54099572",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Lumbar_Spinal_Cord_gene_tpm.tsv.gz"
+    },
+    {
+      "path": "/app/data/Lumbar_Spinal_Cord_metadata.tsv.gz",
+      "bytes": 16807,
+      "sha256": "8f513c4898dcaa7ec22fece9bbf6095460d14991f596fc92b55149daa1841d29",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Lumbar_Spinal_Cord_metadata.tsv.gz"
+    },
+    {
+      "path": "/app/data/Thoracic_Spinal_Cord_gene_counts.tsv.gz",
+      "bytes": 2817330,
+      "sha256": "4c5684dcbf8de6be9d9c552f593be3826fe954e00fcd187e33f6990df8a3e08b",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Thoracic_Spinal_Cord_gene_counts.tsv.gz"
+    },
+    {
+      "path": "/app/data/Thoracic_Spinal_Cord_gene_tpm.tsv.gz",
+      "bytes": 2809664,
+      "sha256": "3c6f2838945c95a678d3e7c87c272cb0cd2344a52ded6cba3dde6d0820a83cbe",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Thoracic_Spinal_Cord_gene_tpm.tsv.gz"
+    },
+    {
+      "path": "/app/data/Thoracic_Spinal_Cord_metadata.tsv.gz",
+      "bytes": 6553,
+      "sha256": "eabd65f89b92f3fc8a53ddbfabe0d1c331696803d0f27a6a6f35d71d47c7d333",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/Thoracic_Spinal_Cord_metadata.tsv.gz"
+    },
+    {
+      "path": "/app/data/gencode.v30.gene_meta.tsv.gz",
+      "bytes": 452487,
+      "sha256": "83a970685ce14a11a63f1004c0f6fd5046ba8ff665ab77b485d407aaf654add7",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-15-7/environment/data/gencode.v30.gene_meta.tsv.gz"
+    }
+  ],
+  "notes": [
+    "Every data file in the selected original task package is listed below. Download links are pinned to source revision `e1c8ca5e11a620087bc48d97888eb69176a1f235`. Sizes and SHA-256 values were computed from the experiment server's original data files. The complete task description above specifies the scientific question and the meaning of the supplied data."
+  ],
+  "schemas": []
+}

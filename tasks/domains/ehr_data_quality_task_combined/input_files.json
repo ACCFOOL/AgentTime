@@ -1,0 +1,217 @@
+{
+  "task_id": "Domains::ehr_data_quality_task_combined",
+  "files": [
+    {
+      "path": "/workspace/README.md",
+      "local_path": "inputs/workspace/README.md",
+      "bytes": 462,
+      "sha256": "0976a67cd035e733bfe773196a21994328a3dae52439b9439f50e0dd2568ffa1"
+    },
+    {
+      "path": "/workspace/data/csv/admissions.csv.gz",
+      "local_path": "inputs/workspace/data/csv/admissions.csv.gz",
+      "bytes": 14422,
+      "sha256": "0cc838a5e65ed8ef622d0fc5d382c172a52c73a97583f0aa355f9576a4136e89"
+    },
+    {
+      "path": "/workspace/data/csv/chartevents.csv.gz",
+      "local_path": "inputs/workspace/data/csv/chartevents.csv.gz",
+      "bytes": 12957838,
+      "sha256": "1d246e2b3ff443bd9d4e1c7fefef6542713bda7c49b873ceeb83e741cef68099"
+    },
+    {
+      "path": "/workspace/data/csv/d_items.csv.gz",
+      "local_path": "inputs/workspace/data/csv/d_items.csv.gz",
+      "bytes": 106581,
+      "sha256": "ad8d496c8d7babd6b6d5efd1a64783a558d1d44f89aea24fbe8f60d9d59d873b"
+    },
+    {
+      "path": "/workspace/data/csv/d_labitems.csv.gz",
+      "local_path": "inputs/workspace/data/csv/d_labitems.csv.gz",
+      "bytes": 32737,
+      "sha256": "d23c6ab781f3a07b185b77c24deb45148fb24feb8ec7c13f3ec386141ba59f42"
+    },
+    {
+      "path": "/workspace/data/csv/icustays.csv.gz",
+      "local_path": "inputs/workspace/data/csv/icustays.csv.gz",
+      "bytes": 7301,
+      "sha256": "3173ad26f2f52640a38e00cfd6d7b01e731bd545afc725aeb9189735595a1775"
+    },
+    {
+      "path": "/workspace/data/csv/labevents.csv.gz",
+      "local_path": "inputs/workspace/data/csv/labevents.csv.gz",
+      "bytes": 3181518,
+      "sha256": "5402510bc7acdbe9beb8fdf69716721fbede84b428defd0b8ed890f1809a201c"
+    },
+    {
+      "path": "/workspace/data/csv/patients.csv.gz",
+      "local_path": "inputs/workspace/data/csv/patients.csv.gz",
+      "bytes": 2226,
+      "sha256": "bf24f9e5bb7a4cfc3adc1ed28579d49ba92ea84627737bfd8df40e00b8a22486"
+    },
+    {
+      "path": "/workspace/data/csv/prescriptions.csv.gz",
+      "local_path": "inputs/workspace/data/csv/prescriptions.csv.gz",
+      "bytes": 819411,
+      "sha256": "948582517f912a7b4caeee25074321cf6195898a4e7f7ac086ea2d3e75699348"
+    },
+    {
+      "path": "/workspace/data/ehr.duckdb",
+      "local_path": "inputs/workspace/data/ehr.duckdb",
+      "bytes": 24653824,
+      "sha256": "67c222d66a430b84b6a8711405333c385f740c27bf20941407c577570681fb45"
+    }
+  ],
+  "notes": [
+    "The workspace files below are copied from the original prepared task, before agent execution. These are actual task inputs, not generated examples."
+  ],
+  "schemas": [
+    {
+      "path": "/workspace/data/csv/admissions.csv.gz",
+      "columns": [
+        "_row_id",
+        "subject_id",
+        "hadm_id",
+        "admittime",
+        "dischtime",
+        "deathtime",
+        "admission_type",
+        "admit_provider_id",
+        "admission_location",
+        "discharge_location",
+        "insurance",
+        "language",
+        "marital_status",
+        "race",
+        "edregtime",
+        "edouttime",
+        "hospital_expire_flag"
+      ],
+      "rows": 275
+    },
+    {
+      "path": "/workspace/data/csv/chartevents.csv.gz",
+      "columns": [
+        "_row_id",
+        "subject_id",
+        "hadm_id",
+        "stay_id",
+        "caregiver_id",
+        "charttime",
+        "storetime",
+        "itemid",
+        "value",
+        "valuenum",
+        "valueuom",
+        "warning"
+      ],
+      "rows": 668878
+    },
+    {
+      "path": "/workspace/data/csv/d_items.csv.gz",
+      "columns": [
+        "_row_id",
+        "itemid",
+        "label",
+        "abbreviation",
+        "linksto",
+        "category",
+        "unitname",
+        "param_type",
+        "lownormalvalue",
+        "highnormalvalue"
+      ],
+      "rows": 4014
+    },
+    {
+      "path": "/workspace/data/csv/d_labitems.csv.gz",
+      "columns": [
+        "_row_id",
+        "itemid",
+        "label",
+        "fluid",
+        "category"
+      ],
+      "rows": 1622
+    },
+    {
+      "path": "/workspace/data/csv/icustays.csv.gz",
+      "columns": [
+        "_row_id",
+        "subject_id",
+        "hadm_id",
+        "stay_id",
+        "first_careunit",
+        "last_careunit",
+        "intime",
+        "outtime",
+        "los"
+      ],
+      "rows": 140
+    },
+    {
+      "path": "/workspace/data/csv/labevents.csv.gz",
+      "columns": [
+        "_row_id",
+        "labevent_id",
+        "subject_id",
+        "hadm_id",
+        "specimen_id",
+        "itemid",
+        "order_provider_id",
+        "charttime",
+        "storetime",
+        "value",
+        "valuenum",
+        "valueuom",
+        "ref_range_lower",
+        "ref_range_upper",
+        "flag",
+        "priority",
+        "comments"
+      ],
+      "rows": 107743
+    },
+    {
+      "path": "/workspace/data/csv/patients.csv.gz",
+      "columns": [
+        "_row_id",
+        "subject_id",
+        "gender",
+        "anchor_age",
+        "anchor_year",
+        "anchor_year_group",
+        "dod"
+      ],
+      "rows": 100
+    },
+    {
+      "path": "/workspace/data/csv/prescriptions.csv.gz",
+      "columns": [
+        "_row_id",
+        "subject_id",
+        "hadm_id",
+        "pharmacy_id",
+        "poe_id",
+        "poe_seq",
+        "order_provider_id",
+        "starttime",
+        "stoptime",
+        "drug_type",
+        "drug",
+        "formulary_drug_cd",
+        "gsn",
+        "ndc",
+        "prod_strength",
+        "form_rx",
+        "dose_val_rx",
+        "dose_unit_rx",
+        "form_val_disp",
+        "form_unit_disp",
+        "doses_per_24_hrs",
+        "route"
+      ],
+      "rows": 18087
+    }
+  ]
+}

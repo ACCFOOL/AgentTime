@@ -1,34 +1,14 @@
 # ECG rhythm and conduction classification
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#ale-environments) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`ALE::health_medicine__ecg_rhythm_conduction_ptbxl` · Agents’ Last Exam (ALE)
+`ALE::health_medicine__ecg_rhythm_conduction_ptbxl` · ALE
 
-Produce multilabel rhythm/conduction predictions for the staged ECG slice.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | 2,263 anonymized WFDB records, record_ids.csv, label_codebook.csv and template_output.csv. |
-| Required output | A prediction CSV using the required IDs, columns and binary label values. |
-| Execution environment | Windows QEMU VM |
-| Declared package resources | cpus=4; memory_mb=16384; storage_mb=131072; gpus=0 |
-
-## How This Task Is Constructed
-
-The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.
-
-The inspected run also records `override_memory_mb=10240`. These are configuration fields; they are not measurements of effective guest resources.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are a computational precision health researcher working on staged ECG waveform data.
 
@@ -68,7 +48,38 @@ Build a multilabel classifier for rhythm and conduction findings from the staged
 - Treat this as a multilabel problem; labels are not guaranteed to be mutually exclusive
 - Use the staged task files as the source of truth for row set and schema
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.
+
+There are **4529 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+[Open the complete file list (4529 files)](INPUTS.md). Every file has an individual access link; the list is not a sample.
+
+### Data tables
+
+These column names and row counts were read from the input files. The links above provide the complete data, not only these schemas.
+
+**`input/label_codebook.csv` — 13 data rows**
+
+```csv
+label,description
+```
+
+**`input/record_ids.csv` — 2263 data rows**
+
+```csv
+ecg_id
+```
+
+**`input/template_output.csv` — 2263 data rows**
+
+```csv
+ecg_id,SR,STACH,SBRAD,SARRH,AFIB,AFLT,PACE,CLBBB,CRBBB,LAFB,1AVB,IRBBB,NORM
+```
+
+## Execution Environment
+
+Windows QEMU VM. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

@@ -1,0 +1,21 @@
+{
+  "task_id": "Domains::lawworld417-as-02-b4b20204",
+  "files": [
+    {
+      "path": "filesystem.tar.gz",
+      "bytes": 32214840,
+      "sha256": "d4f05ff0d4e0e130b4f652ddbaf1ae7c4c3c26ccd8960f607b7ba9a574b39d59",
+      "publication_status": "not_uploaded_pending_approval"
+    },
+    {
+      "path": "apps_data.tar.gz",
+      "bytes": 1441,
+      "sha256": "c73de471782e1afe0c66ba7b114c0909de729df9c937ccae7e3a99f19a8c6ccf",
+      "publication_status": "not_uploaded_pending_approval"
+    }
+  ],
+  "notes": [
+    "This task starts with an existing document/application world. Its input is the initial filesystem and application data, not just the task question. The two original archives listed below contain that starting state; they are shared by tasks using the same world. Their file inventories have been verified, but the archives have not been publicly uploaded. They contain original inputs, not agent-produced answers or experimental results."
+  ],
+  "schemas": []
+}

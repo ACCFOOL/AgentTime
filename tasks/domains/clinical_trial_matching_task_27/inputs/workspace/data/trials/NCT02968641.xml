@@ -1,0 +1,395 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT02968641</url>
+  </required_header>
+  <id_info>
+    <org_study_id>EIG-LNF-004</org_study_id>
+    <nct_id>NCT02968641</nct_id>
+  </id_info>
+  <brief_title>A Study of Lonafarnib With or Without Ritonavir in Patients With HDV</brief_title>
+  <acronym>LOWR-5</acronym>
+  <official_title>A Phase 2b, Open-Label, Randomized Study of the Safety, Tolerability, and Pharmacodynamic Activity of Lonafarnib With or Without Ritonavir in Patients Chronically Infected With Hepatitis Delta Virus (LOWR-5)</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Eiger BioPharmaceuticals</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Eiger BioPharmaceuticals</source>
+  <oversight_info>
+    <is_fda_regulated_drug>Yes</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      A Phase 2b, Open-Label, Randomized Study of the Safety, Tolerability, and Pharmacodynamic&#xD;
+      Activity of Lonafarnib With or Without Ritonavir in Patients Chronically Infected with&#xD;
+      Hepatitis Delta Virus&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      This Phase 2b, randomized, open-label study will assess the safety, tolerability, and&#xD;
+      pharmacodynamics (PD)/efficacy of 48 weeks of lonafarnib (LNF) and ritonavir (RTV)&#xD;
+      combination therapy vs. LNF monotherapy in patients with chronically infected with Hepatitis&#xD;
+      Delta Virus (CHD). Sixty patients will be enrolled at a single study site. Eligible patients&#xD;
+      will have CHD infection (≥ 6 months) confirmed by positive HDV antibody (Ab) test and HDV RNA&#xD;
+      ≥ 3 lg IU/mL by quantitative polymerase chain reaction (qPCR) at study entry.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Withdrawn</overall_status>
+  <why_stopped>
+    This study was initially planned to enroll patients in Mongolia. However, due to challenges in&#xD;
+    setting it up in Mongolia, this study was later determined not to be initiated.&#xD;
+  </why_stopped>
+  <primary_completion_date type="Actual">February 12, 2021</primary_completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Change from baseline in HDV viral load at Week 72 visit (end of follow-up)</measure>
+    <time_frame>72 weeks</time_frame>
+    <description>HDV RNA viral load will be quantified with a real-time qPCR assay with a lower limit of quantification (LLOQ) of 14 IU/mL</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Change from baseline in HDV viral load at Week 48 visit (end of treatment, EOT)</measure>
+    <time_frame>48 weeks</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of patients with histological response</measure>
+    <time_frame>72 weeks</time_frame>
+    <description>Histological response defined as an improvement in liver histology by at least 2 points in the Hepatitis Activity Score (HAI) with improvement or no worsening of the fibrosis score, at the EOT compared with baseline</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of patients with sustained virologic response: HDV RNA below the LLOQ 12 weeks after EOT (48 weeks)</measure>
+    <time_frame>60 weeks</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Proportion of patients with sustained virologic response: HDV RNA below the LLOQ 24 weeks after EOT (48 weeks)</measure>
+    <time_frame>72 weeks</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Number of participants with treatment-emergent changes in clinical laboratory findings</measure>
+    <time_frame>48 weeks</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Number of participants with treatment-emergent / treatment-related adverse events (AE) and serious adverse events</measure>
+    <time_frame>48 weeks</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Number of participants with AE leading to early discontinuation of study treatment or dose reduction</measure>
+    <time_frame>48 weeks</time_frame>
+  </secondary_outcome>
+  <number_of_arms>3</number_of_arms>
+  <enrollment type="Actual">0</enrollment>
+  <condition>Chronic Delta Hepatitis</condition>
+  <arm_group>
+    <arm_group_label>LNF 25 mg bid and RTV 100 mg bid</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Patients will take lonafarnib 25 mg BID and ritonavir 100 mg BID. Patients will also take an anti-hepatitis B virus (HBV) nucleos(t)ide analog (NUC) from the first dose of LNF through the end of the study.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>LNF 50 mg bid and RTV 100 mg bid</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Patients will take lonafarnib 50 mg BID and ritonavir 100 mg BID. Patients will also take an anti-hepatitis B virus (HBV) nucleos(t)ide analog (NUC) from the first dose of LNF through the end of the study.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>LNF 100 mg bid</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Patients will take lonafarnib 100 mg BID. Patients will also take an anti-hepatitis B virus (HBV) nucleos(t)ide analog (NUC) from the first dose of LNF through the end of the study.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Lonafarnib</intervention_name>
+    <description>antiviral farnesyltransferase inhibitor</description>
+    <arm_group_label>LNF 100 mg bid</arm_group_label>
+    <arm_group_label>LNF 25 mg bid and RTV 100 mg bid</arm_group_label>
+    <arm_group_label>LNF 50 mg bid and RTV 100 mg bid</arm_group_label>
+    <other_name>EBP994</other_name>
+    <other_name>Sarasar</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Ritonavir</intervention_name>
+    <description>CYP 3A4 inhibitor, lonafarnib booster</description>
+    <arm_group_label>LNF 25 mg bid and RTV 100 mg bid</arm_group_label>
+    <arm_group_label>LNF 50 mg bid and RTV 100 mg bid</arm_group_label>
+    <other_name>Norvir</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          1. Willing and able to comply with study procedures and provide written consent&#xD;
+&#xD;
+          2. 18 - 65 years old&#xD;
+&#xD;
+          3. Body mass index (BMI) of ≥ 18 kg/m2 and weighs ≥ 45 kg&#xD;
+&#xD;
+          4. CHD infection of at least 6 months' duration documented by a positive HDV antibody&#xD;
+             (Ab) test and HDV RNA ≥ 3 log10/mL by qPCR at study entry&#xD;
+&#xD;
+          5. Serum ALT &gt; upper limit of the normal range (ULN) and &lt; 10 × ULN&#xD;
+&#xD;
+          6. Liver biopsy within 12 months of Day 1 demonstrating evidence of chronic hepatitis. If&#xD;
+             no liver biopsy is available, the patient must be willing to consent to and have no&#xD;
+             contraindication to liver biopsy&#xD;
+&#xD;
+          7. ECGs demonstrating no acute ischemia or clinically significant abnormality and a QT&#xD;
+             interval corrected for heart rate (QTcF) &lt; 450 ms for male patients and &lt; 460 ms for&#xD;
+             female patients&#xD;
+&#xD;
+          8. Dilated retinal examination ≤ 1 year before screening: For patients with diabetes,&#xD;
+             hypertension, or other risk factors for retinal disease, performed by a licensed&#xD;
+             ocular specialist; for all other patients, a normal retinal examination as assessed by&#xD;
+             the investigator or a licensed ocular specialist&#xD;
+&#xD;
+          9. Female patients of childbearing potential and male patients with partners of&#xD;
+             childbearing potential must agree to use adequate methods of contraception during the&#xD;
+             study and for 90 days after the last dose of study drug. Female patients of&#xD;
+             childbearing potential are all those except patients who are surgically sterile, who&#xD;
+             have medically documented ovarian failure, or who are at least 1 year postmenopausal.&#xD;
+&#xD;
+        For females: 2 of the following contraceptive methods, with at least 1 being a barrier&#xD;
+        method:&#xD;
+&#xD;
+          -  Hormonal contraceptives for ≥ 3 months before screening&#xD;
+&#xD;
+          -  Intrauterine device (IUD) in place ≥ 3 months before screening&#xD;
+&#xD;
+          -  Double-barrier methods (use of condom [male partner] with either diaphragm with&#xD;
+             spermicide or cervical cap with spermicide) from screening&#xD;
+&#xD;
+          -  Surgical sterilization of the partner (vasectomy ≥ 1 month before screening)&#xD;
+&#xD;
+        For males:&#xD;
+&#xD;
+          -  Surgical sterilization (vasectomy ≥ 1 month before screening) or&#xD;
+&#xD;
+          -  Both of the following contraceptive methods from screening:&#xD;
+&#xD;
+               -  Consistently and correctly use a condom&#xD;
+&#xD;
+               -  Partner must agree to use a hormonal contraceptive or a nonhormonal barrier&#xD;
+                  method (IUD or diaphragm with spermicide or cervical cap with spermicide)&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+        General Exclusions&#xD;
+&#xD;
+          1. Participation in a clinical trial with, or use of, any investigational agent within 30&#xD;
+             days before screening&#xD;
+&#xD;
+          2. Previous use of LNF.&#xD;
+&#xD;
+          3. Female patients who are pregnant or breastfeeding. Male patients must confirm that&#xD;
+             their female sexual partners are not pregnant. Female patients must have a negative&#xD;
+             serum or urine pregnancy test (minimum sensitivity 25 IU/L or equivalent units of&#xD;
+             human chorionic gonadotropin [hCG]) within 24 hours prior to the start of any&#xD;
+             investigational agent).&#xD;
+&#xD;
+             Exclusions Based on Disease&#xD;
+&#xD;
+          4. Current or previous history of decompensated liver disease (Child-Pugh Class B or C)&#xD;
+&#xD;
+          5. Co-infected with human immunodeficiency virus (HIV) or hepatitis C virus (HCV).&#xD;
+&#xD;
+          6. Positive results for HIV or HCV Ab at screening. Patients with a positive HCV Ab at&#xD;
+             screening are allowed if they have completed a curative antiviral regimen and have&#xD;
+             documented undetectable HCV RNA for at least 3 months before screening and at&#xD;
+             screening.&#xD;
+&#xD;
+          7. Past history or current evidence of decompensated liver disease, defined as any of the&#xD;
+             following at screening:&#xD;
+&#xD;
+               -  Bilirubin level ≥ 2.5 mg/dL unless due to Gilbert's disease&#xD;
+&#xD;
+               -  Serum albumin level &lt; 3.0 g/dL&#xD;
+&#xD;
+               -  International normalized ratio (INR) ≥ 1.5&#xD;
+&#xD;
+          8. Evidence of significant portal hypertension such as hepatic venous pressure gradient&#xD;
+             (HVPG) ≥ 10 mmHg; current presence or history of esophageal or abdominal varices,&#xD;
+             variceal bleeding, or splenomegaly &gt; 12 cm length on imaging&#xD;
+&#xD;
+          9. Current evidence or history of ascites requiring diuretics or paracentesis, or hepatic&#xD;
+             encephalopathy&#xD;
+&#xD;
+         10. Current evidence or history of hepatic encephalopathy&#xD;
+&#xD;
+         11. Any of the following abnormal laboratory test results at screening:&#xD;
+&#xD;
+               -  Platelet count &lt; 90,000 cells/mm3&#xD;
+&#xD;
+               -  White blood cell (WBC) count &lt; 3,000 cells/mm3&#xD;
+&#xD;
+               -  Absolute neutrophil count (ANC) &lt; 1,500 cells/mm3&#xD;
+&#xD;
+               -  Hemoglobin&#xD;
+&#xD;
+                    -  &lt; 11 g/dL for women&#xD;
+&#xD;
+                    -  &lt; 12 g/dL for men&#xD;
+&#xD;
+               -  Serum creatinine concentration ≥ 1.5 × ULN&#xD;
+&#xD;
+               -  Confirmed creatinine clearance (CrCl) &lt; 50 mL/min by Cockroft-Gault or an&#xD;
+                  estimated glomerular filtration rate (eGFR) &gt; 80 mL/min at screening, based on&#xD;
+                  the Cockcroft-Gault equation&#xD;
+&#xD;
+               -  Alpha-fetoprotein ≥ 100 ng/mL&#xD;
+&#xD;
+         12. Evidence of another form of viral hepatitis or another form of liver disease (eg,&#xD;
+             autoimmune liver disease, primary biliary cirrhosis, primary sclerosing cholangitis,&#xD;
+             Wilson's disease, alcoholic liver disease, nonalcoholic steatohepatitis,&#xD;
+             hemochromatosis, alpha-1-anti-trypsin deficiency)&#xD;
+&#xD;
+         13. History of hepatocellular carcinoma&#xD;
+&#xD;
+         14. Patients with any of the following:&#xD;
+&#xD;
+               -  Current eating disorder or alcohol abuse&#xD;
+&#xD;
+               -  Excessive alcohol intake, defined as follows:&#xD;
+&#xD;
+                    -  &gt; 20 g/day for females (1.5 standard alcohol drinks) or&#xD;
+&#xD;
+                    -  &gt; 30 g/day for males (2.0 standard alcohol drinks).&#xD;
+&#xD;
+                    -  A standard drink contains 14 g of alcohol: 360 mL of beer, 150 mL of wine,&#xD;
+                       or 45 mL of spirits&#xD;
+&#xD;
+               -  In the opinion of the investigator, an alcohol use pattern that will interfere&#xD;
+                  with study conduct&#xD;
+&#xD;
+               -  Drug abuse within the previous 6 months before screening, with the exception of&#xD;
+                  cannabinoids and their derivatives&#xD;
+&#xD;
+         15. Prior history or current evidence of any of the following:&#xD;
+&#xD;
+               -  Immunologically mediated disease (eg, rheumatoid arthritis, inflammatory bowel&#xD;
+                  disease, severe psoriasis, systemic lupus erythematosus) that requires more than&#xD;
+                  intermittent nonsteroidal anti-inflammatory medications for management or that&#xD;
+                  requires use of systemic corticosteroids in the 6 months before screening&#xD;
+                  (inhaled asthma medications are allowed)&#xD;
+&#xD;
+               -  Retinal disorder or clinically relevant ophthalmic disorder&#xD;
+&#xD;
+               -  Any malignancy within 5 years before screening. Exceptions are superficial&#xD;
+                  dermatologic malignancies (eg, squamous cell or basal cell skin cancer treated&#xD;
+                  with curative intent), or successfully treated in-situ carcinoma of the cervix.&#xD;
+&#xD;
+               -  Cardiomyopathy or significant ischemic cardiac or cerebrovascular disease&#xD;
+                  (including history of angina, myocardial infarction, or interventional procedure&#xD;
+                  for coronary artery disease)&#xD;
+&#xD;
+               -  Chronic pulmonary disease (eg, chronic obstructive pulmonary disease) associated&#xD;
+                  with functional impairment&#xD;
+&#xD;
+               -  Pancreatitis&#xD;
+&#xD;
+               -  Severe or uncontrolled psychiatric disorder (eg, depression, manic condition,&#xD;
+                  psychosis, acute and/or chronic cognitive dysfunction, suicidal behavior, and&#xD;
+                  relapse of substance abuse)&#xD;
+&#xD;
+               -  Bone marrow or solid organ transplantation&#xD;
+&#xD;
+         16. Other significant medical condition that may require intervention during the study.&#xD;
+             Patients with any serious condition that, in the opinion of the investigator, would&#xD;
+             preclude evaluation of response or make it unlikely that the contemplated course of&#xD;
+             therapy and follow-up could be completed. Patients for whom participation in the study&#xD;
+             would increase their risk.&#xD;
+&#xD;
+             Exclusions Based on Concurrent Medication Use&#xD;
+&#xD;
+         17. Any prescription or herbal product that is not approved by the investigator&#xD;
+&#xD;
+         18. Therapy with an immunomodulatory agent, IFN-alfa (IFN alfa-2a or IFN alfa-2b, or&#xD;
+             pegylated IFN alfa-2a or alfa-2b), cytotoxic agent, or systemic corticosteroids within&#xD;
+             12 months before screening and during the study&#xD;
+&#xD;
+         19. Use of heparin or warfarin during the study&#xD;
+&#xD;
+         20. Systemic antibiotics, antifungals, or antivirals for treatment of active infection&#xD;
+             other than HBV within 14 days before study randomization or during the study&#xD;
+&#xD;
+         21. Long-term treatment (&gt; 2 weeks) before or during the study with agents that have a&#xD;
+             high risk for nephrotoxicity or hepatotoxicity unless it is approved by the medical&#xD;
+             monitor&#xD;
+&#xD;
+         22. Receipt of systemic immunosuppressive therapy within 3 months before screening or&#xD;
+             during the study&#xD;
+&#xD;
+         23. History or evidence for any intolerance or hypersensitivity to LNF, RTV, or other&#xD;
+             substances that are part of the study drug&#xD;
+&#xD;
+         24. Concomitant use of any of the following:&#xD;
+&#xD;
+               -  Medications or foods that are known moderate or strong inducers or inhibitors of&#xD;
+                  CYP3A4&#xD;
+&#xD;
+               -  Drugs known to prolong the PR or QT interval unless otherwise described in this&#xD;
+                  protocol&#xD;
+&#xD;
+               -  Statins, due to inhibition of mevalonate synthesis, which reduces protein&#xD;
+                  prenylation&#xD;
+&#xD;
+         25. Concomitant use of medications contraindicated in the prescribing information for RTV&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>65 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Eduardo B Martins, MD, DPhil</last_name>
+    <role>Study Director</role>
+    <affiliation>Eiger BioPharmaceuticals</affiliation>
+  </overall_official>
+  <link>
+    <url>http://eigerbio.com</url>
+    <description>Eiger BioPharmaceuticals, Inc. company website</description>
+  </link>
+  <reference>
+    <citation>Koh C, Canini L, Dahari H, Zhao X, Uprichard SL, Haynes-Williams V, Winters MA, Subramanya G, Cooper SL, Pinto P, Wolff EF, Bishop R, Ai Thanda Han M, Cotler SJ, Kleiner DE, Keskin O, Idilman R, Yurdaydin C, Glenn JS, Heller T. Oral prenylation inhibition with lonafarnib in chronic hepatitis D infection: a proof-of-concept randomised, double-blind, placebo-controlled phase 2A trial. Lancet Infect Dis. 2015 Oct;15(10):1167-1174. doi: 10.1016/S1473-3099(15)00074-2. Epub 2015 Jul 16.</citation>
+    <PMID>26189433</PMID>
+  </reference>
+  <reference>
+    <citation>Yurdaydin C, et al. Optimizing the Prenylation Inhibitor Lonafarnib Using Ritonavir Boosting in Patients with Chronic Delta Hepatitis. EASL 2015, Abstract 0118.</citation>
+  </reference>
+  <verification_date>February 2021</verification_date>
+  <study_first_submitted>November 15, 2016</study_first_submitted>
+  <study_first_submitted_qc>November 16, 2016</study_first_submitted_qc>
+  <study_first_posted type="Estimate">November 18, 2016</study_first_posted>
+  <last_update_submitted>February 12, 2021</last_update_submitted>
+  <last_update_submitted_qc>February 12, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">February 16, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Hepatitis D</mesh_term>
+    <mesh_term>Hepatitis D, Chronic</mesh_term>
+    <mesh_term>Hepatitis</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Ritonavir</mesh_term>
+    <mesh_term>Lonafarnib</mesh_term>
+  </intervention_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

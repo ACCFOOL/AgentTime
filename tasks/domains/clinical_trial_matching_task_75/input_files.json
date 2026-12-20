@@ -1,0 +1,2565 @@
+{
+  "task_id": "Domains::clinical_trial_matching_task_75",
+  "files": [
+    {
+      "path": "/workspace/data/topic.txt",
+      "local_path": "inputs/workspace/data/topic.txt",
+      "bytes": 717,
+      "sha256": "917dff0685a53969fb8ac0236b56a46030fb8da6ee8d6adad7402b7de6a9acc5"
+    },
+    {
+      "path": "/workspace/data/topic_id.txt",
+      "local_path": "inputs/workspace/data/topic_id.txt",
+      "bytes": 3,
+      "sha256": "84b9bb077be0d8a29d0d01ef350d718b77c2ec5f40c3ab90502b1b4b5016c550"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00001252.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00001252.xml",
+      "bytes": 11297,
+      "sha256": "d641953c219c714055c198ae6e3db9f51b6d9174ee9dc8efca10df971ea68382"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00001640.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00001640.xml",
+      "bytes": 7696,
+      "sha256": "6078f2416f28ae1fce498be362370312d27e2c445ec630a734d6b4adea956ada"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00001643.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00001643.xml",
+      "bytes": 7702,
+      "sha256": "3684aa4b0a9282363e66045b7878f7f881cd5e9932f54968be1eafe8109d4beb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00001925.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00001925.xml",
+      "bytes": 8103,
+      "sha256": "590ba9ba26a994f53dcb6d58630aa9e03b35d131fc5695a396b853b2b0b51415"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00001931.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00001931.xml",
+      "bytes": 6960,
+      "sha256": "c302a899e3712308e15869788d2f527199788549b0fc796b8ec0a398e39055a9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00004387.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00004387.xml",
+      "bytes": 5834,
+      "sha256": "f3c10275656b7f0e8b4321483d6a890caf13993b417cd87c09ac13aa9b8df301"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00004576.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00004576.xml",
+      "bytes": 9216,
+      "sha256": "5b342f6d832285ba598f74b8dd51a9d8e1e4908d58960da24cfcd99fb01b451b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00004733.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00004733.xml",
+      "bytes": 6609,
+      "sha256": "6d7e1b771c4d79194b5b1fb1d493d90ed1568d76d9f95d1c297027a6fe73a381"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00023062.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00023062.xml",
+      "bytes": 10882,
+      "sha256": "578d8a11f7bb6e66f926cff87d858b037de8fad89c14ef4f746aca0b8a4bf592"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00040196.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00040196.xml",
+      "bytes": 14014,
+      "sha256": "b2b5e58c0ae3ada8390f70e093b25eb5744eeffb9641fbeecb9a06c106efc94f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00042120.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00042120.xml",
+      "bytes": 5282,
+      "sha256": "9707e769f9d80440bdb115392f7a84dc12b1847d1ba73a99c97e54f51f1ac889"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00053625.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00053625.xml",
+      "bytes": 11335,
+      "sha256": "1f907872d68aef1ecdb3f8597bcebd75be26d28188849ec59a2c6e34a63592ba"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00055029.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00055029.xml",
+      "bytes": 12423,
+      "sha256": "be9db819c23d852302171bfa4b2a00dc8d359843c497d129d78a50d32b84a2b6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00076505.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00076505.xml",
+      "bytes": 7615,
+      "sha256": "61dd6b658cadd9e5c263daa2ddb6173a447d1f4c6cd27e2880196b36ddac148c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00076674.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00076674.xml",
+      "bytes": 13291,
+      "sha256": "c5948b25e609201311605be94060ed54d79638576804cf84945565a62599586e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00086190.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00086190.xml",
+      "bytes": 137055,
+      "sha256": "648087f7ad4a8e96b15b5bae78fca2454f54e8eb0ef8f451aa3986de8ccabaad"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00110968.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00110968.xml",
+      "bytes": 5397,
+      "sha256": "f20946e12728f36b964cd9ff1cd2196d3ac693f43da417ed744adc457d0362f1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00112203.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00112203.xml",
+      "bytes": 5711,
+      "sha256": "0db22c465fd258393e1e5049c53d3dfe3168111155b3cddc600490ac7a192b34"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00118482.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00118482.xml",
+      "bytes": 34261,
+      "sha256": "ed23f45c71068342f5e654182fe3d10cb2031b4e8827a4ba4c472f24d6b48c95"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00134784.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00134784.xml",
+      "bytes": 19850,
+      "sha256": "96d6f4429ab8ee0f7657b1059c590f3a66cbd9036df8693aa313def07b34b5d4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00142363.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00142363.xml",
+      "bytes": 11906,
+      "sha256": "fb91acd1487f5d32eb5aff1447d766768a460a38d362046db3107ce0c5c905c1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00148122.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00148122.xml",
+      "bytes": 83667,
+      "sha256": "b9c699332882da6c9df669c6916a4237281ddfcfe96259eecf7f85ac205b88e3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00148512.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00148512.xml",
+      "bytes": 21124,
+      "sha256": "06473d44afe5006c1b67441acd0d9978a7f7025af5943bb9455b54ccb6d3ad4a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00176579.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00176579.xml",
+      "bytes": 8963,
+      "sha256": "f743973b8c63f86d6f4baaea3fbfe43dc6f70c52ce7430173650dbfdc95711e6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00194285.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00194285.xml",
+      "bytes": 12639,
+      "sha256": "295389b64c2ba8c0dd5e646e5f5d0ec506a3d8a76e705cff885f39bbd4991e55"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00199355.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00199355.xml",
+      "bytes": 7754,
+      "sha256": "ec4448e4fe66a43594aff5cb780445b2b8f6cade3cddc80e868e99ae480d4702"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00199407.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00199407.xml",
+      "bytes": 7688,
+      "sha256": "fbb73ff3dc6585084e91ae8a830e687689f0fe4e6bfb10f34aa3f538021ed753"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00199420.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00199420.xml",
+      "bytes": 8132,
+      "sha256": "2fdfd7446e95fe1875b8eda53bf9d7fb9f8a23435efaa089b60f9b46aa211437"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00217321.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00217321.xml",
+      "bytes": 6166,
+      "sha256": "cd497639a28e20cacb37aff054a65a2b135ac3515e48dc17e9b8bbd632d6dc11"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00219284.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00219284.xml",
+      "bytes": 99716,
+      "sha256": "36a5f81d115fd7ad15b4315036eea4ce796e9e3ad7291177928475f0390339f0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00228150.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00228150.xml",
+      "bytes": 10725,
+      "sha256": "afbca90e9058083dc30302055d1df6aa546dda29c8bdb4542d9b5bd0ca70b2a1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00245700.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00245700.xml",
+      "bytes": 4257,
+      "sha256": "490469bfe858ca20b2455c6ed1170dd3b92f3eb12350b56d1a68f6e87fff96c5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00281502.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00281502.xml",
+      "bytes": 17689,
+      "sha256": "e626a383af6a7ce28bdee48fffe20d90b5c9861934d2d2396d06102228ac4390"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00282152.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00282152.xml",
+      "bytes": 92291,
+      "sha256": "7b3cb58d6ef03e4fb84236ad65e4887eec5464f3753aedd0748031df106f2ba1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00296959.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00296959.xml",
+      "bytes": 10385,
+      "sha256": "7390a290a709c3fcf6f0ee9dc0a0e492f764e11fb017483af5a233ccd67ea529"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00301405.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00301405.xml",
+      "bytes": 9405,
+      "sha256": "8493c18965ffcfc2fa3a7c7f577f3401c21770b426ea7fa6cd1b1671176596b3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00302406.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00302406.xml",
+      "bytes": 12764,
+      "sha256": "8ef5a54415d6684b1c53bb3818c6ff853c67583b130af168172a7aa98c2f3da1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00306124.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00306124.xml",
+      "bytes": 8479,
+      "sha256": "93286187f878e0110e420eb53a6e1bb7a65f3c6a9c5ce75a0fca48f7ae157741"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00307450.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00307450.xml",
+      "bytes": 9541,
+      "sha256": "dd67a49fba167e8f9d2a4c13250a1bef5a5b88628bdcae301568fcbf088ff8ce"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00361205.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00361205.xml",
+      "bytes": 9851,
+      "sha256": "6cfc29599431d073183f761ac32cfd95ec6ec1146b3058c78c3d21881c5a3b05"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00363727.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00363727.xml",
+      "bytes": 36825,
+      "sha256": "21ce45ad37b0f82aa58c6039d3e92b173f685bd915d419ad66387b8f995c0c98"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00391690.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00391690.xml",
+      "bytes": 9929,
+      "sha256": "62bc66865b8c2c0b8ad9f034327099d3567b4744bd9884ff3144898817cff6b5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00398541.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00398541.xml",
+      "bytes": 6198,
+      "sha256": "0a3d8f23500563b8e5c55284cf64962f900f70df03a849296bbeeb23d1549327"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00408057.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00408057.xml",
+      "bytes": 11424,
+      "sha256": "9e4f1c7675aa9e4e45367935e2b74c82709289b0544587ebfd428fbde8ec7b5d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00430755.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00430755.xml",
+      "bytes": 20229,
+      "sha256": "a8e115c678e5a069042c255d9cb614db3a6124f4e725a103c1f098ca8d066f98"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00433654.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00433654.xml",
+      "bytes": 141302,
+      "sha256": "52ff7fa1898b7fb945d018c1137a8dc672c5a50ccde098593605954ca0b7e53a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00443768.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00443768.xml",
+      "bytes": 7446,
+      "sha256": "c41a390d08650f98cc7e554662122f81fb23701e504c54fd6957dd890b3b5678"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00449865.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00449865.xml",
+      "bytes": 159801,
+      "sha256": "913cd0d77836875966b1f6b32a3d29f7b566c8cc5800c1686178c8e991c46958"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00466167.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00466167.xml",
+      "bytes": 141201,
+      "sha256": "437b10b5e14baa1f710b4543ea04b710e802a04d8cf24c5d1aa7db82fe2ad7b6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00466739.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00466739.xml",
+      "bytes": 8639,
+      "sha256": "86e9db29a7682f821fe37da028f34aa0ba76d443fc7b30826e5dfe23ec3b17c7"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00472355.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00472355.xml",
+      "bytes": 7592,
+      "sha256": "0476c24f6ee77d0e9c9b8e589babb65412adf7e2730c3d0e7c9c11cf573f1ed6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00485069.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00485069.xml",
+      "bytes": 187753,
+      "sha256": "997f64eae4410f362466c421a954cfb146ab2f8536f096835026c979a5e1f20c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00494689.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00494689.xml",
+      "bytes": 6810,
+      "sha256": "87974acad97f43d901d833a0e3301fe31f1595cd222d732ea6eba285aea67956"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00526630.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00526630.xml",
+      "bytes": 55052,
+      "sha256": "193b4b19f8e9364255bd426da49ca413507dc487238e54cf861fbe809d237cd5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00590200.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00590200.xml",
+      "bytes": 13657,
+      "sha256": "7055d63bbe9e42c71716eb05e04566fb40d67c154f44cb0030e2f9504574e699"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00596908.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00596908.xml",
+      "bytes": 11221,
+      "sha256": "0ef38ce74a3b62ca1f56a9407074f7bab07d4efa17c900e4189ee7a58b12ec68"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00597909.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00597909.xml",
+      "bytes": 27721,
+      "sha256": "9d3279dfba6042f6e9e2ddc03a2e44787f0e42124a4af4c946ecbe776e6a23e8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00607451.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00607451.xml",
+      "bytes": 12205,
+      "sha256": "52a06e7e3cc35bdd960d1ae4137b4d4b80af040350f3ec09ef5749130d861992"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00610103.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00610103.xml",
+      "bytes": 11240,
+      "sha256": "7196769877cef8a55ad4e215e045bd61a6a7aa449b0e82cf09efba481ff32a73"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00627640.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00627640.xml",
+      "bytes": 36634,
+      "sha256": "ef3c14d0d496db2c5bb529408042bcbfbfb88f403388b02d460a2603d5a4d6fd"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00631735.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00631735.xml",
+      "bytes": 20225,
+      "sha256": "66de3d965299fdbd8243cc13f2306e64f0a9d4a025fe931837c963035ed51b96"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00632736.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00632736.xml",
+      "bytes": 86457,
+      "sha256": "208dfbd094f5a5049e27b52ec0e115831ba9459eda5f0ddf3d708aa64bff0242"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00632801.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00632801.xml",
+      "bytes": 16925,
+      "sha256": "12b1295c7f8acf45d8c367536d03caa8d2c4c923d3313dedbec9a025afa44b34"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00637260.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00637260.xml",
+      "bytes": 11875,
+      "sha256": "ba0ac0b5f42d67fc8d7f5faac1bb6c854a85948473142b87cc23e67ee77a3366"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00653393.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00653393.xml",
+      "bytes": 9066,
+      "sha256": "adb1440ffadf7ed4a8a4a4a81e62f2f24ce61aa30c90f6f5063263cee4e87fd8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00664209.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00664209.xml",
+      "bytes": 28392,
+      "sha256": "1ae6abfb0586bd83cddd2c09bd745d74d44a3f80d4b311ec3a299876f0b794c4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00666653.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00666653.xml",
+      "bytes": 9352,
+      "sha256": "481bd304b782b7ee33dd579469a42f508572b63e4059f502f398b45830f7ecef"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00674895.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00674895.xml",
+      "bytes": 6758,
+      "sha256": "4a12bba171ba99b531732533123b011446b061c3c5fe911df51064f464e974dc"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00682994.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00682994.xml",
+      "bytes": 12941,
+      "sha256": "e33a633b0ca2276e2ffd4e5fe0eda53e1ecbed7bc03fb2af70f7e84d801830d6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00686920.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00686920.xml",
+      "bytes": 135131,
+      "sha256": "50c08236daae973c414ea9d69c51c8a9079da33c7b04c674e3ae16319ef52a9c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00692328.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00692328.xml",
+      "bytes": 9021,
+      "sha256": "a6e4f1b86864dac60f2ff9804c96f122b52a13a3c89d504a43805dd4e3305dac"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00707746.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00707746.xml",
+      "bytes": 161107,
+      "sha256": "3bbd5b845bc719a74fbedb6639fce6628c79b1578365778dde569d37ee907d5c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00718497.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00718497.xml",
+      "bytes": 6602,
+      "sha256": "b60042797071146ef38fcb2cd2067d9b1702744a1dad5db6f47582bf8a280935"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00723567.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00723567.xml",
+      "bytes": 10636,
+      "sha256": "e6547b14a0e3016aa9ae89b9a653fdb65b1121fa2b724e9920cf8c7d7d8bbe1f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00730132.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00730132.xml",
+      "bytes": 50788,
+      "sha256": "176ce0447a78fbc4ab865ab80da5fe87105459102092e4e09b6eb78516b836d5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00758368.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00758368.xml",
+      "bytes": 10976,
+      "sha256": "effc3be74767f15b4efd2c8a539d03917d91031c5c8e4e94fad1937d321daaa9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00775151.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00775151.xml",
+      "bytes": 9133,
+      "sha256": "9d8bf996c606e2579987cb905f2d1617cea8b96d75c5c0521d275b8d4edfaca1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00775905.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00775905.xml",
+      "bytes": 9079,
+      "sha256": "3506727e99e6ef1b6eac75427aae9b5df1866b6310dc5520008dbbe3d2e41409"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00787540.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00787540.xml",
+      "bytes": 4637,
+      "sha256": "b5a70e58be95f8c54229b23264164fe3cdb27b2a728ee1b6052bc98dd8e07335"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00794313.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00794313.xml",
+      "bytes": 34488,
+      "sha256": "b4c3a8637f31e2a7ff7216f64c78bcf87dd9705bb1992036283cee4423b30d62"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00824252.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00824252.xml",
+      "bytes": 12229,
+      "sha256": "9726cd238c6602b466de92e3e53d467da1b6f2abf1a592d6ba51c657805d0256"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00847431.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00847431.xml",
+      "bytes": 6943,
+      "sha256": "d7b2a4465a89f945a72c74b68e046ed5783eeea11b72b1a52cbf67d8d333c2d7"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00857532.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00857532.xml",
+      "bytes": 35755,
+      "sha256": "9cf7e2fc66f4618afae26eab0e847024477a28c13e69fbb0dd21cffc1fe7f1a2"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00863941.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00863941.xml",
+      "bytes": 9127,
+      "sha256": "fb09e64b4d3334c789eca8e56763d01e132a2f257911962dc01182094ff6b5cd"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00865111.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00865111.xml",
+      "bytes": 9067,
+      "sha256": "cf2f74a30369bd118518f246d83fb749665e69ed827a6b12aa5c02486b4851f2"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00865371.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00865371.xml",
+      "bytes": 9329,
+      "sha256": "ae140c48cf2a1b9fd829f98abb450a50e7b922b5a6eb8d353071835a1371ede9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00865410.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00865410.xml",
+      "bytes": 9316,
+      "sha256": "553196d43cee0438d2a26cb731cb327098d0c62f024a5b004467aab770597f99"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00865462.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00865462.xml",
+      "bytes": 9192,
+      "sha256": "c9bdd65871165e2114fe521b96d64285fb641857c508bf71725da5118ae14046"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00912808.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00912808.xml",
+      "bytes": 29260,
+      "sha256": "4c617c443a7d417e74a54f2e90397998fb2cc31e72ea0af0df7f640ba97ee9b4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00912977.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00912977.xml",
+      "bytes": 7023,
+      "sha256": "91c91fcbe07c821f7eb20c25c089ae10a3732b31a88ceeb322a092198af6a247"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00927108.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00927108.xml",
+      "bytes": 5597,
+      "sha256": "b77e2118faeb375cb06639d81cdf3be0d1abbf5b0e894936092b36da732f85e5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00947037.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00947037.xml",
+      "bytes": 7461,
+      "sha256": "5ee40cb48dfc328de9e60b80399b6ccd83d1f361e057ab0e292302f057df9119"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00955045.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00955045.xml",
+      "bytes": 5118,
+      "sha256": "e5c2db7c52470c7609f0fafcae1e930c4d3176d7aacf74059d097315da1f86e5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00965575.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00965575.xml",
+      "bytes": 31665,
+      "sha256": "f282ed9052391776d79ba662266b4da10098dc724340d59efc6140edf5119f72"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00990379.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00990379.xml",
+      "bytes": 8631,
+      "sha256": "a0087a53668eafc1b30ee88496f62a907c0ee2da5a4ecfb2cae0e76d29371ec9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00997425.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00997425.xml",
+      "bytes": 28207,
+      "sha256": "7a5f2e7efa6ca6e45f5f49cbfcb280ec9827a3953a6f12115dd5e75678824dcb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT00999427.xml",
+      "local_path": "inputs/workspace/data/trials/NCT00999427.xml",
+      "bytes": 23833,
+      "sha256": "f2030b3daf188e49171505a1d6214dd1e8dea8c6166c86dddfe9b9a7cd945474"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01003002.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01003002.xml",
+      "bytes": 9190,
+      "sha256": "93d836060f58a7964b231756e91b0ddbc1c724fb50fc2785b7b28f010fb279fd"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01010802.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01010802.xml",
+      "bytes": 8716,
+      "sha256": "bbd837ad91e7f3021114e19f11495e6a399fb22ab9f82729e40db3cc12a64c45"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01020279.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01020279.xml",
+      "bytes": 10247,
+      "sha256": "4ca562b61df487b557df872bfcf1b8914eb08145c9b1dedae865b7c39718e25d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01022476.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01022476.xml",
+      "bytes": 12964,
+      "sha256": "611b8e23aa7a5d579524391b379c419a802d3a742d226fa727c0486dae1e67fe"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01022905.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01022905.xml",
+      "bytes": 6778,
+      "sha256": "8c75d257456fafd6ef930f9cc5be8253fdf1c011bdca4b50f1d820bdb35b7bd3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01026584.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01026584.xml",
+      "bytes": 10735,
+      "sha256": "f8adc9cde995977f347510386c0953ba6b41de07b3642ea22d671d8f010cd104"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01029873.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01029873.xml",
+      "bytes": 17265,
+      "sha256": "f6806a1a68504fc5970ca5f07267962adaaf9c9a95fd4f795e3b4447c7aa2bc9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01076712.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01076712.xml",
+      "bytes": 13083,
+      "sha256": "ece0b9c5753a79f0deeed6937e980a1c19ddb53366f900b6f8e7eebfddb77ca3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01107743.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01107743.xml",
+      "bytes": 172364,
+      "sha256": "49c53f1989375f61f4f9af1a6401a0f0817af3d0b91950ebac35ba1438cf4ce2"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01110447.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01110447.xml",
+      "bytes": 10347,
+      "sha256": "64eef3b4a628a0e85fd2cd63059a8372e32d8b3dae3a8af46e9c782560b4d3ef"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01113320.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01113320.xml",
+      "bytes": 28022,
+      "sha256": "6cb98e2e21ba8e6ad047e899d69425e81edba8f01766f29a2ef6069cce6172c3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01131494.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01131494.xml",
+      "bytes": 19885,
+      "sha256": "31ac85565bdcb26e5f59594c515c3e2cab24698c81636c9f7e5b73a264bc3861"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01140841.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01140841.xml",
+      "bytes": 12249,
+      "sha256": "fed52feeaaf6b752aec9948725cf51e859ed28443aa014be8f32ebc901b3dfcb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01141023.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01141023.xml",
+      "bytes": 36033,
+      "sha256": "3936336bfa24504bb4f89356cfc176039e265de0a5b41479cc5fd0209f935698"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01149811.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01149811.xml",
+      "bytes": 11544,
+      "sha256": "4baa2086e8852eafe8a0ebcf6c8a7202e39b9ec9d47af7b95a07789d24715f1f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01151111.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01151111.xml",
+      "bytes": 8387,
+      "sha256": "014f7622c345aa68e441b3309e178ea40cda174adcd3ce8684b1a258c1d05c64"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01161966.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01161966.xml",
+      "bytes": 8556,
+      "sha256": "d12e0f30a0b5ce08255b3e330e47dcd2c03e4daba1a8b1f21c3c65590e120110"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01161979.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01161979.xml",
+      "bytes": 8589,
+      "sha256": "8c405847f43cda2425de76d7f7d5ea2f4ee1e5cc48ef31dfaec20ceb6d2fa260"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01188096.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01188096.xml",
+      "bytes": 27873,
+      "sha256": "de69a7e13b88cd882057a21ffcd7a586f40e1ab154a30f97840f236a1c652d41"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01190007.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01190007.xml",
+      "bytes": 97398,
+      "sha256": "4dfe95f9a064c5f90fa130af8f7a3bed552dcfe207244f4fe7b33b211b332d2a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01218919.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01218919.xml",
+      "bytes": 10466,
+      "sha256": "e78495fcf7e20b6a22eb59d591fcfe745d5f3cae655d2a419ef261b0bdefcceb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01225263.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01225263.xml",
+      "bytes": 24923,
+      "sha256": "f004725c0a68507f411b898fb743faf39dae28db805e0d31ae0d17f03c4eb5ed"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01260740.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01260740.xml",
+      "bytes": 13772,
+      "sha256": "df6cd096f72394790710738a60fbc28d3d295f8211dfadd76dcc43bfb56f4cd8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01329926.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01329926.xml",
+      "bytes": 7965,
+      "sha256": "05c284d72d16bb61ad5506103fb76d92910905b3e3809039d854ae8cb9dc1772"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01335997.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01335997.xml",
+      "bytes": 45027,
+      "sha256": "abeb9dd74bd54e71e3bf74998e0645727233a46640d315fe2f77e2c70effd77d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01341080.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01341080.xml",
+      "bytes": 13693,
+      "sha256": "d7b84891b6cfe26624c27dc32e927546fae40fc7e127cd508b6787ece9d21a96"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01352819.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01352819.xml",
+      "bytes": 10274,
+      "sha256": "96c08e51fbd9d15e5c9ecbba3f141f268e5afab88b71f38cc99415121f02edfc"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01354314.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01354314.xml",
+      "bytes": 217201,
+      "sha256": "47afb089cb43e403c87de8bde87cde5d18cf65e985e0334361448feaf38f5e83"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01366027.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01366027.xml",
+      "bytes": 6309,
+      "sha256": "a9a48563e6d28e2809e30fbadef2d5160d853d507d58cdedaaedc521743275d4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01377415.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01377415.xml",
+      "bytes": 6515,
+      "sha256": "1bb422b9cf064fdb78d8b04b35923726067ac7bc827d865b88c28c873bd4f15f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01399905.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01399905.xml",
+      "bytes": 49178,
+      "sha256": "7c19999e946a4b49963f1c1df5eace3ec57bef415412d278f51db26f1ed8b59b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01428648.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01428648.xml",
+      "bytes": 10370,
+      "sha256": "1e022f92d743900d9bd7a74d0efb7cc9cdc379e60b6b9430c9680898dbb4f112"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01429597.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01429597.xml",
+      "bytes": 9965,
+      "sha256": "6d5fd4e1b4d5d629d15c0542574a3b5e64a13d17751035c17097cd87ee217ab3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01446276.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01446276.xml",
+      "bytes": 9257,
+      "sha256": "582a51da80e3d81db8e4b0d3ddf9bd50d1cc017e123887ee31053c89166da22c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01446549.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01446549.xml",
+      "bytes": 7091,
+      "sha256": "385cd22964e61ee889cbe8515aeb03093132b9390cb3b974a67eccfb1dce2d6f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01449110.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01449110.xml",
+      "bytes": 18606,
+      "sha256": "1544555bc222924a76200ac585f6eebcd2173d973c3e86a3b7652b355bd9668f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01485276.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01485276.xml",
+      "bytes": 15379,
+      "sha256": "7e07a8d0b84472748310fe414d1e896769ec7c8425ba7c59beb6cda510b443d0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01494181.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01494181.xml",
+      "bytes": 8924,
+      "sha256": "c7c340190233533083d703428f42d3c333c77c8683bf682180f9d8889cd3c846"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01499056.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01499056.xml",
+      "bytes": 8570,
+      "sha256": "40af9296d53899b43978eb3a33fb91485fd84fd5ba89298a35fadc4be3bc542d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01502189.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01502189.xml",
+      "bytes": 10243,
+      "sha256": "561a77a3412d26b3c513525c464107ae741c9ce1190bb0815dd4215ad50126c5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01506037.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01506037.xml",
+      "bytes": 8883,
+      "sha256": "db6a7a203679027df5a56412afd09d4e1621b2b89ba701df1c023c0112c88927"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01506050.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01506050.xml",
+      "bytes": 8860,
+      "sha256": "d23571da615abe9879819558fc9e78879ab4d4500c9a3fd15cbad3a809ca6e3e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01506479.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01506479.xml",
+      "bytes": 65362,
+      "sha256": "4bd6200be30ce6c39a3a2de13821e33ac582b2f33be077c14854a9f5390bc915"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01506791.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01506791.xml",
+      "bytes": 9526,
+      "sha256": "9e7a5b1ea8b07e6a57ecc43dd6f081a4a354ea8db2d9e6035b4949554fcd86ab"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01519271.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01519271.xml",
+      "bytes": 35278,
+      "sha256": "1c8d280e1116f716249998cfdeec6dfd70eb36a25df995be43d2a17fdf185f66"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01519882.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01519882.xml",
+      "bytes": 66162,
+      "sha256": "899ca9ad098ec88484c2c6e51f88c3bd7e49fbcc3cbfdba705cca43d0e985a55"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01520948.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01520948.xml",
+      "bytes": 10122,
+      "sha256": "805c03400ffb1dbd1cc3aea4c65cb3796ecd007228ce3c00afcf078c8dd95764"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01521117.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01521117.xml",
+      "bytes": 11288,
+      "sha256": "22dbb9014a9a42e2c1e506f09f85902cab3cba1e157f565481ce1a0c4fcc422b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01547481.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01547481.xml",
+      "bytes": 12757,
+      "sha256": "cbf2f81d6382a1d487ce659b9e0a34504d4d2461e8fa958faabb7446a01d8eb1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01562496.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01562496.xml",
+      "bytes": 11521,
+      "sha256": "a35ddee88727effc9b1c53bec7e54b3670bcbee1be84dcea89861afeb6304ccb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01568034.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01568034.xml",
+      "bytes": 48703,
+      "sha256": "cc135102cfc1eb2447be67a72a963c65edb48ff679f3faf26c2da6dbebd5ad63"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01573260.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01573260.xml",
+      "bytes": 79058,
+      "sha256": "6529922c583864d81f156af72e2a4a963578c0a47ca529b9dd492cc89d63f333"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01581645.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01581645.xml",
+      "bytes": 6218,
+      "sha256": "863e922f8e59e6d4bbdf77ecf349839c2963a7d28576dd9361271ff2188937b5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01598935.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01598935.xml",
+      "bytes": 7302,
+      "sha256": "b5d67bc49cb80116c558264be6c16f26de9c360cc8f458a16bd7b9829ff60d60"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01599975.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01599975.xml",
+      "bytes": 24885,
+      "sha256": "e59dfe7c10d7e17ad95aa9571eb2882bdb722891232df428753cbd2418a68b18"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01615666.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01615666.xml",
+      "bytes": 9769,
+      "sha256": "63e57d6f5c5de4c0470aca6803da641bc8a0e03405d65a0f7008adf5d66ffb75"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01648803.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01648803.xml",
+      "bytes": 6750,
+      "sha256": "a0c6649cf7a81faadb3565a7770ea69bfdb75d68c86db1b5038d2e983ad7daee"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01655537.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01655537.xml",
+      "bytes": 32897,
+      "sha256": "dc6318f95208f275f6569623ae85b8475c3f4d1e556b9593aa62f3851808e74f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01704742.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01704742.xml",
+      "bytes": 11696,
+      "sha256": "6488ef7dd3bc045a42323840f0aac770d21446782ae964f060e4fe1818ef1e30"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01709513.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01709513.xml",
+      "bytes": 159515,
+      "sha256": "50c6cc28e1de8a0345288d4443ca3f711eab31a7e091a279e79e4f48ced5d960"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01722578.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01722578.xml",
+      "bytes": 42943,
+      "sha256": "1d8baaa0528392a5a459ee2f6c4f8076d2e367499b1fbbc886d2de0c98469acc"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01767818.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01767818.xml",
+      "bytes": 10133,
+      "sha256": "610a61f3b9ec358385a70658ed928d0af2d51b317af98f8d4b0f5970031e33c2"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01768975.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01768975.xml",
+      "bytes": 22389,
+      "sha256": "7dd7912042da1a1f3d791564789deee533ec287e4ed2762e772919dd2e891144"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01775501.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01775501.xml",
+      "bytes": 71133,
+      "sha256": "d7350a2908f604fe0ebdc4b3d2516c3b52f2dcfffcba741c66618a434425920b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01796548.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01796548.xml",
+      "bytes": 55778,
+      "sha256": "354737bb7b20b30b554656ad1ee027b75cbc507cc84b428c934e57a9be214c62"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01819714.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01819714.xml",
+      "bytes": 9444,
+      "sha256": "61e64efd6767bf47b1e7278c8dfe29c78b65af7c2b548b3c82a3c2730390f687"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01823393.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01823393.xml",
+      "bytes": 7435,
+      "sha256": "17455e05e9c39532b7822a3b717e59c71d358b86d4fc529e667e5f5bed5e94b1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01843803.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01843803.xml",
+      "bytes": 85628,
+      "sha256": "f98832b3e66327275f100c4cd536da728d42ef36c3ca4d105904189bd4de8a6e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01862744.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01862744.xml",
+      "bytes": 13776,
+      "sha256": "885dc7c0ddfb92c198393ba45c6931ded02e750256e2fddbb06047db157f07b4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01878604.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01878604.xml",
+      "bytes": 18566,
+      "sha256": "1735fc4ac53f66d46741ab9a0c3a13d0d1d4a349ee8902fe9d8b8d5f4248b0bf"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01882855.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01882855.xml",
+      "bytes": 16680,
+      "sha256": "037c5f2f43e96e3382dadc8b24ffb957e716543433fb96b54d5542fdc91fdce4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01905839.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01905839.xml",
+      "bytes": 12608,
+      "sha256": "19d5209efaf43464d52fa176785bdbd2c0912141836d7c2f4c329bb061027b8c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01911975.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01911975.xml",
+      "bytes": 18519,
+      "sha256": "8ed0c197a2839878e4f47e51bcb6932c82a93f06d64fab283c32138ad3b34fcb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01945567.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01945567.xml",
+      "bytes": 17215,
+      "sha256": "223918e5966a46e87b48c93c6fbc9cb942904f3267758409409a0e998b70a94c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01950377.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01950377.xml",
+      "bytes": 11607,
+      "sha256": "b19431ef017e07c734a45fc2b3f902b1857bcd54e28498b9d6fc1c211a8cb74c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01952834.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01952834.xml",
+      "bytes": 33997,
+      "sha256": "833f2c89b97c969aa45da8b586acb18eb6025cc1323b56ed64063e786f76b670"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01956266.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01956266.xml",
+      "bytes": 14165,
+      "sha256": "0d8a4db1f5769cebeb94e8db9f7567e3f89fc4edc4b7d1598a9fa1c2a4beaeed"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01960478.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01960478.xml",
+      "bytes": 7935,
+      "sha256": "2ef35ac64f17e8c7ea3eb08f9f54f43a90070d4aaf083a16058148d3bc83dff0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01961219.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01961219.xml",
+      "bytes": 26708,
+      "sha256": "d3408b84879518c62cfd432f82434b6bc00688b1363c8d1f2e771160e798750f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01970891.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01970891.xml",
+      "bytes": 7039,
+      "sha256": "52a455a4c740559bdadb3dd2a62742b92644a5f205c3287024905729474859c5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01984710.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01984710.xml",
+      "bytes": 24561,
+      "sha256": "f491e2423c4420ad768a15de901999864e29d4c8c167ebd1d127e8751200024c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01990313.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01990313.xml",
+      "bytes": 28758,
+      "sha256": "6b13e2eb3c1878d7e2db1b16db3cda78c6e62353707ae612bea89edd89736b5c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01991457.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01991457.xml",
+      "bytes": 24505,
+      "sha256": "b4fbce4c69078bd7c2c587d804e4c4f08dbf619dc9ce3a047bd91711ef9e0eda"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01993498.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01993498.xml",
+      "bytes": 19646,
+      "sha256": "582b4a7367533a57251adfe1093f1d64348c48abe3521b30b926440a7eb0f643"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01994200.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01994200.xml",
+      "bytes": 15545,
+      "sha256": "da8c50eca3c0ece8024f128f07aaf4d3715957ce4cebae1e95e3c8751d80a4a1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01994343.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01994343.xml",
+      "bytes": 10372,
+      "sha256": "41846d27e24ef165e3988b9a87568d96a850c8f5bcf8ead8f2fbca01a561568a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT01995500.xml",
+      "local_path": "inputs/workspace/data/trials/NCT01995500.xml",
+      "bytes": 21617,
+      "sha256": "1bd71915804ec3da570d8746d0816b75872d2973aeae47a7d91bce1646f4d7b4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02005029.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02005029.xml",
+      "bytes": 65248,
+      "sha256": "bddd778178fd3dbf9f877e59258d301d6eb8b0d6a6eeb0c4d891a936af62f15d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02006615.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02006615.xml",
+      "bytes": 8455,
+      "sha256": "7146d49ff2ca39a31d81e9e6afd2d2a6cd06e4c2c833aedd36468673e286b4c7"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02008721.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02008721.xml",
+      "bytes": 38352,
+      "sha256": "138c5671c8ccc01566de44671d43ba33d2dee71026835f96cb8a825cb873bec9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02026609.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02026609.xml",
+      "bytes": 13894,
+      "sha256": "700dda1f836d61a16cb3e24141a7049847fbf69354774c055b16939316d8be8a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02060695.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02060695.xml",
+      "bytes": 8712,
+      "sha256": "fd5df0ab924941fa5294060f6cc8798884febfd2960264c1f5052b7de1195e89"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02086825.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02086825.xml",
+      "bytes": 10396,
+      "sha256": "ae10ba168fe5c4b21e2777d5d50c01c1eb117d3283d61db947cac0d84760b385"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02098642.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02098642.xml",
+      "bytes": 9337,
+      "sha256": "0c43cbd3513d3a874a6069df5ed7664a79f31c8c220d93a1627f3893b53a2306"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02098707.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02098707.xml",
+      "bytes": 9128,
+      "sha256": "fa8e338b7e41a4a3851af5e1ee6711e1ebb1c988d1375ba18b2fb9a9098d80fb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02109302.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02109302.xml",
+      "bytes": 11373,
+      "sha256": "ca80ca3c48e929bd9e4fa32a322c82c0a17cbb642d4605ed7559ec32a333e10a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02115802.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02115802.xml",
+      "bytes": 11526,
+      "sha256": "d6cc898c74e21ddc1e07368a9771504ac2055692214eccdb87bbc9da4137cb13"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02125825.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02125825.xml",
+      "bytes": 5572,
+      "sha256": "5fc18111720d0c5f20b87787cf7903e1d2aa8119184348209f3fb487601449db"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02168842.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02168842.xml",
+      "bytes": 218848,
+      "sha256": "7a8d7c86ad11b5cb372b1bf9438905232871f08bbf784037254367ff05ab6354"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02178098.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02178098.xml",
+      "bytes": 17649,
+      "sha256": "7dd7de9404586402222659726bbca7df477ba5c37f04904e9ebcaee2daa86dbb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02191839.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02191839.xml",
+      "bytes": 29959,
+      "sha256": "c24fc2732d4dd25af9a954ee9a8677e49c827a533ac4d432c2b8bab95e3b479e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02224781.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02224781.xml",
+      "bytes": 481008,
+      "sha256": "ce7bae1ade6528951cf694787c8651c0acbcfb4b853fea2ab79fe9127a13a19f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02225795.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02225795.xml",
+      "bytes": 34781,
+      "sha256": "9ef70b0a9d7ff895402ccbd58e50ca3bb3fa37ed635e4b4903c2c26a8b7a5524"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02235142.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02235142.xml",
+      "bytes": 6806,
+      "sha256": "1e660a0ad1262d8539d9493d931a5f6d4a44e7adabedd6cea64a326699a20402"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02271217.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02271217.xml",
+      "bytes": 76679,
+      "sha256": "8ada447c4465a38043b5246d2b4972e6bdcf0957786121b9cf1fc3b6a2b105e3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02289092.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02289092.xml",
+      "bytes": 9795,
+      "sha256": "9cbd55953405ff50e7acc0f5d85cf8ddd2c7925d7b7b59ea9365311189e37af4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02302417.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02302417.xml",
+      "bytes": 30903,
+      "sha256": "908027ed004e5188afd506d261115cbd3cfa0b7da31bcbf73c9b76f67d4930a6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02304848.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02304848.xml",
+      "bytes": 9085,
+      "sha256": "20940d8bc0def68d45d00af97a85f8189534654eb1c463517472060b162d4872"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02315781.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02315781.xml",
+      "bytes": 10654,
+      "sha256": "0efdc14b684888a56ced283807ecdeb223769a21145b584a20111d393bec0064"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02315885.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02315885.xml",
+      "bytes": 5669,
+      "sha256": "004667e5c7c72b38c96d36e9e2e2f2ccdb2eb8b0a6775c9311b864d3bba83d00"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02351596.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02351596.xml",
+      "bytes": 31769,
+      "sha256": "1e992d4d3b984b72ec66e8e7bc9181d3a8325a004240da837cead6629890c0a5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02373072.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02373072.xml",
+      "bytes": 10427,
+      "sha256": "cb6117df1eb89b432751aed91c699367306dca4eb9d86a6d8a632a2c6e9a7a36"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02377947.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02377947.xml",
+      "bytes": 38436,
+      "sha256": "11e8b14e9340539096db850d121aa04497e553175f95c3a512c559d69d6ee6ca"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02384421.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02384421.xml",
+      "bytes": 10010,
+      "sha256": "c7e5c72d2538e9142e3c06b963ede7acc1ec4d2ef1a6447f4d45711fe2856319"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02387281.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02387281.xml",
+      "bytes": 33418,
+      "sha256": "e4a9b61f6027711a676e1e43ba1d7f049fd701b9545531c3981b006abc829c0d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02388204.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02388204.xml",
+      "bytes": 14075,
+      "sha256": "ef2463d6ed124bf6171b62e40aabb3075c951d63f5e991e06b074b9650c6532d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02395510.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02395510.xml",
+      "bytes": 9564,
+      "sha256": "5073eae2b3652929c267f36a756040c631c5a6de37a9390efc0a7711a4c8fd2d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02398344.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02398344.xml",
+      "bytes": 21706,
+      "sha256": "3e578b841f01924c5583b2b00935e4f53e24d3c82c65cc92005927900f3aed36"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02399683.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02399683.xml",
+      "bytes": 6119,
+      "sha256": "02f3a35204b16384a15981250c9bb5a63e79a45b47a3e2c99dece746aa4c7e5a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02415062.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02415062.xml",
+      "bytes": 11564,
+      "sha256": "6b18266c017b19f51d05c20ab70f4045321728b5276c6110102e7476f1087c21"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02474615.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02474615.xml",
+      "bytes": 7895,
+      "sha256": "153513a7a08f5e390d5f65da137a3fdb9b2f2b27cf114b32786f555a33cba0b5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02543905.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02543905.xml",
+      "bytes": 19615,
+      "sha256": "7cdbf5ea43a2a095fd802358df61aa772939e7204141ae5565cd770ae1ee329d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02549495.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02549495.xml",
+      "bytes": 10182,
+      "sha256": "41f7b1f22246e2a3392903c7f6628fa32e12adda611409bce1c8202a14f10a0f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02549859.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02549859.xml",
+      "bytes": 115084,
+      "sha256": "f439cf7963fc9e8156d6ca997e9139032d80b7cdbd1707c1efe72511250a8a1f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02565628.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02565628.xml",
+      "bytes": 91970,
+      "sha256": "3e4f6644a60480ac71449f334e674e4fd4cb82a962037cbd3419828eb91e35bb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02611167.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02611167.xml",
+      "bytes": 38825,
+      "sha256": "420ef3a22f8466037f989339b61fca6b4e862db34ae6e1663c87b8b7d62398d4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02619084.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02619084.xml",
+      "bytes": 36299,
+      "sha256": "5ee5df044da5005aabbb00cbb592d917782a8d219356772431a31eac42a7ca8a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02657681.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02657681.xml",
+      "bytes": 8606,
+      "sha256": "b6cc98bf63e0254a2b131ca39021c60624ef77cc69f7d0e7971092e5e431ba42"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02691845.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02691845.xml",
+      "bytes": 14651,
+      "sha256": "9367b9b8bbf6ba40b211e362f812cc518a7dbcfdb7e6b962cbef8d6d6c3cf63a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02699125.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02699125.xml",
+      "bytes": 42587,
+      "sha256": "cf77f9b7c72b510cda067ff02fc0d77d2720b9a6dde59bec27d44347a1be6d6a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02701803.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02701803.xml",
+      "bytes": 7671,
+      "sha256": "8fdfdaefb1928a3e1ae34cbdbaf8b4a458a77938cfbfe681bf9b9c66650d63a3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02715102.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02715102.xml",
+      "bytes": 9979,
+      "sha256": "855c9f2f93281f09a32f0321be02b5ffa01e770a002bcbb8f08762fa5f4e915b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02730065.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02730065.xml",
+      "bytes": 27380,
+      "sha256": "06fbbf55baf202921595460e6edeb3a678e553795118b469f44f8ceb5fba5502"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02743338.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02743338.xml",
+      "bytes": 12468,
+      "sha256": "b683cbc642df0a5ce2e9da5e0c2d06792be54442406a02f16c646a5dc58ad6d4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02744508.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02744508.xml",
+      "bytes": 6060,
+      "sha256": "797559b6850b420a29b22c3ac43817be69fe6633c9bdd4331c57b1596fa74083"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02749565.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02749565.xml",
+      "bytes": 7617,
+      "sha256": "01b6b4f9122ef9fe0c51b9548ccf6c7097c1a45db43bdf399fe8c911be653ed2"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02761707.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02761707.xml",
+      "bytes": 18818,
+      "sha256": "5f8c81613c94ffca5db1f9bfc8bbe9049d0309abcb39aae4090b2fce4a1a6ed5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02780895.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02780895.xml",
+      "bytes": 30975,
+      "sha256": "1e83f30dfb4eb2c5687ec301ba556a0f881438e94e93a71bdc7414f0225d6fc8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02786433.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02786433.xml",
+      "bytes": 8503,
+      "sha256": "5006cd9b627d508a0eac183cf7413648db7bc8048d478f1c62bf80e717ddc4cc"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02814201.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02814201.xml",
+      "bytes": 8887,
+      "sha256": "bf28c168f72d569635b76210bc33e94f5ab1d63dcce5c62a19c8bd8e8ef8f1b0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02817997.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02817997.xml",
+      "bytes": 20219,
+      "sha256": "0fb5025b124dcb25a9c79ff254f1c5d198750119ffe943c1ad087cf5fa7e2260"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02818777.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02818777.xml",
+      "bytes": 109439,
+      "sha256": "f5f0a8bd53c6b46965e394cac427403d4c0990bf00ccf269a0e350a167731f5e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02835599.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02835599.xml",
+      "bytes": 26944,
+      "sha256": "5d4546ed66b01e6230cbdd0586ba8e6a4e778fc2f2ad7c37b0704bdb7e178539"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02836665.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02836665.xml",
+      "bytes": 10382,
+      "sha256": "d0aacc3fc8ffd88f3ce8e48093dea01890e85f2b502b7c2e1d42fce5609eeb84"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02902510.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02902510.xml",
+      "bytes": 9842,
+      "sha256": "e8856c25df432fad8d2d1f6ed55278054ab2fcc76f8dfa67de6b29c24c7c9558"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02904746.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02904746.xml",
+      "bytes": 16215,
+      "sha256": "1a55adc278490e9de712933464ebae3ec4d7188bfc0c080b391a188cdec015d1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02904837.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02904837.xml",
+      "bytes": 14792,
+      "sha256": "d517f0bf609d1a9e720e99c128a4b3ea3ce7588b1d4cf6f9889725bdc5a02aa7"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02911103.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02911103.xml",
+      "bytes": 18219,
+      "sha256": "86bc80091316668589acf082c11d12c381e530f00045d3d1fed0f318ccf3d317"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02933476.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02933476.xml",
+      "bytes": 32687,
+      "sha256": "501a850405e05fdac9341594ac5280809a2e49d6b3914b2c8884439709f3626e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02956668.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02956668.xml",
+      "bytes": 11042,
+      "sha256": "64f5862d460298eb9b776bcc0ec02bafee662ac8ff08c72473d23fd0a575c537"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02965352.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02965352.xml",
+      "bytes": 8078,
+      "sha256": "4e53e29adf8395412cc2b461c78b62ab1ea033094cfbe5e772900b6cbb44e8e8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT02990676.xml",
+      "local_path": "inputs/workspace/data/trials/NCT02990676.xml",
+      "bytes": 56321,
+      "sha256": "44c3895d7e722a906f1a4aef9e182c30b7aeedec3a29be97eede19f176359581"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03001453.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03001453.xml",
+      "bytes": 52039,
+      "sha256": "144a93cc70c38c200473f781c7bfdf40b970a26d3f69c18f60314ea5a7d0456a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03004573.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03004573.xml",
+      "bytes": 6445,
+      "sha256": "5e8afa473c1afbfa83316bc56b7a3133dfaccb9a1fabea379671c5fa94754da9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03011476.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03011476.xml",
+      "bytes": 11664,
+      "sha256": "c4be5e6b7f5262086978b6da6b2ddef6e9063e9cd52987fb7ca5f4fa10e4cab3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03021408.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03021408.xml",
+      "bytes": 12151,
+      "sha256": "8a4733817cc3bd1ce6fdf2812154895bc3b7c70595d343023d1867444389890c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03036995.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03036995.xml",
+      "bytes": 13022,
+      "sha256": "263deafcb3900d4522886cc9612c707fd5d6e439d24a5a2af20cfe0498de0ef0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03045211.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03045211.xml",
+      "bytes": 12354,
+      "sha256": "9867c19230a1c035bba2e412d5a70f56c532fca3dc5048c9a0532d31fe4d7d1c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03049033.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03049033.xml",
+      "bytes": 13619,
+      "sha256": "3442b368ba783b16156ac382f9ee57392f79a2a247f96ef8904e2799dd590308"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03053154.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03053154.xml",
+      "bytes": 8966,
+      "sha256": "7b31233ba6333202f23befbd91fc09b3e43725cf99a1ddc97518a8e64fa6fd06"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03063151.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03063151.xml",
+      "bytes": 21506,
+      "sha256": "9deaee901db9954f7ef018099e809b6359b5a081fa992edce28575249b13dc32"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03078816.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03078816.xml",
+      "bytes": 72645,
+      "sha256": "f5e8f7d2089f7f81ff372d26ed7593a4fdd0261f446e9fb89ff92dacebc9aad9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03079700.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03079700.xml",
+      "bytes": 5723,
+      "sha256": "704ef2e9eea6c3c11e94b904fccdeb873baf14455177e9e777abb1d2a63d434f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03129451.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03129451.xml",
+      "bytes": 12612,
+      "sha256": "609e89fadedc0a316ee1e4723232e7fc6bb3a087e9e21452d898ccefd382fae9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03141944.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03141944.xml",
+      "bytes": 11375,
+      "sha256": "e528a8c0591596026f6a9fd5f694336122ce6083396bb5427cba9fb3905d5337"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03153670.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03153670.xml",
+      "bytes": 8412,
+      "sha256": "4835060854b49b14c252dbda1e3b61fdce0dfbf737df8a13a6046e85e90b6377"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03167983.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03167983.xml",
+      "bytes": 9908,
+      "sha256": "16421fdd13983e9affd5087bc989576bd7482b4d48a33978abf716364d5ef4f0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03172117.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03172117.xml",
+      "bytes": 10170,
+      "sha256": "061010ecd552a53ed70e734294e8fb5439b3f2e544561a4b7d8909650d4ed379"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03180515.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03180515.xml",
+      "bytes": 73338,
+      "sha256": "40c7f95bd4db806e7b480300d666aa6d0ec3666bf8b3522cd52e6189fe56ec7e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03212014.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03212014.xml",
+      "bytes": 10873,
+      "sha256": "137a183eb6bd4b7e55b0ec9dfa7e857bb06b17e1f88d9df80abc960cd9bda014"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03212079.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03212079.xml",
+      "bytes": 12999,
+      "sha256": "149d4ec47e0137dfab9f6b8a77bedbd01ee59faa831a61b14f4aa7bd2f206299"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03214926.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03214926.xml",
+      "bytes": 16465,
+      "sha256": "2cadbccbcaac8a33ffa6b5f010880146086aa5f6de10692b339e6c8a45f698d7"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03216031.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03216031.xml",
+      "bytes": 11749,
+      "sha256": "b311a08f1468ab3d15c84af96c2032a2eddb8035eedaf8e6f62b84959218b7b1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03229174.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03229174.xml",
+      "bytes": 13569,
+      "sha256": "8105e6f70ace95ec168472b7788ae86b3a7e960a74da24bef460fc94fde89788"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03230331.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03230331.xml",
+      "bytes": 8430,
+      "sha256": "57a48edd85c62265630a252f064f439d7583191eba00ed556d5b1bb953b51ced"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03230513.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03230513.xml",
+      "bytes": 11056,
+      "sha256": "05f36e6a43eec857a31881f6ebc602f09e48ceeeb54bcde55dde8b1bdea54ea3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03237702.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03237702.xml",
+      "bytes": 13036,
+      "sha256": "c3516d3cfb937b1bb4dc670f4692d2e0ac073b74187bfbcb1fbe73167c960373"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03253367.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03253367.xml",
+      "bytes": 22789,
+      "sha256": "de40d49af73bd22799ca51653923006c79d32b04e4dd269555f8920969de8699"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03259061.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03259061.xml",
+      "bytes": 13845,
+      "sha256": "ff66079a97301b18d579e2ad6dbf534dc21c0c5cb3cdee1808023aded6ddc772"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03279991.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03279991.xml",
+      "bytes": 11934,
+      "sha256": "50a35255e22a0ef793aef85ff609856143c68edc0541de82494a156c7d247d09"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03300193.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03300193.xml",
+      "bytes": 9666,
+      "sha256": "a6bcbb1d5edc37557dd93795e1e4652197ba69936001b5087caf872767404ede"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03303157.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03303157.xml",
+      "bytes": 4101,
+      "sha256": "b0cc4dbfb3808241ce042dfb49142cb8bd5fa139d55370bbf15c8335781773e4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03304730.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03304730.xml",
+      "bytes": 30704,
+      "sha256": "4e41fad4dcb1e13a71cf30ea422b8780415a157280109ff8b10d8c62304915ae"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03305809.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03305809.xml",
+      "bytes": 40846,
+      "sha256": "ec7d85fe02edc33d1b95212ce354037e2a2da726a4670a89df3b750b06001c30"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03318029.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03318029.xml",
+      "bytes": 24887,
+      "sha256": "d42fadf5a17dcd5e3a2cdd5ab5b67177a7898c240de4415d55e05cedac17dbfc"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03400644.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03400644.xml",
+      "bytes": 11512,
+      "sha256": "84c9d72d471c1cf85d8e285dfb8b8bc961af3c5d65b35697084c834011cdd2c0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03416452.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03416452.xml",
+      "bytes": 12620,
+      "sha256": "d9eee3eb563acf27c9a4b03aadd93945f9ee9a8193e72012f0a0375f91975555"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03436953.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03436953.xml",
+      "bytes": 18890,
+      "sha256": "685838b404f260af0b7824b19a6def4e9254e7a9404282fd6acfaa3198e1841a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03439163.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03439163.xml",
+      "bytes": 8221,
+      "sha256": "a79cc58dea47f603e97498457332b63b39cb2f68240cb42f5f4ea35d519b4302"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03462641.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03462641.xml",
+      "bytes": 11031,
+      "sha256": "aff6b5476af3cd2715c5ce60680b663fb33cd8882c60394afb0a8c80a6716537"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03472183.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03472183.xml",
+      "bytes": 13251,
+      "sha256": "677ea737e1991701948ad505b1baaaa21accbe8035ca9a1a08c11ef33eb4fb66"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03475355.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03475355.xml",
+      "bytes": 25667,
+      "sha256": "09e64702d4c6fc6ca42161b975095a14943b3882d68a1d77a6202b46d72829df"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03491111.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03491111.xml",
+      "bytes": 21171,
+      "sha256": "ad3e72487217d5728165a7ed23b8316504e1a598ca6c842e072a92390a914348"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03517371.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03517371.xml",
+      "bytes": 27466,
+      "sha256": "2f22aa92ee8f018ab5bad93e52ba2e8ca69860d82e32bafe52babdba1438471b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03550040.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03550040.xml",
+      "bytes": 10652,
+      "sha256": "c855ea72eacd1d0f0dbd7c8c70df1a5ad4786d01df37d0624975f0b37246842c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03550183.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03550183.xml",
+      "bytes": 11078,
+      "sha256": "2945223c671afd99652a1ab3444c2b3a55a1d1e54fa7e1b488c17c7d3958b496"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03562403.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03562403.xml",
+      "bytes": 11470,
+      "sha256": "df3353081fa931bbfba0b9ff04f13045470339c068a8f3d33376d96e03cac817"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03565965.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03565965.xml",
+      "bytes": 16975,
+      "sha256": "c49407fd8773506d9cde9dcae5432953781fe488fe11e3130855b41d7e1e9f56"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03568682.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03568682.xml",
+      "bytes": 9710,
+      "sha256": "417cda8553c3e793f925c8d94d8e448ba5f99ce0bd5c5e9d7b00eb7da0ec7eb7"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03575195.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03575195.xml",
+      "bytes": 9544,
+      "sha256": "d6ef176e95bf4f90efe713b919573c709556a2c1aa095c6c53d8b71a63b7c397"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03582670.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03582670.xml",
+      "bytes": 22983,
+      "sha256": "2adca40a02795893736bea47902029fd3ca7aded89a332f64b73f6f97ea9aa8b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03585257.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03585257.xml",
+      "bytes": 16629,
+      "sha256": "0334e5e86cad76d77aa4da7b20bdb3b627e529c2dddef6f5433596dfc2b5b956"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03621046.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03621046.xml",
+      "bytes": 10456,
+      "sha256": "6bdb2d710bdde1622adde5fc5e03cf105f2fbf2842284e2b0df9f8d85108c855"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03647904.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03647904.xml",
+      "bytes": 16185,
+      "sha256": "7ca7045b51dbfc0c01139a7f40f07fe02931d439235886948568905481479b5d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03655236.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03655236.xml",
+      "bytes": 46284,
+      "sha256": "408648c4f43b6a2c2bb3e70bdc6d32210f6c8dfb832d3f6f7cba9e1815478b00"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03660605.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03660605.xml",
+      "bytes": 7302,
+      "sha256": "7c2ab310bcbd24fdf161456e80f91a835bfb5629b3d15846fb0143dc185cf61e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03661021.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03661021.xml",
+      "bytes": 12906,
+      "sha256": "45f21691762b82af4a6683385486391e5bd712b96adf20b656eded201caf2dd7"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03664609.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03664609.xml",
+      "bytes": 12596,
+      "sha256": "f48d5b2ecaa29a11bcb70f897ff601ab5e302bb49260c1e9577cad65c9ea6511"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03665454.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03665454.xml",
+      "bytes": 25767,
+      "sha256": "71c7bd8013090c897a68ffbd9e01612c974c8fbdf987a1361eb77be4b274a5c9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03665493.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03665493.xml",
+      "bytes": 25157,
+      "sha256": "2ec0aabc2dcc5d414b4114050116fe221f146e16f31996ceb8e199bf60b87c50"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03668821.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03668821.xml",
+      "bytes": 10448,
+      "sha256": "95ceda298c9f5ef2456fb70f866dbc414c3f0e05640baff269bb2bee1b4997b1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03670719.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03670719.xml",
+      "bytes": 14822,
+      "sha256": "dcb2d7c1c28104054aae099f37348ae47aeb15b13ecfeb2ea895e02cc4442450"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03671915.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03671915.xml",
+      "bytes": 15163,
+      "sha256": "43ee28984c06ff5135e3993f2787a2c3fb2f45dcaa702a9b694f32a537d92f05"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03677349.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03677349.xml",
+      "bytes": 16931,
+      "sha256": "440485db2315980f0c371e13ebacea527bede252caefc57951857f2f7ef99607"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03684148.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03684148.xml",
+      "bytes": 29384,
+      "sha256": "b208f5ab7da596bbd46875aacc91d861c44bc91172fa7251c80cbb09b738a0a9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03699800.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03699800.xml",
+      "bytes": 16456,
+      "sha256": "8481322775eeebf13aac5d5c95b490b22e0e62182b8fe13ef9d932b8d6a45be3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03703570.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03703570.xml",
+      "bytes": 9054,
+      "sha256": "cf9856763fefe008ffe1cde6707a2c568a350645c53fd67d27a27906e0dc6516"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03716258.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03716258.xml",
+      "bytes": 11135,
+      "sha256": "5d2d74782dc620f096bd21f19447eeded8f7a6312e15a5bb7b03be7cd8d8f4c0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03732118.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03732118.xml",
+      "bytes": 17758,
+      "sha256": "cb5cbf2099327b81933a4b755ca8e1ab5cdbf3c2642600286eef68c10c916bc6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03749499.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03749499.xml",
+      "bytes": 20128,
+      "sha256": "3d059f082074d2281678617a1a25c96d82567a874ed33b583809f250c4674291"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03761238.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03761238.xml",
+      "bytes": 16815,
+      "sha256": "b18514f3e5700abc3bb2b8cfaa50cbc621d2a2ca2f5b7a935c1e89d8041fd31b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03778021.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03778021.xml",
+      "bytes": 11386,
+      "sha256": "4c733d461c05bde029d98926b8727ffcf7d0114c2fa706c66b5ece850f9a0c45"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03794661.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03794661.xml",
+      "bytes": 13886,
+      "sha256": "87a81fed57f38f87f9a7594f0abbbc94ab562d28fffa9f6a805c2ce6de0972b2"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03799887.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03799887.xml",
+      "bytes": 11441,
+      "sha256": "a8a005442ee5cf7731e1e0ab1852e29cc25807b911c486e9906448cf6c610ea1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03808675.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03808675.xml",
+      "bytes": 29225,
+      "sha256": "9c02e358e9aa1667b0a2623911a51b0327f432b76218c4c19088eb480e306b96"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03825848.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03825848.xml",
+      "bytes": 10841,
+      "sha256": "6f09783abe3be7d08b1939003006bed434137ca0f8a0d8923d53c8bf5abc211f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03829930.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03829930.xml",
+      "bytes": 26592,
+      "sha256": "01568b045ec9b284f6422b75d47d56fa58732245e44a1bcf4b228d586d7a5e85"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03830190.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03830190.xml",
+      "bytes": 36172,
+      "sha256": "3ed2f3b5c910b4faa075c46d9736e86705ecb27d48e1c4855a75ac5c2fd2cf5e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03865121.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03865121.xml",
+      "bytes": 14245,
+      "sha256": "c34cee93a330a8b73348d6da866fbd9676e8ca1c27879c0cf3f994dc6628326c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03872115.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03872115.xml",
+      "bytes": 15753,
+      "sha256": "e3aef221e3716a77cfb19110b4b8f867364adb540f4004f6b2382346381e7f3d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03876327.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03876327.xml",
+      "bytes": 8590,
+      "sha256": "1b987d9ea318a6e3de593fbf4d5f0d6349e905f897f64bfd5c6cee597f4a86ba"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03876652.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03876652.xml",
+      "bytes": 35562,
+      "sha256": "c6c0ab6f7305dea1990abffa9a373c90bb4501c919d168747cba75c7fdd91e51"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03878316.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03878316.xml",
+      "bytes": 13805,
+      "sha256": "0d5e8e712f96fbb2ec6f0706a46efd83fa35c23a1aaaa52f6126ee5ae4b35a91"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03879551.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03879551.xml",
+      "bytes": 12813,
+      "sha256": "0877ed2f26159f54cbe948eafd267e9322c1d44f3ce7dbcb45196b28c78fa016"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03883217.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03883217.xml",
+      "bytes": 13995,
+      "sha256": "a3ae3a8f7dcd019593b5867accfcb7a387271da0ee6c7e96e91f558c7797fb16"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03888287.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03888287.xml",
+      "bytes": 16003,
+      "sha256": "1ea19277299b557b23fef1363fbabe737288f755c990440f3ab2be03013355d9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03899337.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03899337.xml",
+      "bytes": 47179,
+      "sha256": "9555c3088c9cb6d626f1d3aa631779133213106e4767a69980c6c019fd920aaa"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03903614.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03903614.xml",
+      "bytes": 23313,
+      "sha256": "0baf6b283eee39ccde971b595176d6feb2dd087b7737dbb42c40c375adb113e0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03914625.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03914625.xml",
+      "bytes": 205785,
+      "sha256": "949b38bdda4367bfd140f98cc87807ec44bc586eb62ad43338002a15c863edad"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03915249.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03915249.xml",
+      "bytes": 16371,
+      "sha256": "a4b8dadcf4e554ed9216ac4697c893a4e07141c60ac0cf814863942bddb01901"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03949374.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03949374.xml",
+      "bytes": 11341,
+      "sha256": "4c10fa6841d11a8e19fdbf0198e900c12d14ae359debf589da80f509cc8d4f2b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03954145.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03954145.xml",
+      "bytes": 9358,
+      "sha256": "fbb2aab852bcc7029b752df940e3997b18345849f241eebf717abe261d4b63cc"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03956979.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03956979.xml",
+      "bytes": 12345,
+      "sha256": "6bcd6f72bdaa8d8426b2dd0a5ff3e57135bfa8c8f51aa09a134b2ff66ea67ab8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03958175.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03958175.xml",
+      "bytes": 5553,
+      "sha256": "4fc770ad9e97506c0b54fc8e3a24f5f39926fb5677b887e2af11c0ed0609c849"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03959085.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03959085.xml",
+      "bytes": 190961,
+      "sha256": "caf314b5c29aa04665cb5c3e4753333ea16a4dad89467a3e5ca09a6083d0595b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03976349.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03976349.xml",
+      "bytes": 21565,
+      "sha256": "0696fafbd54320eaa5dda23ce995f3b6b25a7fd8a3634ec0f3ff883f204c58da"
+    },
+    {
+      "path": "/workspace/data/trials/NCT03992625.xml",
+      "local_path": "inputs/workspace/data/trials/NCT03992625.xml",
+      "bytes": 6697,
+      "sha256": "edfcf5d9f7f55d71d7a5ddabf642a39376596b0b8c29060e5347dbf13d2bf11c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04002596.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04002596.xml",
+      "bytes": 18160,
+      "sha256": "3b188ae799e58a2c76c41e9ffa0768944193e745b5cc489482d9b786cc80c839"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04029441.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04029441.xml",
+      "bytes": 9952,
+      "sha256": "3cc6df02c079f4c0e92c1fc0b3514b5b18a24adb93d6b1b6e438a2c2d01e943c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04032262.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04032262.xml",
+      "bytes": 14927,
+      "sha256": "fd8edf80813552b039da4a16e4605560c4fa2436aac5590dc7ae1c4e5de92798"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04051125.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04051125.xml",
+      "bytes": 8271,
+      "sha256": "690d6daedb4a586764e038516eee3888e59083aebcf70890de0777f42bcc440a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04061135.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04061135.xml",
+      "bytes": 15990,
+      "sha256": "4b7d0987ff35a8accb883382b6fcbcf6794f40d67606190a17829f306fce2b85"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04076332.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04076332.xml",
+      "bytes": 9766,
+      "sha256": "b0b3b26f03b559807fe223e689281e9173056327aca2787b65ee2a62397aa3b0"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04078763.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04078763.xml",
+      "bytes": 13297,
+      "sha256": "11cbffafb4a731e4047b1be7fa73a8de958345a96bb9f4c9ac278fa0fa579967"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04080674.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04080674.xml",
+      "bytes": 19524,
+      "sha256": "3e957aaef3e7bb120d0441d10ae016dbb0b6b508fcfeba499d3b825661265124"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04103463.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04103463.xml",
+      "bytes": 7549,
+      "sha256": "76758b6d96caf898c1bc4ef033d2cc7dda2cfb20a4c673e4a8f6a3996c532d99"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04107207.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04107207.xml",
+      "bytes": 7533,
+      "sha256": "4ff1c648744ab3093932392c16e6bb93c8518da256f41501f7bba1d81c371333"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04117555.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04117555.xml",
+      "bytes": 11658,
+      "sha256": "7f9f0c1d9dc8f9b4a4ac2162455b196f4a051d71b71ab3bd9512dbaa7cf46b7f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04157621.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04157621.xml",
+      "bytes": 8295,
+      "sha256": "4742884ce233b5d3d611681c5da255a1cea03fe5e1ca15d82b06db9bbce3f3ef"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04164888.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04164888.xml",
+      "bytes": 9680,
+      "sha256": "2224a2d461cb9fe41e57f7fa435204b382852b8a72c73559fe1f1c0d417f1b8a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04165278.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04165278.xml",
+      "bytes": 8986,
+      "sha256": "a6c2ce2b58a5a0d7007c833cfe41a38d36dfa9d212ceb53caf038db923272963"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04174729.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04174729.xml",
+      "bytes": 12507,
+      "sha256": "eb513152a78c9f87354b2a16673499d84dc721b7fbfe3bdd56f0e96d24308e0b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04176302.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04176302.xml",
+      "bytes": 30893,
+      "sha256": "50d2e47570255d59613fc6299859b7dd3b8284399bdb5d4367e4977c340a829a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04181918.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04181918.xml",
+      "bytes": 9075,
+      "sha256": "fd4de9533f8c463cece0a1318168838096ee9ce1c38110fa38824c28de220540"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04193475.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04193475.xml",
+      "bytes": 13821,
+      "sha256": "af4162edc8bbd9ebd4ef27e46f285ceca85b9aa907dcf2df023e74835c951d84"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04197947.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04197947.xml",
+      "bytes": 10245,
+      "sha256": "745da7e22f036f87dbe1640148ecc9d4529ff4967cae09aafaeaf674d2971367"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04198246.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04198246.xml",
+      "bytes": 16216,
+      "sha256": "e38ac66657fb48cc4df21c2371bf796002dc5b9c2842232fb45d871b99ade53c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04199195.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04199195.xml",
+      "bytes": 23553,
+      "sha256": "a05b97b9734574509de277a6846b75d7b35c39856768b23a98fc325a6262d3ee"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04207268.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04207268.xml",
+      "bytes": 8744,
+      "sha256": "5039c772d68802dd1cb1ceb9d8a7be9ae1a12b3c3e29d960db09c108b7a9667e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04218526.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04218526.xml",
+      "bytes": 11089,
+      "sha256": "126ed9b36106874ef8c800c3d71cee824bb66af4a57ac6199a17b3a1ae6611eb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04222088.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04222088.xml",
+      "bytes": 50027,
+      "sha256": "4b5f5ddfd5a7bbc0ebba69706fa92e5ddc72404ce62daf22e907f7ad613e4f43"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04223908.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04223908.xml",
+      "bytes": 12795,
+      "sha256": "c036616f5ff08071e83e0d993b539762782a8a5a3861958e0c035dc434debce8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04227925.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04227925.xml",
+      "bytes": 4481,
+      "sha256": "513918cbbb5ac9f89c367cc986874715648ef7f19e3e15c5a800ed640e3164b8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04231669.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04231669.xml",
+      "bytes": 16297,
+      "sha256": "1b10988e8a0c86a892ad85e106e60da2af77ea2e15acd4951e7a3e199507342e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04233099.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04233099.xml",
+      "bytes": 20431,
+      "sha256": "03aab8731833c5383d356cbb2db92b524fb9294c713ba4e996de7847d784141a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04233125.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04233125.xml",
+      "bytes": 15019,
+      "sha256": "17fcebdcb443bc088a3ea4aa1f6cd799aadb149f508c1f30b18ae110a63ef4ec"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04236843.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04236843.xml",
+      "bytes": 11993,
+      "sha256": "95bff2ea18b935630c2de64b5546d3b930e7504d013301d9e25332a4919f758f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04238416.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04238416.xml",
+      "bytes": 13210,
+      "sha256": "74178e8c9baf98740d4a43bcb95779fdad1ceb4fb19979b1c998aa5b57567f35"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04250792.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04250792.xml",
+      "bytes": 11424,
+      "sha256": "f47f753e7bc8c2fcee4435355d8e03708a0ace4b55777e094eb134b9d2303c0a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04253275.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04253275.xml",
+      "bytes": 11244,
+      "sha256": "76f7cced2e5a84d43ae2221e284378437b13b929d3c13a8356ff273abe04fe14"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04277689.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04277689.xml",
+      "bytes": 8581,
+      "sha256": "58886ebdc7f402022b496b8fc67ebfa65f9aa41e270c5154c896b2366a40661c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04284436.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04284436.xml",
+      "bytes": 33332,
+      "sha256": "3f33dce842d0d6533cca15e7ff51b3b52c57aff3dfb2a244dce0eb44243a40a6"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04286308.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04286308.xml",
+      "bytes": 6940,
+      "sha256": "09b6eaaf617590b15da3310a948c471b13fdce4a219fdf5d35575cf3823aaea4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04291859.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04291859.xml",
+      "bytes": 9120,
+      "sha256": "09074d115650822275cfebdfdde60ebdac8eece2c40503601710681d86e07874"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04293562.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04293562.xml",
+      "bytes": 167324,
+      "sha256": "1a2510ca29b28085936f513688ce0e5a3460a5709bc9e480561d1324dfa116e3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04295642.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04295642.xml",
+      "bytes": 23732,
+      "sha256": "cecca52cb4c6f7865b861a4e730b0b20bb676f050a6a610eca5abc1dfacbcd5c"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04317222.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04317222.xml",
+      "bytes": 11474,
+      "sha256": "379ac0f1db8030ad9387531499f4e1c0b904b464bbbe7b95c294a4f71391fc5a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04342520.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04342520.xml",
+      "bytes": 10967,
+      "sha256": "65a4fe4a824c2ecf0f343902e457d794ec7dde4d37929c61ec96faa8fb7c6c01"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04373317.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04373317.xml",
+      "bytes": 29936,
+      "sha256": "9ced282167826aa38066be676964702292b62120a5b2fa6397ea6a544771aefe"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04374799.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04374799.xml",
+      "bytes": 8581,
+      "sha256": "cfabaa3ac114fcc146a5c29e8f016158c1b4079dd32d39f57a4ac96f4a1cf7e4"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04379050.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04379050.xml",
+      "bytes": 27919,
+      "sha256": "4e04874ee0cd7b49857daed9b12c683f44f307abd64cdc3fb1808f361194bb77"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04380142.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04380142.xml",
+      "bytes": 42179,
+      "sha256": "65ceeca4f040c87a3c0619ad7486cfccc9efb5450c3a9c7a73b52c29f816fb44"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04380610.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04380610.xml",
+      "bytes": 10773,
+      "sha256": "e6db3935490f8aefc492a807288c2ba97572dff7fb6980a15a35cd97607e8c5a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04385121.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04385121.xml",
+      "bytes": 7274,
+      "sha256": "18d0bac46823f3646538d9f9e0735baa8ee4c4d5989a3032886a9e9c76b8ec46"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04390867.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04390867.xml",
+      "bytes": 13609,
+      "sha256": "748a3cda6d01a359963f6204619fdcaa6d65ff408036039c7cf158446ed78258"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04438564.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04438564.xml",
+      "bytes": 19862,
+      "sha256": "586f49b45782b604a3f165cca7401f7610af45722c931230392d9c7ddf58a6c9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04455555.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04455555.xml",
+      "bytes": 18153,
+      "sha256": "6f63059e955f9a8053e6b511bac0f826da49632aa73fe25d711f50f700245920"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04477785.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04477785.xml",
+      "bytes": 52242,
+      "sha256": "3b495c159609a93a09e069a743f000c134aadef95cf1ede8f79a6660484f0d25"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04480723.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04480723.xml",
+      "bytes": 11734,
+      "sha256": "8b299b36318f01246b4122fdf9b5afc20b557e650cbaeeb57df53639d6fe44a8"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04507984.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04507984.xml",
+      "bytes": 16326,
+      "sha256": "ed5d2500252e09c1773379449548a5086e5eb15192f0d78ae53f93d65e80b1ed"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04546399.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04546399.xml",
+      "bytes": 155751,
+      "sha256": "6014ba83b216bdf9ba623eba22338311d4344b83cabccf6fa601527c2e61cb3b"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04568005.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04568005.xml",
+      "bytes": 10623,
+      "sha256": "036f9a98c3a2b70b36d367317ec2723038c0c53338d9f3b8d9efa851d6f1f1ba"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04592471.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04592471.xml",
+      "bytes": 9612,
+      "sha256": "5a5694a36722a9a62e0116b720d07e1c5fb92e8b17cdc9050ebbcf0c451c2adb"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04594148.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04594148.xml",
+      "bytes": 20418,
+      "sha256": "572ead26cd79855be7c593bebb438590aa8e76d6b85ce46e113333300183675d"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04600011.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04600011.xml",
+      "bytes": 23750,
+      "sha256": "b992628281d127909740c46feea80865ade937c07549404d061c9de7760d02bc"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04634097.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04634097.xml",
+      "bytes": 17495,
+      "sha256": "aeddce6dbe402585bf0ee747028bdc8d0286423d559c1286db3fa77f01b428b5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04646252.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04646252.xml",
+      "bytes": 15831,
+      "sha256": "ba90aa34177da084debf9fc73bc946813d7ba4e2994782fbf297f6f30a4473f3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04654845.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04654845.xml",
+      "bytes": 15895,
+      "sha256": "f5d88cc23aad678426d06d6247afcc5140b2a4922c17d72b9668a2f18a366a2a"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04665869.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04665869.xml",
+      "bytes": 22603,
+      "sha256": "fe29bc4e877247e01657560916974be8b7f238a0420e71bab45d4fdb2069fce9"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04675398.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04675398.xml",
+      "bytes": 25114,
+      "sha256": "c742903c9e954b0d88164d02797aadb6e30251da4ad70bd7481423d513834056"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04698928.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04698928.xml",
+      "bytes": 12004,
+      "sha256": "78f80e9c8f5229adde3a76ebfcbdcda51d5f2a9ceeb4c8c78f679b7c0d4cceb1"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04702139.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04702139.xml",
+      "bytes": 8018,
+      "sha256": "45763d0d2ecead870cda5683a59a759661363eb0bb445911d92116abe3ed3337"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04716712.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04716712.xml",
+      "bytes": 13468,
+      "sha256": "033bae4e612a9e6dab657fa3e694f5aa706acd9d31c7f06d5e9509b0d740989e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04730245.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04730245.xml",
+      "bytes": 7379,
+      "sha256": "f713ebab640c9c0bcf5c259bfe8b208ea205b1a968df9e5f784926906fad2d4f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04735627.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04735627.xml",
+      "bytes": 13068,
+      "sha256": "7871c0d8a62e86175085ae2b1157bb8609734cf48bf843335d212a89abf03250"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04750226.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04750226.xml",
+      "bytes": 38388,
+      "sha256": "935b1eb8d8cf23fff974d0807b34c13c71f4b918d61d035a9a41e0db7356ba2e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04778176.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04778176.xml",
+      "bytes": 15975,
+      "sha256": "8b82d3f5b655b9cbea618c38100218616f6653f0d060c04511694ade86c55872"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04781842.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04781842.xml",
+      "bytes": 12876,
+      "sha256": "4c690180c8b01120c5b01f9eb2fdfde33272bf735fb9c3c666faeefcf1c6b0d3"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04784585.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04784585.xml",
+      "bytes": 37223,
+      "sha256": "01f94624a0fc4755e3d6a8cf08909db3620cbf49c1467df419014ea27032dc6f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04799418.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04799418.xml",
+      "bytes": 6298,
+      "sha256": "6c252b0931bd0c33b3f54f3778d6f37b4348d524bef1ec90cf7019e1d5acc53e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04807803.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04807803.xml",
+      "bytes": 16066,
+      "sha256": "4d62eecba977ba711e5f0a491bb4b0ac307cb2d2e7e99373419f0b69467ba537"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04821830.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04821830.xml",
+      "bytes": 15939,
+      "sha256": "c8c4518fbae82cb6b34e68176f43717bb717c8cfe059af29f5c5da0a05f088b5"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04825626.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04825626.xml",
+      "bytes": 5297,
+      "sha256": "e3918dac613e22c80f070c11a18e590af9f22d82fe9e14c5425d5cdae972aa2f"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04856072.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04856072.xml",
+      "bytes": 30777,
+      "sha256": "e671f4aae1e5e5a330b7ef8e789e2ce54e0a32a04b32f62480a275010b62eb3e"
+    },
+    {
+      "path": "/workspace/data/trials/NCT04858074.xml",
+      "local_path": "inputs/workspace/data/trials/NCT04858074.xml",
+      "bytes": 35469,
+      "sha256": "30a38566bcbcdf729e5200e241f7389da0a49acf1fa5cef8088e69a256c437cc"
+    },
+    {
+      "path": "/workspace/topic_id.txt",
+      "local_path": "inputs/workspace/topic_id.txt",
+      "bytes": 2,
+      "sha256": "f369cb89fc627e668987007d121ed1eacdc01db9e28f8bb26f358b7d8c4f08ac"
+    },
+    {
+      "path": "/workspace/trial_ncts.txt",
+      "local_path": "inputs/workspace/trial_ncts.txt",
+      "bytes": 5064,
+      "sha256": "abe75e3802b5b6183a30daad438efdf015f63e90a5d400c34131e01b2a11a864"
+    }
+  ],
+  "notes": [
+    "The workspace files below are copied from the original prepared task, before agent execution. These are actual task inputs, not generated examples."
+  ],
+  "schemas": []
+}

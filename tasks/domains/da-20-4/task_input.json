@@ -32,6 +32,29 @@
     "a3_request_sha256": "e5c983a68a120b5c370fd695d4a3069b278c362b7e2acb717311e52fb5b13b7c",
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
-  "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "input_assets_included": true,
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "/app/data/GDPx2-GeneCounts.h5",
+      "bytes": 569401878,
+      "sha256": "7618990c3cbf1d22408974a98315dcac30e1d1d002feb75f334aee46910459cb",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-20-4/environment/data/GDPx2-GeneCounts.h5"
+    },
+    {
+      "path": "/app/data/Metadata.csv",
+      "bytes": 5206109,
+      "sha256": "224163187fec9c6529621111061971ff8be88d53b69ce1138b1fa6f429a76844",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-20-4/environment/data/Metadata.csv"
+    },
+    {
+      "path": "/app/data/utils.R",
+      "bytes": 2980,
+      "sha256": "a3967e5180114ae44f3ddeab7d1bb6acfb01eab51c014859e9190f998f1cf356",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-20-4/environment/data/utils.R",
+      "local_path": "inputs/data/utils.R"
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

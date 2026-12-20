@@ -1,0 +1,207 @@
+{
+  "task_id": "LHTB::dicom-radiology-audit",
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "local_path": "inputs/environment/Dockerfile",
+      "bytes": 700,
+      "sha256": "62138ea25d727f21b2efed2c184e7a96e5059a4f7d26813c231cc1532d5487b0"
+    },
+    {
+      "path": "environment/Singularity.from-fastapi.def",
+      "local_path": "inputs/environment/Singularity.from-fastapi.def",
+      "bytes": 658,
+      "sha256": "689527f4d26691b8d52ae5a8a806db96077bdf4438ae2d5db292a6febe6cc32a"
+    },
+    {
+      "path": "environment/project/configs/public_manifest.yml",
+      "local_path": "inputs/environment/project/configs/public_manifest.yml",
+      "bytes": 1445,
+      "sha256": "d15120a8c66e25e830ce81b5030431ef813e353b51f46c08fda85f246d5ba1e0"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_00_inst110.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_00_inst110.dcm",
+      "bytes": 10196,
+      "sha256": "1655b645ab1935b12678d16d1c4aef377b43b018b40d92f75ba011ac37d6ed3e"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_01_inst111.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_01_inst111.dcm",
+      "bytes": 10208,
+      "sha256": "9251de3e2b89ecab91ed6617df17bce2079d4ddc1fbbdbdffe39c78ec810e1cb"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_02_inst106.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_02_inst106.dcm",
+      "bytes": 10210,
+      "sha256": "8929530420af8e7ad4d3255a38f73d814d719879e291b1c7fce1d93de8b00497"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_03_inst100.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_03_inst100.dcm",
+      "bytes": 10210,
+      "sha256": "03058e08d06234d853af1ed93e785d48cece2dd737c727f991a9f68d3f946b3e"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_04_inst109.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_04_inst109.dcm",
+      "bytes": 10210,
+      "sha256": "0f1a0b72c11d1e495e8a561f50943aac309ec88e6882a29766e83903c8c6e635"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_05_inst103.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_05_inst103.dcm",
+      "bytes": 10210,
+      "sha256": "38cff8087dce49263a6d45eb8a9e95d987ce2ea42e73e39eb014c625a5611830"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_06_inst116.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_06_inst116.dcm",
+      "bytes": 10196,
+      "sha256": "0e00bcc140c4be79cb4b16d317f56f45a24063e135ecfb1f513f87797bc055e9"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_07_inst114.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_07_inst114.dcm",
+      "bytes": 10196,
+      "sha256": "811189e7de0365cdf66e67852a8797ac533d54b378d35d2ecb7bcd6448c69c1f"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_08_inst104.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_08_inst104.dcm",
+      "bytes": 10196,
+      "sha256": "655ab86fe862a58059fc7dfaf61fafdef157382e0630f01e19b1db3d85e9f801"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_09_inst113.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_09_inst113.dcm",
+      "bytes": 10208,
+      "sha256": "38223f4399ff4414ec06ca2f992657120c03be8917b78cdfedee333b8f0ab5e9"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_10_inst107.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_10_inst107.dcm",
+      "bytes": 10196,
+      "sha256": "7421509587a14444cf51f1d2be4c32d5bbd11df2e7c49702f61efead80f7127b"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_11_inst102.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_11_inst102.dcm",
+      "bytes": 10196,
+      "sha256": "f96bfd6db5fab6f4b2f107aa259b349e7fbc25119b8ab88c166daa6b2614363b"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_12_inst115.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_12_inst115.dcm",
+      "bytes": 10210,
+      "sha256": "ca143447cc0739d37267fc8f403f7453f998e5352d71631af9fc753353e930e2"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_13_inst117.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_13_inst117.dcm",
+      "bytes": 10196,
+      "sha256": "3a5fac9d3cb0d2db705a89348fd41cd395c8e683789e9ab513c09870eb4723ec"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_14_inst105.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_14_inst105.dcm",
+      "bytes": 10196,
+      "sha256": "7c5f0885d71c466cc68168adeb0955082a0e9214b48e96d6fc794b94640994be"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_15_inst112.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_15_inst112.dcm",
+      "bytes": 10208,
+      "sha256": "0f23276c914a228785d0173c981d1cfc08a5f0df6655ae8633ba87152a2af062"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_16_inst101.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_16_inst101.dcm",
+      "bytes": 10210,
+      "sha256": "6ef1af206a1d6ce8c452574ab7b204ac3dac21f3433344a05eb664bff67fd65d"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/ct_confusing_17_inst108.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/ct_confusing_17_inst108.dcm",
+      "bytes": 10196,
+      "sha256": "9baf9eaee540bee128f0f0e2a4f5a9d691f825b92b988ae1687fc1838d8f3420"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/mr_localizer_0.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/mr_localizer_0.dcm",
+      "bytes": 4098,
+      "sha256": "8206de54bb8803750492d70512831ba5747ca7ede7fd0390826c045587a73e22"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/mr_localizer_1.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/mr_localizer_1.dcm",
+      "bytes": 4096,
+      "sha256": "ff3bee129f04257a7db2dea9bf49cc150bdd70858bfadb5c169c0cbe4cccdffd"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/mr_localizer_2.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/mr_localizer_2.dcm",
+      "bytes": 4096,
+      "sha256": "f4c1ceada609a6e5194619830b55cc9229267b099955af2b866038f0356cfe83"
+    },
+    {
+      "path": "environment/project/data/public/dicom_mixed/mr_localizer_3.dcm",
+      "local_path": "inputs/environment/project/data/public/dicom_mixed/mr_localizer_3.dcm",
+      "bytes": 4096,
+      "sha256": "bd643e15d5aa7ecbe5ae7330db1ac2a1a590c4380b1dc8d2257bbc69be5ecf23"
+    },
+    {
+      "path": "environment/project/data/public/masks/body_mask.npy",
+      "local_path": "inputs/environment/project/data/public/masks/body_mask.npy",
+      "bytes": 83072,
+      "sha256": "fb3f967bd57450f4713f736bef158bcde1d71382cfc3363b94e2efad444d0400"
+    },
+    {
+      "path": "environment/project/data/public/masks/lesion_mask.npy",
+      "local_path": "inputs/environment/project/data/public/masks/lesion_mask.npy",
+      "bytes": 83072,
+      "sha256": "6a24beb8ebe14bd3554f71cd163106478fc47b4d7a6c1311f2ecef724888076d"
+    },
+    {
+      "path": "environment/project/data/public/masks/lung_mask.npy",
+      "local_path": "inputs/environment/project/data/public/masks/lung_mask.npy",
+      "bytes": 83072,
+      "sha256": "e002f02616d6160eecb1c03f6b954265981b17908e93a0514ed5c65cd068e72e"
+    },
+    {
+      "path": "environment/project/experiments/run_dicom_suite.py",
+      "local_path": "inputs/environment/project/experiments/run_dicom_suite.py",
+      "bytes": 160,
+      "sha256": "72e5b05973c28333eefe2fa4f4cf9a5cfdb9ff5cd9aa0c90dd5fd8680832ba37"
+    },
+    {
+      "path": "environment/project/pyproject.toml",
+      "local_path": "inputs/environment/project/pyproject.toml",
+      "bytes": 375,
+      "sha256": "cd1815118c48a3c76a2218a3c0997c9fc6810489163be54a43f3cad9bc136a1b"
+    },
+    {
+      "path": "environment/project/src/dicom_audit/__init__.py",
+      "local_path": "inputs/environment/project/src/dicom_audit/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "environment/project/src/dicom_audit/audit.py",
+      "local_path": "inputs/environment/project/src/dicom_audit/audit.py",
+      "bytes": 199,
+      "sha256": "b810c08e9a2f1870da97b662043332961fe3012f088ce42af9f47a7379222cd2"
+    },
+    {
+      "path": "environment/project/src/dicom_audit/cli.py",
+      "local_path": "inputs/environment/project/src/dicom_audit/cli.py",
+      "bytes": 585,
+      "sha256": "5447ebdb3c97d59a79df45baffd5b08cd85edb0180125fd7d6bb0131a142dc70"
+    }
+  ],
+  "notes": [
+    "These are the source environment definition, workspace code, data, rules and task-tool files. Generated output directories and package-build metadata are excluded from the input inventory. Every published file was checked against the task package on the LHTB experiment server. The Dockerfile records where they are placed inside the task environment. Files generated by initialization or by a live task tool are defined by this code rather than supplied as static datasets."
+  ],
+  "schemas": []
+}

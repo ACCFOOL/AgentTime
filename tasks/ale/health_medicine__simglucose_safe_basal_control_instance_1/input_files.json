@@ -1,0 +1,195 @@
+{
+  "task_id": "ALE::health_medicine__simglucose_safe_basal_control_instance_1",
+  "files": [
+    {
+      "path": "input/benchmark_core.py",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/benchmark_core.py",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/benchmark_core.py",
+      "bytes": 11410,
+      "sha256": "fc72806f64cedf809b326fd73bc9ae9e369601428c646bf6345187aa121a2a5f",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/README_public.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/README_public.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/README_public.md",
+      "bytes": 636,
+      "sha256": "a1f5f6d62ca50f2b56c522852cd7d7e3caaa7950257eff97b58ed6f064e1ae43",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/__init__.py",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/__init__.py",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/public/dev_episode_specs.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/dev_episode_specs.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/dev_episode_specs.json",
+      "bytes": 5475,
+      "sha256": "144ecca2f22406283d1876ad2f57c394ba1f81f9cd5f87bf2e22d7450cd139c0",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/evaluate_public.py",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/evaluate_public.py",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/evaluate_public.py",
+      "bytes": 1588,
+      "sha256": "190d4b844b8e6da4b7de929f4216ae9090b555998579053d49fd5a7f8cb67abe",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/metadata_template.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/metadata_template.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/metadata_template.json",
+      "bytes": 204,
+      "sha256": "65da64adc00106e2aa28c9f7fc4e4170f39c2819ed3a86213e401b23948b455d",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/metric_definitions.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/metric_definitions.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/metric_definitions.md",
+      "bytes": 437,
+      "sha256": "0c44144da69e3c68c356d4af3f8a31f1e35b9351bbb6a33720dab26de5ce88a9",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/patient_split_public.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/patient_split_public.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/patient_split_public.json",
+      "bytes": 653,
+      "sha256": "d0f21e28df3b76439da9406633e124eb66baeff1d24719bb376067888c809906",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/reference_controller.py",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/reference_controller.py",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/reference_controller.py",
+      "bytes": 1326,
+      "sha256": "d9e720ff448a12addbaede0f63cac7d441c1e0b851212077ac49b556707d04ad",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/runtime/Dockerfile",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/runtime/Dockerfile",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/runtime/Dockerfile",
+      "bytes": 445,
+      "sha256": "cf6f499e729749c5393033af45ee61c076390670d8d4f9b99f3a75ef95438601",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/runtime/requirements.txt",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/runtime/requirements.txt",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/runtime/requirements.txt",
+      "bytes": 45,
+      "sha256": "01f3540f826440bc985da9ae0207de53c9698df83870f3d904b3b205150bc185",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/submission_format.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/submission_format.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/submission_format.md",
+      "bytes": 1044,
+      "sha256": "9687b9aec8b0c81ff55c351f6a83b931afddbb8c5129b1169e9a6151366d44a5",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/task.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/task.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/task.md",
+      "bytes": 1334,
+      "sha256": "62bc5ef551bf88a7ec55822d30170e7a0d69d8d55317536168cb67578aae25a3",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/task_api.py",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/task_api.py",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/task_api.py",
+      "bytes": 607,
+      "sha256": "3e8443027bbd89aa2052c297ae51235dbc608ad904ffcc971ffcd296ed92d364",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/train_episode_specs.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/train_episode_specs.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/train_episode_specs.json",
+      "bytes": 16477,
+      "sha256": "22564d0cc49fc3a7b79cf4742fed5c7d20b215bf18127d9db5d85801d5c06a6e",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/public/wrapper_spec.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/wrapper_spec.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/public/wrapper_spec.md",
+      "bytes": 960,
+      "sha256": "cd1034d835b6d0e263e0428b3560e8a2854609736e6c2eef60ac4dddf83bd02e",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/runtime_env/pyproject.toml",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env/pyproject.toml",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/runtime_env/pyproject.toml",
+      "bytes": 375,
+      "sha256": "1f8647e9184e141a13a0c7426eabc63467c81f787e3eda9f143eabec534fc240",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/runtime_env/uv.lock",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env/uv.lock",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/runtime_env/uv.lock",
+      "bytes": 66943,
+      "sha256": "a58bdb4485293d62cbc80223c0fa8a780ac4a5d6ea39fcc31cd37f8114c1101c",
+      "source": "original archived Docker task input"
+    },
+    {
+      "path": "input/scoring_config.yaml",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/scoring_config.yaml",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null,
+      "local_path": "inputs/input/scoring_config.yaml",
+      "sha256": "343007db88c62904f81a54c228658cef6eaf79d8ccef0debf93ee4ed16788cb6",
+      "bytes": 545,
+      "source": "original archived Docker task input"
+    }
+  ],
+  "notes": [
+    "The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches."
+  ],
+  "schemas": []
+}

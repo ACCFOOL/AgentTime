@@ -23,5 +23,21 @@
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
   "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "filesystem.tar.gz",
+      "bytes": 67021371,
+      "sha256": "3ea24a921b3737cd52a789080e7c80e6dc9916cf408d4b80750032d72f9dd5a2",
+      "publication_status": "not_uploaded_pending_approval"
+    },
+    {
+      "path": "apps_data.tar.gz",
+      "bytes": 10818496,
+      "sha256": "ade9934287200d632fa018a564a6828058c9172d77e9a253b867b6105c58e14d",
+      "publication_status": "not_uploaded_pending_approval"
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

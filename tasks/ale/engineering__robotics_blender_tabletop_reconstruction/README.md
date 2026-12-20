@@ -1,34 +1,14 @@
 # Robotic tabletop reconstruction
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#ale-environments) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`ALE::engineering__robotics_blender_tabletop_reconstruction` · Agents’ Last Exam (ALE)
+`ALE::engineering__robotics_blender_tabletop_reconstruction` · ALE
 
-Reconstruct a robotic-manipulation tabletop from spatial and visual references.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | export_spec.json, floor_plan.png, reference_render.png and mesh assets. |
-| Required output | scene.blend, verification_render.png, three individual OBJ exports and full_scene.obj. |
-| Execution environment | Windows QEMU VM |
-| Declared package resources | cpus=8; memory_mb=32768; storage_mb=131072; gpus=0 |
-
-## How This Task Is Constructed
-
-The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.
-
-The inspected run also records `override_memory_mb=6144`. These are configuration fields; they are not measurements of effective guest resources.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are a robotics-focused 3D scene artist using Blender.
 
@@ -57,7 +37,57 @@ Requirements:
 - Keep the coordinate system z-up and 1 Blender unit = 1 meter
 - Save the rendered image as `verification_render.png`
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.
+
+The manifest distinguishes historical expected hashes from external source versions. Use the recorded hash to verify a downloaded file before reproducing the archived setup.
+
+There are **13 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `input/export_spec.json` | [Open file](inputs/input/export_spec.json) | 249 |
+| `input/floor_plan.png` | [Open file](inputs/input/floor_plan.png) | 134707 |
+| `input/meshes/006_mustard_bottle/texture_map.png` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/006_mustard_bottle/texture_map.png) | — |
+| `input/meshes/006_mustard_bottle/textured.mtl` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/006_mustard_bottle/textured.mtl) | — |
+| `input/meshes/006_mustard_bottle/textured.obj` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/006_mustard_bottle/textured.obj) | — |
+| `input/meshes/010_potted_meat_can/texture_map.png` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/010_potted_meat_can/texture_map.png) | — |
+| `input/meshes/010_potted_meat_can/textured.mtl` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/010_potted_meat_can/textured.mtl) | — |
+| `input/meshes/010_potted_meat_can/textured.obj` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/010_potted_meat_can/textured.obj) | — |
+| `input/meshes/025_mug/texture_map.png` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/025_mug/texture_map.png) | — |
+| `input/meshes/025_mug/textured.mtl` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/025_mug/textured.mtl) | — |
+| `input/meshes/025_mug/textured.obj` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/025_mug/textured.obj) | — |
+| `input/meshes/table.obj` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/robotics_blender_tabletop_reconstruction/base/input/meshes/table.obj) | — |
+| `input/reference_render.png` | [Open file](inputs/input/reference_render.png) | 2291674 |
+
+### Input contents
+
+The following files are shown in full, without summarization. All remaining files are accessible through the complete inventory above.
+
+#### `input/export_spec.json`
+
+```json
+{
+  "coordinate_system": "z_up",
+  "scale": "1_blender_unit_equals_1_meter",
+  "export_format": "obj",
+  "individual_export_naming": "{object_name}.obj",
+  "full_scene_export_naming": "full_scene.obj",
+  "render_output": "verification_render.png"
+}
+```
+
+#### `input/floor_plan.png`
+
+![Original task input: floor_plan.png](inputs/input/floor_plan.png)
+
+#### `input/reference_render.png`
+
+![Original task input: reference_render.png](inputs/input/reference_render.png)
+
+## Execution Environment
+
+Windows QEMU VM. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

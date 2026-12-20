@@ -1,0 +1,227 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04735627</url>
+  </required_header>
+  <id_info>
+    <org_study_id>201535</org_study_id>
+    <nct_id>NCT04735627</nct_id>
+  </id_info>
+  <brief_title>Real-Time Levodopa Level Monitoring in Parkinson Disease</brief_title>
+  <official_title>Real-Time Levodopa Monitoring for Improved Management of Parkinson Disease</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>University of California, San Diego</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>University of California, San Diego</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>Yes</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      This project aims to develop a minimally invasive microneedle sensor to monitor levodopa&#xD;
+      levels in real time. We will test the accuracy, tolerability, and safety of this device in&#xD;
+      people with Parkinson disease.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      People with Parkinson disease (PD) lack the chemical dopamine, which is important for&#xD;
+      movement. Levodopa replaces dopamine and restores normal motor function in PD. Early in the&#xD;
+      disease stages, people with PD benefit significantly from levodopa. However, as PD&#xD;
+      progresses, the brain loses more dopamine-producing cells, which causes motor complications&#xD;
+      and unpredictable responses to levodopa. To maintain control of symptoms over time, levodopa&#xD;
+      doses must be increased and given at increasingly shorter intervals. The optimal levodopa&#xD;
+      regimen is different for each person and may vary from day-to-day, depending on a variety of&#xD;
+      internal and external factors including meal consumption, activity level, and other lifestyle&#xD;
+      variances. Currently, clinicians assess levodopa's benefit by the patient's testimony and by&#xD;
+      clinical exam. However, these methods may not adequately represent the severity or range of&#xD;
+      complications experienced by the PD patient. Thus, it can be difficult to determine the&#xD;
+      optimal levodopa treatment regimen, which can cause suboptimal disease management and side&#xD;
+      effects.&#xD;
+&#xD;
+      This project aims to develop a continuous, minimally invasive microneedle device placed on&#xD;
+      the skin (the &quot;Levodopameter&quot;) designed to continuously measure levodopa levels in real time,&#xD;
+      with the future goals of identifying an individualized treatment regimen for people with PD&#xD;
+      to improve disease management. We will compare levodopa levels measured by the Levodopameter&#xD;
+      to the impractical and expensive &quot;gold standard&quot; high-performance liquid chromatography&#xD;
+      (HPLC) analysis of plasma levodopa levels. We will first test the device after administering&#xD;
+      oral carbidopa/levodopa in 10 participants with PD. After that portion of the study is&#xD;
+      completed and safety confirmed, we will test the device in 10 participants with PD after&#xD;
+      administering carbidopa and intravenous levodopa. We will also evaluate the device's safety&#xD;
+      and tolerability.&#xD;
+&#xD;
+      The long-term goal of this device is to allow PD patients to take proactive measures to&#xD;
+      assess and maintain an optimal, personalized levodopa regimen, similar to diabetes care in&#xD;
+      which diabetic patients periodically self-monitor their glucose and adjust their insulin&#xD;
+      regimen accordingly.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Not yet recruiting</overall_status>
+  <start_date type="Anticipated">March 2021</start_date>
+  <completion_date type="Anticipated">April 2022</completion_date>
+  <primary_completion_date type="Anticipated">December 2021</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <intervention_model_description>Participants will receive either oral carbidopa and either oral or intravenous levodopa and the minimally invasive experimental device will measure levodopa levels in interstitial fluid, which will be compared to plasma levodopa levels measured using high-performance liquid chromotography.</intervention_model_description>
+    <primary_purpose>Diagnostic</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Levodopa Levels</measure>
+    <time_frame>through study completion, an average of 12 months</time_frame>
+    <description>Data analysis from this first-of-its-kind microneedle levodopa monitoring device is necessarily exploratory and descriptive. We will assess the Levodopameter's feasibility and accuracy by comparing its interstitial fluid levodopa measurements to plasma levodopa levels analyzed by high-performance liquid chromatography.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Patient Acceptability of Levodopameter</measure>
+    <time_frame>through study completion, an average of 12 months</time_frame>
+    <description>Participants will rate acceptability of the Levodopameter using a symmetric Likert-style questionnaire ranging from 1 (strongly disagree) to 5 (strongly agree) to rate the device's comfort, ease of wear, and other qualities. Averaged acceptability ratings of 4 and higher (agree or strongly agree) would indicate the participant's agreement on the device acceptability.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Device Safety</measure>
+    <time_frame>through study completion, an average of 12 months</time_frame>
+    <description>The investigators will monitor for and categorize the adverse events related to the device using the will be classified using the current version of the Common Terminology Criteria for Adverse Events.</description>
+  </secondary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Anticipated">20</enrollment>
+  <condition>Parkinson Disease</condition>
+  <arm_group>
+    <arm_group_label>Levodopameter</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>During the single study visit, participants will receive either: 1) two separate doses of oral levodopa in a dose equivalent to their home regimen with one dose of carbidopa in a 1:10 ratio and one dose of carbidopa in a 1:4 ratio (carbidopa:levodopa) ratio; or will receive 2) one dose of oral carbidopa 100mg followed by intravenous levodopa in 1.2mg/kg dose. levodopa The Levodopameter microneedle sensor device will serially measure interstitial fluid levodopa levels and blood will be simultaneously collected from an intravenous line for high-performance liquid chromotography analysis of plasma levodopa levels.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Levodopameter</intervention_name>
+    <description>The device is a microneedle sensor that can detect levodopa levels in the interstitial fluid.</description>
+    <arm_group_label>Levodopameter</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          1. Participants must meet the Movement Disorders Society (MDS) diagnostic criteria for&#xD;
+             clinically established Parkinson disease.&#xD;
+&#xD;
+          2. Able to provide signed informed consent (in English or Spanish)&#xD;
+&#xD;
+          3. Mild, moderate, or severe Parkinson disease, able to ambulate (Hoehn and Yahr stages&#xD;
+             I-IV)&#xD;
+&#xD;
+          4. Taking instant release oral carbidopa/levodopa therapy&#xD;
+&#xD;
+          5. Either not taking, or on stable doses of any of the following antiparkinsonian&#xD;
+             medications: dopamine agonists, monoamine oxidase B (MAO-B) inhibitors or&#xD;
+             catecholamine O-methyl transferase (COMT) inhibitors&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          1. Other neurological conditions including but not limited to stroke, dementia (including&#xD;
+             Parkinson disease dementia), or traumatic brain injury&#xD;
+&#xD;
+          2. Co-existent major psychiatric disease&#xD;
+&#xD;
+          3. Uncontrolled, active medical conditions (e.g., heart, kidney, or liver failure,&#xD;
+             diabetes, etc.)&#xD;
+&#xD;
+          4. Status post deep brain stimulation (DBS) device placement&#xD;
+&#xD;
+          5. Any other condition, that in the opinion of the investigators, would place the&#xD;
+             participant at risk.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>40 Years</minimum_age>
+    <maximum_age>85 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Irene Litvan, MD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>UCSD</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Christina Addington</last_name>
+    <phone>858-246-2537</phone>
+    <email>caddington@health.ucsd.edu</email>
+  </overall_contact>
+  <location>
+    <facility>
+      <name>University of California San DIego</name>
+      <address>
+        <city>San Diego</city>
+        <state>California</state>
+        <zip>92093</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <contact>
+      <last_name>Christina Addington</last_name>
+      <phone>858-246-2537</phone>
+      <email>caddington@health.ucsd.edu</email>
+    </contact>
+    <investigator>
+      <last_name>Irene Litvan, MD</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+    <investigator>
+      <last_name>Joseph Wang, PhD</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+    <investigator>
+      <last_name>Katherine Longardner, MD</last_name>
+      <role>Sub-Investigator</role>
+    </investigator>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <reference>
+    <citation>Goud KY, Moonla C, Mishra RK, Yu C, Narayan R, Litvan I, Wang J. Wearable Electrochemical Microneedle Sensor for Continuous Monitoring of Levodopa: Toward Parkinson Management. ACS Sens. 2019 Aug 23;4(8):2196-2204. doi: 10.1021/acssensors.9b01127. Epub 2019 Aug 12.</citation>
+    <PMID>31403773</PMID>
+  </reference>
+  <reference>
+    <citation>Brunetti B, Valdés-Ramírez G, Litvan I, Wang J. A disposable electrochemical biosensor for L-DOPA determination in undiluted human serum. Electrochemistry Communications 2014. p. 28-31.</citation>
+  </reference>
+  <reference>
+    <citation>Bandodkar AJ, Wang J. Non-invasive wearable electrochemical sensors: a review. Trends Biotechnol. 2014 Jul;32(7):363-71. doi: 10.1016/j.tibtech.2014.04.005. Epub 2014 May 19. Review.</citation>
+    <PMID>24853270</PMID>
+  </reference>
+  <reference>
+    <citation>Windmiller JR, Wang J. Wearable electrochemical sensors and biosensors: a review.: Electroanalysis; 2013. p. 29-46.</citation>
+  </reference>
+  <verification_date>February 2021</verification_date>
+  <study_first_submitted>September 19, 2020</study_first_submitted>
+  <study_first_submitted_qc>January 28, 2021</study_first_submitted_qc>
+  <study_first_posted type="Actual">February 3, 2021</study_first_posted>
+  <last_update_submitted>February 4, 2021</last_update_submitted>
+  <last_update_submitted_qc>February 4, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">February 9, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>University of California, San Diego</investigator_affiliation>
+    <investigator_full_name>Irene Litvan</investigator_full_name>
+    <investigator_title>Director of the UCSD Parkinson and Other Movement Disorders Center</investigator_title>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Parkinson Disease</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

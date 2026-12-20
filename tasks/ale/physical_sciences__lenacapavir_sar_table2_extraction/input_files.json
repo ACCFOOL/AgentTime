@@ -1,0 +1,15 @@
+{
+  "task_id": "ALE::physical_sciences__lenacapavir_sar_table2_extraction",
+  "files": [
+    {
+      "path": "input/source_paper.pdf",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/physical_sciences/lenacapavir_sar_table2_extraction/table2/input/source_paper.pdf",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    }
+  ],
+  "notes": [
+    "The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches."
+  ],
+  "schemas": []
+}

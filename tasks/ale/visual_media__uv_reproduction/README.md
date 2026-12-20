@@ -1,34 +1,14 @@
 # UV and textured-material reproduction
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#ale-environments) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`ALE::visual_media__uv_reproduction` · Agents’ Last Exam (ALE)
+`ALE::visual_media__uv_reproduction` · ALE
 
-Reproduce UV placement and the reference textured appearance.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | singing_raw.obj and reference renders; no input material sidecar. |
-| Required output | singing.obj, material.mtl and all referenced textures under submission/textures. |
-| Execution environment | Windows QEMU VM |
-| Declared package resources | cpus=8; memory_mb=32768; storage_mb=131072; gpus=0 |
-
-## How This Task Is Constructed
-
-The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.
-
-The inspected run also records `override_memory_mb=6144`. These are configuration fields; they are not measurements of effective guest resources.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are a 3D artist using Blender.
 
@@ -44,7 +24,24 @@ Required submission:
 - `E:\agenthle\visual_media\uv_reproduction\uv_reproduction_anime_singing_girl\output\submission\material.mtl`
 - textures referenced by your material under `E:\agenthle\visual_media\uv_reproduction\uv_reproduction_anime_singing_girl\output\submission\textures`
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.
+
+The manifest distinguishes historical expected hashes from external source versions. Use the recorded hash to verify a downloaded file before reproducing the archived setup.
+
+There are **5 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `input/manifest.json` | [Upstream copy (different version)](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/manifest.json) | — |
+| `input/reference_images/target_checker_preview.png` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/reference_images/target_checker_preview.png) | — |
+| `input/reference_images/target_material_preview.png` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/reference_images/target_material_preview.png) | — |
+| `input/reference_images/target_uv_layout.png` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/reference_images/target_uv_layout.png) | — |
+| `input/singing_raw.obj` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/singing_raw.obj) | — |
+
+## Execution Environment
+
+Windows QEMU VM. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

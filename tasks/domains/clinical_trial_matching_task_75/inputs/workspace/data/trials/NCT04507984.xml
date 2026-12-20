@@ -1,0 +1,256 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04507984</url>
+  </required_header>
+  <id_info>
+    <org_study_id>FHUniScreenPeds</org_study_id>
+    <nct_id>NCT04507984</nct_id>
+  </id_info>
+  <brief_title>Universal Familial Hypercholesterolemia Screening in Children</brief_title>
+  <official_title>Universal Screening for Familial Hypercholesterolemia in Children - a Practical Approach</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>University of Ljubljana, Faculty of Medicine</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>University Medical Centre Ljubljana</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>Kinderkrankenhaus auf der Bult</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>University of Ljubljana, Faculty of Medicine</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      30 million individuals globally with undiagnosed familial hypercholesterolemia (FH) are at a&#xD;
+      substantial cardiovascular disease (CVD) risk, which could be normalized by early diagnosis&#xD;
+      and treatment. Effective screening strategies are urgently needed, but the data on universal&#xD;
+      FH screening (uFHs) is scarce.&#xD;
+&#xD;
+      The investigators aim to assess the overall performance of the uFHs program in Slovenia and&#xD;
+      to compare the common elements to the pilot uFHs program in Lower Saxony (LS; Germany).&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      The study will include pediatric patients (or their siblings and parents in Slovenian cohort)&#xD;
+      undergoing the universal hypercholesterolemia screening; those with elevated cholesterol at&#xD;
+      universal cholesterol screening at primary care level are referred to the lipidology&#xD;
+      specialist at the UMC Ljubljana (Slovenia) or Kinderkrankenhaus auf der Bult (Lower Saxony,&#xD;
+      Germany). For those with elevated cholesterol levels, the familial hypercholesterolemia&#xD;
+      genetic diagnostics is done centrally in UMC Ljubljana.&#xD;
+&#xD;
+      Only those will be included from whom a signed informed consent by themselves or by their&#xD;
+      parents/guardians will be obtained prior to the genetic diagnosis of familial&#xD;
+      hypercholesterolemia.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Active, not recruiting</overall_status>
+  <start_date type="Actual">January 1, 2019</start_date>
+  <completion_date type="Anticipated">December 31, 2021</completion_date>
+  <primary_completion_date type="Anticipated">August 1, 2020</primary_completion_date>
+  <study_type>Observational [Patient Registry]</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <observational_model>Cohort</observational_model>
+    <time_perspective>Other</time_perspective>
+  </study_design_info>
+  <target_duration>3 Years</target_duration>
+  <primary_outcome>
+    <measure>Efficacy of universal familial hypercholesterolemia screening</measure>
+    <time_frame>36 months</time_frame>
+    <description>The investigators aim to assess the overall performance (number of cases per 1000/screened; rate of implementation) of the universal screening for familial hypercholesterolemia.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Genotype-phenotype correlations in children with familial hypercholesterolemia</measure>
+    <time_frame>36 months</time_frame>
+    <description>The investigators will assess the phenotypic characteristics in relation to genotypes; specificity and sensitivity of genetic analyses will be determined.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Prevalences of heterozygous and homozygous familial hypercholesterolemia</measure>
+    <time_frame>36 months</time_frame>
+    <description>Number of genetically confirmed cases are compared to the number of live-born children in same period.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Cost-effectiveness analysis of universal screening for familial hypercholesterolemia</measure>
+    <time_frame>36 months</time_frame>
+    <description>The costs per new genetically confirmed case are estimated considering the costs for all the three steps of the screening algorithm.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Comparison of universal and pilot familial hypercholesterolemia screening</measure>
+    <time_frame>36 months</time_frame>
+    <description>The investigators aim to compare the common elements of the pilot universal hypercholesterolemia program in Lower Saxony (LS; Germany) to the Slovenian national universal familial hypercholesterolemia screening.</description>
+  </secondary_outcome>
+  <number_of_groups>4</number_of_groups>
+  <enrollment type="Actual">17000</enrollment>
+  <condition>Familial Hypercholesterolemia</condition>
+  <condition>Polygenic Hypercholesterolaemia</condition>
+  <arm_group>
+    <arm_group_label>Children with hypercholesterolemia (Slovenia)</arm_group_label>
+    <description>Children (aged 5 years) with total cholesterol measurement at primary care pediatricians at the programed visit prior to school entry.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Children with hypercholesterolemia (Lower Saxony, Germany)</arm_group_label>
+    <description>Children (aged 2-6 years) with LDL-cholesterol measurement during the compulsory routine check-ups and at any voluntary visits to the primary care pediatricians.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Children referred for FH genetic analysis (Slovenia and LS)</arm_group_label>
+    <description>Children referred for familial hypercholesterolemia genetic analysis to the tertiary center, according to the screening algorithm.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Parents and siblings of children with confirmed FH (Slovenia)</arm_group_label>
+    <description>Parents or siblings of index cases with completed familial hypercholesterolemia genetic analysis, according to the screening algorithm.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Diagnostic Test</intervention_type>
+    <intervention_name>Genetic analysis</intervention_name>
+    <description>After obtaining written consent from patients, DNA is isolated, and genetic analysis of the know familial hypercholesterolemia disease-causing genes (LDLR, APOB, PCSK9) is performed.</description>
+    <arm_group_label>Children referred for FH genetic analysis (Slovenia and LS)</arm_group_label>
+    <arm_group_label>Parents and siblings of children with confirmed FH (Slovenia)</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Diagnostic Test</intervention_type>
+    <intervention_name>Lipid levels measurement</intervention_name>
+    <description>Measurements of lipid levels (total cholesterol, LDL-cholesterol, HDL-cholesterol, TG) using standard methods.</description>
+    <arm_group_label>Children referred for FH genetic analysis (Slovenia and LS)</arm_group_label>
+    <arm_group_label>Children with hypercholesterolemia (Lower Saxony, Germany)</arm_group_label>
+    <arm_group_label>Children with hypercholesterolemia (Slovenia)</arm_group_label>
+    <arm_group_label>Parents and siblings of children with confirmed FH (Slovenia)</arm_group_label>
+  </intervention>
+  <eligibility>
+    <study_pop>
+      <textblock>
+        Slovenian cohort: A three-step approach of universal hypercholesterolemia screening is&#xD;
+        implemented: (1) total cholesterol (TC) measurement in all children at their primary care&#xD;
+        pediatricians at the programed visit prior to school entry; (2) if above the cut-off,&#xD;
+        re-testing and/or referral to the lipid clinic, where fasting LDL-cholesterol (LDL-C)&#xD;
+        measurement is performed; if again above the cut-off, it is followed by FH genetic testing;&#xD;
+        (3) if FH confirmed, screening of parent with higher TC/LDL-C level.&#xD;
+&#xD;
+        Lower Saxony cohort: (1) LDL-C measurement was offered to all children between 2-6 years&#xD;
+        during the compulsory routine check-ups and at any voluntary visits to the pediatrician's&#xD;
+        office; (2) if twice above the cut-off, referral to the lipid clinic, followed by FH&#xD;
+        genetic testing.&#xD;
+      </textblock>
+    </study_pop>
+    <sampling_method>Non-Probability Sample</sampling_method>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Elevated total cholesterol (cohort 1) or LDL-cholesterol (cohort 2) at universal&#xD;
+             screening program in children.&#xD;
+&#xD;
+          -  Completed FH genetic analysis (cohort 3).&#xD;
+&#xD;
+          -  Parent or sibling of child with confirmed familial hypercholesterolemia (cohort 4).&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Children with hypercholesterolemia not referred through the screening program.&#xD;
+&#xD;
+          -  FH genetic analysis not completed.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>N/A</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Urh Groselj, MD, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>University of Ljubljana, Faculty of Medicine</affiliation>
+  </overall_official>
+  <overall_official>
+    <last_name>Olga Kordonouri, MD, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Kinderkrankenhaus auf der Bult</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Children's Hospital AUF DER BULT</name>
+      <address>
+        <city>Hannover</city>
+        <zip>30173</zip>
+        <country>Germany</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>UMC - University Children's Hospital Ljubljana</name>
+      <address>
+        <city>Ljubljana</city>
+        <zip>1000</zip>
+        <country>Slovenia</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>Germany</country>
+    <country>Slovenia</country>
+  </location_countries>
+  <reference>
+    <citation>Nordestgaard BG, Chapman MJ, Humphries SE, Ginsberg HN, Masana L, Descamps OS, Wiklund O, Hegele RA, Raal FJ, Defesche JC, Wiegman A, Santos RD, Watts GF, Parhofer KG, Hovingh GK, Kovanen PT, Boileau C, Averna M, Borén J, Bruckert E, Catapano AL, Kuivenhoven JA, Pajukanta P, Ray K, Stalenhoef AF, Stroes E, Taskinen MR, Tybjærg-Hansen A; European Atherosclerosis Society Consensus Panel. Familial hypercholesterolaemia is underdiagnosed and undertreated in the general population: guidance for clinicians to prevent coronary heart disease: consensus statement of the European Atherosclerosis Society. Eur Heart J. 2013 Dec;34(45):3478-90a. doi: 10.1093/eurheartj/eht273. Epub 2013 Aug 15.</citation>
+    <PMID>23956253</PMID>
+  </reference>
+  <reference>
+    <citation>Wiegman A, Gidding SS, Watts GF, Chapman MJ, Ginsberg HN, Cuchel M, Ose L, Averna M, Boileau C, Borén J, Bruckert E, Catapano AL, Defesche JC, Descamps OS, Hegele RA, Hovingh GK, Humphries SE, Kovanen PT, Kuivenhoven JA, Masana L, Nordestgaard BG, Pajukanta P, Parhofer KG, Raal FJ, Ray KK, Santos RD, Stalenhoef AF, Steinhagen-Thiessen E, Stroes ES, Taskinen MR, Tybjærg-Hansen A, Wiklund O; European Atherosclerosis Society Consensus Panel. Familial hypercholesterolaemia in children and adolescents: gaining decades of life by optimizing detection and treatment. Eur Heart J. 2015 Sep 21;36(36):2425-37. doi: 10.1093/eurheartj/ehv157. Epub 2015 May 25. Review.</citation>
+    <PMID>26009596</PMID>
+  </reference>
+  <reference>
+    <citation>Representatives of the Global Familial Hypercholesterolemia Community, Wilemon KA, Patel J, Aguilar-Salinas C, Ahmed CD, Alkhnifsawi M, Almahmeed W, Alonso R, Al-Rasadi K, Badimon L, Bernal LM, Bogsrud MP, Braun LT, Brunham L, Catapano AL, Cillíková K, Corral P, Cuevas R, Defesche JC, Descamps OS, de Ferranti S, Eiselé JL, Elikir G, Folco E, Freiberger T, Fuggetta F, Gaspar IM, Gesztes ÁG, Grošelj U, Hamilton-Craig I, Hanauer-Mader G, Harada-Shiba M, Hastings G, Hovingh GK, Izar MC, Jamison A, Karlsson GN, Kayikçioglu M, Koob S, Koseki M, Lane S, Lima-Martinez MM, López G, Martinez TL, Marais D, Marion L, Mata P, Maurina I, Maxwell D, Mehta R, Mensah GA, Miserez AR, Neely D, Nicholls SJ, Nohara A, Nordestgaard BG, Ose L, Pallidis A, Pang J, Payne J, Peterson AL, Popescu MP, Puri R, Ray KK, Reda A, Sampietro T, Santos RD, Schalkers I, Schreier L, Shapiro MD, Sijbrands E, Soffer D, Stefanutti C, Stoll M, Sy RG, Tamayo ML, Tilney MK, Tokgözoglu L, Tomlinson B, Vallejo-Vaz AJ, Vazquez-Cárdenas A, de Luca PV, Wald DS, Watts GF, Wenger NK, Wolf M, Wood D, Zegerius A, Gaziano TA, Gidding SS. Reducing the Clinical and Public Health Burden of Familial Hypercholesterolemia: A Global Call to Action. JAMA Cardiol. 2020 Feb 1;5(2):217-229. doi: 10.1001/jamacardio.2019.5173. Erratum in: JAMA Cardiol. 2020 May 1;5(5):613.</citation>
+    <PMID>31895433</PMID>
+  </reference>
+  <reference>
+    <citation>Klančar G, Grošelj U, Kovač J, Bratanič N, Bratina N, Trebušak Podkrajšek K, Battelino T. Universal Screening for Familial Hypercholesterolemia in Children. J Am Coll Cardiol. 2015 Sep 15;66(11):1250-1257. doi: 10.1016/j.jacc.2015.07.017.</citation>
+    <PMID>26361156</PMID>
+  </reference>
+  <reference>
+    <citation>Groselj U, Kovac J, Sustar U, Mlinaric M, Fras Z, Podkrajsek KT, Battelino T. Universal screening for familial hypercholesterolemia in children: The Slovenian model and literature review. Atherosclerosis. 2018 Oct;277:383-391. doi: 10.1016/j.atherosclerosis.2018.06.858. Review.</citation>
+    <PMID>30270075</PMID>
+  </reference>
+  <reference>
+    <citation>Kordonouri O, Lange K, Boettcher I, Christoph J, Marquardt E, Tombois C, Galuschka L, Stiller D, Mueller I, Roloff F, Aschemeier B, Danne T. New approach for detection of LDL-hypercholesterolemia in the pediatric population: The Fr1dolin-Trial in Lower Saxony, Germany. Atherosclerosis. 2019 Jan;280:85-91. doi: 10.1016/j.atherosclerosis.2018.11.011. Epub 2018 Nov 17.</citation>
+    <PMID>30496984</PMID>
+  </reference>
+  <verification_date>July 2020</verification_date>
+  <study_first_submitted>July 28, 2020</study_first_submitted>
+  <study_first_submitted_qc>August 7, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 11, 2020</study_first_posted>
+  <last_update_submitted>August 7, 2020</last_update_submitted>
+  <last_update_submitted_qc>August 7, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">August 11, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>familial hypercholesterolemia</keyword>
+  <keyword>FH</keyword>
+  <keyword>screening</keyword>
+  <keyword>universal</keyword>
+  <keyword>cascade</keyword>
+  <keyword>pediatric</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Hyperlipoproteinemia Type II</mesh_term>
+    <mesh_term>Hypercholesterolemia</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

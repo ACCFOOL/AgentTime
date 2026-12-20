@@ -52,11 +52,13 @@ The public task pages are documentation exports, not complete runnable copies of
 
 ```text
 tasks/<collection>/<task-id>/
-├── README.md                  # Human-readable overview and full requirements
-├── instruction.md             # Archived instruction text
-├── task_input.json            # TASK.task_description, input/output overview and provenance
+├── README.md                  # Complete original instruction, input files and contents
+├── instruction.md             # Archived instruction text, unchanged
+├── task_input.json            # TASK.task_description, input inventory and provenance
+├── input_files.json           # File access, sizes and available SHA-256 hashes
+├── inputs/                    # Original published input/workspace files
 ├── environment.json           # Recorded configuration and its source
-└── environment/Dockerfile     # LHTB recipe; its full build context is not included
+└── environment/Dockerfile     # LHTB recipe; source context is under inputs/environment/
 ```
 
 ## Construction by Task Source
@@ -92,6 +94,6 @@ Some original task descriptions also state their own expected execution duration
 
 ## Included and External Components
 
-Included here are all 82 complete task instructions, concise input/output specifications, environment configuration extracts, and 40 LHTB Dockerfile recipes. The input descriptions preserve file formats, schema information and task-local paths where supplied by the original instructions. They do not assert that every referenced file is present in the GitHub repository.
+All 82 complete task instructions are displayed directly. LHTB initial environment files, clinical-trial inputs, EHR inputs and selected ALE/scientific files are supplied in the task directories. Per-task inventories link large scientific data, pathology slides and ALE assets to specific source files. APEX initial world archive inventories are supplied; the raw archives are prepared but await public-upload approval. The six research tasks supply a question and research tools rather than a fixed local dataset.
 
-Scientific datasets, patient/trial documents, legal project files, image/mesh assets, complete Docker build contexts, prepared VM images and hidden verifier fixtures remain external. These are needed to execute the corresponding tasks. The [execution guide](running.md) describes how the task packages connect to the released runner and adapters. Source-specific distribution terms remain applicable to task material.
+No hidden graders, reference answers, full experiment logs or outcome tables are included. The task pages document access and provenance separately from whether a complete executable environment has been provisioned.

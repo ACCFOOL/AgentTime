@@ -1,0 +1,492 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT01858961</url>
+  </required_header>
+  <id_info>
+    <org_study_id>1241.37</org_study_id>
+    <secondary_id>2012-004544-30</secondary_id>
+    <nct_id>NCT01858961</nct_id>
+  </id_info>
+  <brief_title>Open Label Trial to Compare BI 207127 to Telaprevir in HCV Patients</brief_title>
+  <official_title>A Phase III, Randomised, Open Label, Active-controlled Study of an Interferon-free Regimen of BI 207127 in Combination With Faldaprevir and Ribavirin Compared to Telaprevir in Combination With Pegylated interferon-a and Ribavirin in Treatment-naive Patients With Chronic Genotype 1b Hepatitis C Virus Infection</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Boehringer Ingelheim</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>Boehringer Ingelheim</source>
+  <brief_summary>
+    <textblock>
+      The aim of this trial is to evaluate efficacy and safety of treatment with 600 mg of BID BI&#xD;
+      207127 in combination with 120 mg QD Faldaprevir and RBV compared to a Telaprevir-based&#xD;
+      regimen along with PegIFN and RBV in chronically infected HCV GT1 treatment naïve patients,&#xD;
+      including patients with compensated cirrhosis.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Withdrawn</overall_status>
+  <start_date>May 2013</start_date>
+  <completion_date type="Anticipated">July 2016</completion_date>
+  <primary_completion_date type="Anticipated">July 2016</primary_completion_date>
+  <phase>Phase 3</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Sustained Virologic Response at Week 12 after end of treatment (SVR12)</measure>
+    <time_frame>at week 12 post treatment</time_frame>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>SVR4: Plasma HCV RNA level &lt;25 IU/mL1 at 4 weeks after end of treatment</measure>
+    <time_frame>at week 4 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>SVR24: Plasma HCV RNA level &lt;25 IU/mL1 at 24 weeks after end of treatment</measure>
+    <time_frame>at week 4 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Virological Response at Week 4 -Plasma HCV RNA level undetectable at Week 4 -Plasma HCV RNA level &lt;25 IU/mL at Week 4</measure>
+    <time_frame>at week 4 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Plasma HCV level undetectable at Week 12</measure>
+    <time_frame>at week 12</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Time to achieving HCV RNA undetectable</measure>
+    <time_frame>up to week 48</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Virological breakthrough</measure>
+    <time_frame>up to week 48</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>ETR: Plasma HCV RNA level undetected at the end of treatment</measure>
+    <time_frame>week 24 or 48</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Lack of on-treatment viral response</measure>
+    <time_frame>up to week 48</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Relapse</measure>
+    <time_frame>up to 48 weeks post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Adverse events</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Adverse events leading to discontinuation</measure>
+    <time_frame>up to week 48</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Serious Adverse Events</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Laboratory test abnormalities by DAIDS grades</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Rate of red blood cell transfusion</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Time to discontinuation of trial medication</measure>
+    <time_frame>up to week 48</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Liver disease progression, fibroscan and FibroSURE</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Rate of ESA use</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Change in laboratory test values over time</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Patients requiring hospitalisation due to AEs related to study drugs</measure>
+    <time_frame>up to week 48 post treatment</time_frame>
+  </secondary_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Actual">0</enrollment>
+  <condition>Hepatitis C, Chronic</condition>
+  <arm_group>
+    <arm_group_label>Group 1</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>BI 201335 in combination with BI 207127 and ribavirin for 24 weeks</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Group 2</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Telaprevir in combination with PegIFN and ribavirin for 24 weeks or 48 weeks</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>BI 201335</intervention_name>
+    <description>Once a day</description>
+    <arm_group_label>Group 1</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>ribavirin</intervention_name>
+    <description>Twice a day</description>
+    <arm_group_label>Group 1</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>BI 207127</intervention_name>
+    <description>Twice a day</description>
+    <arm_group_label>Group 1</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Telaprevir</intervention_name>
+    <description>Three times a day</description>
+    <arm_group_label>Group 2</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>ribavirin</intervention_name>
+    <description>Twice a day</description>
+    <arm_group_label>Group 2</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Pegylated Interferon</intervention_name>
+    <description>Once a week</description>
+    <arm_group_label>Group 2</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion criteria:&#xD;
+&#xD;
+          1. Chronic HCV, diagnosed by HCV RNA = 1,000 IU/mL at screening in addition to at least&#xD;
+             one of the following:&#xD;
+&#xD;
+               1. positive anti-HCV antibodies or detected HCV RNA at least 6 months prior to&#xD;
+                  screening, OR&#xD;
+&#xD;
+               2. liver biopsy indicating chronic HCV infection, OR&#xD;
+&#xD;
+               3. history of elevated ALT levels at least 6 months prior to screening.&#xD;
+&#xD;
+          2. HCV infection of sub-GT1b confirmed by genotypic testing at screening.&#xD;
+&#xD;
+          3. Treatment naïve defined as:&#xD;
+&#xD;
+               1. no prior treatment with any interferon, pegylated interferon, and /or ribavirin&#xD;
+                  and&#xD;
+&#xD;
+               2. no prior treatment with at least one dose of any other licensed or&#xD;
+                  investigational antiviral agent for acute or chronic hepatitis C infection.&#xD;
+&#xD;
+          4. Availability of a liver biopsy within three years or fibroscan within 6 months prior&#xD;
+             to randomisation.&#xD;
+&#xD;
+             Note: patients who do not have a liver biopsy (nor fibroscan) due to contraindication&#xD;
+             of the procedure should not be excluded for this reason. The decision on the inclusion&#xD;
+             of these patients should be discussed with the CML. Patients with a liver biopsy&#xD;
+             performed 3 or more years (or fibroscan performed 6 months or more) prior to&#xD;
+             randomisation, demonstrating cirrhosis do not need to repeat a liver biopsy or&#xD;
+             fibroscan.&#xD;
+&#xD;
+          5. Age 18 - 70 years (inclusive).&#xD;
+&#xD;
+          6. Female patients&#xD;
+&#xD;
+               1. with documented hysterectomy, or&#xD;
+&#xD;
+               2. who have had both ovaries removed, or&#xD;
+&#xD;
+               3. with documented tubal ligation, or&#xD;
+&#xD;
+               4. who are post-menopausal with last menstrual period at least 12 months prior to&#xD;
+                  screening, or&#xD;
+&#xD;
+               5. of childbearing potential with a negative serum pregnancy test at screening and&#xD;
+                  on Day 1 (Visit 2), who agree to use two non-hormonal methods of birth control&#xD;
+                  from the date of screening until 7 months after the last dose of ribavirin. They&#xD;
+                  must not breast-feed at any time from the date of screening until 7 months after&#xD;
+                  the last dose of ribavirin.&#xD;
+&#xD;
+             Accepted methods of contraception for females in this trial are diaphragm with&#xD;
+             spermicide substances, intrauterine devices, cervical caps and condoms.&#xD;
+&#xD;
+             Note: Systemic hormonal contraceptives may not be as effective in women taking BI&#xD;
+             207127/FDV combination therapy and are not accepted methods of contraception in the&#xD;
+             study.&#xD;
+&#xD;
+             OR:&#xD;
+&#xD;
+             Male patients&#xD;
+&#xD;
+               1. who are documented to be sterile, or&#xD;
+&#xD;
+               2. who consistently and correctly use a condom while their female partners (if of&#xD;
+                  child-bearing potential) agree to use one of the appropriate medically accepted&#xD;
+                  methods of birth control from the date of screening until 7 months after the last&#xD;
+                  dose of ribavirin, and&#xD;
+&#xD;
+               3. without pregnant female partners. It is in the responsibility of the male patient&#xD;
+                  to ensure that his partner (or partners) is not pregnant prior to enrolment into&#xD;
+                  the study or becomes pregnant during the treatment and follow-up phase. Female&#xD;
+                  partners of childbearing potential must perform monthly pregnancy tests from the&#xD;
+                  date of screening until 7 months after the last dose of ribavirin (tests will be&#xD;
+                  provided by the Sponsor).&#xD;
+&#xD;
+          7. Signed informed consent form prior to trial participation.&#xD;
+&#xD;
+        Exclusion criteria:&#xD;
+&#xD;
+          1. HCV infection of mixed genotype (1/2, 1/3, and 1/4), HCV sub-GT1a or GT1 undefined,&#xD;
+             diagnosed at screening by genotypic testing.&#xD;
+&#xD;
+          2. Liver disease due to causes other than chronic HCV infection which may include but is&#xD;
+             not limited to hemochromatosis, Wilson's disease, or autoimmune liver disease.&#xD;
+&#xD;
+          3. HIV infection.&#xD;
+&#xD;
+          4. Hepatitis B virus (HBV) infection based on presence of Hepatitis B surface antigen.&#xD;
+&#xD;
+          5. Evidence of decompensated liver disease or history of decompensated liver disease,&#xD;
+             defined as history of ascites, hepatic encephalopathy, bleeding esophageal varices or&#xD;
+             any other evidence of previous decompensation and/or any laboratory results&#xD;
+             (International Normalised Ratio, albumin, bilirubin) indicating a Child-Pugh-Turcotte&#xD;
+             score &gt; 6 points (i.e. CPT-B or -C)&#xD;
+&#xD;
+          6. Confirmed or suspected active malignancy or history of malignancy within the last 5&#xD;
+             years (with the exception of appropriately treated basal cell carcinoma of the skin or&#xD;
+             in situ carcinoma of the uterine cervix).&#xD;
+&#xD;
+          7. Patients with ongoing or historical photosensitivity or recurrent rash.&#xD;
+&#xD;
+          8. History of illicit drug use (other than cannabis) or chronic alcohol abuse within 12&#xD;
+             months prior to randomization, in the opinion of the Investigator.&#xD;
+&#xD;
+          9. Body mass index &lt;18 or &gt;35 kg/m2.&#xD;
+&#xD;
+         10. Usage of any investigational drugs within 28 days prior to randomisation, or the&#xD;
+             planned usage of an investigational drug during the course of the current study.&#xD;
+&#xD;
+         11. Known hypersensitivity to any ingredient of the study drugs.&#xD;
+&#xD;
+         12. A condition that is insufficiently diagnosed, treated or clinically unstable which in&#xD;
+             the opinion of Investigator may put the patient at risk because of participation in&#xD;
+             this study, influence the results of this study, or limit the patient's ability to&#xD;
+             participate in this study.&#xD;
+&#xD;
+         13. Alpha fetoprotein value &gt;100ng/mL at screening; if &gt; 20ng/mL and = 100ng/mL, patients&#xD;
+             can be included if there is no evidence of liver cancer in an appropriate imaging&#xD;
+             study within 6 months prior to randomisation.&#xD;
+&#xD;
+         14. A history of severe pre-existing cardiac disease, including unstable or uncontrolled&#xD;
+             cardiac disease (e.g. congestive heart failure, myocardial infarction, unstable angina&#xD;
+             and arrhythmic disorders) current or within the previous 12 months before&#xD;
+             randomisation. Clinically significant Electrocardiogram (ECG) abnormalities. A history&#xD;
+             of congenital QT prolongation, or a family history of congenital QT prolongation or&#xD;
+             sudden death.&#xD;
+&#xD;
+         15. Received silymarin (milk thistle) or glycyrrhizin or Sho-saiko-to (SST) within 28 days&#xD;
+             prior to randomisation or any medication listed in a restricted medication list&#xD;
+             provided in ISF within 28 days prior to randomisation, with the exception of&#xD;
+             parenteral analgesics used during liver biopsy procedure.&#xD;
+&#xD;
+         16. Pre-existing psychiatric conditions that could interfere with the subject's&#xD;
+             participation in and completion of the study including but not limited to severe&#xD;
+             depression or hospitalization for depression, suicidal ideation and attempted suicide,&#xD;
+             schizophrenia, bipolar illness, severe anxiety or personality disorder, history of&#xD;
+             craniocerebral trauma or active seizure disorders requiring medication, a period of&#xD;
+             disability or impairment due to a psychiatric disease current or within the previous 3&#xD;
+             years before randomisation.&#xD;
+&#xD;
+         17. Abnormal thyroid function that cannot be controlled effectively by medication.&#xD;
+&#xD;
+         18. Active autoimmune-mediated disease (e.g., Crohn's disease, ulcerative colitis,&#xD;
+             idiopathic thrombocytopenic purpura, systemic lupus erythematosus, autoimmune&#xD;
+             hemolytic anemia, scleroderma, severe psoriasis).&#xD;
+&#xD;
+         19. Requirement for chronic systemic corticosteroids (inhaled or nasally administered or&#xD;
+             pulmonary steroids will be allowed).&#xD;
+&#xD;
+         20. History or other evidence of severe retinopathy or clinically significant&#xD;
+             ophthalmological disorder due to diabetes mellitus or hypertension (but not limited to&#xD;
+             these conditions).&#xD;
+&#xD;
+        Plus other exclusion criteria relating to Peg interferon, ribavirin and Telaprevir.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>70 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Boehringer Ingelheim</last_name>
+    <role>Study Chair</role>
+    <affiliation>Boehringer Ingelheim</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>1241.37.61002 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Westmead</city>
+        <state>New South Wales</state>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.61001 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Adelaide</city>
+        <state>South Australia</state>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.61003 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Fitzroy</city>
+        <state>Victoria</state>
+        <country>Australia</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.34010 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Alzira</city>
+        <country>Spain</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.34005 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Barcelona</city>
+        <country>Spain</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.34002 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>L'Hospitalet Llobregat (BCN)</city>
+        <country>Spain</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.34001 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Madrid</city>
+        <country>Spain</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.34003 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Madrid</city>
+        <country>Spain</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.34004 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Madrid</city>
+        <country>Spain</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.34006 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Valencia</city>
+        <country>Spain</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.46002 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Lund</city>
+        <country>Sweden</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>1241.37.46001 Boehringer Ingelheim Investigational Site</name>
+      <address>
+        <city>Stockholm</city>
+        <country>Sweden</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>Australia</country>
+    <country>Spain</country>
+    <country>Sweden</country>
+  </location_countries>
+  <removed_countries>
+    <country>Belgium</country>
+    <country>Denmark</country>
+    <country>France</country>
+    <country>Germany</country>
+    <country>Italy</country>
+    <country>Norway</country>
+    <country>Turkey</country>
+    <country>United Kingdom</country>
+  </removed_countries>
+  <verification_date>January 2014</verification_date>
+  <study_first_submitted>May 17, 2013</study_first_submitted>
+  <study_first_submitted_qc>May 20, 2013</study_first_submitted_qc>
+  <study_first_posted type="Estimate">May 21, 2013</study_first_posted>
+  <last_update_submitted>January 22, 2014</last_update_submitted>
+  <last_update_submitted_qc>January 22, 2014</last_update_submitted_qc>
+  <last_update_posted type="Estimate">January 23, 2014</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Hepatitis C</mesh_term>
+    <mesh_term>Hepatitis C, Chronic</mesh_term>
+    <mesh_term>Hepatitis</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Interferons</mesh_term>
+    <mesh_term>Ribavirin</mesh_term>
+  </intervention_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

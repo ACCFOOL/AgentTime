@@ -1,0 +1,313 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04594148</url>
+  </required_header>
+  <id_info>
+    <org_study_id>S62917</org_study_id>
+    <nct_id>NCT04594148</nct_id>
+  </id_info>
+  <brief_title>The Effect of Training on Brain Activity During Postural Tasks in Older Adults</brief_title>
+  <official_title>Triggering Motor Memory Consolidation in Healthy Aging: the Effects of Complex Practice on Brain Activity During Learning of Postural Tasks</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>KU Leuven</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>KU Leuven</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Older people show deficits in dynamic weight-shifting, as the investigators found that more&#xD;
+      time is needed to perform weight-shifts and the movements became less fluent and accurate in&#xD;
+      older versus younger adults. Deficits with weight-shifting in the mediolateral (left-right)&#xD;
+      direction have been linked to balance and falls in ageing. Balance control can be improved&#xD;
+      with training. Virtual reality (VR) based training programs for improving balance are gaining&#xD;
+      ground, as it can provide both fun and challenging balance tasks, enhancing motivation. The&#xD;
+      investigators demonstrated earlier that older adults show an overloaded neural activation&#xD;
+      pattern compared to young adults when performing the same VR-based mediolateral&#xD;
+      weight-shifting task (wasp game). What is yet unclear, is whether improved balance capacity&#xD;
+      can be gained with training and whether such an intervention impacts the underlying neural&#xD;
+      mechanisms. Using a combination of behavioral assessments and functional Near-Infrared&#xD;
+      Spectrocopy (fNIRS), the primary aim of this study is to investigate the effects of a&#xD;
+      VR-based weight-shift training and its underlying neural imprint in older adults. Next to the&#xD;
+      wasp game, a mediolateral tracking task will be used to standardize weight-shifting speed to&#xD;
+      allow a comparison of fNIRS data during stable weight-shifting performance. Furthermore, as a&#xD;
+      previous study done by the investigators also showed that adding an extra cognitive task in a&#xD;
+      so-called dual-task (DT) negatively affects weight-shifting performance, a secondary aim will&#xD;
+      be to test whether weight-shift training will enhance performance during such DT conditions.&#xD;
+      The results of this study may contribute to the future design of technology-based&#xD;
+      rehabilitation programs.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      For this study, 40 healthy older adults will be included. A previous fNIRS study done by the&#xD;
+      investigators (unpublished) revealed that our primary outcome, weight-shifting speed,&#xD;
+      improved from 0,0668 ± 0,0255 m/s to 0,0916 ± 0,0350 m/s. Based on Caljouw et al. (2016), the&#xD;
+      investigators expect a training effect size of 20%, resulting in a weight-shifting speed of&#xD;
+      0.1094 ± 0,0418 m/s. Applying a power of 80% and alpha of 0.05 for a repeated measures ANOVA&#xD;
+      with a within-between interaction design (within: pre vs post; between: training vs control)&#xD;
+      the investigators calculated a total sample size of 40 participants (20 per group).&#xD;
+      Considering possible data exclusion due to fNIRS measurements, the collected fNIRS data will&#xD;
+      be monitored during recruitment, and more participants will be recruited if necessary.&#xD;
+&#xD;
+      Prior to training on day 1, participants will be screened for inclusion based on the Montreal&#xD;
+      Cognitive Assessment (MoCA). Other cognitive assessments include the Flanker (inhibition),&#xD;
+      Set-Shifting (shifting attention), and Benton Judgement of Line Orientation (visuospatial&#xD;
+      ability) test, which will be administered on day 2. The Falls Efficacy Scale International&#xD;
+      (FES-I), a sarcopenia questionnaire (SARC-F), and the Pittsburgh Sleep Quality Index (PSQI)&#xD;
+      will also be administered on day 2 to assess fear of falling, sarcopenia, and the quality of&#xD;
+      sleep of the night between day 1 and day 2 of the experiment, respectively.&#xD;
+&#xD;
+      For both weight-shifting assessment and training, the VR-based Wasp Game will be used. Before&#xD;
+      starting the Wasp Game, functional limits of stability (fLOS) will be assessed by asking the&#xD;
+      participant to move the Centre of Mass (CoM) as far as possible over its base of support in&#xD;
+      eight different directions by pushing a virtual bar away from the center position. Maximum&#xD;
+      CoM shifts will be calculated and used for personalized scaling of the Wasp Game. The Wasp&#xD;
+      Game was developed and piloted to meet the requirements for balance training for older people&#xD;
+      and can capture weight-shifting speed and accuracy as learning outcomes. In the Wasp Game,&#xD;
+      the player is in the middle of an area infested by wasps. By moving the CoM towards a&#xD;
+      pre-defined 80% of the fLOS, a water stream will come on to hit the wasp. The Wasp Game&#xD;
+      single-task (WASP-ST) involves hitting wasps in the mediolateral (ML) direction only. During&#xD;
+      the Wasp Game dual-task (WASP-DT), a serial subtraction task is added as the secondary task,&#xD;
+      whereby the red ball (representing the CoM) will change color from red to white and white to&#xD;
+      red within a random interval between 2-5 seconds. A starting number will appear on the screen&#xD;
+      for 1.5 seconds at the beginning of each trial. Every time the ball changes its color,&#xD;
+      subtractions have to be made in threes. Subjects will indicate the correct number afterward,&#xD;
+      so as not to disturb the fNIRS recording.&#xD;
+&#xD;
+      During training on day 1, participants will perform 10 blocks of 2.5 min weight-shifting&#xD;
+      within the WASP-ST. Before, after, and 24h after training, balance performance will be&#xD;
+      assessed with the Mini Balance Evaluation Systems Test (MiniBEST), and weight-shifting&#xD;
+      ability with the fLOS, the WASP-ST, and WASP-DT. During the WASP-ST and WASP-DT, oxygenated&#xD;
+      (HbO2) and deoxygenated hemoglobin (HHb) will be assessed simultaneously by means of&#xD;
+      functional Near-Infrared Spectroscopy (fNIRS). To be able to compare HbO2 and HHb levels&#xD;
+      relative to a baseline, both the WASP-ST and WASP-DT will be offered in a block design of 20&#xD;
+      sec standing still and looking at a screen capture of the Wasp Game and 20 sec of&#xD;
+      weight-shifting within the Wasp Game, alternating in 10 trials. In addition, weight-shifting&#xD;
+      speed will be standardized by implementing a white ball that participants have to track in&#xD;
+      the ML direction, to be able to compare fNIRS data on similar behavioral performance. The&#xD;
+      same block design will be implemented for this task. Cortical regions assessed with fNIRS&#xD;
+      include the prefrontal cortex (PFC), frontal eye fields (FEF), premotor cortex (PMC),&#xD;
+      supplementary motor area (SMA), and supplementary sensory cortex (SSC). To ensure similar&#xD;
+      fNIRS recording on all test moments, only the optodes will be removed between pre and&#xD;
+      post-testing while the cap stays in place. Between post and retention testing, certain spots&#xD;
+      on the head (i.e. Cz) will be marked to guide cap placement on day 2. In a recent study,&#xD;
+      fNIRS was found to have adequate test-retest reliability.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Not yet recruiting</overall_status>
+  <start_date type="Anticipated">February 1, 2021</start_date>
+  <completion_date type="Anticipated">January 1, 2022</completion_date>
+  <primary_completion_date type="Anticipated">January 1, 2022</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Mediolateral weight-shifting speed</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in weight-shifting speed during the wasp game in the mediolateral direction from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention. As weight-shifting tends to slow down when reaching the 80% stability limit to aim for the wasp, mediolateral weight-shifting speed will be determined between 90% of the 80% stability limit on the right side to 90% of the 80% stability limit on the left side and vice versa.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>#wasps hit</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in the number of wasps hit during the wasp game from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>AP trajectory error</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in the weight-shifting error from the ideal trajectory during the wasp game in the anterior-posterior direction from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>AP target error</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in the weight-shifting target error during the wasp game in the anterior-posterior direction from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>AP tracking error</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in the anterior-posterior deviation during the tracking task between the target to track and participants' center of mass from pre to post, from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>ML tracking error</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in the mediolateral deviation during the tracking task between the target to track and participants' center of mass from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>%amplitude</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in the maximum amplitude reached by the participant as a percentage of the maximum amplitude of the target to track during the tracking task, which will be set at 80% of individual stability limits, from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>functional limits of stability (fLOS)</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in the functional limits of stability in eight directions (anterior, anterior-right, right, posterior-right, posterior, posterior-left, left, anterior-right) from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Oxygenated hemoglobin</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in oxygenated hemoglobin as measured with functional Near-Infrared Spectroscopy (fNIRS) in five brain regions (prefrontal cortex, frontal eye fields, premotor cortex, supplementary motor area, somatosensory cortex) from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </secondary_outcome>
+  <other_outcome>
+    <measure>Mini Balance Evaluation Systems Test</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in total Mini Balance Evaluation Systems Test (MiniBEST) score from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention. The MiniBEST is scored on a scale from 0 to 28, where higher scores represent a better outcome.</description>
+  </other_outcome>
+  <other_outcome>
+    <measure>Deoxygenated hemoglobin</measure>
+    <time_frame>2 days</time_frame>
+    <description>Change in oxygenated hemoglobin as measured with functional Near-Infrared Spectroscopy (fNIRS) in five brain regions (prefrontal cortex, frontal eye fields, premotor cortex, supplementary motor area, somatosensory cortex) from directly before to directly after intervention, from directly before to 24h after intervention and from directly after to 24h after intervention.</description>
+  </other_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Anticipated">40</enrollment>
+  <condition>Healthy Aging</condition>
+  <arm_group>
+    <arm_group_label>Weight-shift training</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>The experimental group will receive a single session of 10x 2.5min of weight-shift training with the VR Wasp Game</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Passive control</arm_group_label>
+    <arm_group_type>No Intervention</arm_group_type>
+    <description>The passive control group will not receive any form of training. Instead, they will relax for 25min (i.e. talking with the researcher and/or reading a magazine)</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Weight-shift training</intervention_name>
+    <description>Weight-shift training will consist of a single session of 10x 2.5min of mediolateral weight-shifting in the VR Wasp Game. Including breaks, the session will approximately take 45min.</description>
+    <arm_group_label>Weight-shift training</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Being able to independently stand upright &gt; 5min&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Visual impairment precluding following the targets on the screen&#xD;
+&#xD;
+          -  Cognitive impairment (MoCA&lt;24/26?) / (MMSE&lt;24)?&#xD;
+&#xD;
+          -  History of neurological disorders&#xD;
+&#xD;
+          -  Balance impairments (i.e. vestibular disorders)&#xD;
+&#xD;
+          -  Chronic musculoskeletal, cardiovascular and respiratory conditions&#xD;
+&#xD;
+          -  Diabetes related polyneuropathy&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>65 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>Accepts Healthy Volunteers</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Alice Nieuwboer, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>KU Leuven</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Veerle de Rond, MSc</last_name>
+    <phone>+32 16 37 28 39</phone>
+    <email>veerle.derond@kuleuven.be</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Alice Nieuwboer, PhD</last_name>
+    <phone>+32 16 32 91 19 / +32 16 32 91</phone>
+    <email>alice.nieuwboer@kuleuven.be</email>
+  </overall_contact_backup>
+  <location>
+    <facility>
+      <name>Department of Rehabilitation Sciences KU Leuven</name>
+      <address>
+        <city>Leuven</city>
+        <country>Belgium</country>
+      </address>
+    </facility>
+    <contact>
+      <last_name>Veerle de Rond, MSc</last_name>
+      <phone>+32 16 37 28 39</phone>
+      <email>veerle.derond@kuleuven.be</email>
+    </contact>
+    <contact_backup>
+      <last_name>Alice Nieuwboer, PhD</last_name>
+      <phone>+32 16 32 91 19 / +32 16 32 91</phone>
+      <email>alice.nieuwboer@kuleuven.be</email>
+    </contact_backup>
+    <investigator>
+      <last_name>Alice Nieuwboer, PhD</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+  </location>
+  <location_countries>
+    <country>Belgium</country>
+  </location_countries>
+  <reference>
+    <citation>Caljouw SR, Veldkamp R, Lamoth CJ. Implicit and Explicit Learning of a Sequential Postural Weight-Shifting Task in Young and Older Adults. Front Psychol. 2016 May 24;7:733. doi: 10.3389/fpsyg.2016.00733. eCollection 2016.</citation>
+    <PMID>27252670</PMID>
+  </reference>
+  <reference>
+    <citation>Willaert J, De Vries AW, Tavernier J, Van Dieen JH, Jonkers I, Verschueren S. Does a novel exergame challenge balance and activate muscles more than existing off-the-shelf exergames? J Neuroeng Rehabil. 2020 Jan 15;17(1):6. doi: 10.1186/s12984-019-0628-3.</citation>
+    <PMID>31941518</PMID>
+  </reference>
+  <verification_date>January 2021</verification_date>
+  <study_first_submitted>October 6, 2020</study_first_submitted>
+  <study_first_submitted_qc>October 13, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">October 20, 2020</study_first_posted>
+  <last_update_submitted>January 26, 2021</last_update_submitted>
+  <last_update_submitted_qc>January 26, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">January 27, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>KU Leuven</investigator_affiliation>
+    <investigator_full_name>Alice Nieuwboer</investigator_full_name>
+    <investigator_title>Full professor</investigator_title>
+  </responsible_party>
+  <keyword>Ageing</keyword>
+  <keyword>Motor learning</keyword>
+  <keyword>Postural control</keyword>
+  <keyword>fNIRS</keyword>
+  <keyword>Dual-tasking</keyword>
+  <keyword>Weight-shifting</keyword>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <provided_document_section>
+    <provided_document>
+      <document_type>Study Protocol</document_type>
+      <document_has_protocol>Yes</document_has_protocol>
+      <document_has_icf>No</document_has_icf>
+      <document_has_sap>No</document_has_sap>
+      <document_date>October 13, 2020</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/48/NCT04594148/Prot_000.pdf</document_url>
+    </provided_document>
+    <provided_document>
+      <document_type>Statistical Analysis Plan</document_type>
+      <document_has_protocol>No</document_has_protocol>
+      <document_has_icf>No</document_has_icf>
+      <document_has_sap>Yes</document_has_sap>
+      <document_date>October 13, 2020</document_date>
+      <document_url>https://ClinicalTrials.gov/ProvidedDocs/48/NCT04594148/SAP_001.pdf</document_url>
+    </provided_document>
+  </provided_document_section>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

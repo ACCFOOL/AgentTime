@@ -1,0 +1,508 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04442581</url>
+  </required_header>
+  <id_info>
+    <org_study_id>RG1007034</org_study_id>
+    <secondary_id>NCI-2020-03968</secondary_id>
+    <secondary_id>10548</secondary_id>
+    <secondary_id>P30CA015704</secondary_id>
+    <nct_id>NCT04442581</nct_id>
+  </id_info>
+  <brief_title>Cabozantinib and Pembrolizumab for the First-Line Treatment of Advanced Liver Cancer</brief_title>
+  <official_title>A Phase 2 Trial of Cabozantinib and Pembrolizumab in the First-Line Treatment of Advanced Hepatocellular Carcinoma</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>University of Washington</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>National Cancer Institute (NCI)</agency>
+      <agency_class>NIH</agency_class>
+    </collaborator>
+    <collaborator>
+      <agency>Exelixis</agency>
+      <agency_class>Industry</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>University of Washington</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>Yes</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      This phase II trial studies how well cabozantinib and pembrolizumab work for the first-line&#xD;
+      treatment of patients with liver cancer who are not eligible for local therapy (i.e. advanced&#xD;
+      stage). Cabozantinib may stop the growth of tumor cells by blocking some cell surface&#xD;
+      receptors and signaling pathways inside the tumor cells. Immunotherapy with monoclonal&#xD;
+      antibodies, such as pembrolizumab, may help the body's immune system attack the cancer.&#xD;
+      Giving cabozantinib and pembrolizumab together may work better in treating patients with&#xD;
+      advanced liver cancer compared to cabozantinib or pembrolizumab alone.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      OUTLINE:&#xD;
+&#xD;
+      Patients receive cabozantinib S-malate orally (PO) once daily (QD) on days 1-21 and&#xD;
+      pembrolizumab intravenously (IV) over 30 minutes on day 1. Cycles repeat every 21 days for up&#xD;
+      to 2 years in the absence of disease progression or unacceptable toxicity. Disease assessment&#xD;
+      by imaging will be performed every 9 weeks.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Recruiting</overall_status>
+  <start_date type="Anticipated">May 23, 2021</start_date>
+  <completion_date type="Anticipated">September 13, 2024</completion_date>
+  <primary_completion_date type="Anticipated">September 13, 2023</primary_completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Objective response (complete or partial response)</measure>
+    <time_frame>Up to 2 years from study start date</time_frame>
+    <description>Will be assessed per Response Evaluation Criteria in Solid Tumors (RECIST) version (v)1.1 (by blinded central review).</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Objective response (complete or partial response)</measure>
+    <time_frame>Up to 2 years from study start date</time_frame>
+    <description>Will be assessed per immune-modified Response Evaluation Criteria in Solid Tumors (iRECIST) (blinded central review).</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Disease control (complete + partial response + stable disease)</measure>
+    <time_frame>Up to 2 years from study start date</time_frame>
+    <description>Will be assessed per RECIST v1.1 and iRECIST.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Progression-free survival</measure>
+    <time_frame>Up to 3 years from study start date</time_frame>
+    <description>Defined as time from study registration to radiographic progression per RECIST v1.1 (blinded central assessment), clinical progression, or death of any cause.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Overall survival</measure>
+    <time_frame>Up to 3 years from study start date</time_frame>
+    <description>Defined as time from study registration to death of any cause.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Incidence of adverse events</measure>
+    <time_frame>Up to 30 days after the last dose of cabozantinib or pembrolizumab</time_frame>
+    <description>Will be evaluated according to National Cancer Institute Common Terminology Criteria for Adverse Events v5.</description>
+  </secondary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Anticipated">29</enrollment>
+  <condition>Advanced Hepatocellular Carcinoma</condition>
+  <condition>BCLC Stage B Hepatocellular Carcinoma</condition>
+  <condition>BCLC Stage C Hepatocellular Carcinoma</condition>
+  <arm_group>
+    <arm_group_label>Treatment (cabozantinib S-malate, pembrolizumab)</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Patients receive cabozantinib S-malate PO QD on days 1-21 and pembrolizumab IV over 30 minutes on day 1. Cycles repeat every 21 days for up to 2 years in the absence of disease progression or unacceptable toxicity.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Cabozantinib S-malate</intervention_name>
+    <description>Given PO</description>
+    <arm_group_label>Treatment (cabozantinib S-malate, pembrolizumab)</arm_group_label>
+    <other_name>BMS-907351</other_name>
+    <other_name>Cabometyx</other_name>
+    <other_name>Cometriq</other_name>
+    <other_name>XL-184</other_name>
+    <other_name>XL184</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>Pembrolizumab</intervention_name>
+    <description>Given IV</description>
+    <arm_group_label>Treatment (cabozantinib S-malate, pembrolizumab)</arm_group_label>
+    <other_name>Keytruda</other_name>
+    <other_name>Lambrolizumab</other_name>
+    <other_name>MK-3475</other_name>
+    <other_name>SCH 900475</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Must have a histologically confirmed diagnosis of HCC or a non-invasive diagnosis of&#xD;
+             HCC as per the American Association for the Study of Liver Diseases (AASLD) criteria&#xD;
+&#xD;
+               -  If available, archival tissue must be submitted&#xD;
+&#xD;
+               -  Mixed HCC-cholangiocarcinoma is not allowed&#xD;
+&#xD;
+          -  Patient has Barcelona Clinic Liver Cancer (BCLC) stage C disease, or BCLC stage B&#xD;
+             disease that is not amenable to locoregional therapy or refractory to locoregional&#xD;
+             therapy, and not amenable to curative treatment&#xD;
+&#xD;
+               -  Previous locoregional therapy is allowed (e.g. surgical resection, external beam&#xD;
+                  radiation, catheter-based therapy), and patients must have evidence of disease&#xD;
+                  progression from locoregional therapy&#xD;
+&#xD;
+          -  Must have measurable disease by RECIST v1.1&#xD;
+&#xD;
+               -  Lesions that were previously radiated or ablated cannot be target lesions unless&#xD;
+                  there was subsequent radiographic progression at those sites&#xD;
+&#xD;
+          -  No prior systemic therapy for HCC. Prior chemotherapy given locally into the liver&#xD;
+             (e.g. transarterial chemoembolization [TACE]) is allowed&#xD;
+&#xD;
+          -  Must have Child-Pugh class A hepatic function within 7 days prior to first dose of&#xD;
+             study intervention&#xD;
+&#xD;
+          -  Eastern Cooperative Oncology Group (ECOG) performance status 0-1&#xD;
+&#xD;
+          -  Life expectancy of at least 12 weeks&#xD;
+&#xD;
+          -  Recovery to baseline or =&lt; grade 1 toxicities (CTCAE v5) related to any prior&#xD;
+             treatments, unless adverse events (AEs) are clinically nonsignificant and/or stable on&#xD;
+             supportive therapy&#xD;
+&#xD;
+          -  Absolute neutrophil count (ANC) &gt;= 1500/mm^3 without granulocyte colony-stimulating&#xD;
+             factor support (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Platelets &gt;= 60,000/mm^3 without transfusion (within 14 days before first dose of&#xD;
+             study treatment)&#xD;
+&#xD;
+          -  Hemoglobin &gt;= 9 g/dL (&gt;= 90 g/L) without transfusion or erythropoietin (EPO)&#xD;
+             dependency (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Alanine aminotransferase (ALT) and aspartate aminotransferase (AST) =&lt; 5 x upper limit&#xD;
+             of normal (ULN) (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Total bilirubin =&lt; 2 mg/dL OR direct bilirubin =&lt; ULN for participants with total&#xD;
+             bilirubin levels &gt; 2 mg/dL (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Serum albumin &gt;= 2.8 g/dl (&gt;= 28 g/L) without albumin infusion (within 14 days before&#xD;
+             first dose of study treatment)&#xD;
+&#xD;
+          -  Prothrombin time (PT)/international normalized ratio (INR) or partial thromboplastin&#xD;
+             time (PTT) test =&lt; 1.5 x ULN (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Serum creatinine =&lt; 1.5 x ULN or calculated creatinine clearance &gt;= 40 mL/min using&#xD;
+             the Cockcroft-Gault equation (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Urine protein/creatinine ratio (UPCR) =&lt; 1 mg/mg (=&lt; 113.2 mg/mmol) or 24 hour(h)&#xD;
+             urine protein =&lt; 1 g (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Hemoglobin A1c (HbA1c) =&lt; 8% within 28 days before randomization or fasting serum&#xD;
+             glucose =&lt; 160 mg/dL (within 14 days before first dose of study treatment)&#xD;
+&#xD;
+          -  Patients with positive hepatitis B surface antigen (HBsAg) and/or hepatitis B virus&#xD;
+             (HBV) viral load &gt; 100 IU/mL at the time of enrollment are eligible to enroll on study&#xD;
+             if they meet the following criteria:&#xD;
+&#xD;
+               -  Anti-HBV therapy as per institutional practice must be given at least 4 weeks and&#xD;
+                  HBV viral load must be &lt; 100 IU/mL prior to initiating study treatment. Patients&#xD;
+                  on active HBV therapy with viral loads &lt; 100 IU/mL should remain on the same&#xD;
+                  therapy throughout study treatment&#xD;
+&#xD;
+               -  Note: Patients with positive anti-hepatitis B core antibody (HBcAb), negative&#xD;
+                  HBsAg, and negative or positive anti-hepatitis B surface antibody, and who have&#xD;
+                  an HBV viral load &lt; 100 IU/mL do not require anti-viral prophylaxis&#xD;
+&#xD;
+          -  Patients with past or ongoing hepatitis C infection (HCV) are eligible to enroll on&#xD;
+             study, with or without prior anti-viral treatment, as long as the other eligibility&#xD;
+             criteria are met. Treated patients must have completed their anti-viral treatment at&#xD;
+             least 1 month prior to initiating study treatment&#xD;
+&#xD;
+          -  Sexually active fertile subjects and their partners must agree to use effective&#xD;
+             methods of contraception during the course of the study and for at least 4 months&#xD;
+             after the last dose cabozantinib. They must also refrain from donating sperm during&#xD;
+             this time period&#xD;
+&#xD;
+          -  Female subjects of childbearing potential must not be pregnant at screening and not&#xD;
+             breastfeeding. Females of childbearing potential are defined as premenopausal females&#xD;
+             capable of becoming pregnant (i.e. females who have had any evidence of menses in the&#xD;
+             past 12 months, with the exception of those who had prior hysterectomy)&#xD;
+&#xD;
+               -  Women who have been amenorrheic for 12 or more months are still considered to be&#xD;
+                  of childbearing potential if the amenorrhea is possibly due to prior&#xD;
+                  chemotherapy, antiestrogens, low body weight, ovarian suppression or other&#xD;
+                  reasons&#xD;
+&#xD;
+          -  Capable of understanding and complying with the protocol requirements and must provide&#xD;
+             written informed consent/assent for the study&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Prior treatment with any systemic therapy for HCC, including anti-VEGF therapy or any&#xD;
+             systemic investigational agent&#xD;
+&#xD;
+               -  If the patient previously received systemic treatment for reasons other than HCC:&#xD;
+                  small molecule kinase inhibitors are not allowed within 2 weeks and&#xD;
+                  cytotoxic/biologic agents are not allowed within 4 weeks of study treatment&#xD;
+&#xD;
+          -  Prior exposure to immune checkpoint inhibitors or other immunotherapeutic agents&#xD;
+&#xD;
+          -  Currently participating in or has participated in a study of an investigational agent&#xD;
+             or device within 4 weeks prior to the first dose of study treatment&#xD;
+&#xD;
+          -  Major surgery within 6 weeks or minor surgery (e.g. dental extraction) within 10 days&#xD;
+             prior to first dose of study treatment&#xD;
+&#xD;
+               -  Complete wound healing from major surgery must have occurred at least 1 month&#xD;
+                  before first dose and from minor surgery (e.g. simple excision, tooth extraction)&#xD;
+                  at least 7 days before first dose. Subjects with clinically relevant ongoing&#xD;
+                  complications from prior surgery are not eligible&#xD;
+&#xD;
+          -  Local liver-directed therapy within 4 weeks of initiating study treatment&#xD;
+&#xD;
+          -  Palliative radiation for the purpose of symptomatic relief to non-liver and&#xD;
+             non-central nervous system (CNS) disease within 2 weeks of starting treatment. Other&#xD;
+             radiation treatments within 4 weeks of starting treatment&#xD;
+&#xD;
+               -  Patients must have recovered from all radiation-related toxicities, not require&#xD;
+                  corticosteroids, and have not had radiation pneumonitis&#xD;
+&#xD;
+          -  Prior liver or other allogenic tissue/organ transplantation&#xD;
+&#xD;
+          -  History of primary immunodeficiency&#xD;
+&#xD;
+          -  Active autoimmune or inflammatory disease that has required systemic treatment in the&#xD;
+             past 2 years (i.e. with use of disease-modifying agents, corticosteroids or&#xD;
+             immunosuppressive drugs). This includes, but is not limited to, inflammatory bowel&#xD;
+             disease, celiac disease, systemic lupus erythematosus, rheumatoid arthritis,&#xD;
+             myasthenia gravis, Graves' disease, etc.&#xD;
+&#xD;
+               -  The following autoimmune conditions are allowed: vitiligo or alopecia;&#xD;
+                  hypothyroidism on stable hormone replacement therapy; psoriasis/eczema not&#xD;
+                  requiring systemic treatment&#xD;
+&#xD;
+               -  Replacement therapy (e.g. thyroxine, insulin, or physiologic corticosteroid&#xD;
+                  replacement therapy for adrenal or pituitary insufficiency) is not considered a&#xD;
+                  form of systemic treatment and is allowed&#xD;
+&#xD;
+          -  Chronic use of systemic steroid (in dosing exceeding 10 mg daily of prednisone&#xD;
+             equivalent) or immunosuppressive therapy or use within 14 days prior to enrollment&#xD;
+&#xD;
+               -  The following treatments are allowed: intranasal, inhaled, topical or local&#xD;
+                  steroid injections; systemic corticosteroids at physiologic doses equivalent to&#xD;
+                  no more than prednisone 10 mg/day; steroids as premedication for contrast dye&#xD;
+                  allergy&#xD;
+&#xD;
+          -  History of (non-infectious) pneumonitis that required steroids or has current&#xD;
+             pneumonitis&#xD;
+&#xD;
+          -  History of hepatic encephalopathy or treatment to prevent or control encephalopathy&#xD;
+             within the past 12 months. Subjects on lactulose and/or rifaximin to control hepatic&#xD;
+             encephalopathy are not allowed&#xD;
+&#xD;
+          -  Esophageal or gastric variceal bleeding within the past 6 months. All subjects will be&#xD;
+             screened for esophageal varices unless performed in the last 12 months before study&#xD;
+             treatment. If varices are present, they should be treated according to institutional&#xD;
+             standards before starting study treatment&#xD;
+&#xD;
+          -  Uncontrolled ascites, clinically significant or symptomatic ascites requiring&#xD;
+             paracenteses or increasing doses of diuretics within the past 3 months&#xD;
+&#xD;
+               -  Patients who are on stable diuretic doses for at least 3 months are eligible if&#xD;
+                  they meet other eligibility criteria&#xD;
+&#xD;
+               -  Asymptomatic ascites detected on imaging are allowed&#xD;
+&#xD;
+          -  Has known history or any evidence of CNS metastases and/or carcinomatous meningitis.&#xD;
+             Subjects with previously treated brain metastases may participate provided they are&#xD;
+             asymptomatic and radiologically stable (i.e. without progression for at least 4 weeks&#xD;
+             by repeat imaging [which must be performed during study screening], clinically stable,&#xD;
+             and without the need steroids for at least 4 weeks prior to first dose of study&#xD;
+             treatment)&#xD;
+&#xD;
+          -  Concomitant anticoagulation with oral anticoagulants (e.g. warfarin, direct thrombin&#xD;
+             and factor Xa inhibitors) or platelet inhibitors (e.g. clopidogrel). Allowed&#xD;
+             anticoagulants are the following:&#xD;
+&#xD;
+               -  Low-dose aspirin for cardioprotection (per local applicable guidelines) is&#xD;
+                  permitted&#xD;
+&#xD;
+               -  Low molecular weight heparin (LMWH) is permitted&#xD;
+&#xD;
+               -  Anticoagulation with therapeutic doses of LMWH is allowed in subjects without&#xD;
+                  known brain metastases who are on a stable dose of LMWH for at least 4 weeks&#xD;
+                  before first dose of study treatment, and who have had no clinically significant&#xD;
+                  hemorrhagic complications from the anticoagulation regimen or the tumor&#xD;
+&#xD;
+          -  The subject has uncontrolled, significant intercurrent or recent illness including,&#xD;
+             but not limited to, the following conditions:&#xD;
+&#xD;
+               -  Cardiovascular disorders:&#xD;
+&#xD;
+                    -  Congestive heart failure New York Heart Association class 3 or 4, unstable&#xD;
+                       angina pectoris, serious cardiac arrhythmias with risk of hemodynamic&#xD;
+                       instability within 12 months before the first dose of study treatment&#xD;
+&#xD;
+                    -  Uncontrolled hypertension defined as sustained blood pressure (BP) &gt; 150 mm&#xD;
+                       Hg systolic or &gt; 95 mm Hg diastolic despite optimal antihypertensive&#xD;
+                       treatment, and/or change in antihypertensive medications within 1 week&#xD;
+                       before starting treatment. Note: eligibility of a subject receiving 4 or&#xD;
+                       more antihypertensive medications prior to study entry will require approval&#xD;
+                       from the principal investigator (PI)&#xD;
+&#xD;
+                    -  Stroke (including transient ischemic attack [TIA]), myocardial infarction&#xD;
+                       (MI), or other ischemic event, or arterial thromboembolic within 12 months&#xD;
+                       before the first dose&#xD;
+&#xD;
+                    -  Asymptomatic venous thromboembolic event (e.g. deep venous thrombosis,&#xD;
+                       pulmonary embolism) is allowed if the patient has been stable on&#xD;
+                       anticoagulation with LMWH for at least 4 weeks&#xD;
+&#xD;
+               -  Gastrointestinal (GI) disorders including those associated with a high risk of&#xD;
+                  perforation or fistula formation:&#xD;
+&#xD;
+                    -  The subject has evidence of tumor invading the GI tract, active peptic ulcer&#xD;
+                       disease, inflammatory bowel disease (e.g. Crohn's disease), GI&#xD;
+                       malabsorption, diverticulitis, cholecystitis, symptomatic cholangitis or&#xD;
+                       appendicitis, acute pancreatitis, acute obstruction of the pancreatic duct&#xD;
+                       or common bile duct, or gastric outlet obstruction&#xD;
+&#xD;
+                    -  Abdominal fistula, GI perforation, bowel obstruction, or intra-abdominal&#xD;
+                       abscess within 6 months before first dose&#xD;
+&#xD;
+                         -  Note: Complete healing of an intra-abdominal abscess must be confirmed&#xD;
+                            before first dose&#xD;
+&#xD;
+               -  Clinically significant hematuria, hematemesis, or hemoptysis of &gt; 0.5 teaspoon&#xD;
+                  (2.5 ml) of red blood, other history of significant bleeding (e.g. pulmonary&#xD;
+                  hemorrhage) within 12 weeks before first dose, or known thrombotic disorder&#xD;
+&#xD;
+               -  Cavitating pulmonary lesion(s) or known endotracheal or endobronchial disease&#xD;
+                  manifestation&#xD;
+&#xD;
+               -  Lesions invading any major blood vessels, including main portal vein, inferior&#xD;
+                  vena cava, or cardiac involvement of HCC based on imaging&#xD;
+&#xD;
+                    -  Note: Branch portal vein and hepatic vein invasion is allowed&#xD;
+&#xD;
+               -  Ongoing active infection requiring antibiotics. Antibiotics must be completed at&#xD;
+                  least 7 days before initiating study treatment&#xD;
+&#xD;
+               -  Known active tuberculosis&#xD;
+&#xD;
+               -  Serious non-healing wound, ulcer, or bone fracture&#xD;
+&#xD;
+          -  Patients with proteinuria &gt; 1+ on urine dipstick testing will undergo 24-hour urine&#xD;
+             collection for quantitative assessment of proteinuria. Participants with urine protein&#xD;
+             &gt;= 1 g/24 hours will be ineligible&#xD;
+&#xD;
+          -  Corrected QT interval calculated by the Fridericia formula (QTcF) &gt; 480 ms per&#xD;
+             electrocardiogram (EKG) within 28 days before first dose of study treatment&#xD;
+&#xD;
+               -  Note: If a single EKG shows a QTcF with an absolute value &gt; 500 ms, two&#xD;
+                  additional EKGs at intervals of approximately 3 min must be performed within 30&#xD;
+                  min after the initial EKG, and the average of these three consecutive results for&#xD;
+                  QTcF will be used to determine eligibility&#xD;
+&#xD;
+          -  Inability to swallow tablets or any other condition that might interfere with oral&#xD;
+             absorption of medications&#xD;
+&#xD;
+          -  Previously identified allergy or hypersensitivity to study drugs and/or any of their&#xD;
+             excipients&#xD;
+&#xD;
+          -  Ongoing secondary malignancy that is progressing and/or has required active treatment&#xD;
+             within the past year. Adjuvant treatment for resected breast cancer is allowed&#xD;
+&#xD;
+               -  Subjects with basal cell carcinoma of the skin, squamous cell carcinoma or the&#xD;
+                  skin, or carcinoma in situ (e.g. breast carcinoma, cervical cancer in situ) that&#xD;
+                  have undergone potentially therapy are allowed&#xD;
+&#xD;
+          -  Has a known history of human immunodeficiency virus (HIV) infection. Note: HIV testing&#xD;
+             is not mandated for screening&#xD;
+&#xD;
+          -  Co-infection with HBV (HBsAg [+] and /or detectable HBV DNA) and HCV (anti-HCV Ab [+]&#xD;
+             and detectable HCV ribonucleic acid [RNA]) at study entry&#xD;
+&#xD;
+          -  Co-infection with HBV and hepatitis D virus (HDV) at study entry&#xD;
+&#xD;
+          -  Live attenuated vaccine within 30 days prior to first dose of study treatment.&#xD;
+             Examples of live vaccines include, but are not limited to, the following: measles,&#xD;
+             mumps, rubella, varicella/zoster (chicken pox), yellow fever, rabies, Bacillus&#xD;
+             Calmette-Guerin (BCG), and typhoid vaccine. Seasonal influenza vaccines for injection&#xD;
+             are generally killed virus vaccines and are allowed; however, intranasal influenza&#xD;
+             vaccines (e.g. FluMist) are live attenuated vaccines and are not allowed&#xD;
+&#xD;
+          -  Pregnant or lactating females&#xD;
+&#xD;
+          -  Known psychiatric illness, substance abuse disorder, or other condition that would&#xD;
+             interfere with the ability to comply with the requirements of the study&#xD;
+&#xD;
+          -  Has history or current evidence of any condition, therapy, or laboratory abnormality&#xD;
+             that might confound the results of the study, interfere with the subject's&#xD;
+             participation for the full duration of the study, or is not in the best interest of&#xD;
+             the subject to participate, in the opinion of the treating investigator&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Kaylyn Kit Man Wong</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Fred Hutch/University of Washington Cancer Consortium</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Susan Feldman</last_name>
+    <phone>206.606.6457</phone>
+    <email>sfeldman@seattlecca.org</email>
+  </overall_contact>
+  <location>
+    <facility>
+      <name>Fred Hutch/University of Washington Cancer Consortium</name>
+      <address>
+        <city>Seattle</city>
+        <state>Washington</state>
+        <zip>98109</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Susan Feldman</last_name>
+      <phone>206-606-6457</phone>
+      <email>sfeldman@seattlecca.org</email>
+    </contact>
+    <investigator>
+      <last_name>Kaylyn Kit Man Wong</last_name>
+      <role>Principal Investigator</role>
+    </investigator>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>March 2021</verification_date>
+  <study_first_submitted>June 18, 2020</study_first_submitted>
+  <study_first_submitted_qc>June 18, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">June 22, 2020</study_first_posted>
+  <last_update_submitted>April 23, 2021</last_update_submitted>
+  <last_update_submitted_qc>April 23, 2021</last_update_submitted_qc>
+  <last_update_posted type="Estimate">April 27, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Carcinoma</mesh_term>
+    <mesh_term>Carcinoma, Hepatocellular</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Pembrolizumab</mesh_term>
+  </intervention_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

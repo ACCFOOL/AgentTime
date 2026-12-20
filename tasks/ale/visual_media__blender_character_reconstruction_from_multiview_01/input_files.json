@@ -1,0 +1,81 @@
+{
+  "task_id": "ALE::visual_media__blender_character_reconstruction_from_multiview_01",
+  "files": [
+    {
+      "path": "input/modeling_brief.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/modeling_brief.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "9dd5e5568175709bda179d84140eaba4d71008490ff6eed143871b95e89bb5fa",
+      "local_path": "inputs/input/modeling_brief.md",
+      "sha256": "9dd5e5568175709bda179d84140eaba4d71008490ff6eed143871b95e89bb5fa",
+      "bytes": 2148
+    },
+    {
+      "path": "input/scale_orientation_guide.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/scale_orientation_guide.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "398e73e09ba074a8d0091eb16c1e58e141020675d6423c16364de12d3a01774b",
+      "local_path": "inputs/input/scale_orientation_guide.json",
+      "sha256": "398e73e09ba074a8d0091eb16c1e58e141020675d6423c16364de12d3a01774b",
+      "bytes": 1317
+    },
+    {
+      "path": "input/validation_views.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/validation_views.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "51f14c7a82f2adc75dfeb4687064cf5e7eb857257a265761bfc7df90445cf2aa",
+      "local_path": "inputs/input/validation_views.json",
+      "sha256": "51f14c7a82f2adc75dfeb4687064cf5e7eb857257a265761bfc7df90445cf2aa",
+      "bytes": 6584
+    },
+    {
+      "path": "input/view_back.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/view_back.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "0cf43c9df9130cfc9a6991af5b70aefe3a68e623106d225803c4d003a7307da5",
+      "local_path": "inputs/input/view_back.png",
+      "sha256": "0cf43c9df9130cfc9a6991af5b70aefe3a68e623106d225803c4d003a7307da5",
+      "bytes": 2252548
+    },
+    {
+      "path": "input/view_back_three_quarter.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/view_back_three_quarter.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "57b35fcbceeb1386cb32d189dc4fba0706cbe2640b28ef48b04278b9ed7e229e",
+      "local_path": "inputs/input/view_back_three_quarter.png",
+      "sha256": "57b35fcbceeb1386cb32d189dc4fba0706cbe2640b28ef48b04278b9ed7e229e",
+      "bytes": 2227564
+    },
+    {
+      "path": "input/view_front.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/view_front.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "bc981905576ebe660130db21e6c1491ea38b5289bef924f3c72ab37328d25373",
+      "local_path": "inputs/input/view_front.png",
+      "sha256": "bc981905576ebe660130db21e6c1491ea38b5289bef924f3c72ab37328d25373",
+      "bytes": 2229405
+    },
+    {
+      "path": "input/view_front_three_quarter.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/view_front_three_quarter.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "960d8b98f6e0947dc62956786a3458731040701b814c3d79752c58d6dfaa525f",
+      "local_path": "inputs/input/view_front_three_quarter.png",
+      "sha256": "960d8b98f6e0947dc62956786a3458731040701b814c3d79752c58d6dfaa525f",
+      "bytes": 2283444
+    },
+    {
+      "path": "input/view_side.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/blender_character_reconstruction_from_multiview_01/base/input/view_side.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "d2965630ece9a3dfbe253185a0a736d160d57984fbac2bb0e23b741be7951ae0",
+      "local_path": "inputs/input/view_side.png",
+      "sha256": "d2965630ece9a3dfbe253185a0a736d160d57984fbac2bb0e23b741be7951ae0",
+      "bytes": 2206485
+    }
+  ],
+  "notes": [
+    "The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches."
+  ],
+  "schemas": []
+}

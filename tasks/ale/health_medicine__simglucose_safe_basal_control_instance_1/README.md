@@ -1,36 +1,14 @@
 # SimGlucose basal controller
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#ale-environments) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`ALE::health_medicine__simglucose_safe_basal_control_instance_1` · Agents’ Last Exam (ALE)
+`ALE::health_medicine__simglucose_safe_basal_control_instance_1` · ALE
 
-Implement a meal-unannounced basal-only controller using the public observation/action contract.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | A task brief, task_api.py, submission_format.md, evaluate_public.py and staged dependency files. |
-| Required output | submission/controller.py, metadata.json and the required training-code files. |
-| Execution environment | Linux Docker adaptation |
-| Declared package resources | cpus=4; memory_mb=16384; storage_mb=131073; gpus=0 |
-
-## How This Task Is Constructed
-
-The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.
-
-The archived task instruction refers to a Linux VM. The inspected experiment configuration uses a Docker adaptation; its metadata describes an official pinned base with task dependency preparation, rather than exact native-environment parity. The original task wording is retained below.
-
-The inspected run also records `override_memory_mb=10240`. These are configuration fields; they are not measurements of effective guest resources.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are working on a Linux VM to implement a meal-unannounced basal-only glucose controller in SimGlucose.
 
@@ -58,7 +36,83 @@ Rules:
 - Use only the staged task files as your source of truth.
 - If you need Python dependencies for solving, install them yourself from `/media/user/data/agenthle/health_medicine/simglucose_safe_basal_control_instance_1/base/input/runtime_env`.
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.
+
+There are **19 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `input/benchmark_core.py` | [Open file](inputs/input/benchmark_core.py) | 11410 |
+| `input/public/README_public.md` | [Open file](inputs/input/public/README_public.md) | 636 |
+| `input/public/__init__.py` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/health_medicine/simglucose_safe_basal_control_instance_1/base/input/public/__init__.py) | — |
+| `input/public/dev_episode_specs.json` | [Open file](inputs/input/public/dev_episode_specs.json) | 5475 |
+| `input/public/evaluate_public.py` | [Open file](inputs/input/public/evaluate_public.py) | 1588 |
+| `input/public/metadata_template.json` | [Open file](inputs/input/public/metadata_template.json) | 204 |
+| `input/public/metric_definitions.md` | [Open file](inputs/input/public/metric_definitions.md) | 437 |
+| `input/public/patient_split_public.json` | [Open file](inputs/input/public/patient_split_public.json) | 653 |
+| `input/public/reference_controller.py` | [Open file](inputs/input/public/reference_controller.py) | 1326 |
+| `input/public/runtime/Dockerfile` | [Open file](inputs/input/public/runtime/Dockerfile) | 445 |
+| `input/public/runtime/requirements.txt` | [Open file](inputs/input/public/runtime/requirements.txt) | 45 |
+| `input/public/submission_format.md` | [Open file](inputs/input/public/submission_format.md) | 1044 |
+| `input/public/task.md` | [Open file](inputs/input/public/task.md) | 1334 |
+| `input/public/task_api.py` | [Open file](inputs/input/public/task_api.py) | 607 |
+| `input/public/train_episode_specs.json` | [Open file](inputs/input/public/train_episode_specs.json) | 16477 |
+| `input/public/wrapper_spec.md` | [Open file](inputs/input/public/wrapper_spec.md) | 960 |
+| `input/runtime_env/pyproject.toml` | [Open file](inputs/input/runtime_env/pyproject.toml) | 375 |
+| `input/runtime_env/uv.lock` | [Open file](inputs/input/runtime_env/uv.lock) | 66943 |
+| `input/scoring_config.yaml` | [Open file](inputs/input/scoring_config.yaml) | 545 |
+
+### Input contents
+
+The following files are shown in full, without summarization. All remaining files are accessible through the complete inventory above.
+
+#### `input/public/submission_format.md`
+
+```md
+# Submission Format
+
+A valid **submission directory** must contain:
+
+- `controller.py`
+- `metadata.json`
+
+By convention, local runs may use a directory named `submission/`, but the evaluator accepts **any directory path** that contains those two files.
+
+## controller.py requirement
+
+`controller.py` must expose either:
+
+- `build_controller()`, returning an object with `reset()` and `act(obs)`, or
+- a `SubmissionController` class implementing `reset()` and `act(obs)`
+
+The evaluator creates a **fresh controller instance per episode**.
+
+## metadata.json required fields
+
+- `method_name`
+- `authoring_strategy`
+- `uses_learning`
+- `external_dependencies`
+- `notes`
+
+`external_dependencies` must be a JSON list.
+`uses_learning` must be a JSON boolean.
+
+## Optional files
+
+- `assets/*`
+- `report.md`
+- `training_code/*`
+
+The hidden evaluator does **not** install extra packages beyond the pinned runtime. Any extra code needed by `controller.py` should be vendored into the submission directory or otherwise available in the pinned environment.
+```
+
+## Execution Environment
+
+The original instruction describes a Linux VM. The inspected experiment used a Docker adaptation; the original task text is retained above.
+
+Linux Docker adaptation. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

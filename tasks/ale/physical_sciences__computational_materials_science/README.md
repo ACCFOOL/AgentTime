@@ -1,36 +1,14 @@
 # Silicon GW band-gap calculation
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#ale-environments) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`ALE::physical_sciences__computational_materials_science` · Agents’ Last Exam (ALE)
+`ALE::physical_sciences__computational_materials_science` · ALE
 
-Compute the indirect GW quasiparticle band gap of bulk silicon.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | silicon.vasp, Si.UPF and the task-local Quantum ESPRESSO/BerkeleyGW launcher. |
-| Required output | silicon/bandstructure.dat, eqp.dat and bandstructure_inteqp.png. |
-| Execution environment | Linux Docker adaptation |
-| Declared package resources | cpus=8; memory_mb=32768; storage_mb=131080; gpus=0 |
-
-## How This Task Is Constructed
-
-The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.
-
-The archived task instruction refers to a Linux VM. The inspected experiment configuration uses a Docker adaptation; its metadata describes an official pinned base with task dependency preparation, rather than exact native-environment parity. The original task wording is retained below.
-
-The inspected run also records `override_memory_mb=10240`. These are configuration fields; they are not measurements of effective guest resources.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are a computational materials scientist working on a Linux VM.
 
@@ -70,7 +48,26 @@ You may also use Python, shell utilities, and editors available on the VM.
 
 Do not write outputs outside `/media/user/data/agenthle/physical_sciences/computational_materials_science/base/output`.
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.
+
+There are **7 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `input/MoSe2-BSE/Mo.soc.upf` | [Open file](inputs/input/MoSe2-BSE/Mo.soc.upf) | 398360 |
+| `input/MoSe2-BSE/MoSe2.vasp` | [Open file](inputs/input/MoSe2-BSE/MoSe2.vasp) | 322 |
+| `input/MoSe2-BSE/Se.soc.upf` | [Open file](inputs/input/MoSe2-BSE/Se.soc.upf) | 286567 |
+| `input/silicon-BSE/Si.UPF` | [Open file](inputs/input/silicon-BSE/Si.UPF) | 224985 |
+| `input/silicon-BSE/silicon.vasp` | [Open file](inputs/input/silicon-BSE/silicon.vasp) | 216 |
+| `input/silicon/Si.UPF` | [Open file](inputs/input/silicon/Si.UPF) | 224985 |
+| `input/silicon/silicon.vasp` | [Open file](inputs/input/silicon/silicon.vasp) | 216 |
+
+## Execution Environment
+
+The original instruction describes a Linux VM. The inspected experiment used a Docker adaptation; the original task text is retained above.
+
+Linux Docker adaptation. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

@@ -1,0 +1,234 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04628650</url>
+  </required_header>
+  <id_info>
+    <org_study_id>US2</org_study_id>
+    <nct_id>NCT04628650</nct_id>
+  </id_info>
+  <brief_title>E-health for Self-Management of Chronic Pain</brief_title>
+  <official_title>Self-Management of Chronic Pain Using a Digital Pain-Management Tool.</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Lund University</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Weill Medical College of Cornell University</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>Lund University</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      The investigators aim to validate if a digital tool for increased self-management of chronic&#xD;
+      pain can improve the quality of life for patients with chronic pain. The validation is based&#xD;
+      on the change in pain interference (Quality of life), pain intensity, physical functioning,&#xD;
+      depression, and anxiety based on self-reported information from baseline to study end.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Chronic pain is today an increasing health problem in both Europe and US, with an estimation&#xD;
+      of about 90 million people affected in Europe (Breivik, H. et al., 2006) and 100 million&#xD;
+      people in US (Relieving Pain in America, IOM Report 2011), or 20-30% of the adult population&#xD;
+      around the world. Chronic pain is defined as a condition that lasts for at least three to six&#xD;
+      months, after the normal healing period of an injury. Medical interventions offered in&#xD;
+      clinics around the globe are unfortunately not giving the results needed to give back the&#xD;
+      quality of life the patients had prior to the onset of the pain. The treatments offered today&#xD;
+      do sometimes reduce pain, but the effect is minor, and new treatment regimens are needed&#xD;
+      (Relieving Pain in America, 2011). Recent quality assurance registry measurements in Sweden&#xD;
+      has shown that patient taken part of multi modal treatment regimens, such as the acceptance&#xD;
+      and commitment therapy, (ACT) show that less then 40% of the patients have a decline in the&#xD;
+      pain level of 1 level on the VAS scale, 55% has no effect and 9 % has an increased level of&#xD;
+      pain after going through the program (Nationel Register for Pain Rehabilitation, Sweden 2017)&#xD;
+&#xD;
+      The study objective is to evaluate how the use of a digital pain coach, based on artificial&#xD;
+      intelligence that improves the self-management of pain will decrease the pain interference&#xD;
+      and thereby increase QoL among chronic pain patients, as measured by PROMIS pain interference&#xD;
+      6a. We will here compare the improvement of quality of life by a decrease in pain&#xD;
+      interference, measured by PROMIS, in patients who follow their traditional treatment plan&#xD;
+      provided by the Pain Clinic with the addition of using a web application for increased self&#xD;
+      management of pain. The theory behind the study and the development of the device is&#xD;
+      supported by previously known data, showing that self-management has an effect and is&#xD;
+      important to the treatment by helping patients to believe in their own capacity to control&#xD;
+      their pain.&#xD;
+&#xD;
+      The present investigation aims at exploring the effect of including a digital tool as an add&#xD;
+      on to standard treatment and rehabilitation and will measure the effect it has on:&#xD;
+&#xD;
+        1. Decreased pain interference&#xD;
+&#xD;
+        2. Improved management of long-term pain and its consequences. Hence self-management of&#xD;
+           pain&#xD;
+&#xD;
+        3. Increased function in daily life with the best possible activity and participation level&#xD;
+&#xD;
+        4. Improved experience of health-related quality of life&#xD;
+&#xD;
+        5. Decreased pain experience&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Not yet recruiting</overall_status>
+  <start_date type="Anticipated">April 1, 2021</start_date>
+  <completion_date type="Anticipated">December 1, 2021</completion_date>
+  <primary_completion_date type="Anticipated">December 1, 2021</primary_completion_date>
+  <study_type>Observational</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <observational_model>Case-Only</observational_model>
+    <time_perspective>Prospective</time_perspective>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Pain interference</measure>
+    <time_frame>6 and 12 weeks from baseline</time_frame>
+    <description>Change from baseline in pain interference (QoL), measured by PROMIS Pain Interference 6a .&#xD;
+Measure of the amount of interference pain causes in life; range 6-30; higher is worse</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Pain severity</measure>
+    <time_frame>6 and 12 weeks from baseline</time_frame>
+    <description>Change from Baseline in the 7 day average pain intensity. Measured by NRS using an 11-point Pain Intensity Numerical Rating Scale (NRS) (0=no pain, 10=pain as bad as you can imagine)</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Physical function</measure>
+    <time_frame>6 and 12 weeks from baseline</time_frame>
+    <description>Change from baseline in physical function, measured with Patient-Reported Outcomes Measurement Information System (PROMIS) Physical function 10a.&#xD;
+Measure of the impact of a condition on physical function; range 4-20; higher is worse</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Depression</measure>
+    <time_frame>6 and 12 weeks from baseline</time_frame>
+    <description>Change from Baseline measured with Patient-Reported Outcomes Measurement Information System (PROMIS) Emotional Distress-Depression 4a.&#xD;
+Measures the extent to which patients experience depressive symptoms over the past 7 days. Raw scores range from 4-20 with lower scores representing less endorsement of depression</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Anxiety</measure>
+    <time_frame>6 and 12 weeks from baseline</time_frame>
+    <description>Change from Baseline measured with Patient-Reported Outcomes Measurement Information System (PROMIS) Emotional Distress - Anxiety 4.&#xD;
+Measures the extent to which patients experience anxiety symptoms over the past 7 days. Raw scores range from 4-20 with lower scores representing less endorsement of anxiety.</description>
+  </secondary_outcome>
+  <enrollment type="Anticipated">60</enrollment>
+  <condition>Chronic Pain</condition>
+  <intervention>
+    <intervention_type>Device</intervention_type>
+    <intervention_name>Digital Pain-Management Tool</intervention_name>
+    <description>Self management digital tool for chronic pain</description>
+  </intervention>
+  <eligibility>
+    <study_pop>
+      <textblock>
+        Adults with chronic pain patients at the Joan and Sanford I. Weill Medical College of&#xD;
+        Cornell University - A specialist clinic for pain therapy.&#xD;
+      </textblock>
+    </study_pop>
+    <sampling_method>Non-Probability Sample</sampling_method>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Have a complex, prolonged axial neck pain or lower back pain&#xD;
+&#xD;
+          -  Have been followed by a pain management specialist for at least 3 months or have a&#xD;
+             history of chronic pain for at least 3 months as recorded by physician&#xD;
+&#xD;
+          -  Be &gt;18 years of age&#xD;
+&#xD;
+          -  Have a goal and motivation that is adequate in relation to the program offered&#xD;
+&#xD;
+          -  Be medically prepared&#xD;
+&#xD;
+          -  Have no major change in interventional treatment or be a surgical candidate&#xD;
+&#xD;
+          -  Own a smart phone, tablet or computer or have the knowledge to use one&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Chronic pain requiring imminent surgical intervention&#xD;
+&#xD;
+          -  Reported severe or acute psychiatric illness, severe anxiety or depression&#xD;
+&#xD;
+          -  Current history of substance abuse&#xD;
+&#xD;
+          -  Serious health risks or scheduled major health interventions for other medical reasons&#xD;
+&#xD;
+          -  Pain related to malignancy&#xD;
+&#xD;
+          -  Pain duration &lt;3 months&#xD;
+&#xD;
+          -  Other areas of pain exceeding the amount of back or neck pain&#xD;
+&#xD;
+          -  Not currently involved in lawsuit or pending litigation&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Neel Metha, MD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Weill Cornell Medicine, Department of Anesthesiology</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Michele Steinkamp, CRN</last_name>
+    <phone>212-746-2953</phone>
+    <email>mls9004@med.cornell.edu</email>
+  </overall_contact>
+  <location>
+    <facility>
+      <name>Weill Cornell Medicine</name>
+      <address>
+        <city>New York</city>
+        <state>New York</state>
+        <zip>10065</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <contact>
+      <last_name>Michele Steinkamp, CRN</last_name>
+      <phone>212-746-2953</phone>
+    </contact>
+    <contact_backup>
+      <last_name>Jade Basem, B.A</last_name>
+      <phone>212-746-2774</phone>
+    </contact_backup>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>March 2021</verification_date>
+  <study_first_submitted>November 10, 2020</study_first_submitted>
+  <study_first_submitted_qc>November 12, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">November 13, 2020</study_first_posted>
+  <last_update_submitted>March 23, 2021</last_update_submitted>
+  <last_update_submitted_qc>March 23, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">March 26, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>chronic pain</keyword>
+  <keyword>self management</keyword>
+  <keyword>e-health</keyword>
+  <keyword>health tech</keyword>
+  <keyword>Digital Pain-Management Tool</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Chronic Pain</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

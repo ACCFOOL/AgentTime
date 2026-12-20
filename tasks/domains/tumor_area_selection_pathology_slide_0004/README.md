@@ -1,32 +1,14 @@
 # Tumor-region selection — slide 0004
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#health-data-tasks) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
 `Domains::tumor_area_selection_pathology_slide_0004` · HealthAgentBench
 
-Select the tumor-containing grid tiles in the supplied whole-slide image.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | /data/slide/current/slide.*, a public benchmark_tasks.json row and an editable submission.json; tiles span 4096×4096 level-0 pixels. |
-| Required output | The task row updated in /workspace/submission.json using the required integer tile coordinates. |
-| Execution environment | Linux Docker container |
-| Declared package resources | cpus=2; memory_mb=8192; storage_mb=20480 |
-
-## How This Task Is Constructed
-
-A task-specific Linux container exposes the relevant patient/trial documents, EHR tables or whole-slide image with a defined submission schema. The task instance and writable submission location are kept separate from evaluation references.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 # Tumor Area Selection
 
@@ -54,7 +36,70 @@ Your task is to identify all and only the tiles that contain tumor and include t
 - Do not train models or fine-tune weights.
 - Update `submission.json` with a JSON-aware tool such as Python.
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The workspace files below are copied from the original prepared task, before agent execution. These are actual task inputs, not generated examples.
+
+The pathology slide is linked to its original CAMELYON16 object; its size and SHA-256 were checked against the staged slide on the experiment server.
+
+There are **5 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `/workspace/README.md` | [Open file](inputs/workspace/README.md) | 263 |
+| `/workspace/benchmark_tasks.json` | [Open file](inputs/workspace/benchmark_tasks.json) | 552 |
+| `/workspace/submission.json` | [Open file](inputs/workspace/submission.json) | 483 |
+| `/data/slide/current/slide.tif` | [Download source file](https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_026.tif) | 2722872422 |
+| `/data/slide/current/manifest.json` | [Open file](inputs/slide/manifest.json) | 128 |
+
+### Input contents
+
+The following files are shown in full, without summarization. All remaining files are accessible through the complete inventory above.
+
+#### `/workspace/README.md`
+
+```md
+# tumor_area_selection_pathology
+
+Task type: `tumor area selection`
+
+Files:
+- `benchmark_tasks.json`: public task metadata
+- `submission.json`: single-row structured output to fill in
+
+Always update `submission.json` with a JSON-aware tool, not raw text editing.
+```
+
+#### `/workspace/benchmark_tasks.json`
+
+```json
+[
+  {
+    "task_id": "slide_0004",
+    "task_type": "tumor area selection",
+    "instruction": "Complete the tumor area selection task for the current whole-slide image. Determine whether tumor is present. If tumor is present, identify every tile on the benchmark analysis grid that you believe contains tumor and write those tile coordinates into `predicted_tumor_tiles`. Use the pathology helper scripts to navigate the slide and inspect local regions.",
+    "analysis_tile_size": 256,
+    "analysis_downsample": 16,
+    "tumor_threshold": 0.2
+  }
+]
+```
+
+#### `/workspace/submission.json`
+
+```json
+[
+  {
+    "task_id": "slide_0004",
+    "instruction": "Complete the tumor area selection task for the current whole-slide image. Determine whether tumor is present. If tumor is present, identify every tile on the benchmark analysis grid that you believe contains tumor and write those tile coordinates into `predicted_tumor_tiles`. Use the pathology helper scripts to navigate the slide and inspect local regions.",
+    "contains_tumor": false,
+    "predicted_tumor_tiles": []
+  }
+]
+```
+
+## Execution Environment
+
+Linux Docker container. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

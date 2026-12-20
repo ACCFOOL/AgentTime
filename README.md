@@ -80,7 +80,7 @@ The default entry point prepares and runs a fixed-budget Codex job in Docker. It
 
 The code separates the CLI (`src/agenttime/`), execution runtime (`runtime/harbor/`), deployment adapters (`adapters/`), and instruction templates (`prompts/`). The [architecture documentation](docs/architecture.md) describes their responsibilities and interaction.
 
-This release includes execution code, all 82 task specifications, environment records, selected trajectory excerpts, and the three detailed case studies. Underlying task assets, aggregate experimental results, and metric/Judge pipelines are not included. Task assets and deployment dependencies must be supplied before running experiments.
+This release includes execution code, all 82 task specifications, environment records, selected trajectory excerpts, and the three detailed case studies. Task pages include original input files or specific source download links; the APEX world archives are pending public upload. Aggregate experimental results and metric/Judge pipelines are not included. Complete task packages and deployment dependencies must be configured before running experiments.
 
 ## Citation
 

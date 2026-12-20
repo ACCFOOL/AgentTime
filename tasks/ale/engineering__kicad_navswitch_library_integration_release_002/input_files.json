@@ -1,0 +1,69 @@
+{
+  "task_id": "ALE::engineering__kicad_navswitch_library_integration_release_002",
+  "files": [
+    {
+      "path": "input/datasheets/SF303GJ26-3.pdf",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/datasheets/SF303GJ26-3.pdf",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/datasheets/pca9554.pdf",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/datasheets/pca9554.pdf",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/SparkFun_Qwiic_Navigation.kicad_pcb",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/SparkFun_Qwiic_Navigation.kicad_pcb",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/SparkFun_Qwiic_Navigation.kicad_pro",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/SparkFun_Qwiic_Navigation.kicad_pro",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/SparkFun_Qwiic_Navigation.kicad_sch",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/SparkFun_Qwiic_Navigation.kicad_sch",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/fp-lib-table",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/fp-lib-table",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/nav_local_footprints.pretty/PCA9554_PW_local.kicad_mod",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/nav_local_footprints.pretty/PCA9554_PW_local.kicad_mod",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/nav_local_footprints.pretty/SF303GJ26_3_local.kicad_mod",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/nav_local_footprints.pretty/SF303GJ26_3_local.kicad_mod",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/nav_local_symbols.kicad_sym",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/nav_local_symbols.kicad_sym",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    },
+    {
+      "path": "input/project/sym-lib-table",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/kicad_navswitch_library_integration_release_002/base/input/project/sym-lib-table",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": null
+    }
+  ],
+  "notes": [
+    "The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches."
+  ],
+  "schemas": []
+}

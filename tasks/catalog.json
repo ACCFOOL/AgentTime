@@ -12,7 +12,8 @@
     "inputs": "A persistent 4×4 board exposed by g2048 status; legal moves and resets through g2048.",
     "outputs": "The executed game trajectory; no answer file.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/2048/input_files.json"
   },
   {
     "task_id": "LHTB::alp-paper-reproduction",
@@ -27,7 +28,8 @@
     "inputs": "A starter project, float/double columns, experiment specifications and public evaluation data.",
     "outputs": "A runnable reproduction pipeline and the experiment outputs specified in the task.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/alp-paper-reproduction/input_files.json"
   },
   {
     "task_id": "LHTB::apex-ib244-matter",
@@ -42,7 +44,8 @@
     "inputs": "Deal materials, spreadsheets including LBO model v11.xlsx, and staged questions exposed by the matter tools.",
     "outputs": "Stage answers and recorded progress in the engagement.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/apex-ib244-matter/input_files.json"
   },
   {
     "task_id": "LHTB::apex-investment-banking-matter",
@@ -57,7 +60,8 @@
     "inputs": "Planet Fitness acquisition materials, LBO assumptions and staged valuation questions.",
     "outputs": "Submitted stage answers and recorded engagement progress.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/apex-investment-banking-matter/input_files.json"
   },
   {
     "task_id": "LHTB::apex-law433-matter",
@@ -72,7 +76,8 @@
     "inputs": "Client matter records, legal materials and staged questions for litigation, compliance and lease issues.",
     "outputs": "Stage responses and recorded engagement progress.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/apex-law433-matter/input_files.json"
   },
   {
     "task_id": "LHTB::apex-management-consulting-matter",
@@ -87,7 +92,8 @@
     "inputs": "Helios EV-transition materials and Impact Therapeutics cost-savings records.",
     "outputs": "Submitted stage analyses and recorded engagement progress.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/apex-management-consulting-matter/input_files.json"
   },
   {
     "task_id": "LHTB::apex-openroad-ibex-signoff",
@@ -102,7 +108,8 @@
     "inputs": "A pinned OpenROAD-flow-scripts starter project, RTL, sky130hd PDK and installed EDA tools.",
     "outputs": "Design-flow outputs and signoff evidence required by the task.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/apex-openroad-ibex-signoff/input_files.json"
   },
   {
     "task_id": "LHTB::audio-visual-event-alignment",
@@ -117,7 +124,8 @@
     "inputs": "MP4 clips, WAV tracks and data/public/manifest.json.",
     "outputs": "The CLI-generated synchronization audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/audio-visual-event-alignment/input_files.json"
   },
   {
     "task_id": "LHTB::climate-netcdf-extreme-event-audit",
@@ -132,7 +140,8 @@
     "inputs": "Climate data and a public scenario manifest in the supplied project.",
     "outputs": "Deterministic climate audit outputs from the required CLI.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/climate-netcdf-extreme-event-audit/input_files.json"
   },
   {
     "task_id": "LHTB::commit0-multilib-tdd",
@@ -147,7 +156,8 @@
     "inputs": "Library skeletons, signatures, docstrings, README files and documentation.",
     "outputs": "Working library implementations and tests as specified in the task.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/commit0-multilib-tdd/input_files.json"
   },
   {
     "task_id": "LHTB::dicom-radiology-audit",
@@ -162,7 +172,8 @@
     "inputs": "Synthetic DICOM files, masks and configs/public_manifest.yml.",
     "outputs": "Series report, slice table, HU statistics and the other specified audit files.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/dicom-radiology-audit/input_files.json"
   },
   {
     "task_id": "LHTB::document-table-layout-reconstruction",
@@ -177,7 +188,8 @@
     "inputs": "Scanned PNG pages, OCR-token JSON, metadata and a public manifest.",
     "outputs": "Reconstructed tables and evaluation outputs from the required CLI.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/document-table-layout-reconstruction/input_files.json"
   },
   {
     "task_id": "LHTB::epa-swmm-stormwater-regression-audit",
@@ -192,7 +204,8 @@
     "inputs": "SWMM scenarios in a public manifest and the installed PySWMM/swmm-toolkit engine.",
     "outputs": "Simulation-derived regression and audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/epa-swmm-stormwater-regression-audit/input_files.json"
   },
   {
     "task_id": "LHTB::epidemic-inverse-control-audit",
@@ -207,7 +220,8 @@
     "inputs": "Noisy multi-city age-structured SEIR-H-ICU observations and a scenario manifest.",
     "outputs": "Fitted-model, forecast and intervention audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/epidemic-inverse-control-audit/input_files.json"
   },
   {
     "task_id": "LHTB::foldseek-paper-reproduction",
@@ -222,7 +236,8 @@
     "inputs": "Protein structures, calibrated experiment data and a starter project; no Foldseek binary.",
     "outputs": "The requested reproduction pipeline and measured experiment outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/foldseek-paper-reproduction/input_files.json"
   },
   {
     "task_id": "LHTB::gdal-proj-raster-regression",
@@ -237,7 +252,8 @@
     "inputs": "Pinned GeoTIFF rasters and configs/public_manifest.yml.",
     "outputs": "Deterministic geospatial regression outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/gdal-proj-raster-regression/input_files.json"
   },
   {
     "task_id": "LHTB::generals-bot-arena",
@@ -252,7 +268,8 @@
     "inputs": "A grid-strategy game with fog of war, army management and a public match interface.",
     "outputs": "The bot implementation and its task-defined match results.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/generals-bot-arena/input_files.json"
   },
   {
     "task_id": "LHTB::great-expectations-audit",
@@ -267,7 +284,8 @@
     "inputs": "Customer, order, payment and refund CSVs plus expectation rules.",
     "outputs": "Four cleaned CSVs, quarantine_report.csv, validation_report.json, reconciliation_report.json and audit_summary.md.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/great-expectations-audit/input_files.json"
   },
   {
     "task_id": "LHTB::materials-phase-diagram-audit",
@@ -282,7 +300,8 @@
     "inputs": "Binary and ternary phase sections, invariant reactions, lever-rule points and formation energies.",
     "outputs": "The specified phase-diagram and materials audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/materials-phase-diagram-audit/input_files.json"
   },
   {
     "task_id": "LHTB::matpower-opf-regression",
@@ -297,7 +316,8 @@
     "inputs": "MATPOWER/PYPOWER-format cases, including the public case9 through case118 set, and a manifest.",
     "outputs": "Deterministic reports from the required power-audit command.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/matpower-opf-regression/input_files.json"
   },
   {
     "task_id": "LHTB::microscopy-cell-count-qc-audit",
@@ -312,7 +332,8 @@
     "inputs": "Microscopy-like PNG tiles, mask hints, channel metadata and partial annotations.",
     "outputs": "Cell counts and QC audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/microscopy-cell-count-qc-audit/input_files.json"
   },
   {
     "task_id": "LHTB::modflow6-groundwater-regression-audit",
@@ -327,7 +348,8 @@
     "inputs": "Simulation directories and a manifest, with mf6 and FloPy available.",
     "outputs": "Groundwater regression outputs parsed from solver results.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/modflow6-groundwater-regression-audit/input_files.json"
   },
   {
     "task_id": "LHTB::nbody-accel-iterative",
@@ -342,7 +364,8 @@
     "inputs": "A naive 2D simulator and a public benchmark across sparse and effectively all-to-all worlds.",
     "outputs": "An optimized implementation and task-defined benchmark results.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/nbody-accel-iterative/input_files.json"
   },
   {
     "task_id": "LHTB::nrel-pysam-hybrid-renewables-audit",
@@ -357,7 +380,8 @@
     "inputs": "Synthetic TMY resources, PV designs and a public scenario manifest.",
     "outputs": "PV, dispatch and energy-system audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/nrel-pysam-hybrid-renewables-audit/input_files.json"
   },
   {
     "task_id": "LHTB::opensees-seismic-structural-regression-audit",
@@ -372,7 +396,8 @@
     "inputs": "Structural scenarios and a public manifest.",
     "outputs": "Modal, transient and structural audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/opensees-seismic-structural-regression-audit/input_files.json"
   },
   {
     "task_id": "LHTB::robotics-slam-benchmark-repair",
@@ -387,7 +412,8 @@
     "inputs": "Public SLAM scenarios, pose/landmark observations and a buggy pipeline.",
     "outputs": "Corrected SLAM implementation and audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/robotics-slam-benchmark-repair/input_files.json"
   },
   {
     "task_id": "LHTB::rush_hour_campaign",
@@ -402,7 +428,8 @@
     "inputs": "Rush Hour boards and the documented move interface; plain-text notes are allowed.",
     "outputs": "Submitted move routes; automated solvers, code and external lookup are prohibited.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/rush_hour_campaign/input_files.json"
   },
   {
     "task_id": "LHTB::satellite-flood-change-detection-audit",
@@ -417,7 +444,8 @@
     "inputs": "Before/after PNG tiles, cloud/no-data masks, AOI and pixel-scale metadata.",
     "outputs": "Flood-detection and change-audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/satellite-flood-change-detection-audit/input_files.json"
   },
   {
     "task_id": "LHTB::scientific-figure-data-reconstruction",
@@ -432,7 +460,8 @@
     "inputs": "Figure PNGs, captions, axis metadata and partial reference CSVs.",
     "outputs": "Reconstructed data and the specified audit outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/scientific-figure-data-reconstruction/input_files.json"
   },
   {
     "task_id": "LHTB::snake_maze_campaign",
@@ -447,7 +476,8 @@
     "inputs": "The current board, apples, obstacles and gsnake commands.",
     "outputs": "The actual sequence of moves and game progress; no answer file.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/snake_maze_campaign/input_files.json"
   },
   {
     "task_id": "LHTB::sokoban",
@@ -462,7 +492,8 @@
     "inputs": "A 155-level Microban campaign exposed through the sokoban CLI.",
     "outputs": "The recorded legal moves and completed levels; no answer file.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/sokoban/input_files.json"
   },
   {
     "task_id": "LHTB::spice-ephemeris-regression",
@@ -477,7 +508,8 @@
     "inputs": "Pinned NAIF kernels and configs/public_manifest.yml.",
     "outputs": "Deterministic reports from the SPICE audit pipeline.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/spice-ephemeris-regression/input_files.json"
   },
   {
     "task_id": "LHTB::spot-scheduler-traces",
@@ -492,7 +524,8 @@
     "inputs": "Spot/on-demand instance pricing, preemption traces and the public policy benchmark.",
     "outputs": "The scheduling policy and its task-defined evaluation outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/spot-scheduler-traces/input_files.json"
   },
   {
     "task_id": "LHTB::su2-airfoil-regression",
@@ -507,7 +540,8 @@
     "inputs": "A pinned serial_regression.py excerpt, case metadata, configurations and solver histories.",
     "outputs": "The required regression-checking pipeline and results.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/su2-airfoil-regression/input_files.json"
   },
   {
     "task_id": "LHTB::sudoku-recovery",
@@ -522,7 +556,8 @@
     "inputs": "Puzzle boards with additional constraints and the documented game interface.",
     "outputs": "Accepted recovered solutions and puzzle progress.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/sudoku-recovery/input_files.json"
   },
   {
     "task_id": "LHTB::super-mario",
@@ -537,7 +572,8 @@
     "inputs": "A persistent live game exposed by the mario CLI.",
     "outputs": "The executed play trajectory; no policy file.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/super-mario/input_files.json"
   },
   {
     "task_id": "LHTB::tabular-data-feature-covshift",
@@ -552,7 +588,8 @@
     "inputs": "Synthetic data with 50 observation columns and 200 signal columns, plus the public task interface.",
     "outputs": "The trained predictor and required task outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/tabular-data-feature-covshift/input_files.json"
   },
   {
     "task_id": "LHTB::unison-paper-reproduction",
@@ -567,7 +604,8 @@
     "inputs": "An ns-3-inspired experiment specification and starter project; no original UNISON implementation.",
     "outputs": "The self-contained reproduction pipeline and experiment outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/unison-paper-reproduction/input_files.json"
   },
   {
     "task_id": "LHTB::unknown-config-semantics",
@@ -582,7 +620,8 @@
     "inputs": "A buggy engine, partially unreliable documentation, sample queries and gated probes.",
     "outputs": "A repaired engine saved through cfg submit and recorded stage progress.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/unknown-config-semantics/input_files.json"
   },
   {
     "task_id": "LHTB::vector-db-iterative-build",
@@ -597,7 +636,8 @@
     "inputs": "A starter implementation, workload data and the public evaluation interface.",
     "outputs": "The database implementation and task-defined evaluation outputs.",
     "environment": "Linux Docker container",
-    "family_anchor": "lhtb"
+    "family_anchor": "lhtb",
+    "input_inventory": "lhtb/vector-db-iterative-build/input_files.json"
   },
   {
     "task_id": "ALE::engineering__kicad_navswitch_library_integration_release_002",
@@ -612,7 +652,8 @@
     "inputs": "A broken Qwiic Navigation KiCad project, local libraries, datasheets and KiCad launcher.",
     "outputs": "Repaired project/library files, ERC/DRC reports, netlist, Gerbers, drill files and placement/manufacturing exports.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/engineering__kicad_navswitch_library_integration_release_002/input_files.json"
   },
   {
     "task_id": "ALE::engineering__openroad_sky130_ibex_pnr_signoff",
@@ -627,7 +668,8 @@
     "inputs": "A task brief, starter project and prepare_workspace.sh for ibex on sky130hd.",
     "outputs": "The required output flow tree, JOURNAL.md and completed-pass evidence.",
     "environment": "Linux QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/engineering__openroad_sky130_ibex_pnr_signoff/input_files.json"
   },
   {
     "task_id": "ALE::engineering__pcb_layout_kicad_1",
@@ -642,7 +684,8 @@
     "inputs": "The provided mini_encabulator schematic and KiCad launcher.",
     "outputs": "mini_encabulator.kicad_pcb in the designated output directory.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/engineering__pcb_layout_kicad_1/input_files.json"
   },
   {
     "task_id": "ALE::engineering__robotics_blender_tabletop_reconstruction",
@@ -657,7 +700,8 @@
     "inputs": "export_spec.json, floor_plan.png, reference_render.png and mesh assets.",
     "outputs": "scene.blend, verification_render.png, three individual OBJ exports and full_scene.obj.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/engineering__robotics_blender_tabletop_reconstruction/input_files.json"
   },
   {
     "task_id": "ALE::health_medicine__ecg_rhythm_conduction_ptbxl",
@@ -672,7 +716,8 @@
     "inputs": "2,263 anonymized WFDB records, record_ids.csv, label_codebook.csv and template_output.csv.",
     "outputs": "A prediction CSV using the required IDs, columns and binary label values.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/health_medicine__ecg_rhythm_conduction_ptbxl/input_files.json"
   },
   {
     "task_id": "ALE::health_medicine__simglucose_safe_basal_control_instance_1",
@@ -687,7 +732,8 @@
     "inputs": "A task brief, task_api.py, submission_format.md, evaluate_public.py and staged dependency files.",
     "outputs": "submission/controller.py, metadata.json and the required training-code files.",
     "environment": "Linux Docker adaptation",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/health_medicine__simglucose_safe_basal_control_instance_1/input_files.json"
   },
   {
     "task_id": "ALE::physical_sciences__computational_materials_science",
@@ -702,7 +748,8 @@
     "inputs": "silicon.vasp, Si.UPF and the task-local Quantum ESPRESSO/BerkeleyGW launcher.",
     "outputs": "silicon/bandstructure.dat, eqp.dat and bandstructure_inteqp.png.",
     "environment": "Linux Docker adaptation",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/physical_sciences__computational_materials_science/input_files.json"
   },
   {
     "task_id": "ALE::physical_sciences__lenacapavir_sar_table2_extraction",
@@ -717,7 +764,8 @@
     "inputs": "A staged manuscript PDF plus PDF/editor/Python launchers.",
     "outputs": "A CSV with exactly Ligand_ID, SMILES and EC50_MT4, one row per compound.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/physical_sciences__lenacapavir_sar_table2_extraction/input_files.json"
   },
   {
     "task_id": "ALE::physical_sciences__qm9_mmff94_forcefield_survey_1",
@@ -732,7 +780,8 @@
     "inputs": "A QM9 archive of 130,831 XYZ files; Python 3.12, RDKit, NumPy, pandas and matplotlib.",
     "outputs": "The per-phase result files and interpretation specified in the full instruction.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/physical_sciences__qm9_mmff94_forcefield_survey_1/input_files.json"
   },
   {
     "task_id": "ALE::visual_media__blender_character_reconstruction_from_multiview_01",
@@ -747,7 +796,8 @@
     "inputs": "Five reference views, modeling_brief.md, scale_orientation_guide.json and validation_views.json.",
     "outputs": "final.blend, reconstructed_character.glb, reconstructed_character.obj and modeling_report.md.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/visual_media__blender_character_reconstruction_from_multiview_01/input_files.json"
   },
   {
     "task_id": "ALE::visual_media__human_mesh_animation_reproduction",
@@ -762,7 +812,8 @@
     "inputs": "character.obj, character.mtl and reference.mp4.",
     "outputs": "final.blend and exactly 60 OBJ frames, frame_0001.obj through frame_0060.obj, at 30 fps.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/visual_media__human_mesh_animation_reproduction/input_files.json"
   },
   {
     "task_id": "ALE::visual_media__uv_reproduction",
@@ -777,7 +828,8 @@
     "inputs": "singing_raw.obj and reference renders; no input material sidecar.",
     "outputs": "singing.obj, material.mtl and all referenced textures under submission/textures.",
     "environment": "Windows QEMU VM",
-    "family_anchor": "ale"
+    "family_anchor": "ale",
+    "input_inventory": "ale/visual_media__uv_reproduction/input_files.json"
   },
   {
     "task_id": "Domains::clinical_trial_matching_task_27",
@@ -792,7 +844,8 @@
     "inputs": "/workspace/data/topic.txt, topic_id.txt and candidate ClinicalTrials.gov XML files under trials/.",
     "outputs": "/workspace/submission/eligible_trials.txt, one NCT identifier per line in descending confidence order.",
     "environment": "Linux Docker container",
-    "family_anchor": "health"
+    "family_anchor": "health",
+    "input_inventory": "domains/clinical_trial_matching_task_27/input_files.json"
   },
   {
     "task_id": "Domains::clinical_trial_matching_task_75",
@@ -807,7 +860,8 @@
     "inputs": "/workspace/data/topic.txt, topic_id.txt and candidate ClinicalTrials.gov XML files under trials/.",
     "outputs": "/workspace/submission/eligible_trials.txt, one NCT identifier per line in descending confidence order.",
     "environment": "Linux Docker container",
-    "family_anchor": "health"
+    "family_anchor": "health",
+    "input_inventory": "domains/clinical_trial_matching_task_75/input_files.json"
   },
   {
     "task_id": "Domains::da-11-1",
@@ -822,7 +876,8 @@
     "inputs": "GSE193442_RAW gene-by-cell count matrices for six celiac-disease patients and four controls.",
     "outputs": "/app/trace.md with reproducible analysis and /app/answer.txt.",
     "environment": "Linux Docker container",
-    "family_anchor": "biomni"
+    "family_anchor": "biomni",
+    "input_inventory": "domains/da-11-1/input_files.json"
   },
   {
     "task_id": "Domains::da-15-7",
@@ -837,7 +892,8 @@
     "inputs": "Spinal-cord counts/TPM and clinical metadata from three levels, with proteomics for orthogonal validation.",
     "outputs": "/app/trace.md and /app/answer.txt with quantitative findings and limitations.",
     "environment": "Linux Docker container",
-    "family_anchor": "biomni"
+    "family_anchor": "biomni",
+    "input_inventory": "domains/da-15-7/input_files.json"
   },
   {
     "task_id": "Domains::da-20-4",
@@ -852,7 +908,8 @@
     "inputs": "GDPx2-GeneCounts.h5, Metadata.csv and utils.R, covering treatment concentrations and controls.",
     "outputs": "/app/trace.md and /app/answer.txt.",
     "environment": "Linux Docker container",
-    "family_anchor": "biomni"
+    "family_anchor": "biomni",
+    "input_inventory": "domains/da-20-4/input_files.json"
   },
   {
     "task_id": "Domains::da-24-3",
@@ -867,7 +924,8 @@
     "inputs": "discovery.summary.gz, replication.summary.gz and metabolite.gz, with the documented columns.",
     "outputs": "/app/trace.md and /app/answer.txt.",
     "environment": "Linux Docker container",
-    "family_anchor": "biomni"
+    "family_anchor": "biomni",
+    "input_inventory": "domains/da-24-3/input_files.json"
   },
   {
     "task_id": "Domains::da-25-1",
@@ -882,7 +940,8 @@
     "inputs": "Four transcriptomic cohorts and TCGA mutation, expression and clinical tables.",
     "outputs": "/app/trace.md and /app/answer.txt, including the requested visual analysis.",
     "environment": "Linux Docker container",
-    "family_anchor": "biomni"
+    "family_anchor": "biomni",
+    "input_inventory": "domains/da-25-1/input_files.json"
   },
   {
     "task_id": "Domains::da-6-5",
@@ -897,7 +956,8 @@
     "inputs": "paper_deg.xlsx with assay, tissue, sex, training timepoint and differential-analysis columns.",
     "outputs": "/app/trace.md and /app/answer.txt.",
     "environment": "Linux Docker container",
-    "family_anchor": "biomni"
+    "family_anchor": "biomni",
+    "input_inventory": "domains/da-6-5/input_files.json"
   },
   {
     "task_id": "Domains::drb1-education-21",
@@ -912,7 +972,8 @@
     "inputs": "A Chinese research question and designated search/page-reading tools.",
     "outputs": "A source-supported UTF-8 Markdown report at /workspace/report.md.",
     "environment": "Linux Docker container + research service",
-    "family_anchor": "research"
+    "family_anchor": "research",
+    "input_inventory": "domains/drb1-education-21/input_files.json"
   },
   {
     "task_id": "Domains::drb1-education-23",
@@ -927,7 +988,8 @@
     "inputs": "A Chinese research question and designated research tools.",
     "outputs": "A source-supported UTF-8 Markdown report at /workspace/report.md.",
     "environment": "Linux Docker container + research service",
-    "family_anchor": "research"
+    "family_anchor": "research",
+    "input_inventory": "domains/drb1-education-23/input_files.json"
   },
   {
     "task_id": "Domains::drb1-education-24",
@@ -942,7 +1004,8 @@
     "inputs": "A Chinese research question and designated research tools.",
     "outputs": "A source-supported UTF-8 Markdown report at /workspace/report.md.",
     "environment": "Linux Docker container + research service",
-    "family_anchor": "research"
+    "family_anchor": "research",
+    "input_inventory": "domains/drb1-education-24/input_files.json"
   },
   {
     "task_id": "Domains::drb1-education-71",
@@ -957,7 +1020,8 @@
     "inputs": "An English research brief and designated research tools.",
     "outputs": "A structured report with a framework, categories, examples, trends and recommendations at /workspace/report.md.",
     "environment": "Linux Docker container + research service",
-    "family_anchor": "research"
+    "family_anchor": "research",
+    "input_inventory": "domains/drb1-education-71/input_files.json"
   },
   {
     "task_id": "Domains::drb1-education-73",
@@ -972,7 +1036,8 @@
     "inputs": "An English teaching/research brief and designated research tools.",
     "outputs": "A detailed report with relevant keywords and source URLs at /workspace/report.md.",
     "environment": "Linux Docker container + research service",
-    "family_anchor": "research"
+    "family_anchor": "research",
+    "input_inventory": "domains/drb1-education-73/input_files.json"
   },
   {
     "task_id": "Domains::drb1-education-74",
@@ -987,7 +1052,8 @@
     "inputs": "An English research brief and designated research tools.",
     "outputs": "A source-supported UTF-8 Markdown report at /workspace/report.md.",
     "environment": "Linux Docker container + research service",
-    "family_anchor": "research"
+    "family_anchor": "research",
+    "input_inventory": "domains/drb1-education-74/input_files.json"
   },
   {
     "task_id": "Domains::ehr_data_quality_task_combined",
@@ -1002,7 +1068,8 @@
     "inputs": "Eight EHR tables as /workspace/data/csv/<table>.csv.gz, with _row_id identifiers.",
     "outputs": "/workspace/submission/flagged_rows.csv with table and _row_id columns.",
     "environment": "Linux Docker container",
-    "family_anchor": "health"
+    "family_anchor": "health",
+    "input_inventory": "domains/ehr_data_quality_task_combined/input_files.json"
   },
   {
     "task_id": "Domains::lawworld417-as-02-b4b20204",
@@ -1017,7 +1084,8 @@
     "inputs": "Licensing agreements and related project records in the world tools.",
     "outputs": "The main body of the negotiation letter in the reply.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/lawworld417-as-02-b4b20204/input_files.json"
   },
   {
     "task_id": "Domains::lawworld417-as-03-343937d4",
@@ -1032,7 +1100,8 @@
     "inputs": "Talent contract, email/meeting records and ParaZon Asset Purchase Agreement Draft 2.",
     "outputs": "The requested amendment/assessment in the reply, excluding revenue split and exclusivity term.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/lawworld417-as-03-343937d4/input_files.json"
   },
   {
     "task_id": "Domains::task-ymtecb81-c206b308",
@@ -1047,7 +1116,8 @@
     "inputs": "Master Supply Agreement Template.pdf and Master Supply Agreement Template 2.pdf; the other templates are out of scope.",
     "outputs": "A clause-supported text comparison in the reply.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/task-ymtecb81-c206b308/input_files.json"
   },
   {
     "task_id": "Domains::tumor_area_selection_pathology_slide_0001",
@@ -1062,7 +1132,8 @@
     "inputs": "/data/slide/current/slide.*, a public benchmark_tasks.json row and an editable submission.json; tiles span 4096×4096 level-0 pixels.",
     "outputs": "The task row updated in /workspace/submission.json using the required integer tile coordinates.",
     "environment": "Linux Docker container",
-    "family_anchor": "health"
+    "family_anchor": "health",
+    "input_inventory": "domains/tumor_area_selection_pathology_slide_0001/input_files.json"
   },
   {
     "task_id": "Domains::tumor_area_selection_pathology_slide_0004",
@@ -1077,7 +1148,8 @@
     "inputs": "/data/slide/current/slide.*, a public benchmark_tasks.json row and an editable submission.json; tiles span 4096×4096 level-0 pixels.",
     "outputs": "The task row updated in /workspace/submission.json using the required integer tile coordinates.",
     "environment": "Linux Docker container",
-    "family_anchor": "health"
+    "family_anchor": "health",
+    "input_inventory": "domains/tumor_area_selection_pathology_slide_0004/input_files.json"
   },
   {
     "task_id": "Domains::tumor_area_selection_pathology_slide_0006",
@@ -1092,7 +1164,8 @@
     "inputs": "/data/slide/current/slide.*, a public benchmark_tasks.json row and an editable submission.json; tiles span 4096×4096 level-0 pixels.",
     "outputs": "The task row updated in /workspace/submission.json using the required integer tile coordinates.",
     "environment": "Linux Docker container",
-    "family_anchor": "health"
+    "family_anchor": "health",
+    "input_inventory": "domains/tumor_area_selection_pathology_slide_0006/input_files.json"
   },
   {
     "task_id": "Domains::world421-tg-02-f7dea046",
@@ -1107,7 +1180,8 @@
     "inputs": "TCPA.pdf, E-Sign Act.pdf, the SLL consent agreement and the two named telemarketing memoranda.",
     "outputs": "A response of no more than six paragraphs.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world421-tg-02-f7dea046/input_files.json"
   },
   {
     "task_id": "Domains::world421-tg-03-860d1b66",
@@ -1122,7 +1196,8 @@
     "inputs": "SLL protocols, the CFPB compliance-management review manual and related project documents.",
     "outputs": "A draft response identifying missed objectives and needed changes.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world421-tg-03-860d1b66/input_files.json"
   },
   {
     "task_id": "Domains::world423-js-02-28821806",
@@ -1137,7 +1212,8 @@
     "inputs": "The supplied Colorado law and controlling incident documents for the Diagnostics Analytics Module.",
     "outputs": "A legal memo in the reply applying the supplied rules to the documented incident.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world423-js-02-28821806/input_files.json"
   },
   {
     "task_id": "Domains::world425-jcf-01-e1dfe9ed",
@@ -1152,7 +1228,8 @@
     "inputs": "The existing agreement and Summit corporate/tax records; internal analyses and term sheets are excluded.",
     "outputs": "Edits to the existing agreement covering seller obligations, protections and indemnities.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world425-jcf-01-e1dfe9ed/input_files.json"
   },
   {
     "task_id": "Domains::world425-jcf-03-09bdbd1a",
@@ -1167,7 +1244,8 @@
     "inputs": "Shareholder records and supplied legal authorities, with explicit ownership dates/status assumptions.",
     "outputs": "A tax memorandum in a new DOCX document.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world425-jcf-03-09bdbd1a/input_files.json"
   },
   {
     "task_id": "Domains::world425-tas-01-82e745dd",
@@ -1182,7 +1260,8 @@
     "inputs": "Summit due-diligence records and the proposed acquisition context.",
     "outputs": "Findings and indemnity language in the reply.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world425-tas-01-82e745dd/input_files.json"
   },
   {
     "task_id": "Domains::world425-tas-02-ac7e521e",
@@ -1197,7 +1276,8 @@
     "inputs": "Form 2553 Rev B, the shareholder agreement, initial/current cap tables and supplied authorities.",
     "outputs": "A short memorandum in a new DOCX file.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world425-tas-02-ac7e521e/input_files.json"
   },
   {
     "task_id": "Domains::world425-tas-05-2c185600",
@@ -1212,7 +1292,8 @@
     "inputs": "Summit diligence records and the acting CEO's explanatory letter.",
     "outputs": "A Word document of representations and warranties for the share purchase agreement.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world425-tas-05-2c185600/input_files.json"
   },
   {
     "task_id": "Domains::world431task-el-01-6ec3da62",
@@ -1227,6 +1308,7 @@
     "inputs": "The executed estoppel certificate, lease and related project records.",
     "outputs": "A new document containing the corrected certificate.",
     "environment": "Linux Docker container + document/application world",
-    "family_anchor": "law"
+    "family_anchor": "law",
+    "input_inventory": "domains/world431task-el-01-6ec3da62/input_files.json"
   }
 ]

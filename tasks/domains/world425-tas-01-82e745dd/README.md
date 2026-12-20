@@ -1,32 +1,14 @@
 # S-corporation diligence indemnities
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#document-worlds) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`Domains::world425-tas-01-82e745dd` · APEX-Agents (law)
+`Domains::world425-tas-01-82e745dd` · APEX-Agents-Law
 
-Identify deficiencies in claimed S-corporation status and draft targeted indemnities.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | Summit due-diligence records and the proposed acquisition context. |
-| Required output | Findings and indemnity language in the reply. |
-| Execution environment | Linux Docker container + document/application world |
-| Declared package resources | cpus=2; memory_mb=2048; storage_mb=20480 |
-
-## How This Task Is Constructed
-
-An isolated document/application world is prepared for the selected legal task. A separate agent container reaches the world through MCP. Project reads, edits and requested documents belong to the world filesystem; the local workspace hosts the budget helper.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are an agent that completes tasks independently. Use the tools and files provided to you to complete the task to the best of your ability. You should use the code_exec tool when needed, such as when calculating values. When calculating numbers, unless specified otherwise, use the exact values without rounding them.
 
@@ -45,7 +27,126 @@ Review the due diligence file for Summit Filing Solutions, Inc. and identify any
 
 Reply back to me here, outlining what you find.
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+This task starts with an existing document/application world. Its input is the initial filesystem and application data, not just the task question. The two original archives listed below contain that starting state; they are shared by tasks using the same world. Their file inventories have been verified, but the archives have not been publicly uploaded. They contain original inputs, not agent-produced answers or experimental results.
+
+There are **2 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `filesystem.tar.gz` | Original archive prepared; public upload pending approval | 11269806 |
+| `apps_data.tar.gz` | Original archive prepared; public upload pending approval | 6037 |
+
+### Files in the initial world
+
+The complete archive contents are listed below. This is the initial world available through task tools; the task description specifies which documents to use.
+
+#### `filesystem.tar.gz`
+
+| Path inside original archive | Size (bytes) |
+| :--- | ---: |
+| `Corporate Records/Articles of Incorporation.docx` | 9136 |
+| `Corporate Records/Bylaws.docx` | 11985 |
+| `Legal Authorities/Cases/Maggard v. Commissioner of Internal Revenue.pdf` | 253818 |
+| `Legal Authorities/Cases/Minton v Commissioner (5th Cir, 2009).pdf` | 75328 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/Form 1120-S 2024.pdf` | 407447 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/IRS Form 2553.pdf` | 123289 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/IRS Ltr Ruling 201608006 (2-19-22).pdf` | 45901 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/IRS Ltr Ruling 202203004 (1-21-22).pdf` | 85111 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/IRS Ltr Ruling 202506003 (2-7-25).pdf` | 91576 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/IRS Rev. Proc. 2013-30.docx` | 26479 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/Instructions for Form 2553.pdf` | 147050 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/Rev. Proc. 2004-35.pdf` | 81608 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/Rev. Proc. 2022-19.pdf` | 1440356 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/Revoking a Subchapter S election.pdf` | 71262 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/f1120s.docx` | 313726 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/i1120s.pdf` | 724864 |
+| `Legal Authorities/IRS Procedures Rulings and Forms/i1120ssk.pdf` | 324277 |
+| `Legal Authorities/Statutes and Regulations/26 CFR 1.1361-1.1378.pdf` | 520956 |
+| `Legal Authorities/Statutes and Regulations/26 USC 1361-1379.pdf` | 1116547 |
+| `Memorandum/S_Election_Diligence_Memo_JRF_11.21.2025.docx` | 22235 |
+| `Summit Filing Solutions Inc./Amended_Restated_Shareholder_Agreement_RevA.docx` | 29252 |
+| `Summit Filing Solutions Inc./Amended_Restated_Shareholder_Agreement_RevB.docx` | 21911 |
+| `Summit Filing Solutions Inc./Form 2553 (Rev B).pdf` | 716750 |
+| `Summit Filing Solutions Inc./Form 2553.pdf` | 680180 |
+| `Summit Filing Solutions Inc./Historic_Distribution_Schedule (Rev B).docx` | 28090 |
+| `Summit Filing Solutions Inc./Historic_Distribution_Schedule.docx` | 37265 |
+| `Summit Filing Solutions Inc./K-1 DATA.docx` | 143746 |
+| `Summit Filing Solutions Inc./K-1_2020_David_Goldstein.docx` | 15606 |
+| `Summit Filing Solutions Inc./K-1_2020_Jennifer_Park.docx` | 15610 |
+| `Summit Filing Solutions Inc./K-1_2020_Laura_Kensington.docx` | 15602 |
+| `Summit Filing Solutions Inc./K-1_2020_Michael_Hartwell.docx` | 15604 |
+| `Summit Filing Solutions Inc./K-1_2020_Robert_Martinez.docx` | 15622 |
+| `Summit Filing Solutions Inc./K-1_2020_Sarah_Chen.docx` | 15615 |
+| `Summit Filing Solutions Inc./K-1_2021_David_Goldstein.docx` | 15627 |
+| `Summit Filing Solutions Inc./K-1_2021_Jennifer_Park.docx` | 15637 |
+| `Summit Filing Solutions Inc./K-1_2021_Laura_Kensington.docx` | 15606 |
+| `Summit Filing Solutions Inc./K-1_2021_Michael_Hartwell.docx` | 15606 |
+| `Summit Filing Solutions Inc./K-1_2021_Robert_Martinez.docx` | 15621 |
+| `Summit Filing Solutions Inc./K-1_2021_Sarah_Chen.docx` | 15613 |
+| `Summit Filing Solutions Inc./K-1_2022_David_Goldstein.docx` | 15630 |
+| `Summit Filing Solutions Inc./K-1_2022_Jennifer_Park.docx` | 15640 |
+| `Summit Filing Solutions Inc./K-1_2022_Laura_Kensington.docx` | 15609 |
+| `Summit Filing Solutions Inc./K-1_2022_Michael_Hartwell.docx` | 15631 |
+| `Summit Filing Solutions Inc./K-1_2022_Robert_Martinez.docx` | 15634 |
+| `Summit Filing Solutions Inc./K-1_2022_Sarah_Chen.docx` | 15551 |
+| `Summit Filing Solutions Inc./K-1_2023_David_Goldstein.docx` | 15610 |
+| `Summit Filing Solutions Inc./K-1_2023_Jennifer_Park.docx` | 15612 |
+| `Summit Filing Solutions Inc./K-1_2023_Laura_Kensington.docx` | 15417 |
+| `Summit Filing Solutions Inc./K-1_2023_Michael_Hartwell.docx` | 15526 |
+| `Summit Filing Solutions Inc./K-1_2023_Robert_Martinez.docx` | 15714 |
+| `Summit Filing Solutions Inc./K-1_2023_Sarah_Chen.docx` | 15597 |
+| `Summit Filing Solutions Inc./K-1_2024_David_Goldstein.doc.docx` | 15566 |
+| `Summit Filing Solutions Inc./K-1_2024_Jennifer_Park..docx` | 15549 |
+| `Summit Filing Solutions Inc./K-1_2024_Laura_Kensington.docx` | 15575 |
+| `Summit Filing Solutions Inc./K-1_2024_Michael_Hartwell.doc.docx` | 15401 |
+| `Summit Filing Solutions Inc./K-1_2024_Robert_Martinez.doc.docx` | 15540 |
+| `Summit Filing Solutions Inc./K-1_2024_Sarah_Chen.doc.docx` | 15379 |
+| `Summit Filing Solutions Inc./SUMMIT 5-YEAR OP. HISTORY FOR 1120S_s.docx` | 332632 |
+| `Summit Filing Solutions Inc./Summit Five-Year 1120-S Data.docx` | 32222 |
+| `Summit Filing Solutions Inc./Summit Form 1120-S 2020.pdf` | 406925 |
+| `Summit Filing Solutions Inc./Summit Form 1120-S 2021.pdf` | 406956 |
+| `Summit Filing Solutions Inc./Summit Form 1120-S 2022.pdf` | 406947 |
+| `Summit Filing Solutions Inc./Summit Form 1120-S 2023.pdf` | 406965 |
+| `Summit Filing Solutions Inc./Summit Form 1120-S 2024.pdf` | 407444 |
+| `Summit Filing Solutions Inc./SummitCapTable.pdf` | 430116 |
+| `Summit Filing Solutions Inc./SummitCapTable_Initial.pdf` | 430089 |
+| `Summit Filing Solutions Inc./Summit_Historical_Shareholder_Schedule_2018-2025 (REV B).docx` | 209039 |
+| `Summit Filing Solutions Inc./Summit_Historical_Shareholder_Schedule_2018-2025 (REV C).docx` | 209150 |
+| `Summit Filing Solutions Inc./Summit_Historical_Shareholder_Schedule_2018-2025.docx` | 28451 |
+| `Summit Filing Solutions Inc./Summit_Present_Day_Cap_Table_2018-2025 (Rev B).pdf` | 436970 |
+| `Summit Filing Solutions Inc./Summit_Present_Day_Cap_Table_2018-2025.pdf` | 432911 |
+| `Tax Practice Guidance/Section 338(h)(10) .docx` | 330988 |
+| `Tax Practice Guidance/TAX STRUCTURING TERM SHEET v2.docx` | 21298 |
+| `Tax Practice Guidance/TAX STRUCTURING TERM SHEET.docx` | 21298 |
+| `Tax Practice Guidance/Tax Due Diligence Memo.docx` | 335701 |
+| `Transaction Documents/Due Diligence Request/Due Diligence Request (First).doc` | 37376 |
+| `Transaction Documents/Due Diligence Request/due diligence req (1st) trans ltr.doc` | 30208 |
+| `Transaction Documents/LOI/AB 20.7-LOI-for-Acq.-POS-for-all-Cash-and-Stock.pdf` | 25552 |
+| `Transaction Documents/LOI/CB LOI exemplar.docx` | 18319 |
+| `Transaction Documents/LOI/CF LOI exemplar.docx` | 19922 |
+| `Transaction Documents/LOI/EF LOI exemplar.docx` | 16444 |
+| `Transaction Documents/LOI/EF2 LOI exemplar.docx` | 14881 |
+| `Transaction Documents/Stock Purchase Model Agmts & Templates/CB Stock Purchase Agmt template.docx` | 19521 |
+| `Transaction Documents/Stock Purchase Model Agmts & Templates/MSPA2-Stock-Purchase-Agreement.pdf` | 398228 |
+| `Transaction Documents/Stock Purchase Model Agmts & Templates/Stock Purchase Agmt v1.docx` | 196863 |
+| `Transaction Documents/Stock Purchase Model Agmts & Templates/Stock-Purchase-Agreement template - nvca model.docx` | 134001 |
+| `Transaction Documents/Stock Purchase Model Agmts & Templates/World425 Draft Reps and Warrants.docx` | 40211 |
+| `Transaction Documents/misc/Term Sheet Template.docx` | 17382 |
+
+#### `apps_data.tar.gz`
+
+| Path inside original archive | Size (bytes) |
+| :--- | ---: |
+| `calendar/Calendar/world425.law@c-mercor.com.ics` | 189 |
+| `chat/Google Chat/Groups/DM lpDA-iAAAAE/messages.json` | 938 |
+| `chat/Google Chat/Groups/DM ro5g-iAAAAE/messages.json` | 380 |
+| `chat/Google Chat/Users/User 105701983810681243622/user_info.json` | 323 |
+| `mail/Mail/All mail Including Spam and Trash.mbox` | 21036 |
+
+## Execution Environment
+
+Linux Docker container + document/application world. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

@@ -2,7 +2,7 @@
 
 [← AgentTime](../README.md) · [Execution environments](../docs/environments.md) · [Task construction](../docs/task-construction.md)
 
-AgentTime contains **82 tasks from six sources**. Every task now has a page describing its goal, inputs, required output, execution environment and construction, plus the complete archived task instruction. All 82 instructions were checked against the task descriptions used in A3 evaluation.
+AgentTime contains **82 tasks from six sources**. Every task page displays the complete original task instruction directly, followed by the actual input files, source download links and input-file contents. All 82 instructions were checked against the task descriptions used in A3 evaluation.
 
 ## Browse by Source
 
@@ -15,7 +15,7 @@ AgentTime contains **82 tasks from six sources**. Every task now has a page desc
 | [APEX-Agents (law)](#law) | 12 | Document-grounded analysis, drafting and editing |
 | [DeepResearchBench](#research) | 6 | Source-supported education research reports |
 
-For a quick example, open [data reconciliation](lhtb/great-expectations-audit/README.md), [tabletop reconstruction](ale/engineering__robotics_blender_tabletop_reconstruction/README.md), or [cross-tissue analysis](domains/da-6-5/README.md). Each page separates a concise overview from the full requirements.
+For a quick example, open [data reconciliation](lhtb/great-expectations-audit/README.md), [tabletop reconstruction](ale/engineering__robotics_blender_tabletop_reconstruction/README.md), or [cross-tissue analysis](domains/da-6-5/README.md). The full task description is visible without expanding a summary.
 
 A [searchable HTML catalog](index.html) is available for local viewing. Machine-readable versions are [catalog.csv](catalog.csv) and [catalog.json](catalog.json). Original task text is preserved, including the three Chinese research questions; their overview descriptions are in English.
 
@@ -155,6 +155,10 @@ A [searchable HTML catalog](index.html) is available for local viewing. Machine-
 
 [Back to source overview](#browse-by-source)
 
-## Release Scope
+## Input Files
 
-The release contains all task instructions and input specifications, environment configurations, and 40 LHTB Dockerfile recipes. It does not bundle the underlying scientific datasets, patient/trial files, proprietary project documents, image/mesh assets, VM images, hidden grader fixtures or experiment results. A path in a task instruction denotes a file in the task environment, not a file shipped in this repository. Configuration defaults and archived overrides are distinguished in the environment records.
+Each task page provides its complete instruction and a file-by-file inventory. LHTB initial workspaces, clinical-trial documents, EHR inputs, selected ALE inputs and small scientific input files are included in the repository. Large scientific datasets, pathology slides and other ALE assets have specific source-file download links. Input manifests retain file sizes and available SHA-256 hashes.
+
+For the twelve APEX-Agents law tasks, the complete initial filesystem/application inventories are provided. The original archives have been prepared and verified locally, but their public upload is pending approval. These inventories are not a claim that the archive contents are already downloadable here.
+
+The six DeepResearchBench tasks provide research questions rather than fixed local input datasets; their complete questions and report requirements are shown. Hidden graders, reference answers and experimental results are not included.

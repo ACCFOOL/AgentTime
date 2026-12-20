@@ -29,6 +29,40 @@
     "a3_request_sha256": "2c3544e6bd59a53cd9f27b6cbb8c91dc589e554a4a78ee94d1f2a2efa5860df0",
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
-  "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "input_assets_included": true,
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "/workspace/README.md",
+      "local_path": "inputs/workspace/README.md",
+      "bytes": 263,
+      "sha256": "c89417387c573d59a4ac0ad1bfa2eaa98f10a482258bcf240538bd0b138ecb40"
+    },
+    {
+      "path": "/workspace/benchmark_tasks.json",
+      "local_path": "inputs/workspace/benchmark_tasks.json",
+      "bytes": 552,
+      "sha256": "5565e679546d35f41bec0570884d2a1254188f307eb5eb0d7fe42a72a4bc5648"
+    },
+    {
+      "path": "/workspace/submission.json",
+      "local_path": "inputs/workspace/submission.json",
+      "bytes": 483,
+      "sha256": "b7c5be40cd71d8e7d51b8a12d3ca3b80faf13bce053d846252e876f01bae352a"
+    },
+    {
+      "path": "/data/slide/current/slide.tif",
+      "bytes": 2407473430,
+      "sha256": "e11d5fb84237d0a7b382d823a8e38f29df433abd2af7d86f6200d02a867991d3",
+      "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_076.tif"
+    },
+    {
+      "path": "/data/slide/current/manifest.json",
+      "local_path": "inputs/slide/manifest.json",
+      "bytes": 128,
+      "sha256": "111db14928d43b56dab42c07a5c2b7837fc931276a60f5798c63df0c20e6491b"
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

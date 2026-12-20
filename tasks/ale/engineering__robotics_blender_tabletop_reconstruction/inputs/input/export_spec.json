@@ -1,0 +1,8 @@
+{
+  "coordinate_system": "z_up",
+  "scale": "1_blender_unit_equals_1_meter",
+  "export_format": "obj",
+  "individual_export_naming": "{object_name}.obj",
+  "full_scene_export_naming": "full_scene.obj",
+  "render_output": "verification_render.png"
+}

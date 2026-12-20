@@ -1,0 +1,732 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT03802994</url>
+  </required_header>
+  <id_info>
+    <org_study_id>INFB-019-17F</org_study_id>
+    <secondary_id>CX001568</secondary_id>
+    <nct_id>NCT03802994</nct_id>
+  </id_info>
+  <brief_title>Pneumococcal Conjugate Vaccine in Aging Renal Transplant</brief_title>
+  <official_title>Immune Response to Pneumococcal Vaccination in Aging Renal Transplant Recipients</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>VA Office of Research and Development</agency>
+      <agency_class>U.S. Fed</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>VA Office of Research and Development</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+    <is_fda_regulated_drug>Yes</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+    <is_us_export>Yes</is_us_export>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      The goal of the research proposed in the current application is to first define how much&#xD;
+      antibody aging renal transplant and dialysis recipients make after they are vaccinated with&#xD;
+      the pneumonia vaccine and how this compares to similar aged persons with good renal function&#xD;
+      and healthy young adults. The investigators will study differences in the kind of B cells and&#xD;
+      markers on the B cells that are known to be important in the response to the pneumonia&#xD;
+      vaccine in aging renal transplant and aging dialysis recipients compared to similarly aged&#xD;
+      and young healthy controls. Finally, the investigators will study how safe the pneumonia&#xD;
+      vaccine is in aging renal transplants. The answers to these questions will help in designing&#xD;
+      a better vaccine for older people with a renal transplant or on dialysis.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Objectives / Specific Aims&#xD;
+&#xD;
+      Normal aging is characterized by changes in the immune system that result in increased&#xD;
+      susceptibility to infections, poor response to new vaccine antigens, loss of protection&#xD;
+      offered by previous vaccinations and decreased immune surveillance. Despite the chronic&#xD;
+      inflammation associated with immunosenescence, the aging population is living longer.&#xD;
+      Consequently, individuals &gt;65 years of age, are the most rapidly growing population amongst&#xD;
+      those with end stage renal disease (ESRD) and account for more than 18% of renal transplant&#xD;
+      (RT) recipients.&#xD;
+&#xD;
+      The incidence of pneumococcal disease is significantly higher in both elderly and those with&#xD;
+      RT and the combination of these factors is likely additive, if not synergistic, for invasive&#xD;
+      pneumococcal disease (IPD). It is recommended that both elderly&gt;65 and RT recipients be&#xD;
+      vaccinated with a regimen that includes both the 13-valent pneumococcal conjugate vaccine&#xD;
+      (PCV13) and the 23-valent pneumococcal polysaccharide vaccine (PPV23). However, small&#xD;
+      immunogenicity studies performed in the transplant populations have not shown superiority of&#xD;
+      a PCV containing regimen. Moreover, the addition of PCV to the pneumococcal vaccine regimen&#xD;
+      does not improve protective immunity in this population. Studies to date fail to elucidate&#xD;
+      the possible foundation of the disappointing immune responses to the PCV regimens, data&#xD;
+      essential for the development of a rational and effective next generation pneumococcal&#xD;
+      vaccine.&#xD;
+&#xD;
+      Specific Aim 1. The investigators will define immune responses by measuring serum antibody&#xD;
+      and functional antibody responses to PPS 14, 19A and 23F following PCV13 vaccination in RT&#xD;
+      recipients 65-75 years of age and compare these to: RT recipients 35-45 years of age and&#xD;
+      persons with DM/HTN but normal function 65-75 years of age to dissect out the age and RT&#xD;
+      components respectively. Healthy persons 35-45 and 65-75 years of age will be studied as age&#xD;
+      appropriate reference.&#xD;
+&#xD;
+      Specific Aim 2. The investigators will measure and characterize the antigen-specific B cell&#xD;
+      subset response following immunization with PCV13 in the RT recipients 65-75 years of age and&#xD;
+      compare them to each of the groups described in Specific Aim 1 using flow cytometry and&#xD;
+      fluorescently labeled PPS and monoclonal antibodies. These measures will be correlated with&#xD;
+      post-immunization functional antibody activity, a surrogate of protection.&#xD;
+&#xD;
+      Specific Aim 3. The investigators will measure TNFR expression by B cells following&#xD;
+      immunization with PCV13 in 65-75 year old RT and compare them to each of the groups described&#xD;
+      in Specific Aim 1. Gene expression, with focus on the B cell activating factor (BAFF) system,&#xD;
+      will be measured in PPS-specific and non-PPS specific B cells using single cell genomics and&#xD;
+      flow cytometry. These measures will be correlated with post-immunization functional antibody&#xD;
+      activity, a surrogate of protection.&#xD;
+&#xD;
+      The central hypothesis is that the aging RT population responds poorly to PCV13 vaccination&#xD;
+      reflecting the combined effects of aging and RT. The investigators postulate that both the&#xD;
+      number of memory B cells and expression of tumor necrosis factor (TNF) superfamily receptors,&#xD;
+      which play crucial roles in the response to pneumococcal polysaccharides (PPS), are deficient&#xD;
+      in the elderly RT population and contribute to poor pneumococcal vaccine responses.&#xD;
+&#xD;
+      The investigators have developed fluorescently labeled PPS allowing us to study the nature&#xD;
+      and surface receptors of PPS-specific B cells. The preliminary data demonstrate that RT&#xD;
+      recipients 1. Respond poorly to pneumococcal immunization as measured by antibody titer and&#xD;
+      functional antibody activity. 2. RT recipients and healthy elderly have lower absolute number&#xD;
+      of both IgM and switched memory B cells. 3. The number of PPS-specific IgM and switched&#xD;
+      memory B cells are significantly lower in RT recipients and 4. TACI and BAFF-R, members of&#xD;
+      the TNF superfamily receptors, expression is significantly lower in the PPS-specific memory B&#xD;
+      cells in the RT population versus healthy controls. The overall objective of this proposal is&#xD;
+      to characterize the immune response and explore possible mechanisms of poor vaccine&#xD;
+      responsiveness following immunization with PCV in the rapidly growing group of elderly with&#xD;
+      RT. As the RT population is a heterogeneous group the investigators will study only those in&#xD;
+      whom the underlying cause of renal failure is diabetes mellitus type 2 (DM2) and/or&#xD;
+      hypertension (HTN).&#xD;
+&#xD;
+      Background&#xD;
+&#xD;
+      Streptococcus pneumoniae is the most common bacteria isolated from the elderly with community&#xD;
+      acquired pneumonia. The elderly are at high risk of pneumococcal infection, have an increased&#xD;
+      incidence of blood stream infection and a higher mortality rate compared to younger adults.&#xD;
+      It is projected that between 2000 and 2040, the number of Americans 65 years of age will more&#xD;
+      than double. The rapid growth of the aging population has resulted in a significant increase&#xD;
+      in elderly individuals with end-stage renal disease (ESRD). In 2014, there were &gt;300,000&#xD;
+      older adults with ESRD, a seven-fold increase compared to the 1990's. In addition,&#xD;
+      individuals with ESRD are living longer, disproportionally increasing the number of elderly&#xD;
+      with ESRD. Moreover, older (&gt;65 yrs) individuals now account for 18.4% of the 17,000 renal&#xD;
+      transplants performed in the US annually and are by far the fastest growing population&#xD;
+      requiring renal replacement therapy, i.e. dialysis or renal transplantation. Although the&#xD;
+      renal transplant (RT) population is susceptible to a host of infections, S. pneumoniae is the&#xD;
+      most common bacterial respiratory pathogen and the incidence of invasive pneumococcal disease&#xD;
+      (IPD) is estimated to be 12.8 fold higher than in the general population. Moreover, aging&#xD;
+      individuals with RT have two distinct risk factors for pneumococcal disease, namely age and&#xD;
+      RT accounting for the high incidence of disease in this population.&#xD;
+&#xD;
+      Accordingly, pneumococcal vaccination is recommended for all adults 65 years of age and all&#xD;
+      RT recipients. In 2012 the vaccination recommendations by the Advisory Committee on&#xD;
+      Immunization Practices (ACIP) for these immune compromised adults, were changed to include&#xD;
+      vaccination with the 13-valent pneumococcal conjugate vaccine (PCV13). Although highly&#xD;
+      successful in infants, immunogenicity studies have overall failed to demonstrate superiority&#xD;
+      of PCV based regimens in older adults. Similarly, a prime-boost regimen based on sequential&#xD;
+      immunization with PCV7 and the 23-valent pneumococcal polysaccharide vaccine, Pneumovax&#xD;
+      (PPV23), has not demonstrated improved responses in RT and liver transplant populations. The&#xD;
+      RT population 65 years of age is rapidly growing and represents a unique subpopulation with&#xD;
+      combined immunodeficiencies related to aging and immunosuppressive drugs related to&#xD;
+      transplant. Both aging and RT result in a marked increased risk of pneumococcal disease with&#xD;
+      decreased immune response to pneumococcal vaccination. The immune response to vaccination&#xD;
+      with PCV is poorly characterized in the aging and transplant populations, and may not be more&#xD;
+      effective than PPV23 alone, implying the need for alternate vaccine/adjuvant strategies.&#xD;
+      Moreover, studies characterizing and comparing antigen-specific B cell responses in&#xD;
+      well-defined RT populations are lacking.&#xD;
+&#xD;
+      The investigators have developed directly labeled fluorescent PPS to enumerate and&#xD;
+      characterize PPS-specific B cells. This allowed the analysis of antigen-specific B cell&#xD;
+      responses to pneumococcal vaccination. The results of these studies demonstrated that the&#xD;
+      immune response to PPV in young adults consists predominantly of IgM memory B cells. In&#xD;
+      contrast, in the elderly who are deficient in memory B cells, particularly IgM memory B&#xD;
+      cells, the predominant B cell phenotype in response to PPS consists of switched memory B&#xD;
+      cells (IgG/A+IgM-CD27+). HIV+ individuals, are also deficient in CD27+IgM+ B cells yet the&#xD;
+      predominant response consists of PPS-specific CD27+IgM+ B cells, albeit at significantly&#xD;
+      reduced numbers. Thus, the cause of poor pneumococcal vaccine responses varies according to&#xD;
+      study population.&#xD;
+&#xD;
+      Several investigators and the preliminary data show that like the elderly and HIV-positive,&#xD;
+      absolute number and percentage of memory B cells are significantly lower in stable RT&#xD;
+      recipients, at 6 months to 5 years post-RT, compared to healthy subjects. Moreover, low&#xD;
+      number and percentage of IgM memory B cells correlate with poor antibody responses to PPV23.&#xD;
+&#xD;
+      This may however not be the only cause for poor vaccine responses. The ability to isolate&#xD;
+      antigen-specific B cells allows us to explore other deficits and/or changes in surface&#xD;
+      markers and gene expression potentially implicated in poor vaccine responses. It has been&#xD;
+      well described that members of the TNFR family and certain Toll like receptors (TLR) play a&#xD;
+      crucial role in the immune response to pneumococcal vaccination. As shown in preliminary&#xD;
+      data, the investigators have found decreased TACI and BAFFR expression in PPS-specific B&#xD;
+      cells derived from RT recipients. Although the number of RT recipients studied is very small,&#xD;
+      it was a consistent finding and merits further study. Adjuvants that specifically upregulate&#xD;
+      TACI expression, such as CpG-ODN, could therefore effectively increase immune responsiveness&#xD;
+      to pneumococcal vaccines. This strategy has shown to increase immune and memory responses to&#xD;
+      the conjugate pneumococcal vaccine in HIV-positive persons. The central hypothesis is that&#xD;
+      the elderly RT population responds poorly to PCV13 reflecting combined effects of aging and&#xD;
+      RT that result in abnormalities in both number of memory B cells and TNF superfamily&#xD;
+      expression, which play crucial roles in the response to polysaccharide antigens. The&#xD;
+      investigators will test this hypothesis by measuring PPS-specific antibody and&#xD;
+      opsonophagocytic antibody responses, PPS-specific B cell phenotypes and surface and gene&#xD;
+      expression of the TNFR with known role in response to pneumococcal vaccination and correlate&#xD;
+      these individually with antibody and functional antibody responses. This has important&#xD;
+      clinical implications as deficient TNFR expression can be modulated by the addition of&#xD;
+      adjuvants such as CpG-ODN.&#xD;
+&#xD;
+      Intervention to be studied The intervention to be studied is the immune response to&#xD;
+      immunization with PCV13 or Prevnar13. This FDA approved vaccine is given as part of the&#xD;
+      standard of care in Groups 1-4. The experimental part of the protocol in these groups will be&#xD;
+      blood draws at days 0, 7, 30 and years 1 and 2 in these groups.&#xD;
+&#xD;
+      In Group 5 two interventions will occur: 1. Immunization with the FDA approved PPV23 or&#xD;
+      Pneumovax 23 and 2. PCV13 a FDA approved vaccine. In addition, blood samples will be obtained&#xD;
+      at days 0, 7, 30 year 1 and year2.&#xD;
+&#xD;
+      Both PPV23 and PCV13 are FDA approved vaccines for use in humans. PCV13 is recommended for&#xD;
+      all individuals enrolled in Groups 1-4. It is not recommended as routine part of care in&#xD;
+      Group 5 enrolled individuals however it has never shown to be harmful in this group of&#xD;
+      individuals.&#xD;
+&#xD;
+      Study Endpoints The primary endpoint of this study is: quantify the antibody titers in mg/mL&#xD;
+      and opsonophagocytic antibody titer calculated as serum dilution, number of polysaccharide&#xD;
+      specific B cells, and absolute number of cells/mL induced by vaccination with PCV13.&#xD;
+&#xD;
+      Secondary endpoint of the study is to describe differences in gene expression of 56 genes to&#xD;
+      be determined by single cell PCR and comparing these between groups.&#xD;
+&#xD;
+      The primary safety endpoint of the study is measured as minimal versus moderate local side&#xD;
+      effect. Minimal side effect measured as no impairment in activity. Moderate local side effect&#xD;
+      is a side effect affecting use of the extremity for less than 24 hours.&#xD;
+&#xD;
+      Inclusion and Exclusion Criteria/ Study Population&#xD;
+&#xD;
+      Age ranges were chosen based on previous published and unpublished studies performed in the&#xD;
+      investigators' laboratory indicating that a significant decrease in pneumococcal vaccine&#xD;
+      response starts to appear at age 65 and that prior to age 50 the response is similar to&#xD;
+      individuals 20-30 age of years, i.e. optimal range. The investigators chose the 35-45 age&#xD;
+      group specifically, and not 20-30, as renal transplants recipients with cause of renal&#xD;
+      failure is type II diabetes or hypertension are well represented in the MUSC transplant&#xD;
+      population.&#xD;
+&#xD;
+      Individuals will be screened for eligibility depending on the group they are recruited for:&#xD;
+&#xD;
+      Group 1 Older RT group (Age 65-75) Group 2 Younger RT group (Age 35-45) The elderly (65-75&#xD;
+      years) and young (35-45 years) renal transplant recipient groups 1 and 2 seen at the MUSC and&#xD;
+      VA transplant clinics whose end-stage renal disease was caused by hypertension (HTN) and/or&#xD;
+      DM II who are at least 1 year post-transplant and due for their PCV 13 vaccination will be&#xD;
+      asked to participate in the study. Those that do not wish to participate in the study will&#xD;
+      receive the clinical standard of care.&#xD;
+&#xD;
+      Group 3 Individuals with DM II and/or HTN age 65-75. Individuals with the diagnosis DM II&#xD;
+      and/or HTN due for routine visits at the general internal medicine or endocrinology clinic at&#xD;
+      the Ralph H Johnson VA Medical Center will be screened for normal (Glomerular filtration rate&#xD;
+      60) versus abnormal (GFR&lt;60) who are due for their standard of care PCV13 vaccine will be&#xD;
+      asked to participate.&#xD;
+&#xD;
+      Group 4: 65-75 years old without DM2 or renal impairment due for routine visits at the&#xD;
+      general internal medicine or endocrinology clinic at the RHJ VAMC who are due for their&#xD;
+      standard of care vaccination with PCV13.&#xD;
+&#xD;
+      Group 5: Healthy persons 35-45 years of age without DM or renal impairment willing to&#xD;
+      participate in a study to receive PPV23, if they have not received this previously or/and&#xD;
+      PCV13, at least 1 year after PPV23 vaccination.&#xD;
+&#xD;
+      Diversity: the investigators will attempt to mimic the local renal transplant recipient&#xD;
+      population consisting of a disproportionately high number of males (&gt;60%) of African-American&#xD;
+      decent, 50%. This gender and race pattern of distribution is consistent with the patient&#xD;
+      population of the Ralph H. Johnson VA Medical Center outpatient clinics, where the&#xD;
+      investigators will be recruiting most of the control populations (Groups 3-5). The&#xD;
+      investigators therefore anticipate a diverse population as a result of eligibility at the&#xD;
+      recruitment sites.&#xD;
+&#xD;
+      Children will NOT be included in this study as this study is uniquely aimed at defining the&#xD;
+      immune response to PCV13 in ADULTS. The immune response to PCV13 is age-dependent and&#xD;
+      therefore completely different in children, as is the recommended vaccine frequency.&#xD;
+&#xD;
+      Number of Subjects 275&#xD;
+&#xD;
+      Setting The MUSC Renal Transplant clinic is located on the 9th floor of the Rutledge Tower.&#xD;
+      The RT recipients at the Ralph H. Johnson VA Medical Center are followed at the Nephrology&#xD;
+      outpatient clinics on the first floor. Nephrologists, physician assistants, pharmacists and&#xD;
+      nursing personnel are present at both facilities. These individuals are well trained in the&#xD;
+      administration of vaccines.&#xD;
+&#xD;
+      The study and consent and HIPAA forms will be explained to the potential participant by the&#xD;
+      study staff in a private room Blood draws will be performed by staff trained in phlebotomy or&#xD;
+      phlebotomists at the facility laboratories.&#xD;
+&#xD;
+      The group 5, healthy volunteers, 35-45 years of age will be asked to come to the P.I.'s&#xD;
+      laboratory at the Strom Thurmond Building Room 411 and study, consent and HIPAA explained in&#xD;
+      private by the study personnel. Either PPV23 or PCV13 will be administered by Dr. Westerink.&#xD;
+      Blood samples will be obtained at the MUSC laboratory.&#xD;
+&#xD;
+      Study Sites&#xD;
+&#xD;
+        1. The MUSC Renal Transplant clinic is located on the 9th floor of the Rutledge Tower&#xD;
+&#xD;
+        2. The nephrology clinic at the Ralph H. Johnson VA Medical Center&#xD;
+&#xD;
+        3. the P.I.'s laboratory at the Strom Thurmond Building Room 411&#xD;
+&#xD;
+      Recruitment Methods&#xD;
+&#xD;
+        -  Potential study participants will be recruited from Ralph H. Johnson Veterans Affair&#xD;
+           Medical Center and Medical University of South Carolina during the appointment with&#xD;
+           their treating physician. Flyers will be posted in the waiting room areas of the clinics&#xD;
+           and attending physicians and clinic nurses will be asked to keep this study in mind and&#xD;
+           mention availability of these studies to their patients when ordering PCV13 for them.&#xD;
+&#xD;
+        -  Potential study subjects will be explained the purpose of the study and how their&#xD;
+           information was obtained (from a treating physician or a chart review); further the&#xD;
+           eligibility criteria will be explained and what involves in participating in the study:&#xD;
+           procedures, estimated time of commitment, any reasonably foreseeable risks, benefits,&#xD;
+           and compensation. In a similar manner, healthy volunteers will be recruited through&#xD;
+           flyer advertisement on MUSC campus as well as in VA.&#xD;
+&#xD;
+        -  Potential study subjects will be identified by reviewing medical records and by&#xD;
+           physician's recommendations.&#xD;
+&#xD;
+        -  Flyers will be used to recruit study subjects as well as broadcast emails for MUSC and&#xD;
+           VA employees and volunteers.&#xD;
+&#xD;
+      Consent Process&#xD;
+&#xD;
+      Informed Consent will be obtained in a private room from all participants at either:&#xD;
+&#xD;
+      1. The MUSC Renal Transplant clinic is located on the 9th floor of the Rutledge Tower Or&#xD;
+      2.The nephrology clinic at the Ralph H. Johnson VA Medical Center Or 3. the P.I.'s laboratory&#xD;
+      at the Strom Thurmond Building Room 411&#xD;
+&#xD;
+      Consent will be sought of competent adults who express interest in the study. The purpose of&#xD;
+      the study, the study details regarding gathering health information and obtaining blood&#xD;
+      samples, the potential benefit and risks involved, including risk of blood draw and&#xD;
+      vaccination, will be explained in detail and in layman terms, as well as the non-standard of&#xD;
+      care explained to the potential subject (i.e. blood draws for groups 1-4, vaccination&#xD;
+      protocol and blood draws for group 5). The subject will be encouraged to ask questions and&#xD;
+      they will be asked to answer questions regarding essential parts of the study to ensure&#xD;
+      proper understanding of the study requirements. The investigators will explicitly explain&#xD;
+      that the study is completely voluntary, and they can withdraw from the study at any time.&#xD;
+      Additionally the investigators will explain that participation is independent of the medical&#xD;
+      care the subject receives at the Ralph H Johnson VA medical center or MUSC.&#xD;
+&#xD;
+      Consent will be obtained as described above in the presence of the P.I. or study coordinator.&#xD;
+      The potential volunteer will be given written information, and opportunity for questions will&#xD;
+      be provided. Volunteers will be questioned concerning the study to assure complete&#xD;
+      understanding.&#xD;
+&#xD;
+      The consent will only be obtained from the participant him or herself and not from a&#xD;
+      surrogate.&#xD;
+&#xD;
+      There will be no waiting period between consent and beginning of the study The study and&#xD;
+      consent form will be reviewed in depth and after each separate section the participant will&#xD;
+      be asked to summarize the section in his or her own words to ensure understanding.&#xD;
+&#xD;
+      Vulnerable populations, i.e. employees at the P.I.'s institution will be recruited, however&#xD;
+      they will ONLY be recruited if they have&#xD;
+&#xD;
+      1. no personal relationship with the PI 2 are not directly employees of the PI or a division&#xD;
+      where they could be vulnerable to coercion or undue influence.&#xD;
+&#xD;
+      3. it will be made clear to all these participants that participation is strictly voluntary&#xD;
+      4.recruitment will only be performed in an in personal mass email&#xD;
+&#xD;
+      Study Design / Methods The overall objective of this proposal is to characterize the immune&#xD;
+      response and explore possible mechanisms of poor vaccine responsiveness following&#xD;
+      immunization with PCV in the rapidly growing group of elderly with RT. As the RT population&#xD;
+      is a heterogeneous group the investigators will study only those in whom the underlying cause&#xD;
+      of renal failure is diabetes mellitus type 2 (DM2) and/or hypertension (HTN). There will be 5&#xD;
+      study groups as outlined above.&#xD;
+&#xD;
+      Volunteers from all 5 study groups will be recruited as above. All individuals from study&#xD;
+      groups 1-4 who meet the study criteria will receive Prevnar13 on day 0. Group 5 volunteers&#xD;
+      will be recruited during the first year of the study and those who have not previously&#xD;
+      received PPV23 will receive PPV23 on day 0 and PCV13 on day 366. Blood samples will be&#xD;
+      obtained as outlined below and results obtained in various groups will be compared.&#xD;
+&#xD;
+      Timing of blood samples Peripheral blood samples will be collected at day 0 (pre-immune), day&#xD;
+      7, and day 30 (4 weeks post-PPV23) for groups 1-4 and at days 366, 373 and 396 for group 5.&#xD;
+      In addition, day 5, and 10 blood samples will be obtained from a limited (n=10) number of&#xD;
+      elderly RT participants to determine the optimal time point for circulation of PPS-specific B&#xD;
+      cells. Yearly blood samples will be obtained thereafter for serum antibody and OPA analyses&#xD;
+      to test longevity of antibody and OPA responses. Samples from days 0, 30 and yearly samples&#xD;
+      will be used for antibody titers and opsonophagocytic assays. Samples from day 0 (day of&#xD;
+      vaccination with PCV13) and day 7 will be used for flow cytometric analysis. The day 7 time&#xD;
+      point for isolation of antigen-specific B cells was specifically chosen as the investigators&#xD;
+      have extensively studied temporal dynamics of antigen-specific B cell in peripheral blood&#xD;
+      samples (unpublished studies) and have found that the highest number of antigen-specific B&#xD;
+      cells are present in the peripheral circulation at day 6 and 7 with rapid (70+%) decline at&#xD;
+      day 8 in healthy young, elderly including those with DM2 and HTN, and HIV-positive. At day&#xD;
+      30, a minimal number of PPS-specific B cells were present. Others have described similar&#xD;
+      findings.&#xD;
+&#xD;
+      However, it is possible that day 7 may not be the optimal time point for the isolation of&#xD;
+      antigen-specific B cells in the RT populations. Therefore, the investigators will obtain&#xD;
+      blood samples on days 5, 7, and 10 from the first 10 participants in the aging RT group to&#xD;
+      redefine optimal time point for antigen-specific B cell isolation in this population. The&#xD;
+      first 10 participants in Group 1 will be recruited from both MUSC and the VAMC. The optimal&#xD;
+      time point will be applied to all subsequent RT participants.&#xD;
+&#xD;
+      BAFF concentration will be measured at day 0.&#xD;
+&#xD;
+      All groups: All recruited subjects will agree to be tested for HIV by rapid HIV test, HBsAg&#xD;
+      and HCV if their status is not available in their health records. In addition they will agree&#xD;
+      to have CBC and Complete metabolic profile (CMP) and hemoglobin A 1c (HbA1c) should a recent&#xD;
+      (&lt;6 months old) result not be available.&#xD;
+&#xD;
+      Groups 1-4&#xD;
+&#xD;
+      All individuals in groups 1-4 agree to&#xD;
+&#xD;
+        1. Receive PCV13 (Prevnar13): this is STANDARD of care in all group 3 recruited and&#xD;
+           enrolled subjects&#xD;
+&#xD;
+        2. Experimental part of the protocol they will agree to:&#xD;
+&#xD;
+      In the first 10 vaccine recipients in groups 1 : donate blood specimens: at 7 different times&#xD;
+      of up to 60 mL per visit: day 0, day of vaccination: at day 5, day 7, day 10 and at day 30&#xD;
+      and yearly thereafter up to 2 years. Samples drawn at days 5, 7 and 10 are used to determine&#xD;
+      the optimal time point of isolation of PPS-specific B cells.&#xD;
+&#xD;
+      Participants 11-40 in group 1 and all Group 2: will donate blood samples at 5 different time&#xD;
+      points of up to 60 mL per visit: day 0, day of vaccination: at optimal time point being&#xD;
+      either day 5 or day 7 or day 10 and at day 30 and yearly thereafter up to 2 years.&#xD;
+&#xD;
+      The optimal time point of isolation of PPS-specific B cells post-vaccination in both young&#xD;
+      and elderly healthy and diabetic populations had been determined by us in previous studies,&#xD;
+      however this may vary in the transplant population. The investigators will therefore test&#xD;
+      this in the first 10 RT subjects enrolled in both groups 1 and 2. The first 10 participants&#xD;
+      in Group 1 will be recruited from both MUSC and the VAMC.&#xD;
+&#xD;
+      Groups 3 and 4: There will be 5 visits: blood draws of up to 60 mL per visit: day 0, day of&#xD;
+      vaccination: at day 7 and at day 30 and yearly thereafter up to 2 years.&#xD;
+&#xD;
+      Group 5&#xD;
+&#xD;
+        1. Receive PPV23 (Pneumovax) on day 0 of enrollment if they have never received PPV23. This&#xD;
+           is to assure that all participants in the study have been immunized with PPV23 at least&#xD;
+           1 year prior to receiving PCV13.&#xD;
+&#xD;
+        2. Receive PCV13 (Prevnar13) on day 366&#xD;
+&#xD;
+      2. Experimental part of the protocol they will agree to: All vaccine recipients donate blood&#xD;
+      samples up to 60mL per visit: at 5 different times: day 366 day 373, 396 and yearly&#xD;
+      thereafter up to 3 years, i.e. referred to years 1, 2 and 3.&#xD;
+&#xD;
+      In group 5, healthy 35-45 year olds, PPV23 and PCV 13 may not be routine part of care (in&#xD;
+      those without any underlying disease or tobacco use) and vaccination with PCV13/PPV23 is not&#xD;
+      part of routine care in any of these individuals, however neither vaccination regimen is&#xD;
+      contra-indicated in these age groups and is NOT associated with a higher rate of adverse&#xD;
+      events exceeding vaccination in other age groups. In fact, significant benefit may be derived&#xD;
+      from either vaccine regimen.&#xD;
+&#xD;
+      The vaccine(s) administered to the participants are FDA approved vaccinations and vaccination&#xD;
+      protocols. The standard and recommended dose of vaccine will be administered either by a&#xD;
+      qualified nurse or physician and both vaccines are considered low risk. In groups 1-4 PCV13&#xD;
+      will be administered per standard of care and is not part of the experimental protocol. In&#xD;
+      group 5, both PPV23 and PCV 13 are not routine part of care and are part of the experimental&#xD;
+      protocol. These vaccines have however been extensively studied in this and other populations&#xD;
+      and are considered low risk and 70-80% protective against pneumococcal disease.&#xD;
+&#xD;
+      The risk associated with blood draws is minimal.&#xD;
+&#xD;
+      The data to be collected will be stored using an excel spread sheet. The data include:&#xD;
+&#xD;
+        -  Cause of end stage kidney disease if applicable&#xD;
+&#xD;
+        -  Date of kidney transplant&#xD;
+&#xD;
+        -  Complete blood count (CBC)&#xD;
+&#xD;
+             -  comprehensive chemistry profile including renal and liver functions&#xD;
+&#xD;
+             -  HbA1c&#xD;
+&#xD;
+             -  serum albumin as measure of nutrition&#xD;
+&#xD;
+             -  HbsAg&#xD;
+&#xD;
+             -  HCV and HIV test&#xD;
+&#xD;
+        -  Pre- and post-immunization serum antibody titers and opsonophagocytic antibody titers to&#xD;
+           PPS14, 19A and 23F in ug/mL determined by ELISA IgM and switched memory B cell number&#xD;
+           and percentage determined by flow cytometry&#xD;
+&#xD;
+        -  PPS+ B cell number and percentage determined by flow cytometry&#xD;
+&#xD;
+        -  Serum BAFF concentration by ELISA&#xD;
+&#xD;
+        -  Gene expression of 56 genes will be studies using single cell PCR analysis&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Completed</overall_status>
+  <start_date type="Actual">November 1, 2018</start_date>
+  <completion_date type="Actual">February 28, 2020</completion_date>
+  <primary_completion_date type="Actual">February 28, 2020</primary_completion_date>
+  <phase>Early Phase 1</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <intervention_model_description>Immune response to immunization with Prevnar in elderly aging renal transplant compared to comparison groups: healthy young, healthy elderly, healthy elderly hypertension (HTN) and young renal transplants.</intervention_model_description>
+    <primary_purpose>Prevention</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>anti-pneumococcal IgG antibody (ug/ml) change</measure>
+    <time_frame>Baseline, 1 month, 12 months and 2 years</time_frame>
+    <description>Measure the anti-pneumococcal polysaccharide IgG antibody response against streptococcus pneumonia serotypes 14, 19A and 23F in serum by ELISA at days 0, 30, 365 and 720</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Opsonophagocytic antibody titer serum dilution change</measure>
+    <time_frame>Baseline, 1 month, 12 months and 2 years</time_frame>
+    <description>Measure the serum opsonophagocytic activity against streptococcus pneumonia serotypes 14, 19A and 23F on days 0, 30, 365 and 720 by opsonophagocytic assay.</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>number of polysaccharide specific B cells (cells/mL)</measure>
+    <time_frame>day 7</time_frame>
+    <description>number of polysaccharide specific B cells, and absolute number of IgM memory B cells/mL induced by vaccination with PCV13</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>relative gene expression/cell (change in copy numbers) change</measure>
+    <time_frame>Baseline and 1 week</time_frame>
+    <description>Measure the relative gene expression of 56 genes important in antibody production and cell survival per single cell of polysaccharide-specific and non-specific B cells as measured by QTR PCR.</description>
+  </secondary_outcome>
+  <number_of_arms>5</number_of_arms>
+  <enrollment type="Actual">57</enrollment>
+  <condition>Renal Transplantation</condition>
+  <condition>Aging</condition>
+  <arm_group>
+    <arm_group_label>Aging RT</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Renal transplant recipients between 65-75 years of age, on stable immunosuppression. who previously (&gt;1 year prior) received the 23 valent pneumococcal polysaccharide vaccine (pneumovax23). Cause or renal failure was either DMII or HTN.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Elderly DM II and/or HTN, normal renal function</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Persons with DMII or hypertension but normal renal function between ages 65-75 years of age</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Healthy elderly</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Healthy persons between the ages 65-75 who previously (&gt;1 year prior) received the 23 valent pneumococcal polysaccharide vaccine (pneumovax23)</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Elderly DMII or HTN and normal renal function</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Persons between the ages 65-75 with DMII or hypertension but normal renal function who previously (&gt;1 year prior) received the 23 valent pneumococcal polysaccharide vaccine (pneumovax23)</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Healthy young</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Healthy persons between the ages 35-45 who previously (&gt;1 year prior) received the 23 valent pneumococcal polysaccharide vaccine (pneumovax23) or are willing to receive PPV23 and 1 year later Prevnar 13.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>23 valent pneumococcal polysaccharide vaccine</intervention_name>
+    <description>FDA approved pneumococcal polysaccharide vaccine containing capsular polysaccharide of 23 different pneumococcal serotypes. Only group 5 will potentially receive this as an intervention.</description>
+    <arm_group_label>Healthy young</arm_group_label>
+    <other_name>Pneumovax 23 or PPV23</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>13 valent conjugated pneumococcal vaccine</intervention_name>
+    <description>FDA approved pneumococcal polysaccharide vaccine containing capsular polysaccharide of 13 different pneumococcal serotypes conjugated to CRM197. Only group 5 will receive this as an intervention. In all other groups Prevnar 13 will be given as standard of care.</description>
+    <arm_group_label>Healthy young</arm_group_label>
+    <other_name>Prevnar 23 or PCV13</other_name>
+  </intervention>
+  <intervention>
+    <intervention_type>Other</intervention_type>
+    <intervention_name>Peripheral blood sample</intervention_name>
+    <description>Peripheral blood samples (30-60 mL) will be collected at day 0 (pre-immune), day 7, and day 30 (4 weeks post-PPV23) for groups 1-4 and at days 366, 373 and 396 for group 5. In addition, day 5, and 10 blood samples will be obtained from a limited (n=10) number of elderly RT participants to determine the optimal time point for circulation of PPS-specific B cells. Yearly blood samples will be obtained thereafter for serum antibody and OPA analyses to test longevity of antibody and OPA responses. Samples obtained from days 0, 30 and yearly samples will be used for antibody titers and opsonophagocytic assays. Samples from day 0 (day of vaccination with PCV13) and day 7 will be used for flow cytometric analysis.</description>
+    <arm_group_label>Aging RT</arm_group_label>
+    <arm_group_label>Elderly DM II and/or HTN, normal renal function</arm_group_label>
+    <arm_group_label>Elderly DMII or HTN and normal renal function</arm_group_label>
+    <arm_group_label>Healthy elderly</arm_group_label>
+    <arm_group_label>Healthy young</arm_group_label>
+    <other_name>blood draw</other_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+        Inclusion criteria are group specific. HBV, HCV and HIV testing are not necessary in the RT&#xD;
+        groups as all RT recipients are tested prior to transplant. The investigators will not&#xD;
+        restrict volunteers with respect to gender, ethnic or racial group.&#xD;
+&#xD;
+        Groups 1 (65-75 yrs) and 2 (35-45 yrs) Renal Transplant populations&#xD;
+&#xD;
+          -  End stage renal disease cause either DM2 and/or hypertension (HTN)&#xD;
+&#xD;
+          -  Renal transplant &gt;12 months ago&#xD;
+&#xD;
+        Group 3: Diabetic/hypertensive 65-75 year old controls&#xD;
+&#xD;
+          -  With DM2 and/or HTN&#xD;
+&#xD;
+          -  Previous immunization with PPV23 &gt;1 year prior&#xD;
+&#xD;
+          -  Willingness to be tested for HIV, HBV and HCV&#xD;
+&#xD;
+          -  &quot;normal kidney function&quot; defined as glomerular filtration rate (GFR) of 60% or above&#xD;
+&#xD;
+        Group 4: Healthy Control 65-75 yr old&#xD;
+&#xD;
+          -  Without DM2&#xD;
+&#xD;
+          -  May have high blood pressure (systolic&gt;140 and/or diastolic&gt;90) as long as it is well&#xD;
+             controlled (systolic&lt;140 and/or diastolic &lt;90) and has not affected kidney function.&#xD;
+&#xD;
+          -  Previous receipt of PPV23 &gt; 1 year prior&#xD;
+&#xD;
+          -  Willingness to be tested for HIV, HBV and HCV&#xD;
+&#xD;
+        Group 5: Healthy Control 35-45 yr old&#xD;
+&#xD;
+          -  Without DM2.&#xD;
+&#xD;
+          -  May have high blood pressure (systolic&gt;140 and/or diastolic&gt;90) as long as it is well&#xD;
+             controlled (systolic&lt;140 and/or diastolic &lt;90) and has not affected kidney function.&#xD;
+&#xD;
+          -  Willingness to be tested for HIV, HBV and HCV and filling out a medical questionnaire&#xD;
+             that will include diabetes screening.&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+        Exclusion criteria are either applicable to all groups or group specific. Therefore we have&#xD;
+        listed the exclusion criteria applicable to ALL groups first. Group specific criteria are&#xD;
+        listed under each group.&#xD;
+&#xD;
+        Exclusion Criteria common to all groups&#xD;
+&#xD;
+          -  Previous immunization with PCV13.&#xD;
+&#xD;
+          -  Pregnancy, no contraceptive practice in women of childbearing age, or breastfeeding&#xD;
+&#xD;
+          -  Known anaphylaxis, hypersensitivity or &quot;bad allergic reaction&quot; to the pneumonia&#xD;
+             vaccine. This does not include egg allergy or previous Guillan Barre syndrome.&#xD;
+&#xD;
+          -  Those who received blood products or gamma globulin within 3 months.&#xD;
+&#xD;
+          -  Inability to comprehend or sign the informed consent form&#xD;
+&#xD;
+          -  Previous/present illness that may affect immune response to the vaccine&#xD;
+&#xD;
+               -  previous pneumococcal disease&#xD;
+&#xD;
+               -  disease&#xD;
+&#xD;
+               -  removal of the spleen&#xD;
+&#xD;
+               -  auto-immune disease such as lupus or rheumatoid arthritis&#xD;
+&#xD;
+               -  end-stage liver disease&#xD;
+&#xD;
+               -  cancer&#xD;
+&#xD;
+          -  Significant abnormalities (3xULN and all those considered to be critical values) in&#xD;
+             CBC, chemistries including glucose.&#xD;
+&#xD;
+          -  HIV, HBsAg or HCV positivity&#xD;
+&#xD;
+          -  Receipt of PPV23 within 1 year&#xD;
+&#xD;
+        Groups 1 (65-75 yrs) and 2 (35-45 yrs) Renal Transplant populations&#xD;
+&#xD;
+          -  Medications that are known to affect immune function (chemotherapy, anti-TNF agents)&#xD;
+             with the exception of anti-rejection medication.&#xD;
+&#xD;
+          -  Episode of acute rejection within the last 6 month period&#xD;
+&#xD;
+        Group 3: Diabetic/hypertensive 65-75 year old controls&#xD;
+&#xD;
+          -  Medications that are known to affect immune function (chemotherapy, anti-TNF agents).&#xD;
+&#xD;
+          -  The inclusion/exclusion criteria will be determined by chart review.&#xD;
+&#xD;
+        Group 4: Healthy Control 65-75 yr old&#xD;
+&#xD;
+          -  Medications that are known to affect immune function (chemotherapy, anti-TNF agents).&#xD;
+&#xD;
+          -  The inclusion/exclusion criteria will be determined by chart review and pregnancy test&#xD;
+             for females of child bearing potential.&#xD;
+&#xD;
+        Group 5: Healthy Control 35-45 yr old&#xD;
+&#xD;
+          -  Medications that are known to affect immune function (chemotherapy, anti-TNF agents).&#xD;
+&#xD;
+          -  The inclusion/exclusion criteria will be determined by chart review and pregnancy test&#xD;
+             for females of child bearing potential.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>35 Years</minimum_age>
+    <maximum_age>75 Years</maximum_age>
+    <healthy_volunteers>Accepts Healthy Volunteers</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>M.A. Julia Westerink, MD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Ralph H. Johnson VA Medical Center, Charleston, SC</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Ralph H. Johnson VA Medical Center, Charleston, SC</name>
+      <address>
+        <city>Charleston</city>
+        <state>South Carolina</state>
+        <zip>29401-5799</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Medical University of South Carolina</name>
+      <address>
+        <city>Charleston</city>
+        <state>South Carolina</state>
+        <zip>29425</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <verification_date>August 2020</verification_date>
+  <study_first_submitted>December 18, 2018</study_first_submitted>
+  <study_first_submitted_qc>January 11, 2019</study_first_submitted_qc>
+  <study_first_posted type="Actual">January 14, 2019</study_first_posted>
+  <last_update_submitted>August 4, 2020</last_update_submitted>
+  <last_update_submitted_qc>August 4, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">August 6, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Prevnar</keyword>
+  <keyword>pneumococcal conjugate vaccine</keyword>
+  <keyword>aging</keyword>
+  <keyword>renal transplant recipient</keyword>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Vaccines</mesh_term>
+    <mesh_term>Heptavalent Pneumococcal Conjugate Vaccine</mesh_term>
+  </intervention_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <pending_results>
+    <submitted>January 21, 2021</submitted>
+    <returned>February 9, 2021</returned>
+    <submitted>February 24, 2021</submitted>
+    <returned>March 18, 2021</returned>
+    <submitted>April 6, 2021</submitted>
+  </pending_results>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

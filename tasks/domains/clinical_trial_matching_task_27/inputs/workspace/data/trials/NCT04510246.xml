@@ -1,0 +1,150 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04510246</url>
+  </required_header>
+  <id_info>
+    <org_study_id>Tas RCT HCV Notifications</org_study_id>
+    <nct_id>NCT04510246</nct_id>
+  </id_info>
+  <brief_title>Link Hepatitis C Notifications to Treatment in Tasmania</brief_title>
+  <official_title>A Randomised Controlled Trial of Active Case Management to Link Hepatitis C Notifications to Hepatitis C Treatment in Tasmania</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Macfarlane Burnet Institute for Medical Research and Public Health Ltd</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Department of Health and Human Services</agency>
+      <agency_class>U.S. Fed</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>Macfarlane Burnet Institute for Medical Research and Public Health Ltd</source>
+  <oversight_info>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      This project will utilise the notification process as a point of intervention to work with&#xD;
+      primary practitioners (GP) by contacting them directly when a notification of hepatitis C&#xD;
+      exposure is received by the Tasmanian department of Health (DoH). A designated role will&#xD;
+      exist within DoH of a specialist HCV health worker to contact GPs to provide supported&#xD;
+      assistance in the process of the follow up hepatitis C diagnoses with patients. The study&#xD;
+      will evaluate whether active follow up of providers with enhanced case management is&#xD;
+      effective in having patients linked to hepatitis C treatment compared to current standard of&#xD;
+      care of surveillance for new notifications. The study will also compare the&#xD;
+      cost-effectiveness of this approach compared to current standard of care after one of their&#xD;
+      patients is notified with a positive hepatitis C antibody result.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Not yet recruiting</overall_status>
+  <start_date type="Anticipated">September 2020</start_date>
+  <completion_date type="Anticipated">March 2022</completion_date>
+  <primary_completion_date type="Anticipated">September 2021</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <intervention_model_description>This study will be a two-armed cluster randomised controlled trial with randomisation at the level of the general practitioner.</intervention_model_description>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>Double (Participant, Investigator)</masking>
+    <masking_description>Given the nature of the intervention, it is impossible to blind either the health care worker or the general practitioner to allocation. However, the analysis will be conducted by an analyst at the Burnet Institute who will not have contact with the general practitioners and will be blinded to intervention allocation.</masking_description>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Proportion of cases notified with hepatitis C who commence hepatitis C treatment</measure>
+    <time_frame>The study follow up period is 12 weeks</time_frame>
+    <description>The primary outcome will be the proportion of cases notified with hepatitis C who commence hepatitis C treatment within 12 weeks of initial contact. This will be assessed using the information provided by practitioners at the 12-week follow-up phone call and will be compared across the two arms.</description>
+  </primary_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Anticipated">170</enrollment>
+  <condition>Hepatitis C</condition>
+  <arm_group>
+    <arm_group_label>Intervention</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Practitioners randomised to the intervention arm will receive the standard of care surveillance letter if the notification is new. Both new and repeat notifications will receive further enhanced case support during the project if required. Support can be provided at the first phone call, or if accepted and required, in a 12-week period during which the DoH health care worker can do follow-up calls with the GP or directly with the patient to inform the patient and enhance linkage back to their GP. At the end of the 12-week period, a follow-up call we be carried out for the project evaluation.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Control</arm_group_label>
+    <arm_group_type>No Intervention</arm_group_type>
+    <description>All practitioners randomised to this arm will be contacted by telephone approximately 12 weeks after an HCV notification has been made from the laboratory to the Department of Health.This is not current standard practise and will be performed by the DoH HCV health worker for the project evaluation purpose. At this phone call consent will be sought for the GP to provide information on their clinical management of the notified patient. The details of the clinical management survey are provided as Appendix B. Details provided or missing from the standard DoH surveillance form would be confirmed with the GP at this phone call. Three attempts will be made to contact the practitioner to complete the survey within a 30-day period before they are determined to be unable to be contacted.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Enhanced case management</intervention_name>
+    <description>The health care worker will offer support to the GP for all aspects of the cascade of hepatitis C care including:&#xD;
+Further testing advice&#xD;
+Awareness that treatment can be prescribed by the general practitioner&#xD;
+Conducting pre-treatment work-up assessment&#xD;
+DAA prescription guidelines, including linkage to specialist consultation&#xD;
+Providing treatment support&#xD;
+Advising on testing process for cure&#xD;
+Advising on post-cure management including methods of follow-up to manage risks (e.g. harm minimisation, reducing re-infection risk, opioid substitution therapy)&#xD;
+Linking GP to resources for patients with cirrhosis or other concerns to specialist support for ongoing management.&#xD;
+The GP will be offered the option of the DoH specialist to contact the patient directly with the GP's consent to notify them of their result and to educate them on testing and treatment options and referral back to their GP.</description>
+    <arm_group_label>Intervention</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  General Practitioners (GP) who have requested a hepatitis C test that leads to new or&#xD;
+             repeat notification to the Tasmanian Department of Health&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Not based in Tasmania&#xD;
+&#xD;
+          -  Practitioner from correctional service&#xD;
+&#xD;
+          -  Specialist&#xD;
+&#xD;
+          -  Nurse practitioner who initiated test&#xD;
+&#xD;
+          -  Sexual health service doctor&#xD;
+&#xD;
+          -  Family planning&#xD;
+&#xD;
+          -  Trainee&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>N/A</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>Accepts Healthy Volunteers</healthy_volunteers>
+  </eligibility>
+  <overall_contact>
+    <last_name>Joseph Doyle, PhD</last_name>
+    <phone>+613 9076 5436</phone>
+    <email>joseph.doyle@burnet.edu.au</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Jacqui Richmond, PhD</last_name>
+    <phone>+614 8866 2268</phone>
+    <email>Jacqui.Richmond@burnet.edu.au</email>
+  </overall_contact_backup>
+  <verification_date>August 2020</verification_date>
+  <study_first_submitted>August 10, 2020</study_first_submitted>
+  <study_first_submitted_qc>August 10, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">August 12, 2020</study_first_posted>
+  <last_update_submitted>August 10, 2020</last_update_submitted>
+  <last_update_submitted_qc>August 10, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">August 12, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Hepatitis A</mesh_term>
+    <mesh_term>Hepatitis C</mesh_term>
+    <mesh_term>Hepatitis</mesh_term>
+  </condition_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

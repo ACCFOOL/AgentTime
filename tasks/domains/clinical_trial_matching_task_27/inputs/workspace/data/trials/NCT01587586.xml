@@ -1,0 +1,382 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT01587586</url>
+  </required_header>
+  <id_info>
+    <org_study_id>A11-201</org_study_id>
+    <nct_id>NCT01587586</nct_id>
+  </id_info>
+  <brief_title>Dose Finding Study of Pegylated-P-Interferon-alpha-2b(P1101) in Treatment-Naive Subjects With HCV Genotype 1 Infection</brief_title>
+  <official_title>An Open-label, Randomized, Active Control Study to Evaluate the Antiviral Activity, Safety and Pharmacokinetics of P1101 + Ribavirin in Treatment-Naïve Subjects With HCV Genotype 1 Infection</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>PharmaEssentia</agency>
+      <agency_class>Industry</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>PharmaEssentia</source>
+  <oversight_info>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Primary objectives:&#xD;
+&#xD;
+      The purpose of this study is to determine and compare the sustained virologic response (SVR,&#xD;
+      undetectable HCV RNA at Follow up week 24 (FW24)) across treatment groups.&#xD;
+&#xD;
+      To determine and compare the safety and tolerability of P1101 + Ribavirin across treatment&#xD;
+      groups.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Completed</overall_status>
+  <start_date type="Actual">October 18, 2011</start_date>
+  <completion_date type="Actual">November 22, 2016</completion_date>
+  <primary_completion_date type="Actual">November 22, 2016</primary_completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Sustained Virologic Response</measure>
+    <time_frame>Follow up week 24 across treatment groups</time_frame>
+    <description>Percentage of subjects with sustained virologic response (SVR, undetectable HCV RNA at follow up week 24) across treatment groups.</description>
+  </primary_outcome>
+  <number_of_arms>4</number_of_arms>
+  <enrollment type="Actual">107</enrollment>
+  <condition>Hepatitis C, Chronic</condition>
+  <arm_group>
+    <arm_group_label>PEGASYS 180 µg Q1W + ribavirin* for 48 weeks</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Pegasys 180 µg Q1W(subcutaneous injection)+Ribavirin, multiple doses(48)</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>P1101 180 µg Q1W + ribavirin* for 48 weeks</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>P1101 180 µg Q1W(subcutaneous injection)with Ribavirin, multiple doses</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>P1101 270 µg Q1W + ribavirin* for 48 weeks</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>P1101 270 µg Q1W(subcutaneous injection)+Ribavirin, multiple doses</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>P1101 450 µg Q2W + ribavirin* for 48 weeks</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>P1101 450 µg Q2W(subcutaneous injection)+Ribavirin, multiple doses</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>PEGASYS 180 µg Q1W</intervention_name>
+    <description>48 doses, solution, 48 weeks</description>
+    <arm_group_label>PEGASYS 180 µg Q1W + ribavirin* for 48 weeks</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>P1101 180 µg Q1W, 48 doses</intervention_name>
+    <description>48 doses, solution, 48 weeks</description>
+    <arm_group_label>P1101 180 µg Q1W + ribavirin* for 48 weeks</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>P1101 270µg Q1W, 48 doses</intervention_name>
+    <description>48 doses, solution, 48 weeks</description>
+    <arm_group_label>P1101 270 µg Q1W + ribavirin* for 48 weeks</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Biological</intervention_type>
+    <intervention_name>P1101 450µg Q2W, 24 doses</intervention_name>
+    <description>24 doses, solution, 48 weeks</description>
+    <arm_group_label>P1101 450 µg Q2W + ribavirin* for 48 weeks</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Adults ≥18 years of age (≥ 20 years for subjects enrolled in Taiwan); subjects who are&#xD;
+             over 70 years of age must be in generally good health.&#xD;
+&#xD;
+          -  Confirmed diagnosis of chronic hepatitis C (CHC) virus genotype 1 infection: (1)&#xD;
+             Positive for anti-HCV antibody or HCV RNA at least 6 months before screening, and&#xD;
+             positive for HCV RNA genotype 1 or anti-HCV antibody at the time of screening; or (2)&#xD;
+             Positive for anti-HCV antibody or HCV RNA genotype 1 at the time of screening with a&#xD;
+             liver biopsy consistent with chronic HCV infection (or a liver biopsy performed before&#xD;
+             enrollment with evidence of CHC disease, such as the presence of fibrosis).&#xD;
+&#xD;
+          -  Compensated liver disease: with normal or elevated alanine aminotransaminase (ALT)/&#xD;
+             aspartate aminotranferase (AST) (≤ 5 times the upper limit of normal), normal&#xD;
+             bilirubin level (&lt; 2 mg/dL, except for Gilbert's syndrome), normal albumin, normal&#xD;
+             prothrombin time (PT) (INR&lt; 1.3), no clinical symptoms or signs of cirrhosis or liver&#xD;
+             decompensation, and no evidence of cirrhosis as identified by ultrasound or any other&#xD;
+             procedures within 6 months before study entry.&#xD;
+&#xD;
+          -  Treatment naïve: never received interferon, ribavirin or any other HCV treatment.&#xD;
+&#xD;
+          -  No other form of chronic liver disease apart from chronic hepatitis C infection.&#xD;
+&#xD;
+          -  Hemoglobin ≥ 13 g/dL in men or ≥ 12 g/dL in women, white blood cell (WBC) count ≥&#xD;
+             3,500/mm3, absolute neutrophil count (ANC) ≥ 1,500/mm3, platelet count ≥ 90,000/mm3;&#xD;
+             renal biochemistry estimated glomerular filtration rate (eGFR) &gt; 60 mL/min.&#xD;
+&#xD;
+          -  Be able to attend all scheduled visits and to comply with all study procedures.&#xD;
+&#xD;
+          -  Be able to provide written informed consent.&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Clinically significant illness or surgery within 4 weeks prior to dosing.&#xD;
+&#xD;
+          -  Any clinically significant abnormality or abnormal laboratory test results found&#xD;
+             during medical screening besides serum ALT/AST (≤ 5 times the upper limit of normal).&#xD;
+&#xD;
+          -  Any reason which, in the opinion of the investigator, would prevent the subject from&#xD;
+             participating in the study.&#xD;
+&#xD;
+          -  Positive test for hepatitis B surface antigen (HBsAg) or human immunodeficiency virus&#xD;
+             (HIV) at screening.&#xD;
+&#xD;
+          -  Clinically significant vital sign abnormalities at screening.&#xD;
+&#xD;
+          -  Significant or major fundoscopic findings including but not limited to retinal&#xD;
+             exudates, hemorrhage, detachment, neovascularization, papilloedema, optic atrophy,&#xD;
+             microaneurysms and macular changes.&#xD;
+&#xD;
+          -  History of significant alcohol or drug abuse within one year prior to the screening&#xD;
+             visit (alcohol consumption of more than fourteen units of alcohol per week [1 Unit =&#xD;
+             150 mL of wine, 360 mL of beer, or 45 mL of 40% alcohol]) or refusal to abstain from&#xD;
+             alcohol or illicit drugs throughout the study.&#xD;
+&#xD;
+          -  Pregnancy or, in women of child-bearing potential or in spouses of such women,&#xD;
+             unwillingness or inability to practice adequate contraception, defined as vasectomy in&#xD;
+             men, tubal ligation in women, or use of condoms and spermicides, or birth control&#xD;
+             pills, or intrauterine devices throughout the study.&#xD;
+&#xD;
+          -  History of severe allergic or hypersensitivity reactions (like angioedema),&#xD;
+             specifically asthma, any known reaction to the study medication, allergic skin rash or&#xD;
+             other allergic reactions (like anaphylaxis), including severe drug allergies.&#xD;
+&#xD;
+          -  Therapy with any systemic anti-viral, anti-neoplastic, and immunomodulatory treatment&#xD;
+             (including supraphysiologic doses of steroids and radiation) within 6 months prior to&#xD;
+             the first dose of study drug.&#xD;
+&#xD;
+          -  Use of an investigational drug within the last 4 weeks from first dose of this study.&#xD;
+&#xD;
+          -  Clinically significant gastrointestinal pathology (eg, chronic diarrhea, inflammatory&#xD;
+             bowel diseases), unresolved gastrointestinal symptoms (eg, diarrhea, vomiting), liver&#xD;
+             (other than CHC) or kidney disease (including but not limited to those with chronic&#xD;
+             renal failure on dialysis), or other conditions known to interfere with the&#xD;
+             absorption, distribution, metabolism, or excretion of the drug.&#xD;
+&#xD;
+          -  Any clinically significant history or presence of major or poorly controlled&#xD;
+             psychiatric (including but not limited to those with severe depression, severe bipolar&#xD;
+             disorder, schizophrenia, suicidal ideation or history of suicidal attempt),&#xD;
+             neurological, cardiovascular, pulmonary (including but not limited to chronic&#xD;
+             obstructive lung disease), hematological, immunologic, endocrine, metabolic or other&#xD;
+             uncontrolled systemic disease, coagulation disorders or blood dyscrasias.&#xD;
+&#xD;
+          -  A depot injection or an implant of any drug within 3 months prior to administration of&#xD;
+             study medication, other than contraception.&#xD;
+&#xD;
+          -  Donation of plasma (500 mL) within 7 days prior to drug administration. Donation or&#xD;
+             loss of whole blood (excluding the volume of blood that will be drawn during the&#xD;
+             screening procedures of this study) prior to administration of the study medication as&#xD;
+             follows: 50 mL to 499 mL of whole blood within 30 days, or more than 499 mL of whole&#xD;
+             blood within 56 days prior to drug administration.&#xD;
+&#xD;
+          -  Body organ transplant and are taking immunosuppressants.&#xD;
+&#xD;
+          -  History of malignant disease, including solid tumors and hematologic malignancies&#xD;
+             (except basal cell and squamous cell carcinomas of the skin that have been completely&#xD;
+             excised and are considered cured); however, subjects who are cancer survivors not on&#xD;
+             maintenance therapy had no malignant diseases history within the past 5 years could be&#xD;
+             recruited.&#xD;
+&#xD;
+          -  History of opportunistic infection (eg, invasive candidiasis or pneumocystis&#xD;
+             pneumonia).&#xD;
+&#xD;
+          -  Serious local infection (eg, cellulitis, abscess) or systemic infection (eg,&#xD;
+             septicemia) within the 3 months prior to screening.&#xD;
+&#xD;
+          -  Inability to comprehend the written consent form.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Kuan-Chiao Tseng, MD, Sc.D.</last_name>
+    <role>Study Director</role>
+    <affiliation>PharmaEssentia Corp.</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Changhua Christian Hospital</name>
+      <address>
+        <city>Changhua</city>
+        <zip>500</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>National Taiwan University Hospital - Yunlin</name>
+      <address>
+        <city>Douliu</city>
+        <zip>640</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Kaohsiung Medical University Chung-Ho Memorial Hospital</name>
+      <address>
+        <city>Kaohsiung</city>
+        <zip>807</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Chang Gung Medical Foundation - Kaohsiung</name>
+      <address>
+        <city>Kaohsiung</city>
+        <zip>833</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Chang Gung Medical Foundation - Keelung</name>
+      <address>
+        <city>Keelung</city>
+        <zip>204</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Chang Gung Medical Foundation - Linkou</name>
+      <address>
+        <city>Linkou</city>
+        <zip>333</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Far Eastern Memorial Hospital</name>
+      <address>
+        <city>New Taipei City</city>
+        <zip>220</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Buddhist Tzu Chi General Hospital</name>
+      <address>
+        <city>Sindian City</city>
+        <zip>231</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>China Medical University Hospital</name>
+      <address>
+        <city>Taichung</city>
+        <zip>404</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Taichung Veterans General Hospital</name>
+      <address>
+        <city>Taichung</city>
+        <zip>407</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>National Taiwan University Hospital</name>
+      <address>
+        <city>Taipei</city>
+        <zip>100</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Cathay General Hospital</name>
+      <address>
+        <city>Taipei</city>
+        <zip>106</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location>
+    <facility>
+      <name>Taipei Veterans General Hospital</name>
+      <address>
+        <city>Taipei</city>
+        <zip>112</zip>
+        <country>Taiwan</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>Taiwan</country>
+  </location_countries>
+  <verification_date>August 2020</verification_date>
+  <study_first_submitted>April 26, 2012</study_first_submitted>
+  <study_first_submitted_qc>April 27, 2012</study_first_submitted_qc>
+  <study_first_posted type="Estimate">April 30, 2012</study_first_posted>
+  <last_update_submitted>August 20, 2020</last_update_submitted>
+  <last_update_submitted_qc>August 20, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">August 24, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Hepatitis C, Chronic</keyword>
+  <keyword>Interferon-alpha</keyword>
+  <keyword>Hepatitis C Virus</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Hepatitis C</mesh_term>
+    <mesh_term>Hepatitis C, Chronic</mesh_term>
+    <mesh_term>Hepatitis</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Peginterferon alfa-2a</mesh_term>
+  </intervention_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

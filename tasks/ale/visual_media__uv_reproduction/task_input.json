@@ -29,5 +29,40 @@
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
   "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "input/manifest.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/manifest.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "e1c28a840ad41439b5261ded35a95576c714885f656a4e2a9ab763c0aac932f8",
+      "status": "upstream_copy_differs_from_archived_hash"
+    },
+    {
+      "path": "input/reference_images/target_checker_preview.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/reference_images/target_checker_preview.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "31ff7024c133229c04f38f954fe35626a8ee8113aafb1b47268a7f1fbbe8c807"
+    },
+    {
+      "path": "input/reference_images/target_material_preview.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/reference_images/target_material_preview.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "6e11b41e43757c146a227a8a3d2f239fc2f400dea8d0d8f71bcadc9ab1b53445"
+    },
+    {
+      "path": "input/reference_images/target_uv_layout.png",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/reference_images/target_uv_layout.png",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "35ec288cc294267887c4f8c095faecfa8c717f41dbb9baa8552f52b671455ea7"
+    },
+    {
+      "path": "input/singing_raw.obj",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/uv_reproduction/uv_reproduction_anime_singing_girl/input/singing_raw.obj",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "21604d72a90975ea6db12dcac89b813ba57edc4bd9ea93b833d1e91102669125"
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

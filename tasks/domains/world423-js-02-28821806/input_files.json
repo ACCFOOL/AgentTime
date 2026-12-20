@@ -1,0 +1,21 @@
+{
+  "task_id": "Domains::world423-js-02-28821806",
+  "files": [
+    {
+      "path": "filesystem.tar.gz",
+      "bytes": 144665285,
+      "sha256": "b3e6e87355f3bddde3a4a3e8e0e8b26cae511fc8eb7521d77d2a29f4eb12ef51",
+      "publication_status": "not_uploaded_pending_approval"
+    },
+    {
+      "path": "apps_data.tar.gz",
+      "bytes": 1768141,
+      "sha256": "79d4ce82ddc506d19a0e83e3b6e8102584eef4bcb80c1640bd01746baf5d0c66",
+      "publication_status": "not_uploaded_pending_approval"
+    }
+  ],
+  "notes": [
+    "This task starts with an existing document/application world. Its input is the initial filesystem and application data, not just the task question. The two original archives listed below contain that starting state; they are shared by tasks using the same world. Their file inventories have been verified, but the archives have not been publicly uploaded. They contain original inputs, not agent-produced answers or experimental results."
+  ],
+  "schemas": []
+}

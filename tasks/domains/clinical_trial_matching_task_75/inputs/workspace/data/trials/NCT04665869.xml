@@ -1,0 +1,303 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04665869</url>
+  </required_header>
+  <id_info>
+    <org_study_id>HSEARS20191206002</org_study_id>
+    <nct_id>NCT04665869</nct_id>
+  </id_info>
+  <brief_title>Long-term Effects of Combined Balance and Brisk Walking in Parkinson's Disease</brief_title>
+  <official_title>Long-term Effects of Combined Balance and Brisk Walking on Alleviating Motor and Non-motor Symptoms in Parkinson's Disease: a Randomized Controlled Trial</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>The Hong Kong Polytechnic University</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>The Hong Kong Polytechnic University</source>
+  <oversight_info>
+    <has_dmc>No</has_dmc>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Parkinson's disease (PD) is a progressive neurodegenerative disease characterized with both&#xD;
+      clinical motor and non-motor features, as well as decrease in balance performance and walking&#xD;
+      endurance. The non-motor symptoms such as depression, anxiety, sleep disturbance and fatigue&#xD;
+      wound impose negative impacts on the quality of life of the individuals with PD. Aerobic&#xD;
+      endurance training can improve physical capacity and reduce those non-motor symptoms such as&#xD;
+      mood and sleep disorders. Based on the results of our recent pilot study, brisk walking is a&#xD;
+      safe and moderate-level aerobic walking exercise for improving walking capacity in the PD&#xD;
+      population up to 6 week after treatment ended. Community-based balance training could also&#xD;
+      enhance balance performance and dual-task gait performance up to 12-month follow-up for&#xD;
+      people with PD. The primary purpose of this proposed study is to investigate the short- and&#xD;
+      long-term effects of a 6-month balance and brisk walking programme in alleviating non-motor&#xD;
+      and motor symptoms in people with PD. The secondary objective is to examine the short- and&#xD;
+      long-term effects of a 6-month balance and brisk walking program on enhancing walking&#xD;
+      capacity, balance performance, and quality of life.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Not yet recruiting</overall_status>
+  <start_date type="Anticipated">March 15, 2021</start_date>
+  <completion_date type="Anticipated">June 30, 2022</completion_date>
+  <primary_completion_date type="Anticipated">June 30, 2022</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>Double (Investigator, Outcomes Assessor)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Movement Disorder Society Unified Parkinson Disease Rating Scale Part III (MDS-UPDRS-III) score</measure>
+    <time_frame>1 year</time_frame>
+    <description>This score consists of 18 items in 33 questions examining the motor and functional capacity of people with Parkinson's disease by the assessor. Each question will be rated from 0 (normal) to 4 (severe). The MDS-UPDRS-III score ranges from 0 to 132, with higher scores indicating more severe motor and functional impairments</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Movement Disorder Society Unified Parkinson Disease Rating Scale Part I (MDS-UPDRS-I) score</measure>
+    <time_frame>1 year</time_frame>
+    <description>This score assesses the non-motor aspects of experiences of daily living in people with Parkinson's disease with a total of 13 questions. The score will be administered by assessor asking participants about their behaviors and non-motor symptoms such as cognitive impairment, hallucination, depressive and anxious mood, sleep, pain, urinary and constipation problems, and fatigue etc. Each question will be rated from 0 (normal) to 4 (severe). The MDS-UPDRS-I score ranges from 0 to 52, with higher scores indicating more severe non-motor impairment.</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Mini-Balance Evaluation Systems Test (mini-Best) total score</measure>
+    <time_frame>1-year</time_frame>
+    <description>To evaluate dynamic balance in four domains: anticipatory postural adjustments, postural reactions, sensory integration and gait stability. The mini-BEST total score ranges from 0 to 28, with a higher score indicates better dynamic balance.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Six-minute walking test (6MWT) distance</measure>
+    <time_frame>1 year</time_frame>
+    <description>The maximum walking distance covered during a validated six-minute walk test (6MWT) to document participants' aerobic endurance level and walking capacity</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Single-task timed-up-and-go (TUG) time</measure>
+    <time_frame>1 year</time_frame>
+    <description>The single-task gait performance measured by the time taken to complete 3-meter timed-up-and-go (TUG) test</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Dual-task timed-up-and-go (DTUG) time</measure>
+    <time_frame>1 year</time_frame>
+    <description>The dual-task gait performance measured by the time taken to complete 3-meter timed-up-and-go test with serial subtraction</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Five-times-sit-to-stand (FTSTS) time</measure>
+    <time_frame>1 year</time_frame>
+    <description>The composite lower limb strength measured by the time taken to complete 5 repetitions of sitting to standing</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Non-Motor Symptoms Scale for Parkinson's Disease (NMSS) total score</measure>
+    <time_frame>1 year</time_frame>
+    <description>The Non-Motor Symptoms Scale is a 30-item rater-based scale to assess a wide range of non-motor symptoms in patients with Parkinson's disease (PD). The NMSS measures the severity and frequency of non-motor symptoms across nine dimensions. The NMSS total score ranges form 0 to 360, with a higher score indicates worse PD non-motor symptoms.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Gait cycle measures by 2-minute Instrument Walk Test using mobile sensors in both comfortable and fast walking speed</measure>
+    <time_frame>1 year</time_frame>
+    <description>Spatial, gait phase, spatiotemporal and asymmetric walking variables such as gait speed, cadence, stride length, arm swing angle and velocity, and trunk movement angle and velocity will be measured by Mobility Lab system.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Activities-specific Balance Confidence (ABC) Scale score</measure>
+    <time_frame>1 year</time_frame>
+    <description>The ABC score will be used to measure the participants' perceived level of balance confidence in 16 indoor and outdoor activities. Each activity is rated from 0-100 (0 indicates no confidence and 100 indicates full confidence, total score=1600). The total score is converted into percentage score ranging from 0 to 100%, with a higher ABC score indicating a higher level of balance confidence.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Parkinson Disease Questionnaire-39 (PDQ-39) summary index score</measure>
+    <time_frame>1 year</time_frame>
+    <description>It is a health-related quality-of-life outcome measure that contains 39 self-reported items on eight domains, i.e.: mobility [#1-10], activities of daily living [#11-16], emotional well-being [#17-22], stigma [#23-26], social support [#27-29], cognition [#30-33], communication [#34-36], and body discomfort [#37-39]. The PDQ-39 has been translated into Chinese and validated for local use. Each item is scored on 5-point Likert-type scales ranging from 0 (never), 1 (occasionally), 2 (sometimes), and 3 (often) to 4 (always) based on their perception on the item over the past month. The PDQ-39 total score is 156 and the PDQ-39 summary index is created by summing all eight of the PDQ-39 domains and standardizing the score on a scale of 0-100%. A lower PDQ-39 summary index score reflects a better health-related quality-of-life.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Pittsburgh Sleep Quality Index (PSQI)</measure>
+    <time_frame>1 year</time_frame>
+    <description>The Pittsburgh Sleep Quality Index is an effective instrument used to measure the quality and patterns of sleep in adults. It differentiates &quot;poor&quot; from &quot;good&quot; sleep quality by measuring seven areas (components): subjective sleep quality, sleep latency, sleep duration, habitual sleep efficiency, sleep disturbances, use of sleeping medications, and daytime dysfunction over the last month. A total score of &quot;5&quot; or greater is indicative of poor sleep quality.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Fall risk</measure>
+    <time_frame>1 year</time_frame>
+    <description>The risk of falling of each group will be determined by the ratio of non-fallers to fallers at treatment completion and 6-month follow-up. A lower risk ratio indicates a lower risk of falling.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Fall rate</measure>
+    <time_frame>1 year</time_frame>
+    <description>The fall rate (times of fall per year per person) of each group at treatment completion and 6-month follow-up will be calculated with the following formula:&#xD;
+Number of fall events X12 / (Number of months spent to assemble fall data X number of subjects)&#xD;
+A lower fall rate indicates a better effect on fall reduction.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Injurious fall risk</measure>
+    <time_frame>1 year</time_frame>
+    <description>The risk of injurious falling of each group at treatment completion and 6-month follow-up will be determined by the ratio of injurious non-fallers to injurious fallers. A lower injurious risk ratio indicates a lower risk of injurious falling.</description>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Injurious fall rate</measure>
+    <time_frame>1 year</time_frame>
+    <description>The injurious fall rate (times of injurious fall per year per person) of each group at treatment completion and 6-month follow-up will be calculated with the following formula:&#xD;
+Number of injurious fall events X12 / (Number of months spent to collect injurious fall data X number of subjects)&#xD;
+A lower injurious fall rate indicates a better effect on injurious fall reduction.</description>
+  </secondary_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Anticipated">70</enrollment>
+  <condition>Parkinson Disease</condition>
+  <arm_group>
+    <arm_group_label>Combined balance and brisk walking training</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Week1-6: Supervised training in groups of 6-8 participant, once/week, 90 min/session 2. Week 7-26: Supervised training in groups of 6-8 participant, once/month, 90 min/session 3. Participants practice own balance exercise and brisk walking 2-3 times/week (to aim at 150 min of moderate intensity of brisk walking per week at 40-60% of heart rate reserve)</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Flexibility and strengthening exercise</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Week1-6: Supervised training in groups of 6-8 participant, once/week, 90 min/session&#xD;
+Week 7-26: Supervised training in groups of 6-8 participant, once/month, 90 min/session&#xD;
+Participants practice own flexibility and strengthening exercise 2-3 times/week (to aim at 150 min of exercise per week)</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Combined balance and brisk walking training</intervention_name>
+    <description>6-months of combined balance and brisk walking training</description>
+    <arm_group_label>Combined balance and brisk walking training</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Flexibility and strengthening exercise</intervention_name>
+    <description>6-months of flexibility and strengthening exercise</description>
+    <arm_group_label>Flexibility and strengthening exercise</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Parkinson disease diagnosed by neurologist with Hoehn &amp; Yahr stage 2 or 3&#xD;
+&#xD;
+          -  Having a 30-meter walking ability&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Significant neurological condition (other than Parkinson's disease)&#xD;
+&#xD;
+          -  Musculoskeletal conditions affecting gait, balance or functions&#xD;
+&#xD;
+          -  Had received deep brain stimulation surgery&#xD;
+&#xD;
+          -  Cognitive impairment with Montreal Cognitive Assessment score &lt;24&#xD;
+&#xD;
+          -  Present with on-off motor fluctuations.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>30 Years</minimum_age>
+    <maximum_age>80 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Margaret K Mak, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>The Hong Kong Polytechnic University</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Margaret K Mak, PhD</last_name>
+    <phone>+852 27666708</phone>
+    <email>margaret.mak@polyu.edu.hk</email>
+  </overall_contact>
+  <reference>
+    <citation>Tysnes OB, Storstein A. Epidemiology of Parkinson's disease. J Neural Transm (Vienna). 2017 Aug;124(8):901-905. doi: 10.1007/s00702-017-1686-y. Epub 2017 Feb 1. Review.</citation>
+    <PMID>28150045</PMID>
+  </reference>
+  <reference>
+    <citation>Mak MK, Wong-Yu IS, Shen X, Chung CL. Long-term effects of exercise and physical therapy in people with Parkinson disease. Nat Rev Neurol. 2017 Nov;13(11):689-703. doi: 10.1038/nrneurol.2017.128. Epub 2017 Oct 13. Review.</citation>
+    <PMID>29027544</PMID>
+  </reference>
+  <reference>
+    <citation>Schenkman M, Moore CG, Kohrt WM, Hall DA, Delitto A, Comella CL, Josbeno DA, Christiansen CL, Berman BD, Kluger BM, Melanson EL, Jain S, Robichaud JA, Poon C, Corcos DM. Effect of High-Intensity Treadmill Exercise on Motor Symptoms in Patients With De Novo Parkinson Disease: A Phase 2 Randomized Clinical Trial. JAMA Neurol. 2018 Feb 1;75(2):219-226. doi: 10.1001/jamaneurol.2017.3517.</citation>
+    <PMID>29228079</PMID>
+  </reference>
+  <reference>
+    <citation>Benka Wallén M, Franzén E, Nero H, Hagströmer M. Levels and Patterns of Physical Activity and Sedentary Behavior in Elderly People With Mild to Moderate Parkinson Disease. Phys Ther. 2015 Aug;95(8):1135-41. doi: 10.2522/ptj.20140374. Epub 2015 Feb 5.</citation>
+    <PMID>25655884</PMID>
+  </reference>
+  <reference>
+    <citation>Seppi K, Weintraub D, Coelho M, Perez-Lloret S, Fox SH, Katzenschlager R, Hametner EM, Poewe W, Rascol O, Goetz CG, Sampaio C. The Movement Disorder Society Evidence-Based Medicine Review Update: Treatments for the non-motor symptoms of Parkinson's disease. Mov Disord. 2011 Oct;26 Suppl 3:S42-80. doi: 10.1002/mds.23884. Review.</citation>
+    <PMID>22021174</PMID>
+  </reference>
+  <reference>
+    <citation>Reynolds GO, Otto MW, Ellis TD, Cronin-Golomb A. The Therapeutic Potential of Exercise to Improve Mood, Cognition, and Sleep in Parkinson's Disease. Mov Disord. 2016 Jan;31(1):23-38. doi: 10.1002/mds.26484. Epub 2015 Dec 30. Review.</citation>
+    <PMID>26715466</PMID>
+  </reference>
+  <reference>
+    <citation>Uc EY, Doerschug KC, Magnotta V, Dawson JD, Thomsen TR, Kline JN, Rizzo M, Newman SR, Mehta S, Grabowski TJ, Bruss J, Blanchette DR, Anderson SW, Voss MW, Kramer AF, Darling WG. Phase I/II randomized trial of aerobic exercise in Parkinson disease in a community setting. Neurology. 2014 Jul 29;83(5):413-25. doi: 10.1212/WNL.0000000000000644. Epub 2014 Jul 2.</citation>
+    <PMID>24991037</PMID>
+  </reference>
+  <reference>
+    <citation>Tully MA, Cupples ME, Chan WS, McGlade K, Young IS. Brisk walking, fitness, and cardiovascular risk: a randomized controlled trial in primary care. Prev Med. 2005 Aug;41(2):622-8.</citation>
+    <PMID>15917061</PMID>
+  </reference>
+  <reference>
+    <citation>Wong-Yu IS, Mak MK. Multi-dimensional balance training programme improves balance and gait performance in people with Parkinson's disease: A pragmatic randomized controlled trial with 12-month follow-up. Parkinsonism Relat Disord. 2015 Jun;21(6):615-21. doi: 10.1016/j.parkreldis.2015.03.022. Epub 2015 Mar 31.</citation>
+    <PMID>25899544</PMID>
+  </reference>
+  <reference>
+    <citation>Stahl SE, An HS, Dinkel DM, Noble JM, Lee JM. How accurate are the wrist-based heart rate monitors during walking and running activities? Are they accurate enough? BMJ Open Sport Exerc Med. 2016 Apr 25;2(1):e000106. eCollection 2016.</citation>
+    <PMID>27900173</PMID>
+  </reference>
+  <results_reference>
+    <citation>Goetz CG, Tilley BC, Shaftman SR, Stebbins GT, Fahn S, Martinez-Martin P, Poewe W, Sampaio C, Stern MB, Dodel R, Dubois B, Holloway R, Jankovic J, Kulisevsky J, Lang AE, Lees A, Leurgans S, LeWitt PA, Nyenhuis D, Olanow CW, Rascol O, Schrag A, Teresi JA, van Hilten JJ, LaPelle N; Movement Disorder Society UPDRS Revision Task Force. Movement Disorder Society-sponsored revision of the Unified Parkinson's Disease Rating Scale (MDS-UPDRS): scale presentation and clinimetric testing results. Mov Disord. 2008 Nov 15;23(15):2129-70. doi: 10.1002/mds.22340.</citation>
+    <PMID>19025984</PMID>
+  </results_reference>
+  <results_reference>
+    <citation>Steffen T, Seney M. Test-retest reliability and minimal detectable change on balance and ambulation tests, the 36-item short-form health survey, and the unified Parkinson disease rating scale in people with parkinsonism. Phys Ther. 2008 Jun;88(6):733-46. doi: 10.2522/ptj.20070214. Epub 2008 Mar 20. Erratum in: Phys Ther. 2010 Mar;90(3):462.</citation>
+    <PMID>18356292</PMID>
+  </results_reference>
+  <results_reference>
+    <citation>Franchignoni F, Horak F, Godi M, Nardone A, Giordano A. Using psychometric techniques to improve the Balance Evaluation Systems Test: the mini-BESTest. J Rehabil Med. 2010 Apr;42(4):323-31. doi: 10.2340/16501977-0537.</citation>
+    <PMID>20461334</PMID>
+  </results_reference>
+  <results_reference>
+    <citation>Kletzel SL, Hernandez JM, Miskiel EF, Mallinson T, Pape TL. Evaluating the performance of the Montreal Cognitive Assessment in early stage Parkinson's disease. Parkinsonism Relat Disord. 2017 Apr;37:58-64. doi: 10.1016/j.parkreldis.2017.01.012. Epub 2017 Jan 28.</citation>
+    <PMID>28189463</PMID>
+  </results_reference>
+  <results_reference>
+    <citation>Chaudhuri KR, Martinez-Martin P. Quantitation of non-motor symptoms in Parkinson's disease. Eur J Neurol. 2008 Sep;15 Suppl 2:2-7. doi: 10.1111/j.1468-1331.2008.02212.x.</citation>
+    <PMID>18702736</PMID>
+  </results_reference>
+  <results_reference>
+    <citation>Li HJ, Zhang MF, Chen MX, Hu AL, Li JB, Zhang B, Liu W. Validation of the nonmotor symptoms questionnaire for Parkinson's disease: results from a Chinese pilot study. Int J Neurosci. 2015;125(12):929-35. doi: 10.3109/00207454.2014.986573. Epub 2014 Dec 18.</citation>
+    <PMID>25387070</PMID>
+  </results_reference>
+  <results_reference>
+    <citation>Horváth K, Aschermann Z, Ács P, Deli G, Janszky J, Komoly S, Balázs É, Takács K, Karádi K, Kovács N. Minimal clinically important difference on the Motor Examination part of MDS-UPDRS. Parkinsonism Relat Disord. 2015 Dec;21(12):1421-6. doi: 10.1016/j.parkreldis.2015.10.006. Epub 2015 Oct 22.</citation>
+    <PMID>26578041</PMID>
+  </results_reference>
+  <results_reference>
+    <citation>Tsang KL, Chi I, Ho SL, Lou VW, Lee TM, Chu LW. Translation and validation of the standard Chinese version of PDQ-39: a quality-of-life measure for patients with Parkinson's disease. Mov Disord. 2002 Sep;17(5):1036-40.</citation>
+    <PMID>12360555</PMID>
+  </results_reference>
+  <verification_date>February 2021</verification_date>
+  <study_first_submitted>December 7, 2020</study_first_submitted>
+  <study_first_submitted_qc>December 7, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">December 14, 2020</study_first_posted>
+  <last_update_submitted>February 22, 2021</last_update_submitted>
+  <last_update_submitted_qc>February 22, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">February 24, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>The Hong Kong Polytechnic University</investigator_affiliation>
+    <investigator_full_name>Margaret Kit Yi Mak</investigator_full_name>
+    <investigator_title>Professor, Department of Rehabilitation Sciences</investigator_title>
+  </responsible_party>
+  <keyword>rehabilitation</keyword>
+  <keyword>aerobic exercise</keyword>
+  <keyword>postural balance</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Parkinson Disease</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>No</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

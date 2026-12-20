@@ -1,0 +1,27 @@
+{
+  "task_id": "Domains::da-24-3",
+  "files": [
+    {
+      "path": "/app/data/discovery.summary.gz",
+      "bytes": 9594863,
+      "sha256": "0c9b01aa69e015ce27fcc63c01a81ad8b5b6e3c9d7405e26256aa383dfe4e32a",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-24-3/environment/data/discovery.summary.gz"
+    },
+    {
+      "path": "/app/data/metabolite.gz",
+      "bytes": 2036140,
+      "sha256": "9e08a60c5c7dd17767ad2e0902fc053035f1bfe8d19934b722e452e7a5112d17",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-24-3/environment/data/metabolite.gz"
+    },
+    {
+      "path": "/app/data/replication.summary.gz",
+      "bytes": 9757950,
+      "sha256": "4b998dd7e11524c062565ba2fe9e87fbb79652caca98c0597dcc4964e790989a",
+      "url": "https://huggingface.co/datasets/phylobio/BiomniBench-DA/resolve/e1c8ca5e11a620087bc48d97888eb69176a1f235/da-24-3/environment/data/replication.summary.gz"
+    }
+  ],
+  "notes": [
+    "Every data file in the selected original task package is listed below. Download links are pinned to source revision `e1c8ca5e11a620087bc48d97888eb69176a1f235`. Sizes and SHA-256 values were computed from the experiment server's original data files. The complete task description above specifies the scientific question and the meaning of the supplied data."
+  ],
+  "schemas": []
+}

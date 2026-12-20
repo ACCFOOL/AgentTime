@@ -1,0 +1,270 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT04437953</url>
+  </required_header>
+  <id_info>
+    <org_study_id>19-483</org_study_id>
+    <nct_id>NCT04437953</nct_id>
+  </id_info>
+  <brief_title>Avatrombopag for Thrombocytopenia in People With Cancer</brief_title>
+  <official_title>Clinical Trial of Avatrombopag for Thrombocytopenia in Cancer, A Phase II Single Arm Study</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Memorial Sloan Kettering Cancer Center</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>Dova Pharmaceuticals</agency>
+      <agency_class>Industry</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>Memorial Sloan Kettering Cancer Center</source>
+  <oversight_info>
+    <is_fda_regulated_drug>Yes</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      This study will test whether avatrombopag is an effective treatment for thrombocytopenia in&#xD;
+      people who have both cancer and a liver disease (such as cirrhosis, cholangitis, or&#xD;
+      hepatitis). Researchers will look at whether giving participants avatrombopag for 3 weeks can&#xD;
+      raise their platelet levels enough for them to begin chemotherapy. The study will also test&#xD;
+      whether avatrombopag can continue to be effective against thrombocytopenia while participants&#xD;
+      are on chemotherapy for 12 weeks or longer. In addition, researchers will determine how safe&#xD;
+      the study drug is in participants.&#xD;
+    </textblock>
+  </brief_summary>
+  <overall_status>Withdrawn</overall_status>
+  <why_stopped>
+    Lack of accrual&#xD;
+  </why_stopped>
+  <start_date type="Actual">May 27, 2020</start_date>
+  <completion_date type="Actual">December 3, 2020</completion_date>
+  <primary_completion_date type="Actual">December 3, 2020</primary_completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <study_design_info>
+    <allocation>N/A</allocation>
+    <intervention_model>Single Group Assignment</intervention_model>
+    <intervention_model_description>A Phase II single arm study will be an open label study examining the use of Avatrombopag.</intervention_model_description>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>None (Open Label)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Number of patients who achieve platelet counts of ≥ 100,000/mcL</measure>
+    <time_frame>within 3 weeks of treatment</time_frame>
+    <description>the platelet count is ≥ 100,000/mcL, this will be considered successful achievement of the primary endpoint</description>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Number of patients who can undergo systemic cancer therapy without more than one dose delay or dose reduction</measure>
+    <time_frame>12 weeks</time_frame>
+    <description>without platelets dropping below 100,000/mcL on the day of the start of next scheduled cycle of systemic cancer therapy</description>
+  </secondary_outcome>
+  <number_of_arms>1</number_of_arms>
+  <enrollment type="Actual">0</enrollment>
+  <condition>Thrombocytopenia</condition>
+  <condition>Cancer</condition>
+  <condition>Liver Diseases</condition>
+  <arm_group>
+    <arm_group_label>Avatrombopag</arm_group_label>
+    <arm_group_type>Experimental</arm_group_type>
+    <description>Patients will receive an initial dose of Avatrombopag 60 mg on Day 1.Starting on Day 2, the dose will be Avatrombopag 20 mg daily.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>Avatrombopag</intervention_name>
+    <description>Patients will receive an initial dose of Avatrombopag 60 mg on Day 1. Starting on Day 2, the dose will be Avatrombopag 20 mg daily. Once a patient has reached a platelet target of &gt; 100,000/mcL patients can initiate systemic cancer therapy. Avatrombopag will be continued as maintenance (subscript &quot;m&quot;) and titrated weekly with a goal to maintain a platelet count of ≥ 100,000/mcL during administration of systemic cancer therapy. Duration of maintenance therapy will be at least 12 weeks (indicated by Week 1m, Week 2m, … 12m) starting from time of platelet correction and resumption of systemic cancer therapy. End of Treatment (EOT) is up to 15 weeks on study Week 12m.</description>
+    <arm_group_label>Avatrombopag</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  Patients with history of locally advanced or metastatic solid tumor, with a plan to&#xD;
+             initiate cancer directed systemic therapy for adjuvant or palliative purposes.&#xD;
+&#xD;
+          -  18 years of age or greater&#xD;
+&#xD;
+          -  Known liver disease attributed to one of the following:&#xD;
+&#xD;
+               1. Chronic HBV and/or chronic HCV with Cirrhosis&#xD;
+&#xD;
+               2. Alcoholic Cirrhosis&#xD;
+&#xD;
+               3. Nonalcoholic Fatty Liver Disease with Cirrhosis&#xD;
+&#xD;
+               4. Primary Biliary Cholangitis&#xD;
+&#xD;
+               5. Primary Sclerosing Cholangitis&#xD;
+&#xD;
+               6. Autoimmune Hepatitis&#xD;
+&#xD;
+               7. Hereditary Hemochromatosis&#xD;
+&#xD;
+               8. Wilsons Disease&#xD;
+&#xD;
+               9. Alpha-1 Antitrypsin Deficiency&#xD;
+&#xD;
+              10. Congestive Hepatopathy&#xD;
+&#xD;
+              11. Cirrhosis or known pre-existing liver dysfunction of unknown cause, or not&#xD;
+                  otherwise specified&#xD;
+&#xD;
+          -  No specific Child-Pugh Score will be required for eligibility.&#xD;
+&#xD;
+          -  Patients with liver involvement with primary or metastatic cancer are eligible, if the&#xD;
+             patient also has a diagnosis from list in eligibility&#xD;
+&#xD;
+          -  Platelet count of &lt; 80,000/mcL at time of enrollment, and no platelet count ≥&#xD;
+             80,000/mcL in the 4 weeks prior to enrollment. A platelet count ≥ 80,000/mcL in the&#xD;
+             prior 4 weeks within 72 hours of a platelet transfusion will not make a patient&#xD;
+             ineligible.&#xD;
+&#xD;
+          -  No prior cancer directed therapy that is cytotoxic, marrow suppressive, or has&#xD;
+             thrombocytopenia as a known common side effect in the past 12 months.&#xD;
+&#xD;
+             a. For purposes of this study, cytotoxic/marrow suppressive systemic cancer therapy&#xD;
+             drugs will include: i. Nucleoside Analogue, including gemcitabine and fluorouracil ii.&#xD;
+             Carboplatin or cisplatin iii. Anthracycline iv. Alkylating agent v. Other cancer&#xD;
+             directive therapies with thrombocytopenia as a known common toxicity even if not&#xD;
+             cytotoxic b. If a patient has received cytotoxic systemic cancer therapy at any time&#xD;
+             in the past, then patients will be evaluated for myelodysplastic syndrome and leukemia&#xD;
+             prior to enrollment&#xD;
+&#xD;
+          -  ECOG Performance status ≤ 2.&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  History of immune causes of thrombocytopenia (ITP).&#xD;
+&#xD;
+          -  Presence of leukemia or myelodysplastic syndrome.&#xD;
+&#xD;
+          -  Known bone metastases sufficient to result in at least one site of cortical bone&#xD;
+             destruction, osteolytic lesions, or osteoblastic lesions, on radiologic imaging.&#xD;
+&#xD;
+          -  Patients who have previously received thrombopoietin mimetics such as romiplostim,&#xD;
+             eltrombopag, etc.&#xD;
+&#xD;
+          -  Patients who require emergent systemic cancer therapy will be excluded.&#xD;
+&#xD;
+          -  Patients who require emergent radiation therapy will be excluded.&#xD;
+&#xD;
+             a. Note: Concomitant radiation therapy with systemic cancer therapy is permitted.&#xD;
+&#xD;
+          -  Pancytopenia at enrollment (Hemoglobin &lt;9 g/dL and/or Absolute Neutrophil Count &lt;&#xD;
+             1500/mcL).&#xD;
+&#xD;
+             a. G-CSF and Red Blood Cell transfusions to treat anemia and neutropenia and achieve&#xD;
+             adequate hemoglobin and ANC are permitted.&#xD;
+&#xD;
+          -  Patients with serum sodium ≤130 mEq/L will be excluded.&#xD;
+&#xD;
+          -  Patients with a known bleeding disorder or platelet dysfunction will be excluded&#xD;
+&#xD;
+               1. Baseline Prothrombin Time (PT) that is greater than 2&quot; above the upper limit of&#xD;
+                  normal.&#xD;
+&#xD;
+               2. Activated Partial Thromboplastin Time (aPTT) that is greater than 3&quot; above the&#xD;
+                  upper limit of normal.&#xD;
+&#xD;
+          -  Patients with known genetic prothrombotic conditions (Factor V Leiden, Prothrombin&#xD;
+             20210A, Antithrombin deficiency or Protein C or S deficiency) or history of&#xD;
+             antiphospholipid syndrome.&#xD;
+&#xD;
+          -  Patients on anticoagulation or NSAIDs within 7 days of enrollment will be excluded,&#xD;
+             with the exception of celecoxib.&#xD;
+&#xD;
+          -  Patients with concurrent lymphoma will be excluded.&#xD;
+&#xD;
+          -  Patients will be excluded if they have a known pre-existing portal vein thrombus,&#xD;
+             mesenteric thrombus, or splenic thrombus that is not in the context of tumor invasion.&#xD;
+             Pre-existing tumor-associated portal vein thrombus, mesenteric thrombus, or splenic&#xD;
+             thrombus are not excluded.&#xD;
+&#xD;
+          -  Potential drug interactions: Moderate or strong inducers of cytochrome p450 (CYP)2C9&#xD;
+             or CYP3A4/5 and use of dual moderate inhibitors of CYP2C9 and CYP3A4/5 may interact&#xD;
+             with Avatrombopag. Patients will be ineligible if they are receiving any of the&#xD;
+             following drugs:&#xD;
+&#xD;
+               1. Itraconazole, Fluconazole, Rifampin, Cyclosporine, Verapamil&#xD;
+&#xD;
+               2. If patients had been previously receiving the above drugs, the last dose must&#xD;
+                  have been administered 7 or more days before initiation of the first dose of&#xD;
+                  Avatrombopag.&#xD;
+&#xD;
+          -  Females who are pregnant or breastfeeding or planning to become pregnant or breastfeed&#xD;
+             during treatment and for an additional 30 days after treatment discontinuation or&#xD;
+             longer if required by prescribing information for systemic cancer therapy received&#xD;
+             during the study will be excluded.&#xD;
+&#xD;
+          -  Patients unwilling to use highly effective contraception during the study period and&#xD;
+             for the duration required by prescribing information for systemic cancer therapy (ies)&#xD;
+             administered during the study.&#xD;
+&#xD;
+               1. If a woman, before entry she must be: postmenopausal (for at least 12 months), or&#xD;
+                  surgically sterile (have had a total hysterectomy or bilateral oophorectomy,&#xD;
+                  tubal ligation, or otherwise be incapable of pregnancy), or practicing a highly&#xD;
+                  effective method of birth control, if sexually active, including hormonal&#xD;
+                  prescription oral contraceptives,contraceptive injections, contraceptive patch,&#xD;
+                  intrauterine device, double-barrier method for less effective methods of&#xD;
+                  contraception (eg,condoms, diaphragm, cervical cap, or sponge with spermicidal&#xD;
+                  foam, cream, or gel), or male partner sterilization, consistent with local&#xD;
+                  regulations regarding use of birth control methods for subjects participating in&#xD;
+                  clinical trials, for the duration of their participation in the study, or not&#xD;
+                  heterosexually active.&#xD;
+&#xD;
+                  Note: subjects who are not heterosexually active at screening must agree to&#xD;
+                  utilize a highly effective method of birth control if they become heterosexually&#xD;
+                  active during their participation in the study.&#xD;
+&#xD;
+               2. If a man, must agree to use an adequate contraception method as deemed&#xD;
+                  appropriate by the investigator (eg, vasectomy, condoms, partner using effective&#xD;
+                  contraception).&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Gerald Soff, MD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Memorial Sloan Kettering Cancer Center</affiliation>
+  </overall_official>
+  <removed_countries>
+    <country>United States</country>
+  </removed_countries>
+  <link>
+    <url>http://www.mskcc.org/mskcc/html/44.cfm</url>
+    <description>Memorial Sloan Kettering Cancer Center</description>
+  </link>
+  <verification_date>December 2020</verification_date>
+  <study_first_submitted>June 17, 2020</study_first_submitted>
+  <study_first_submitted_qc>June 17, 2020</study_first_submitted_qc>
+  <study_first_posted type="Actual">June 18, 2020</study_first_posted>
+  <last_update_submitted>December 4, 2020</last_update_submitted>
+  <last_update_submitted_qc>December 4, 2020</last_update_submitted_qc>
+  <last_update_posted type="Actual">December 8, 2020</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Avatrombopag</keyword>
+  <keyword>19-483</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Liver Diseases</mesh_term>
+    <mesh_term>Thrombocytopenia</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>Yes</sharing_ipd>
+    <ipd_description>Memorial Sloan Kettering Cancer Center supports the international committee of medical journal editors (ICMJE) and the ethical obligation of responsible sharing of data from clinical trials. The protocol summary, a statistical summary, and informed consent form will be made available on clinicaltrials.gov when required as a condition of Federal awards, other agreements supporting the research and/or as otherwise required. Requests for deidentified individual participant data can be made beginning 12 months after publication and for up to 36 months post publication. Deidentified individual participant data reported in the manuscript will be shared under the terms of a Data Use Agreement and may only be used for approved proposals. Requests may be made to: crdatashare@mskcc.org.</ipd_description>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

@@ -1,0 +1,429 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT02730065</url>
+  </required_header>
+  <id_info>
+    <org_study_id>03140936</org_study_id>
+    <nct_id>NCT02730065</nct_id>
+  </id_info>
+  <brief_title>Aerobic Dance Training in Small Vessel Disease</brief_title>
+  <acronym>ADTSVD</acronym>
+  <official_title>Effects of Aerobic Dance Training on Cognitive Functions, Mood and Physical Functions in Community Elderly Persons With Cerebral Small Vessel Disease</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>Chinese University of Hong Kong</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+    <collaborator>
+      <agency>The Hong Kong Polytechnic University</agency>
+      <agency_class>Other</agency_class>
+    </collaborator>
+  </sponsors>
+  <source>Chinese University of Hong Kong</source>
+  <oversight_info>
+    <has_dmc>Yes</has_dmc>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Introduction: Cerebral small vessel disease (SVD) is associated with age-related disabilities&#xD;
+      including dementia, depression, physical and functional impairment. Chinese are more prone to&#xD;
+      developing SVD than Caucasians. Physical exercise may improve multiple negative consequences&#xD;
+      associated with SVD.&#xD;
+&#xD;
+      Objective and hypothesis to be tested: To examine the effects of a 24-week structured aerobic&#xD;
+      dance training on cognition, mood, physical and daily functions in stroke and dementia free&#xD;
+      older adults with SVD, and whether such effects are mediated through improved cerebral&#xD;
+      vasomotor reactivity (CVR), a marker of cerebral autoregulation which is impaired in SVD.&#xD;
+&#xD;
+      Design and subjects: Rater-blind RCT comparing the effects of 24-week of structured aerobic&#xD;
+      dance training upon cognition, mood, physical and daily functions on 110 community dwelling,&#xD;
+      stroke- and dementia-free persons aged ≥65 with MRI evidence of significant SVD, defined as&#xD;
+      the presence of multiple (≥2) lacunes and/or early confluent or confluent WML.&#xD;
+&#xD;
+      Interventions: Participants are randomized in a 1:1 ratio into a 24-week of structured&#xD;
+      therapist-led group aerobic dance training with home practice or simple stretching plus&#xD;
+      health education control group.&#xD;
+&#xD;
+      Main outcome measures: Cognition, mood, physical and daily functions and CVR measured using&#xD;
+      Transcranial Doppler at baseline, weeks 12, 24 and 36.&#xD;
+&#xD;
+      Data analysis: Intent-to-treat with multiple imputations with treatment efficacy analyzed&#xD;
+      using mixed effects models. Mediation effects of CVR between aerobic dance training and&#xD;
+      treatment outcomes tested using mediation models.&#xD;
+&#xD;
+      Expected results: In persons with significant SVD, aerobic dance training improves cognitive,&#xD;
+      mood, physical and daily functions and such effects are mediated by changes in CVR.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Cerebral small vessel disease (SVD) is manifested as age-related white matter lesions (WML)&#xD;
+      and lacunar infarcts and on brain imaging. SVD is prevalent in the elderly population. In&#xD;
+      community dwelling persons ≥ 60 years of age, up to a quarter had lacunar infarcts and 96%&#xD;
+      had varying degree of WML. Significant SVD, namely early confluent or confluent WML and&#xD;
+      multiple lacunar infarcts, are found in up to 1 in every 5 elderly persons. In a previous&#xD;
+      study we found that Chinese are more prone to develop significant SVD than Caucasians. SVD is&#xD;
+      associated with a plethora of age-related disabilities such as dementia, falls, depression,&#xD;
+      impaired daily functioning and death Cognition - SVD is the most common cause of vascular&#xD;
+      cognitive impairment (VCI) and vascular dementia, which is the second most prevalent type of&#xD;
+      dementia. Community elderly persons with SVD had two-fold increased risk of developing&#xD;
+      dementia when compared to those without. SVD may direct damage neural structures, disrupt&#xD;
+      connectivity or cause atrophy in brain regions important for cognitive functioning.&#xD;
+      Depression - Disconnection of frontosubcortical pathways by SVD contributes to late-life&#xD;
+      depression, and increased comorbidity of depression and SVD has been observed in the older&#xD;
+      populations. Depression contributes to poor quality of life and death in older persons.&#xD;
+&#xD;
+      Physical impairment - increased severity of SVD is associated with poor physical functions&#xD;
+      including poor gait and balance. SVD is a strong risk factor for falls, a major contributing&#xD;
+      factor for disability and death in older persons. In summary, non-disabled older adults with&#xD;
+      SVD are at high risk of multiple disabilities.&#xD;
+&#xD;
+      As the elderly population in Hong Kong is projected to triple over the next 30 years, means&#xD;
+      to prevent age-related disabilities such as cognitive decline, depression and physical&#xD;
+      impairments in vulnerable individuals are of enormous importance to the patient, family and&#xD;
+      healthcare system. Existing preventive therapies mainly involve medications to control&#xD;
+      vascular risk factors associated with SVD. Primary prevention by means of lifestyle&#xD;
+      intervention is therefore of utmost importance.&#xD;
+&#xD;
+      Evidence on effects of physical activities upon cognition, mood and physical functions The&#xD;
+      health values of physical activities are well recognized. Physical activities can be&#xD;
+      performed by anybody at any time and place at minimal cost. Physical activities are shown to&#xD;
+      improve the clinical conditions associated with SVD. For cognition, physical activities are&#xD;
+      associated with reduced risk of cognitive decline in normal and cognitively impaired elderly&#xD;
+      persons. Aerobic and strength training improved executive functions, memory and general&#xD;
+      cognitive functions in community-dwelling adults with mild cognitive impairment. The&#xD;
+      investigators showed that in a large cohort (n=1,013) of stroke patients free of dementia&#xD;
+      before the stroke, participation in regular physical activities reduced 79% of risk of&#xD;
+      incident dementia after stroke. With regard to the mechanism, physical activities may improve&#xD;
+      endothelial functions and blood perfusion and neuroplasticity in brain regions mediating&#xD;
+      cognitive functions. Moreover, physical exercise may protect cognition by reducing incident&#xD;
+      strokes, which is particular relevant to people with SVD due to their increased risk of&#xD;
+      strokes. A randomized controlled trial (RCT) showed that a 24-week, 3 x 50-minute per week of&#xD;
+      moderate intensity exercise intervention significantly improved cognitive functions in&#xD;
+      patients at risk of AD, with outcome effect size superior to that reported for drug treatment&#xD;
+      in another study. Moreover, treatment benefits persisted at least one year after active&#xD;
+      intervention, suggesting that physical exercise is associated with enduring changes in the&#xD;
+      neurological substrate underpinning cognitive functioning. However, this study only recruited&#xD;
+      patients likely to have degenerative (Alzheimer's) pathology. For mood, physical activities&#xD;
+      may protect against depression in older adults. For physical functions, the investigators&#xD;
+      previously showed that physical exercise training improved balance, gait performance,&#xD;
+      exercise endurance and quality of life in local patients with Parkinson's Disease (PD). Taken&#xD;
+      together, there is good evidence that physical activities can improve many of the negative&#xD;
+      consequences of cerebral SVD.&#xD;
+&#xD;
+      Possible biological mechanism underlying physical exercise in SVD The development of SVD is&#xD;
+      hypothesized to be related to endothelial dysfunction that results from chronic hypertension&#xD;
+      impairs cerebral vasomotor reactivity (CVR), a marker of cerebral autoregulation. Changes in&#xD;
+      CVR may reflect impairment in the homeostasis of blood pressure in the brain, hence cerebral&#xD;
+      perfusion becomes more dependent on the systemic blood pressure. Ischemia occurs in response&#xD;
+      to drop of systemic blood pressure and lead to hypoperfusion and subsequently the development&#xD;
+      of SVD. Using Transcranial Doppler (TCD) ultrasonography, our group previously showed that&#xD;
+      decreased CVR is associated with SVD. Reduced CVR is linked to cognitive decline, depression&#xD;
+      and poor physical functions in elderly persons. Physical exercise may lead to significant&#xD;
+      improvement in CVR. These data suggest that physical exercise is likely to benefit cognition,&#xD;
+      mood and physical functions in persons with SVD due to its positive effects on CVR.&#xD;
+&#xD;
+      Dancing as a mean of physical activity intervention Dance is a rhythmic movement usually&#xD;
+      performed with music. To many, it is a pleasurable activity that can be taken up as a hobby&#xD;
+      and social activity and therefore engagement can be self-sustaining. It is of minimal-cost&#xD;
+      and can be performed even in older persons with physical and cognitive impairment. Dancing&#xD;
+      involves movement of the body and limbs and is in itself a physical training. It also&#xD;
+      involves memory, attention, sensory stimulation, social interaction, emotional perception and&#xD;
+      expression that presumably could protect against cognitive decline and depression. Dance&#xD;
+      training may improve verbal fluency, word list delayed recall and word list recognition in&#xD;
+      older adults with metabolic syndrome, suggesting that dance may be effective in preventing&#xD;
+      cognitive decline. Aerobic dance also has been shown to enhance exercise endurance strength,&#xD;
+      balance, agility and gait performance in older adults. Our team had previously designed and&#xD;
+      implemented a balance dance to a group of patients with PD for 8 weeks. Together with other&#xD;
+      training, balance ability and walking speed increased and the effects lasted for 12 months&#xD;
+      after treatment completion. Given the likely positive effects of aerobic dance, it appears to&#xD;
+      be a good exercise candidate for enhancing cognitive, mood and physical functions in patients&#xD;
+      with cerebral SVD.&#xD;
+&#xD;
+      Data Collection Assessment of cognitive functions The 30-minute protocol of the National&#xD;
+      Institute of Neurological Diseases and Stroke - Canadian Stroke Network VCI protocols will be&#xD;
+      used. The 30-minute protocol provides a comprehensive assessment of cognitive functions with&#xD;
+      emphasis on executive functions, psychomotor speed and memory, which are the cognitive&#xD;
+      domains predominately impaired in VCI. With support from Health and Health Service Research&#xD;
+      fund (PI: Vincent CT MOK; Reference Number 06070231), the investigators adapted and validated&#xD;
+      the 30-minute protocol in a group of Chinese stroke patients and controls and demonstrated&#xD;
+      good external validity (area under ROC=0.79 [95%CI 0.69-0.89], p&lt;0.001) in differentiating&#xD;
+      stroke patients from non-stroke controls and concurrent validity with functional measures. In&#xD;
+      addition to the 30-minute protocol, the digit span tests from the Wechsler Memory Scale will&#xD;
+      be administered because of the involvement of immediate attention and working memory in VCI.&#xD;
+&#xD;
+      Measure of depressive symptoms The 15-item Geriatric Depression Scale (GDS), which is a&#xD;
+      self-reported questionnaire to rate depressive symptoms in elderly persons, will be used. It&#xD;
+      has been used in local study on SVD patients and demonstrated excellent classification power&#xD;
+      &gt;90% in detecting depression in the local elderly population.&#xD;
+&#xD;
+      Measures of physical functions The Mini-Balance Evaluation Systems Test (Mini-BESTest) will&#xD;
+      be used to assess dynamic balance performance of individuals. The 14-item Mini-BESTest&#xD;
+      represents 4 dynamic balance domains: anticipatory postural adjustments, postural responses,&#xD;
+      sensory orientation and stability in gait. Each item is rated from 0 to 2, and the total&#xD;
+      score ranges from 0-28 with a higher score indicating better balance.&#xD;
+&#xD;
+      The Timed-up-and-go test (TUG) will be used to examine functional mobility of subjects. This&#xD;
+      test measures the time which participants takes to rise from the chair, walk 3 meters, turn&#xD;
+      around, walk back to the chair and sit down.&#xD;
+&#xD;
+      The 6-minute walk test will be used to determine the walking capacity. This test measures the&#xD;
+      distance (in metres) participants walk in 6 minutes. Participants will walk at their own&#xD;
+      speed, and stops and resting are allowed if necessary.&#xD;
+&#xD;
+      Measure of daily functions The Lawton's Instrumental Activities of Daily Living (IADL) will&#xD;
+      be used to assess complex activities of daily functions that are impaired early in patients&#xD;
+      with SVD. It take about 10 minutes to administer and contains 8 items including ability to&#xD;
+      use telephone, shopping, food preparation, housekeeping, laundry, taking transportation,&#xD;
+      handling medications and finances. It is has been used as a primary outcome instrument in the&#xD;
+      Pan-European Leukoaraiosis and Disability in the Elderly Study in SVD.&#xD;
+&#xD;
+      Measure of overall physical activities Physical activities performed outside of training&#xD;
+      session will be recorded using the long form of the International Physical Activity&#xD;
+      Questionnaire (IPAQ). The IPAQ has been very widely used in studies of physical activity&#xD;
+      across different ages and medical conditions (http://www.ipaq.ki.se/publications.htm). The&#xD;
+      IPAQ records the types, frequency and duration of physical activities across 4 activity&#xD;
+      domains including leisure time physical activity, domestic related physical activities,&#xD;
+      work-related and transportation related physical activities. The IPAQ yields scores for&#xD;
+      walking, moderate-intensity and vigorous-intensity activities with each of these activity&#xD;
+      domains. A total score is calculated by summing the duration and frequency for all types of&#xD;
+      activities across all domains. This score will be used to account for the potential&#xD;
+      confounding effects of physical activities performed outside of training session in both&#xD;
+      groups.&#xD;
+&#xD;
+      It is estimated that it takes approximately 2 hours to complete the assessment and TCD&#xD;
+      examination. To avoid rater bias, the research assistant (RA) who performs the study&#xD;
+      assessment will be blind to treatment allocation and encouraged not to discuss with the&#xD;
+      participants about the interventions. Clinical assessments will be performed by a trained RA&#xD;
+      under the supervision of a qualified clinical psychologist (PI of this application).&#xD;
+&#xD;
+      TCD Examination TCD examination will be performed at baseline, weeks 12, 24 and 36. A 2-MHz&#xD;
+      pulsed Doppler hand-held probe is used to insonate the middle cerebral artery (MCA) through&#xD;
+      temporal window above the zygomatic arch at a depth of 52-56mm, and the vertebral artery (VA)&#xD;
+      through occipital window at a depth of 64mm. The Pulsatility Index (PI) and Breath Holding&#xD;
+      Index (BHI) will be calculated. The PI is a measure of vascular resistance of cerebral&#xD;
+      vessels. The mean PI of the middle MCA and vertebral VA will be obtained. A previous study by&#xD;
+      the investigators showed that these measures highly differentiated stroke patients with and&#xD;
+      without WML on MRI (AUC = 0.85 [MCA] and 0.81 [VA], sensitivity and specificity between 70&#xD;
+      and 82%]). According to the standard protocol, the simple breath holding procedure will be&#xD;
+      performed during the same TCD session to obtain the BHI, which will serve as a marker of CVR.&#xD;
+      A trained postgraduate research student under the supervision of a broad certified&#xD;
+      neurologist (Co-A Vincent MOK) will perform the TCD blind to participant's treatment&#xD;
+      allocation.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Unknown status</overall_status>
+  <last_known_status>Recruiting</last_known_status>
+  <start_date type="Actual">May 2016</start_date>
+  <completion_date type="Anticipated">February 2019</completion_date>
+  <primary_completion_date type="Anticipated">February 2019</primary_completion_date>
+  <phase>N/A</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Parallel Assignment</intervention_model>
+    <primary_purpose>Prevention</primary_purpose>
+    <masking>Single (Outcomes Assessor)</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>Cognition assessed by the 30-minute protocol of the National Institute of Neurological Diseases and Stroke - Canadian Stroke Network VCI protocol summary score</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Depressive symptoms evaluated the Geriatric Depression Scale</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Physical balance measured by the Mini-Balance Evaluation Systems Test</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Functional mobility measured by the Timed-up-and-go test</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Walking capacity assessed by the 6-minute walk test</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Daily functioning evaluated by the Lawton's Instrumental Activities of Daily Living</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>Cerebral vasomotor reactivity measured by Pulsatility Index obtained from middle cerebral artery and vertebral artery measured on Transcranial Doppler</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>Cerebral vasomotor reactivity measured by Breath Holding Index obtained from middle cerebral artery and vertebral artery measured on Transcranial Doppler</measure>
+    <time_frame>Change from baseline to week 24</time_frame>
+  </secondary_outcome>
+  <other_outcome>
+    <measure>Number of participants with adverse events or serious adverse events</measure>
+    <time_frame>Throughout the entire study period up to 36 weeks</time_frame>
+    <description>Adverse events and serious adverse events will be reported to the Chinese University of Hong Kong - New Territories East Cluster Ethics Committee according to standard reporting guidelines</description>
+  </other_outcome>
+  <number_of_arms>2</number_of_arms>
+  <enrollment type="Anticipated">110</enrollment>
+  <condition>Cerebrovascular Disease</condition>
+  <arm_group>
+    <arm_group_label>Structured Aerobic Dance Training Group</arm_group_label>
+    <arm_group_type>Active Comparator</arm_group_type>
+    <description>Active intervention will last for 24 weeks and consists of 60-minute/session, which includes 10 minutes warm-up, 40 minutes of dancing and 10 minutes of cool down. In groups of 5, participants will practice the dance led by a physiotherapist once per week for the first 2 months and twice per week for 3rd to 6th month.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>Stretching plus education</arm_group_label>
+    <arm_group_type>Placebo Comparator</arm_group_type>
+    <description>Participants in the control group will receive a weekly 3-hour group-based (group of 5 participants) programme containing stretching exercise, stress reduction and health education on dementia and stroke prevention for 6 months. The programme consists of low-intensity seated stretching, psychoeducation on stress management, various relaxation methods with practice as well as education on the causes, identification, treatment and prevention of stroke and dementia. Benefits of physical exercise will also be discussed but will its weight will be evenly balanced with other forms of evidence-based preventive strategies.</description>
+  </arm_group>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Structured Aerobic Dance Training Group</intervention_name>
+    <description>Systematic physical activity</description>
+    <arm_group_label>Structured Aerobic Dance Training Group</arm_group_label>
+  </intervention>
+  <intervention>
+    <intervention_type>Behavioral</intervention_type>
+    <intervention_name>Stretching plus education</intervention_name>
+    <description>Weekly group based stretching with psychoeducation and health education</description>
+    <arm_group_label>Stretching plus education</arm_group_label>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          1. Age ≥65&#xD;
+&#xD;
+          2. Community dwelling&#xD;
+&#xD;
+          3. Presence of significant SVD, defined by the presence of multiple (≥2) lacunar infarcts&#xD;
+             and/or a rating of ≥2 (i.e. beginning confluence of lesions to diffuse involvement of&#xD;
+             lesions in periventricular and/or deep white matter) of WML using the Age-related&#xD;
+             White Matter Changes (ARWMC) Scale on MRI&#xD;
+&#xD;
+          4. Presence of good temporal window on at least one side for TCD evaluation&#xD;
+&#xD;
+          5. Written informed consent given&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          1. History of stroke&#xD;
+&#xD;
+          2. Dementia, determined by a score on Cantonese MMSE less than education adjusted cutoff&#xD;
+             score for dementia or history of dementia diagnosis&#xD;
+&#xD;
+          3. Comorbidity with medical conditions affecting the central nervous system or cerebral&#xD;
+             white matter&#xD;
+&#xD;
+          4. Inadequately controlled psychiatric disorders affecting cognition and mood&#xD;
+&#xD;
+          5. Physical or sensory impediments hindering participation in cognitive assessment or&#xD;
+             exercise training.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>65 Years</minimum_age>
+    <maximum_age>N/A</maximum_age>
+    <healthy_volunteers>Accepts Healthy Volunteers</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Adrian Wong, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>Chinese University of Hong Kong</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Adrian Wong, PhD</last_name>
+    <phone>852-25587122</phone>
+    <email>adrianwong@cuhk.edu.hk</email>
+  </overall_contact>
+  <overall_contact_backup>
+    <last_name>Pauline Wing Lam Kwan, MSoSc</last_name>
+    <phone>852-26352160</phone>
+    <email>paulinekwan@cuhk.edu.hk</email>
+  </overall_contact_backup>
+  <location>
+    <facility>
+      <name>Chinese University of Hong Kong</name>
+      <address>
+        <city>Hong Kong</city>
+        <country>Hong Kong</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>Rachel Chau, BSc</last_name>
+    </contact>
+  </location>
+  <location>
+    <facility>
+      <name>Neurology Clinical Research Centre, CUHK</name>
+      <address>
+        <city>Shatin</city>
+        <country>Hong Kong</country>
+      </address>
+    </facility>
+    <status>Not yet recruiting</status>
+    <contact>
+      <last_name>Adrian Wong, PhD</last_name>
+      <phone>852-25587122</phone>
+      <email>adrianwong@cuhk.edu.hk</email>
+    </contact>
+    <contact_backup>
+      <last_name>Pauline Wing Lam Kwan, MSoSc</last_name>
+      <phone>852-26352160</phone>
+      <email>paulinekwan@cuhk.edu.hk</email>
+    </contact_backup>
+    <investigator>
+      <last_name>Margaret Kit Yi Mak, PhD</last_name>
+      <role>Sub-Investigator</role>
+    </investigator>
+    <investigator>
+      <last_name>Linda CW Lam, MD</last_name>
+      <role>Sub-Investigator</role>
+    </investigator>
+    <investigator>
+      <last_name>Vincent Chung Tong Mok, MD</last_name>
+      <role>Sub-Investigator</role>
+    </investigator>
+  </location>
+  <location_countries>
+    <country>Hong Kong</country>
+  </location_countries>
+  <verification_date>July 2018</verification_date>
+  <study_first_submitted>March 6, 2016</study_first_submitted>
+  <study_first_submitted_qc>March 31, 2016</study_first_submitted_qc>
+  <study_first_posted type="Estimate">April 6, 2016</study_first_posted>
+  <last_update_submitted>July 17, 2018</last_update_submitted>
+  <last_update_submitted_qc>July 17, 2018</last_update_submitted_qc>
+  <last_update_posted type="Actual">July 18, 2018</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Principal Investigator</responsible_party_type>
+    <investigator_affiliation>Chinese University of Hong Kong</investigator_affiliation>
+    <investigator_full_name>Adrian Wong</investigator_full_name>
+    <investigator_title>Research Assistant Professor</investigator_title>
+  </responsible_party>
+  <keyword>Cerebral small vessel disease</keyword>
+  <keyword>Lifestyle modification</keyword>
+  <keyword>Physical activity</keyword>
+  <keyword>Primary prevention</keyword>
+  <keyword>Aerobic dance</keyword>
+  <keyword>Cognition</keyword>
+  <keyword>Depression</keyword>
+  <keyword>Activities of daily living</keyword>
+  <keyword>Cerebral autoregulation</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Cerebrovascular Disorders</mesh_term>
+    <mesh_term>Cerebral Small Vessel Diseases</mesh_term>
+  </condition_browse>
+  <patient_data>
+    <sharing_ipd>Undecided</sharing_ipd>
+  </patient_data>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

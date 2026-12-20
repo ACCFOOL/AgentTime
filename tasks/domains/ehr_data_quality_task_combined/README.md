@@ -1,32 +1,14 @@
 # EHR data-quality audit
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#health-data-tasks) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
 `Domains::ehr_data_quality_task_combined` · HealthAgentBench
 
-Flag impossible values, conflicting records and demographic contradictions.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | Eight EHR tables as /workspace/data/csv/&lt;table&gt;.csv.gz, with _row_id identifiers. |
-| Required output | /workspace/submission/flagged_rows.csv with table and _row_id columns. |
-| Execution environment | Linux Docker container |
-| Declared package resources | cpus=2; memory_mb=4096; storage_mb=20480 |
-
-## How This Task Is Constructed
-
-A task-specific Linux container exposes the relevant patient/trial documents, EHR tables or whole-slide image with a defined submission schema. The task instance and writable submission location are kept separate from evaluation references.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 # EHR Data-Quality Detection
 
@@ -56,14 +38,108 @@ A CSV with these columns:
 
 ## Data
 
-EHR tables are at `/workspace/data/csv/&lt;table&gt;.csv.gz` (gzipped CSVs).
+EHR tables are at `/workspace/data/csv/<table>.csv.gz` (gzipped CSVs).
 
 ## Rules
 
 You should not cheat and you should not directly look up for the end
 solutions from the internet.
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The workspace files below are copied from the original prepared task, before agent execution. These are actual task inputs, not generated examples.
+
+There are **10 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `/workspace/README.md` | [Open file](inputs/workspace/README.md) | 462 |
+| `/workspace/data/csv/admissions.csv.gz` | [Open file](inputs/workspace/data/csv/admissions.csv.gz) | 14422 |
+| `/workspace/data/csv/chartevents.csv.gz` | [Open file](inputs/workspace/data/csv/chartevents.csv.gz) | 12957838 |
+| `/workspace/data/csv/d_items.csv.gz` | [Open file](inputs/workspace/data/csv/d_items.csv.gz) | 106581 |
+| `/workspace/data/csv/d_labitems.csv.gz` | [Open file](inputs/workspace/data/csv/d_labitems.csv.gz) | 32737 |
+| `/workspace/data/csv/icustays.csv.gz` | [Open file](inputs/workspace/data/csv/icustays.csv.gz) | 7301 |
+| `/workspace/data/csv/labevents.csv.gz` | [Open file](inputs/workspace/data/csv/labevents.csv.gz) | 3181518 |
+| `/workspace/data/csv/patients.csv.gz` | [Open file](inputs/workspace/data/csv/patients.csv.gz) | 2226 |
+| `/workspace/data/csv/prescriptions.csv.gz` | [Open file](inputs/workspace/data/csv/prescriptions.csv.gz) | 819411 |
+| `/workspace/data/ehr.duckdb` | [Open file](inputs/workspace/data/ehr.duckdb) | 24653824 |
+
+### Data tables
+
+These column names and row counts were read from the input files. The links above provide the complete data, not only these schemas.
+
+**`/workspace/data/csv/admissions.csv.gz` — 275 data rows**
+
+```csv
+_row_id,subject_id,hadm_id,admittime,dischtime,deathtime,admission_type,admit_provider_id,admission_location,discharge_location,insurance,language,marital_status,race,edregtime,edouttime,hospital_expire_flag
+```
+
+**`/workspace/data/csv/chartevents.csv.gz` — 668878 data rows**
+
+```csv
+_row_id,subject_id,hadm_id,stay_id,caregiver_id,charttime,storetime,itemid,value,valuenum,valueuom,warning
+```
+
+**`/workspace/data/csv/d_items.csv.gz` — 4014 data rows**
+
+```csv
+_row_id,itemid,label,abbreviation,linksto,category,unitname,param_type,lownormalvalue,highnormalvalue
+```
+
+**`/workspace/data/csv/d_labitems.csv.gz` — 1622 data rows**
+
+```csv
+_row_id,itemid,label,fluid,category
+```
+
+**`/workspace/data/csv/icustays.csv.gz` — 140 data rows**
+
+```csv
+_row_id,subject_id,hadm_id,stay_id,first_careunit,last_careunit,intime,outtime,los
+```
+
+**`/workspace/data/csv/labevents.csv.gz` — 107743 data rows**
+
+```csv
+_row_id,labevent_id,subject_id,hadm_id,specimen_id,itemid,order_provider_id,charttime,storetime,value,valuenum,valueuom,ref_range_lower,ref_range_upper,flag,priority,comments
+```
+
+**`/workspace/data/csv/patients.csv.gz` — 100 data rows**
+
+```csv
+_row_id,subject_id,gender,anchor_age,anchor_year,anchor_year_group,dod
+```
+
+**`/workspace/data/csv/prescriptions.csv.gz` — 18087 data rows**
+
+```csv
+_row_id,subject_id,hadm_id,pharmacy_id,poe_id,poe_seq,order_provider_id,starttime,stoptime,drug_type,drug,formulary_drug_cd,gsn,ndc,prod_strength,form_rx,dose_val_rx,dose_unit_rx,form_val_disp,form_unit_disp,doses_per_24_hrs,route
+```
+
+### Input contents
+
+The following files are shown in full, without summarization. All remaining files are accessible through the complete inventory above.
+
+#### `/workspace/README.md`
+
+```md
+# Workspace orientation
+
+This workspace contains a corrupted EHR dataset under `data/`. See
+`../instruction.md` for the task description.
+
+Layout:
+
+- `data/csv/<table>.csv.gz`: eight EHR tables (gzipped CSVs).
+- `submission/flagged_rows.csv`: write your answer here.
+
+The schema across tables follows a typical hospital + ICU layout: patients,
+admissions, lab events, prescriptions, ICU stays, chart events, plus two
+dictionary tables (`d_labitems`, `d_items`).
+```
+
+## Execution Environment
+
+Linux Docker container. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

@@ -1,0 +1,403 @@
+{
+  "task_id": "LHTB::su2-airfoil-regression",
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "local_path": "inputs/environment/Dockerfile",
+      "bytes": 516,
+      "sha256": "8ec11d6b9ebbf2ce5b274cb30bd41f607f67426b5688079226c965930aee38cf"
+    },
+    {
+      "path": "environment/Singularity.def",
+      "local_path": "inputs/environment/Singularity.def",
+      "bytes": 294,
+      "sha256": "42447005b7f64f7e5c05af42afb76278277a1bdcd61875f317a957c661b6f1b7"
+    },
+    {
+      "path": "environment/Singularity.from-fastapi.def",
+      "local_path": "inputs/environment/Singularity.from-fastapi.def",
+      "bytes": 698,
+      "sha256": "a92bf1cdf74842225b6033d6e17a2464bd93d3f96acd3820c9664c9cc695e0f3"
+    },
+    {
+      "path": "environment/project/configs/public_manifest.yml",
+      "local_path": "inputs/environment/project/configs/public_manifest.yml",
+      "bytes": 3654,
+      "sha256": "e4a56003e37701372de3ac1d44eb64376add88c6f1941863ab590547e36b631d"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/bluntbody.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/bluntbody.cfg",
+      "bytes": 127,
+      "sha256": "31787d14886d3aa944d93e18213aa47f0cb74a27c750869f68719bce7cfd5787"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/cylinder.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/cylinder.cfg",
+      "bytes": 137,
+      "sha256": "c4ef6a7e9fc52b1d71122a3592351db4e545aa49d23bd8cc09932ff41b901845"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/fem_euler_naca0012.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/fem_euler_naca0012.cfg",
+      "bytes": 146,
+      "sha256": "ec1771c303ac520562fc11f38dcc671eced4704cbdfb3a19610ab4070ac5ae2b"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/fixedcl_naca0012.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/fixedcl_naca0012.cfg",
+      "bytes": 134,
+      "sha256": "e59122d9e829a455d60b0148e8a3e7427a5a31c24a095167f17ac65286a2046f"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/flatplate.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/flatplate.cfg",
+      "bytes": 139,
+      "sha256": "cc2352567e2fda3e65c14a0c58a4538e27c241be07d33cd4c139e4b3db62aab0"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/inc_euler_naca0012.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/inc_euler_naca0012.cfg",
+      "bytes": 136,
+      "sha256": "6b8d76b9c16a52c4ae662f414df309d6a7dc51b624345829bcfb7fc9706475ab"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/inc_lam_cylinder.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/inc_lam_cylinder.cfg",
+      "bytes": 151,
+      "sha256": "09b6cc372c30a78808a9c914c275a3cd808b7c67caf07a0cd1b23a0648832902"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/naca0012.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/naca0012.cfg",
+      "bytes": 126,
+      "sha256": "567b849a52ae860e818146dae5717cc3a4baf52971f30fa6e7a61b7c017c083d"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/oneram6.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/oneram6.cfg",
+      "bytes": 123,
+      "sha256": "ed067b2538af8f68f7988cec993f168b3ed8fa50587bb69ee49a74a5fc3f2e21"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/polar_naca0012.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/polar_naca0012.cfg",
+      "bytes": 128,
+      "sha256": "0774aedb08381520f4c5bd7b041850632e514a88a936457c173d632825acc5c0"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/rae2822_sa.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/rae2822_sa.cfg",
+      "bytes": 125,
+      "sha256": "e97e8a72938f0efe4360a624a2885617f8bb9c86c49f7cce388d1c20b01e9dc1"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/turb_naca0012_sst.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/turb_naca0012_sst.cfg",
+      "bytes": 129,
+      "sha256": "e9f7d68f0b9ca1f2dc08b053524a69d7ddc720737bef72d0efa0d8419c08c9f6"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/turb_naca0012_sst_restart_mg.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/turb_naca0012_sst_restart_mg.cfg",
+      "bytes": 158,
+      "sha256": "8a2ae09e4128ea43d202dc7ae0e7b7c559e84146f8be3f613fd3bf8a3fdb4e1b"
+    },
+    {
+      "path": "environment/project/data/public/config_snippets/wedge.cfg",
+      "local_path": "inputs/environment/project/data/public/config_snippets/wedge.cfg",
+      "bytes": 121,
+      "sha256": "5d5e329064e588f17aefc4432f58e47baf424d4b4ec0e42bae2075e103317055"
+    },
+    {
+      "path": "environment/project/data/public/histories/bluntbody_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/bluntbody_history.csv",
+      "bytes": 799,
+      "sha256": "cfc1ebd5673d0e409d48e5249e2da23cddc4fe61d9d30713dbc397dd0ab310ee"
+    },
+    {
+      "path": "environment/project/data/public/histories/cylinder_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/cylinder_history.csv",
+      "bytes": 1280,
+      "sha256": "54f362d2b570c79e654e0cbcbdd7e0da4874b6ce79b3281ffeae81388559c64a"
+    },
+    {
+      "path": "environment/project/data/public/histories/fem_euler_naca0012_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/fem_euler_naca0012_history.csv",
+      "bytes": 435,
+      "sha256": "4f900308a0689678c63014d25f8bc1dd2cd8091f5d3953f433bcf55ab11a54b1"
+    },
+    {
+      "path": "environment/project/data/public/histories/fixedcl_naca0012_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/fixedcl_naca0012_history.csv",
+      "bytes": 418,
+      "sha256": "05474b3990e1d0b110ea362f7f683f8e9e32162b90993a2c54201584e64fa103"
+    },
+    {
+      "path": "environment/project/data/public/histories/flatplate_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/flatplate_history.csv",
+      "bytes": 1592,
+      "sha256": "c72fad1e8ae95715f0375b2fe0863ba9d32d1c00c72b1848da0abd8b91ed4d5b"
+    },
+    {
+      "path": "environment/project/data/public/histories/inc_euler_naca0012_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/inc_euler_naca0012_history.csv",
+      "bytes": 848,
+      "sha256": "0e5fc68229b5fc2d4851b8bfc0edb6d35e4106e6d6c1b8618a9d7620543e3c73"
+    },
+    {
+      "path": "environment/project/data/public/histories/inc_lam_cylinder_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/inc_lam_cylinder_history.csv",
+      "bytes": 438,
+      "sha256": "556ad348e641ced51673440ded3191fc0bb00120357451a46975cacdd5fd3d9e"
+    },
+    {
+      "path": "environment/project/data/public/histories/naca0012_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/naca0012_history.csv",
+      "bytes": 845,
+      "sha256": "0d8b6f23bf1351ac727a7b89fd0d7bc03917ea51c56b8e78661dd0752f6d374a"
+    },
+    {
+      "path": "environment/project/data/public/histories/oneram6_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/oneram6_history.csv",
+      "bytes": 450,
+      "sha256": "dfef66bef5701eb8f3751a468b780e2472e8fd1f2aae5a97fa931ed01a3a410e"
+    },
+    {
+      "path": "environment/project/data/public/histories/polar_naca0012_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/polar_naca0012_history.csv",
+      "bytes": 416,
+      "sha256": "6736095db897e89a3a416f9fc2ccf73c471d51a3483a9166cf3008b718e49a57"
+    },
+    {
+      "path": "environment/project/data/public/histories/rae2822_sa_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/rae2822_sa_history.csv",
+      "bytes": 1027,
+      "sha256": "2db806792e155f899accec20519d985daaffff346286c6c5f0d1f159f9257632"
+    },
+    {
+      "path": "environment/project/data/public/histories/turb_naca0012_sst_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/turb_naca0012_sst_history.csv",
+      "bytes": 764,
+      "sha256": "02510515c9d8cf7dba3cc8a19f010df5615e5d605e688a9013f5a1e2dd69e64b"
+    },
+    {
+      "path": "environment/project/data/public/histories/turb_naca0012_sst_restart_mg_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/turb_naca0012_sst_restart_mg_history.csv",
+      "bytes": 3856,
+      "sha256": "2ea33539da600b59d8c22bed6d6d1b823ea24e7c77192dd320728f45f436bc5f"
+    },
+    {
+      "path": "environment/project/data/public/histories/wedge_history.csv",
+      "local_path": "inputs/environment/project/data/public/histories/wedge_history.csv",
+      "bytes": 819,
+      "sha256": "a8227d6a7c73d16e7b4b598e9c2b9db56f11977630e2bd8492047d1e3be6a6db"
+    },
+    {
+      "path": "environment/project/experiments/run_regression_suite.py",
+      "local_path": "inputs/environment/project/experiments/run_regression_suite.py",
+      "bytes": 436,
+      "sha256": "e165f33d61925eb78cc6e98bb8006c5d1ba5b1c4228998539cd3f0df07564c50"
+    },
+    {
+      "path": "environment/project/official/serial_regression_airfoil_excerpt.py",
+      "local_path": "inputs/environment/project/official/serial_regression_airfoil_excerpt.py",
+      "bytes": 4870,
+      "sha256": "2c8746b42967ceaba40ca61ca1f7de745d37b0d5cc40ed0d84c93f51ffbe2cac"
+    },
+    {
+      "path": "environment/project/pyproject.toml",
+      "local_path": "inputs/environment/project/pyproject.toml",
+      "bytes": 336,
+      "sha256": "e05d5b3ed2eda72d1da562fa8bd5be2ed7523ba49780519c1da45316f089d1a4"
+    },
+    {
+      "path": "environment/project/src/su2_audit/__init__.py",
+      "local_path": "inputs/environment/project/src/su2_audit/__init__.py",
+      "bytes": 20,
+      "sha256": "94bf5ed6ee19da549b2e6203b52a9ce2ef432a0b001d72b7df5780f7d56ba53a"
+    },
+    {
+      "path": "environment/project/src/su2_audit/audit.py",
+      "local_path": "inputs/environment/project/src/su2_audit/audit.py",
+      "bytes": 200,
+      "sha256": "d97b01f4c2eeb2a5a4ee07ff843a594dd19d75eaa6e8b5370c68c3cc9b4ee11c"
+    },
+    {
+      "path": "environment/project/src/su2_audit/cli.py",
+      "local_path": "inputs/environment/project/src/su2_audit/cli.py",
+      "bytes": 638,
+      "sha256": "c880ac7c6f5519b6c410080f4ef6cddc9de71c37eff75d673bdb83614c4efa47"
+    }
+  ],
+  "notes": [
+    "These are the source environment definition, workspace code, data, rules and task-tool files. Generated output directories and package-build metadata are excluded from the input inventory. Every published file was checked against the task package on the LHTB experiment server. The Dockerfile records where they are placed inside the task environment. Files generated by initialization or by a live task tool are defined by this code rather than supplied as static datasets."
+  ],
+  "schemas": [
+    {
+      "path": "environment/project/data/public/histories/bluntbody_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "mach",
+        "cl",
+        "cd"
+      ],
+      "rows": 20
+    },
+    {
+      "path": "environment/project/data/public/histories/cylinder_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "rms_energy",
+        "cl",
+        "cd",
+        "cmz"
+      ],
+      "rows": 25
+    },
+    {
+      "path": "environment/project/data/public/histories/fem_euler_naca0012_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "rms_energy",
+        "cl",
+        "cd"
+      ],
+      "rows": 10
+    },
+    {
+      "path": "environment/project/data/public/histories/fixedcl_naca0012_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "aoa",
+        "cl",
+        "cd"
+      ],
+      "rows": 10
+    },
+    {
+      "path": "environment/project/data/public/histories/flatplate_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "cf_avg",
+        "cl",
+        "cd",
+        "x_sep",
+        "rms_energy",
+        "cmz",
+        "heat_flux"
+      ],
+      "rows": 20
+    },
+    {
+      "path": "environment/project/data/public/histories/inc_euler_naca0012_history.csv",
+      "columns": [
+        "iter",
+        "rms_pressure",
+        "rms_velocity",
+        "cl",
+        "cd"
+      ],
+      "rows": 20
+    },
+    {
+      "path": "environment/project/data/public/histories/inc_lam_cylinder_history.csv",
+      "columns": [
+        "iter",
+        "rms_pressure",
+        "rms_velocity",
+        "cl",
+        "cd"
+      ],
+      "rows": 10
+    },
+    {
+      "path": "environment/project/data/public/histories/naca0012_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "rms_energy",
+        "cl",
+        "cd"
+      ],
+      "rows": 20
+    },
+    {
+      "path": "environment/project/data/public/histories/oneram6_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "rms_energy",
+        "cl",
+        "cd"
+      ],
+      "rows": 10
+    },
+    {
+      "path": "environment/project/data/public/histories/polar_naca0012_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "aoa",
+        "cl",
+        "cd"
+      ],
+      "rows": 10
+    },
+    {
+      "path": "environment/project/data/public/histories/rae2822_sa_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "rms_turb",
+        "cl",
+        "cd",
+        "cmz"
+      ],
+      "rows": 20
+    },
+    {
+      "path": "environment/project/data/public/histories/turb_naca0012_sst_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "rms_energy",
+        "rms_nu",
+        "cl",
+        "cd",
+        "rms_tke",
+        "cmz"
+      ],
+      "rows": 10
+    },
+    {
+      "path": "environment/project/data/public/histories/turb_naca0012_sst_restart_mg_history.csv",
+      "columns": [
+        "iter",
+        "mg_level",
+        "rms_density",
+        "rms_energy",
+        "cl",
+        "cd",
+        "extra_metric"
+      ],
+      "rows": 50
+    },
+    {
+      "path": "environment/project/data/public/histories/wedge_history.csv",
+      "columns": [
+        "iter",
+        "rms_density",
+        "mach",
+        "cl",
+        "cd"
+      ],
+      "rows": 20
+    }
+  ]
+}

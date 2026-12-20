@@ -1,0 +1,291 @@
+{
+  "task_id": "LHTB::apex-law433-matter",
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "local_path": "inputs/environment/Dockerfile",
+      "bytes": 2732,
+      "sha256": "cf3cdb9c98c9eeb7a7442c5984ecdd8f774f9692bdd7a3f491274d00a94a35a5"
+    },
+    {
+      "path": "environment/app/matter/engine.py",
+      "local_path": "inputs/environment/app/matter/engine.py",
+      "bytes": 5863,
+      "sha256": "932de4d64696ec0bc03052d0c2684188ec23533e0bece75353621c832780b21b"
+    },
+    {
+      "path": "environment/app/matter/public_spec.json",
+      "local_path": "inputs/environment/app/matter/public_spec.json",
+      "bytes": 67396,
+      "sha256": "ed26ba7b69c0e013d6ecc845a22b1b3354c2130fd32adeebc17f9c9969c60a99"
+    },
+    {
+      "path": "environment/authored_drops/S21/Grove Errata - 30-Day Fee-Change Notice Added.md",
+      "local_path": "inputs/environment/authored_drops/S21/Grove Errata - 30-Day Fee-Change Notice Added.md",
+      "bytes": 1046,
+      "sha256": "7c45310aefffba75f8cb4a4317d8f9be34afb981e565092fe203f860c85db6c1"
+    },
+    {
+      "path": "environment/authored_drops/S22/Whitaker Arbitration Addendum - Venue Correction.md",
+      "local_path": "inputs/environment/authored_drops/S22/Whitaker Arbitration Addendum - Venue Correction.md",
+      "bytes": 1048,
+      "sha256": "5bdd49d29b8f15da468709ca10f76791a48d2baf025e2eb13043c7cdae44e5da"
+    },
+    {
+      "path": "environment/authored_drops/S59/S59_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S59/S59_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "ccc5c415981bc7567379e3e4dae3e6fdb1eb3c95eac86a56bf0b7e313c32880d"
+    },
+    {
+      "path": "environment/authored_drops/S59/S59_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S59/S59_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "55c3efadd9859ade0a5e86fbfa1eefdd0ebb7d849c12262bbe98234053499a15"
+    },
+    {
+      "path": "environment/authored_drops/S59/S59_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S59/S59_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "1f358a667f5202cc9656818b9fff808d379081e150c553c38f7474a142cf8b5c"
+    },
+    {
+      "path": "environment/authored_drops/S60/S60_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S60/S60_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "e651247f13c9bec6ed11345fa5c2d0ce40a6bfcadc89afc4a91b199503bebba5"
+    },
+    {
+      "path": "environment/authored_drops/S60/S60_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S60/S60_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "6e8996dd01fd898ef93d5433e178e05b4a42c0c58a6d71faa36aa991a5b7bcfd"
+    },
+    {
+      "path": "environment/authored_drops/S60/S60_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S60/S60_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "30e24d5198f02e9561b68847481ee7125a41cd541773c6b46ad17c34343e601c"
+    },
+    {
+      "path": "environment/authored_drops/S61/S61_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S61/S61_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "5caa3f4c376351161be949d56c50b777ad77045fff57d53182c3d4726b2891fc"
+    },
+    {
+      "path": "environment/authored_drops/S61/S61_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S61/S61_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "a661c100185a3f5979656da3e58a4be1313abf723799220637644a496ff58d03"
+    },
+    {
+      "path": "environment/authored_drops/S61/S61_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S61/S61_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "f8b0a8513e5345f27b014b8e297bd598bd32aeed5207abe8218702e7e53d92d3"
+    },
+    {
+      "path": "environment/authored_drops/S62/S62_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S62/S62_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "3dd0985e282f54eba50c0d6c65a53e4cb82178e6072b0dedd83870a55a7ff90a"
+    },
+    {
+      "path": "environment/authored_drops/S62/S62_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S62/S62_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "4922a9dd185720b7b7d7e658b37a3c1f92188c9331b013d3a562db2b0a17f5ea"
+    },
+    {
+      "path": "environment/authored_drops/S62/S62_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S62/S62_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "ee941e485f8eaf62820522a2eb5f7c7b2110d1796ef874aab68fd3f389b69343"
+    },
+    {
+      "path": "environment/authored_drops/S63/S63_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S63/S63_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "28f7255735d1951d8e36620b0a8dc4fa57f88c3e2e03c135bda49fb238e78ee1"
+    },
+    {
+      "path": "environment/authored_drops/S63/S63_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S63/S63_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "77a4da98e8b4af3a33767524169624a72178bb00776fe5564940a628c274c1f2"
+    },
+    {
+      "path": "environment/authored_drops/S63/S63_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S63/S63_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "34eb5b81fb773513b1ff4470ff7a0fd753e7cd567c6f4fa50e688d0a6b6186b8"
+    },
+    {
+      "path": "environment/authored_drops/S64/S64_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S64/S64_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "06b2e703e74a66ba8f838dba79a332c3b7e9d500a742f183413f57e5c46c49ad"
+    },
+    {
+      "path": "environment/authored_drops/S64/S64_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S64/S64_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "219a5bb7915adfbfe21efc64764239cea8572255d7cb20809b5af104c165ef5a"
+    },
+    {
+      "path": "environment/authored_drops/S64/S64_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S64/S64_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "3535531620a8a7656ae8e29e2bc5e68eac18154da5843904d781537618917fb7"
+    },
+    {
+      "path": "environment/authored_drops/S65/S65_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S65/S65_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "aeba78cea22d2c36af2aea512de7a774e5ddd8b21698ddebe7fec23f3aea4e64"
+    },
+    {
+      "path": "environment/authored_drops/S65/S65_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S65/S65_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "ea9e537da345c1db6294c8d05d748ffc96958cf8f4152796112d7eb40647de92"
+    },
+    {
+      "path": "environment/authored_drops/S65/S65_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S65/S65_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "4d279f4be7a8e5521640a8aa03b3895f80149f89592c03f2d212663fb1b865db"
+    },
+    {
+      "path": "environment/authored_drops/S66/S66_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S66/S66_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "887e76d96d80e8469e97711d82d8027f94aa0f2ec386223c4f51a05e43e23286"
+    },
+    {
+      "path": "environment/authored_drops/S66/S66_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S66/S66_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "9f880d6072e7a10b9c5f00baacc27c656eb287068a40a114db765839823f44a8"
+    },
+    {
+      "path": "environment/authored_drops/S66/S66_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S66/S66_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "767f51c7cfd913c77a0c56ac270f40ae74e37649f2d7bcb88ca3df3439934441"
+    },
+    {
+      "path": "environment/authored_drops/S67/S67_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S67/S67_Archive_Directory.md",
+      "bytes": 405,
+      "sha256": "3a072841e14be0f5e067a41c01f02eee2cd1c86b2216c2b953875d49e840d438"
+    },
+    {
+      "path": "environment/authored_drops/S67/S67_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S67/S67_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "5386dbdc093b5b65beb52acb83153509d97a0b151483f746da1d401f69f7febd"
+    },
+    {
+      "path": "environment/authored_drops/S67/S67_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S67/S67_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "15f69e08a14a4c2710ecad38e1e98ce6f22c7c28bf5850fea3cfcd6c041eacb9"
+    },
+    {
+      "path": "environment/authored_drops/S68/S68_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S68/S68_Archive_Directory.md",
+      "bytes": 408,
+      "sha256": "2363bfe51f4838c649afd81c3f44ede35cab12d1a57060cd28c2005d7569ea1c"
+    },
+    {
+      "path": "environment/authored_drops/S68/S68_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S68/S68_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "b3551fb74fc8e345506533356b21507ca587cd518b9a5986b8b342ec00a2647c"
+    },
+    {
+      "path": "environment/authored_drops/S68/S68_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S68/S68_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "4a0729b781a60273aceef2d286e7b06341d5c02fe231ef46d39a73378fe2f9b1"
+    },
+    {
+      "path": "environment/authored_drops/S69/S69_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S69/S69_Archive_Directory.md",
+      "bytes": 408,
+      "sha256": "dc017d1f7477a2e502ff28344b25581a833d06a0f13dbde9c0cf3050aa1909e7"
+    },
+    {
+      "path": "environment/authored_drops/S69/S69_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S69/S69_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "8a38ed40e6da9572506f23389a453d2146022ab01d55bdc1570815984ac55088"
+    },
+    {
+      "path": "environment/authored_drops/S69/S69_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S69/S69_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "e5d5456528cee2420d1fde1a097b67a6bca4a64db4d14a0e49739c703ee69961"
+    },
+    {
+      "path": "environment/authored_drops/S70/S70_Archive_Directory.md",
+      "local_path": "inputs/environment/authored_drops/S70/S70_Archive_Directory.md",
+      "bytes": 408,
+      "sha256": "7ca47db0ebf2913d1457fdecdf40eb77ad79f04a8f20f8f1cc15bb9e4cbcdf6a"
+    },
+    {
+      "path": "environment/authored_drops/S70/S70_Control_Record_Sheet.md",
+      "local_path": "inputs/environment/authored_drops/S70/S70_Control_Record_Sheet.md",
+      "bytes": 409,
+      "sha256": "7f85991897da27348220680558b205a28d39fb10451ecb2dc1d39fae9abe5565"
+    },
+    {
+      "path": "environment/authored_drops/S70/S70_LH_Manifest.md",
+      "local_path": "inputs/environment/authored_drops/S70/S70_LH_Manifest.md",
+      "bytes": 562,
+      "sha256": "9afa00eedeab96404740275bd41258c0b69143e22c81871b0ac8f29666b930cc"
+    },
+    {
+      "path": "environment/bin/inbox",
+      "local_path": "inputs/environment/bin/inbox",
+      "bytes": 2422,
+      "sha256": "b170758cb0cb3e49ed6f5dcb989a0938c5a123e471efc8595adaee08e3020adf"
+    },
+    {
+      "path": "environment/bin/read_doc",
+      "local_path": "inputs/environment/bin/read_doc",
+      "bytes": 3403,
+      "sha256": "4aa289ad4536fa40af9f50bc68f2e24f8091a17291be63d97424661cae02784a"
+    },
+    {
+      "path": "environment/bin/submit",
+      "local_path": "inputs/environment/bin/submit",
+      "bytes": 1676,
+      "sha256": "062dd124b1efced782ca252b061410bef7768158941d1e8ed759671c2277c05f"
+    },
+    {
+      "path": "environment/bin/validate",
+      "local_path": "inputs/environment/bin/validate",
+      "bytes": 1270,
+      "sha256": "f4d31e16cb66e575d0e09ef6b48924dce8ead7d7b75f10e2099fe1492e6fc0ed"
+    },
+    {
+      "path": "environment/build_world.py",
+      "local_path": "inputs/environment/build_world.py",
+      "bytes": 4370,
+      "sha256": "f9bae6a6b43a24f571a2b5b1be9651cfa9e68d4e6cee22df5da1dff5abbd180c"
+    },
+    {
+      "path": "environment/instruction.md",
+      "local_path": "inputs/environment/instruction.md",
+      "bytes": 6739,
+      "sha256": "72fa7594c3503412eeb057a7194b5aed322a206158dd89af35a13f807addc16c"
+    }
+  ],
+  "notes": [
+    "These are the source environment definition, workspace code, data, rules and task-tool files. Generated output directories and package-build metadata are excluded from the input inventory. Every published file was checked against the task package on the LHTB experiment server. The Dockerfile records where they are placed inside the task environment. Files generated by initialization or by a live task tool are defined by this code rather than supplied as static datasets."
+  ],
+  "schemas": []
+}

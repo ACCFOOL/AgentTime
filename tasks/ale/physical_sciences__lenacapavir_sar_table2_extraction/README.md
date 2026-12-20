@@ -1,34 +1,14 @@
 # Lenacapavir SAR table extraction
 
-[← All 82 tasks](../../README.md) · [Environment details](../../../docs/environments.md#ale-environments) · [Full task instruction](instruction.md)
+[← All tasks](../../README.md)
 
-`ALE::physical_sciences__lenacapavir_sar_table2_extraction` · Agents’ Last Exam (ALE)
+`ALE::physical_sciences__lenacapavir_sar_table2_extraction` · ALE
 
-Extract every Table 2 compound and reconstruct its full-molecule SMILES.
+## Task Description
 
-## Task at a Glance
+The following is the complete task instruction supplied to the agent, preserved verbatim. Scenario-specific time-budget instructions are supplied separately.
 
-| Item | Specification |
-| :--- | :--- |
-| Inputs | A staged manuscript PDF plus PDF/editor/Python launchers. |
-| Required output | A CSV with exactly Ligand_ID, SMILES and EC50_MT4, one row per compound. |
-| Execution environment | Windows QEMU VM |
-| Declared package resources | cpus=4; memory_mb=16384; storage_mb=131072; gpus=0 |
-
-## How This Task Is Constructed
-
-The task is adapted into a Harbor package with the original task identifier/variant, staged input and software paths, designated output surface and task verifier. A host-side adapter connects the agent to guest tools. The recorded configuration below distinguishes QEMU guests from the two Docker adaptations.
-
-The inspected run also records `override_memory_mb=6144`. These are configuration fields; they are not measurements of effective guest resources.
-
-[Environment configuration](environment.json) · [Task input and provenance (JSON)](task_input.json)
-
-The task-specific files and schemas are described in the complete instruction. The repository publishes the requirements and input specification; the underlying datasets, meshes, documents and VM images are not bundled. See [task construction](../../../docs/task-construction.md) for the package layout and execution flow.
-
-## Complete Task Requirements
-
-<details>
-<summary>Read the archived agent-visible instruction in full</summary>
+---
 
 You are a medicinal chemistry researcher extracting one SAR table from a staged paper PDF.
 
@@ -64,7 +44,18 @@ Use the provided manuscript PDF to extract every compound in **Table 2** and rec
 - Use the staged paper PDF as your source of truth
 - Do not rely on web search or external answer sources
 
+---
 
-</details>
+## Provided Inputs
 
-The instruction matches `TASK.task_description` in the historical A3 evaluation input after trimming outer whitespace. Judge ratings, agent plans and run outcomes are not part of this task page. [Time-budget and prompt conditions](../../../docs/prompts.md) are specified separately.
+The original instruction above gives the agent-visible paths and how each input must be used. This inventory lists every file under the task variant's official `input/` directory, including nested assets. External URLs are pinned to an explicit source revision. Available historical file hashes are retained in the manifest; a current upstream file is not treated as an identical historical copy unless its hash matches.
+
+There are **1 files** in the inventory. [File hashes and machine-readable inventory](input_files.json).
+
+| Original file | Access | Size (bytes) |
+| :--- | :--- | ---: |
+| `input/source_paper.pdf` | [Download source file](https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/physical_sciences/lenacapavir_sar_table2_extraction/table2/input/source_paper.pdf) | — |
+
+## Execution Environment
+
+Windows QEMU VM. [Environment configuration](environment.json). [Time-budget instructions](../../../docs/prompts.md).

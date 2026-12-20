@@ -1,0 +1,221 @@
+{
+  "split": "dev_public",
+  "episodes": [
+    {
+      "episode_id": "dev_public_0000",
+      "patient_name": "adult#007",
+      "patient_seed": 20003,
+      "sensor_seed": 20002,
+      "scenario_seed": 20001,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0001",
+      "patient_name": "adult#007",
+      "patient_seed": 20006,
+      "sensor_seed": 20005,
+      "scenario_seed": 20004,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0002",
+      "patient_name": "adult#007",
+      "patient_seed": 20009,
+      "sensor_seed": 20008,
+      "scenario_seed": 20007,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0003",
+      "patient_name": "adult#007",
+      "patient_seed": 20012,
+      "sensor_seed": 20011,
+      "scenario_seed": 20010,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0004",
+      "patient_name": "adult#008",
+      "patient_seed": 20103,
+      "sensor_seed": 20102,
+      "scenario_seed": 20101,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0005",
+      "patient_name": "adult#008",
+      "patient_seed": 20106,
+      "sensor_seed": 20105,
+      "scenario_seed": 20104,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0006",
+      "patient_name": "adult#008",
+      "patient_seed": 20109,
+      "sensor_seed": 20108,
+      "scenario_seed": 20107,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0007",
+      "patient_name": "adult#008",
+      "patient_seed": 20112,
+      "sensor_seed": 20111,
+      "scenario_seed": 20110,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0008",
+      "patient_name": "adolescent#007",
+      "patient_seed": 20203,
+      "sensor_seed": 20202,
+      "scenario_seed": 20201,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0009",
+      "patient_name": "adolescent#007",
+      "patient_seed": 20206,
+      "sensor_seed": 20205,
+      "scenario_seed": 20204,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0010",
+      "patient_name": "adolescent#007",
+      "patient_seed": 20209,
+      "sensor_seed": 20208,
+      "scenario_seed": 20207,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0011",
+      "patient_name": "adolescent#007",
+      "patient_seed": 20212,
+      "sensor_seed": 20211,
+      "scenario_seed": 20210,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0012",
+      "patient_name": "adolescent#008",
+      "patient_seed": 20303,
+      "sensor_seed": 20302,
+      "scenario_seed": 20301,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0013",
+      "patient_name": "adolescent#008",
+      "patient_seed": 20306,
+      "sensor_seed": 20305,
+      "scenario_seed": 20304,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0014",
+      "patient_name": "adolescent#008",
+      "patient_seed": 20309,
+      "sensor_seed": 20308,
+      "scenario_seed": 20307,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0015",
+      "patient_name": "adolescent#008",
+      "patient_seed": 20312,
+      "sensor_seed": 20311,
+      "scenario_seed": 20310,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0016",
+      "patient_name": "child#007",
+      "patient_seed": 20403,
+      "sensor_seed": 20402,
+      "scenario_seed": 20401,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0017",
+      "patient_name": "child#007",
+      "patient_seed": 20406,
+      "sensor_seed": 20405,
+      "scenario_seed": 20404,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0018",
+      "patient_name": "child#007",
+      "patient_seed": 20409,
+      "sensor_seed": 20408,
+      "scenario_seed": 20407,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0019",
+      "patient_name": "child#007",
+      "patient_seed": 20412,
+      "sensor_seed": 20411,
+      "scenario_seed": 20410,
+      "start_hour": 18,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0020",
+      "patient_name": "child#008",
+      "patient_seed": 20503,
+      "sensor_seed": 20502,
+      "scenario_seed": 20501,
+      "start_hour": 0,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0021",
+      "patient_name": "child#008",
+      "patient_seed": 20506,
+      "sensor_seed": 20505,
+      "scenario_seed": 20504,
+      "start_hour": 6,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0022",
+      "patient_name": "child#008",
+      "patient_seed": 20509,
+      "sensor_seed": 20508,
+      "scenario_seed": 20507,
+      "start_hour": 12,
+      "duration_hours": 24
+    },
+    {
+      "episode_id": "dev_public_0023",
+      "patient_name": "child#008",
+      "patient_seed": 20512,
+      "sensor_seed": 20511,
+      "scenario_seed": 20510,
+      "start_hour": 18,
+      "duration_hours": 24
+    }
+  ]
+}

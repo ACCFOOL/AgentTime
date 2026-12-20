@@ -1,0 +1,17 @@
+[project]
+name = "simglucose-safe-basal-control-runtime"
+version = "0.1.0"
+description = "Agent-facing runtime for the SimGlucose safe basal control task"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "setuptools<82",
+    "simglucose==0.2.11",
+    "PyYAML>=6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false

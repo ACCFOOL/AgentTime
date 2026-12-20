@@ -2,8 +2,16 @@ AgentTime initial code and examples release
 
 The Harbor source under runtime/harbor is derived from the local Harbor/LHTB execution checkout and includes AgentTime integration changes. Harbor is distributed under Apache License 2.0; its LICENSE is retained. Upstream project: https://github.com/harbor-framework/harbor . No upstream endorsement is implied.
 
-The execution adapters and release entry point are provided with this repository. Third-party native model clients, VM images, task assets, hidden references and grader fixtures are not redistributed. Task names refer to their original benchmark sources. Short trajectory excerpts are selected agent-generated plans, progress messages and clock readings, not the full experimental dataset.
+The execution adapters and release entry point are provided with this repository. Third-party native model clients, VM images, hidden references and grader fixtures are not redistributed. Task names refer to their original benchmark sources. Short trajectory excerpts are selected agent-generated plans, progress messages and clock readings, not the full experimental dataset.
 
 The release excludes development-only framework indexes and task scaffolding templates. Generic framework components for agents not evaluated in AgentTime may remain as runtime dependencies; their presence is not a claim that those agents were evaluated.
 
-Task documentation release: tasks/ includes archived task instructions and input specifications from the six sources identified in tasks/catalog.csv. Task text retains source-specific notices and distribution terms; the repository code license does not relicense third-party task material. Environment recipes are documentation exports; complete input assets and build contexts are not included.
+Task documentation release: tasks/ includes archived task instructions and input specifications from the six sources identified in tasks/catalog.csv. Task text retains source-specific notices and distribution terms; the repository code license does not relicense third-party task material. Input files retain source-specific licensing and attribution; their provenance and hashes are recorded in input_files.json. These files are not relicensed under the code license. Large files may be accessed through pinned source links; APEX archive contents are pending public upload.
+
+Original input release attribution:
+- LHTB: initial task environment files from the selected experiment task packages; source notices and file bytes are preserved.
+- Agents' Last Exam: UC Berkeley RDI and RDI Foundation, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Public input files are copied unchanged or linked to a fixed revision of https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data . Historical expected hashes are distinguished from upstream copies where available.
+- BiomniBench-DA: phylobio/BiomniBench-DA, revision e1c8ca5e11a620087bc48d97888eb69176a1f235. Scientific input files retain their upstream terms.
+- HealthAgentBench: microsoft/HealthAgentBench, revision bcbb8085fd549469e2dc7455f4bfd68a1b98895a. Prepared inputs retain their original data-source terms. Clinical matching uses TREC patient topics and ClinicalTrials.gov candidate XMLs; pathology images are linked to CAMELYON16 original objects. No hidden qrels or pathology masks are included.
+- APEX-Agents: Mercor APEX-Agents 1.1, revision 695dac5bf1388816f97be9eaf882ef01de79d574, CC BY 4.0. The public pages contain task instructions and original-world file inventories; the raw world archives are pending upload approval.
+No upstream endorsement is implied.

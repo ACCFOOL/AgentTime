@@ -35,6 +35,361 @@
     "a3_request_sha256": "b58ce0e5d77feef4f06e5a75e59eff0c63f805b8d1c36c363a8c875b10a7e5bf",
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
-  "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "input_assets_included": true,
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "input/starter_project/Dockerfile",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/Dockerfile",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "9c543ad0064384e168cb6614ec01bb7d2ee35bc60c616b48147e218eb5bbeb81"
+    },
+    {
+      "path": "input/starter_project/JOURNAL.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/JOURNAL.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "11daa3e7c9bc79c3d1cdc43624c45b9ec4aee81b9a486d06d31fcf25c31b3cb9"
+    },
+    {
+      "path": "input/starter_project/Makefile",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/Makefile",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "85b7ce7da5d27cb46a5fac1d253392f9a5d396d8fc42da78d3a3c0b11c2718f7"
+    },
+    {
+      "path": "input/starter_project/README.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/README.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "0e7bf0119ed8868f4fe9ff84b98ccb19d25c67bcee646f36aa7d509359075bee"
+    },
+    {
+      "path": "input/starter_project/SPEC.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/SPEC.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "4ce416dde96b5564fd96aa677de4d40c2f5fce7018d141cbe86ec72aa7a20408"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/config.mk",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/config.mk",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "c0008b6bdd2ef9ba6a8e98b895a0954915bf6d6531e3511f1197cd9b863a0530"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/constraint.sdc",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/constraint.sdc",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "bde8e8f5fbe2ae6e17127559ba5a528291519abba710d9f4584c4d5dbf3d7588"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/README.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/README.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "45afe97a08c392ca92e5766af7618a0a6d30c1b4a4141649a99eead1dbef83a0"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/LICENSE",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/LICENSE",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/README.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/README.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "c8ca1237111cc4c0823a807848df1e1264c2635662a75240e3883900686a1cb1"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_alu.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_alu.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "919bb850b1cacb672e3b545fd040af9afbf22d684137dbc76ad13dcdfa4bd122"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_compressed_decoder.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_compressed_decoder.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "324d65eb47bd973781cdb65b55e3ece3d03d543d04417009fdf983811ea917a2"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_controller.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_controller.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "582949bdbb8b115319c4796d0eb40b7deb9ed88666ebfd3d870f29d3024626d5"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_core.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_core.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "a35ec2de657657b1d02a0a473a44ffa944e53052dc08ac76f7b438cec7382504"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_counter.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_counter.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "fc9862a2af52ef7a9e83af9c2c47c52ac4767022f7591f241f771368a1613614"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_cs_registers.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_cs_registers.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "d4c2f7d56f5b4071fa4921832460ddfc456c89bb1e08d3e7d8a7c4d82383fee7"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_csr.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_csr.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "32a842f1c5cab160be4930f1743f5f8e9e0450187545eef1b48ac80a89afc0d8"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_decoder.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_decoder.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "9f1b68f98d6675d6ad3d8d940967b36afb6ca7bc84f636d83107f184fa504559"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_ex_block.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_ex_block.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "78f719958d133eb20436d20ae70ac871251a5220218f840380c2bf5049969043"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_fetch_fifo.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_fetch_fifo.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "84c314f0216545339e53b447f4432e7940726029ae63bb2c9c382d44a825f2d5"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_id_stage.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_id_stage.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "180fa414832b5d60d73a966df5b1904109b0007b9ff105813eaa3c53c8075bc1"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_if_stage.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_if_stage.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "9777ab9f63bb3f2262ee14879e5196058768e8836f95bc4218385a98f08c0adf"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_load_store_unit.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_load_store_unit.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "cc6e0c901a895a7ab2c7aa2371391c48ff956c5d4b2848fc419db7b4f9dd83a8"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_multdiv_fast.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_multdiv_fast.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "30f302d258aa96a303d426ebf543262a02a0531626815ca0b651df9a81d3b44f"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_multdiv_slow.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_multdiv_slow.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "9e5a86e8b0be442866dd431655244e90319ba4e6a37b11f3ca7e4fedd7a225f3"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_pkg.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_pkg.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "59c6f37dc285b02d785c38094553283070b50b69f572a81b8ba3bc8b39475170"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_pmp.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_pmp.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "e778718b97e45a9171e856c966523a6add3dda90022002b60ccd11d4c8a508b6"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_prefetch_buffer.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_prefetch_buffer.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "95b3d99082c6ebf77cc45c08fd620bd8b70f11efaa3a574c5a543e2bae19ac83"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_register_file_ff.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_register_file_ff.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "0b3fcfeb3f92560e9995ece3aacb7ca6cb9cb01368720881b5c4b9efef648138"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_wb_stage.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/ibex_wb_stage.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "8425144d2367756b634a66b6498a32b55071f0a493b8c98d3a6682800bbe1ed6"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/syn/rtl/prim_clock_gating.v",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/syn/rtl/prim_clock_gating.v",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "2b03684abf70d0a4b92a5f3026ff8a306db5e367cd038957c0bc96ec5cbbefc2"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/vendor/lowrisc_ip/prim/rtl/prim_assert.sv",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/vendor/lowrisc_ip/prim/rtl/prim_assert.sv",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "ebca923df65c9d03905b63244675a1434ed8cca9018fe7ecca319fe14338f3f7"
+    },
+    {
+      "path": "input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/vendor/lowrisc_ip/prim/rtl/prim_assert_dummy_macros.svh",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/designs/sky130hd/ibex/src/ibex_sv/vendor/lowrisc_ip/prim/rtl/prim_assert_dummy_macros.svh",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "310e3d2b87105d1892310fa68c5b284e7a9c26c50dd7aa43d0f11c8044750fb5"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/README.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/README.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "1ba9cbc5759f9926e15bd4565a45573d61622e17f8c6a2e25291ed5c02b7f624"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/cdl/sky130hd.cdl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/cdl/sky130hd.cdl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "23e8b6aeee894ae80e59e8e844373758ef239441120687091574333940b41f23"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/cells_adders_hd.v",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/cells_adders_hd.v",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "96513c601a75e0f09b04d348af7a5c2183713c3ea8b3c2edf05adfe007dea1f5"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/cells_clkgate_hd.v",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/cells_clkgate_hd.v",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "d61aafde83ce8fa4b5a946095f8d4037caa1804564da157f9db521f495671d3b"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/cells_latch_hd.v",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/cells_latch_hd.v",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "5f28f158599cd6548fdf302fa3dbe2e306cf0aba431884f1c9b6305589cd560f"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/config.mk",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/config.mk",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "774e060d27f6ae24958c90dcc4cc19c90251524e3c438f7376e7c473b6f1b454"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/drc/sky130hd.lydrc",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/drc/sky130hd.lydrc",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "029722ea1fc2cf8c48f09fc670c0b72efb295f799c4eb236b7e9767930ecf772"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/fastroute.tcl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/fastroute.tcl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "a84110f70e0ff1540f4cfed6730d56b3011c6c06a6c897a4bd600522bb175dd3"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/fill.json",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/fill.json",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "42a7826959f8e3eea7c35004246a2123dc9e5d1134dca8e91c0840c3c4d365ff"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/gds/sky130_fd_sc_hd.gds",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "15240e34c50e42419336c0f3f498aaeac1e1e403c62134c0eee088225b69dc13"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/lef/sky130_fd_sc_hd.tlef",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "8e99b4e8b016db0713029ebcae6b2cc2aedd9c2c49682e2f23521dd0b1a2085e"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/lef/sky130_fd_sc_hd_merged.lef",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "44180aaa0068b1fcb0789f128b090304c01ad48f511d3f7afa66c90b3e176ec5"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/lef/sky130io_fill.lef",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/lef/sky130io_fill.lef",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "8c398d048875934de75cd3c0054b8049390c4d33afee84b9ca72b4acac58df83"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/lib/sky130_dummy_io.lib",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/lib/sky130_dummy_io.lib",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "6b7589ec90fb90deffe4a79eb24e1f9bf127cf2238887101ee15e3dda25c6be2"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "ec0e1067a35c8bf20b11e58d1e8ac53326067e4dac84a125cc1b917a3518d0d9"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/lvs/sky130hd.lylvs",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/lvs/sky130hd.lylvs",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "1afade11dd24ea4e64d1ffba54fc17a8f110286712ab942928d2f5e021bb3caf"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/make_tracks.tcl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/make_tracks.tcl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "b4b280f0d5f3d52007e2531d2abd74d7f4aa600ceb9fffdf3041c781fe82ad8c"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/pdn.tcl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/pdn.tcl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "d2244586d860af05157a2555a49602a5dfff178f636a797a7c892e8d395b74a8"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/rcx_patterns.rules",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/rcx_patterns.rules",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "d5bd9b1077ceac9929416abca272a6d52e51cd9a575453a31d129817bb286476"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/setRC.tcl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/setRC.tcl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "2bc1d2994242220012d2dc49c4d958c0416ae49762bdc146c66e07c689adaf95"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/sky130hd.lyp",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/sky130hd.lyp",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "757072b403bdda8c506da0e745fcfd76f161c9736fea0c2b69e95344011464bd"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/sky130hd.lyt",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/sky130hd.lyt",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "8f1b3d1679f3d195658bea0359eb01f32694628858eda1a8a5c6bf1b30da836a"
+    },
+    {
+      "path": "input/starter_project/flow/platforms/sky130hd/tapcell.tcl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/flow/platforms/sky130hd/tapcell.tcl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "7f25277b66bcbc7d7cb9f0984d4df759f3f8d7cf59badbb07ce742a265507fcf"
+    },
+    {
+      "path": "input/starter_project/run_flow.sh",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/starter_project/run_flow.sh",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "2aaf7ffa06722befde5811aafdd75fd5aa392a883b52744d33ff80a1719a1cc9"
+    },
+    {
+      "path": "input/task_instructions.md",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/engineering/openroad_sky130_ibex_pnr_signoff/base/input/task_instructions.md",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "a8574adbc56cded4e2fab4a3e8c7e3b5fdef2380e992c26493ceffa2499df2ec",
+      "local_path": "inputs/input/task_instructions.md",
+      "sha256": "a8574adbc56cded4e2fab4a3e8c7e3b5fdef2380e992c26493ceffa2499df2ec",
+      "bytes": 2237
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

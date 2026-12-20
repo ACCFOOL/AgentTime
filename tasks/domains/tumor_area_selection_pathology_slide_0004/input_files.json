@@ -1,0 +1,40 @@
+{
+  "task_id": "Domains::tumor_area_selection_pathology_slide_0004",
+  "files": [
+    {
+      "path": "/workspace/README.md",
+      "local_path": "inputs/workspace/README.md",
+      "bytes": 263,
+      "sha256": "c89417387c573d59a4ac0ad1bfa2eaa98f10a482258bcf240538bd0b138ecb40"
+    },
+    {
+      "path": "/workspace/benchmark_tasks.json",
+      "local_path": "inputs/workspace/benchmark_tasks.json",
+      "bytes": 552,
+      "sha256": "2df8959bd7c58738e044c935918b9b5910df35762e2acaea324f15d04f69a839"
+    },
+    {
+      "path": "/workspace/submission.json",
+      "local_path": "inputs/workspace/submission.json",
+      "bytes": 483,
+      "sha256": "00291962880ffa51f4adcd316659cdb9f2ac456bbb42c3c39f90ebb3b7792e33"
+    },
+    {
+      "path": "/data/slide/current/slide.tif",
+      "bytes": 2722872422,
+      "sha256": "dce0a17c18958393970f33b40507d57e342f8ba83bfb23dca44abcc54a82da77",
+      "url": "https://camelyon-dataset.s3.amazonaws.com/CAMELYON16/images/tumor_026.tif"
+    },
+    {
+      "path": "/data/slide/current/manifest.json",
+      "local_path": "inputs/slide/manifest.json",
+      "bytes": 128,
+      "sha256": "e9eadc49623ad7d8c9ae258604aa7aa4ec0c86cb225f2c24b3913a9da74dcc79"
+    }
+  ],
+  "notes": [
+    "The workspace files below are copied from the original prepared task, before agent execution. These are actual task inputs, not generated examples.",
+    "The pathology slide is linked to its original CAMELYON16 object; its size and SHA-256 were checked against the staged slide on the experiment server."
+  ],
+  "schemas": []
+}

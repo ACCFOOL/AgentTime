@@ -31,5 +31,27 @@
     "runtime_prompt_note": "Task text only. Scenario-specific budget instructions and conditional continuation guidance are documented separately in prompts/."
   },
   "input_assets_included": false,
-  "environment_configuration": "environment.json"
+  "environment_configuration": "environment.json",
+  "original_input_files": [
+    {
+      "path": "input/character.mtl",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/human_mesh_animation_reproduction/base/input/character.mtl",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "ec129d00bc81c94d4f934423a3911a4fc4929a7716cb891c6c44156df2044680"
+    },
+    {
+      "path": "input/character.obj",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/human_mesh_animation_reproduction/base/input/character.obj",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "bf2359f9c623e9f20a6bfd9f6b86e6cda1fc699a07b5db329cde8995d76a4d42"
+    },
+    {
+      "path": "input/reference.mp4",
+      "url": "https://huggingface.co/datasets/agents-last-exam/agents-last-exam-data/resolve/c50d7c64baf984ff0510fade740b037a7372d710/tasks/visual_media/human_mesh_animation_reproduction/base/input/reference.mp4",
+      "source_revision": "c50d7c64baf984ff0510fade740b037a7372d710",
+      "historical_sha256": "de326adf77be633ec11f6d56cd3c3c068b5b8d017babacbc0375a38f4269e806"
+    }
+  ],
+  "input_file_inventory": "input_files.json",
+  "inputs_note": "The inputs field above is an overview only; original_input_files and the visible task page provide the complete recorded requirements and file access."
 }

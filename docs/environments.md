@@ -47,7 +47,7 @@ All **40 Dockerfile recipes** are linked from the task pages. The corresponding 
 
 For example, [Great Expectations audit](../tasks/lhtb/great-expectations-audit/README.md) uses `python:3.11-slim`, installs Great Expectations 0.18.21 and pandas 2.2.3, copies its project into `/app`, and requires eight audit outputs. [SPICE regression](../tasks/lhtb/spice-ephemeris-regression/README.md) instead relies on pinned NAIF kernels and SPICE calculations. The software is chosen for each task, rather than installing one generic environment for all tasks.
 
-The recipes document the build; their project/data build contexts are external. Image tags in `environment.json` are recorded configuration values, not guarantees that an image is publicly downloadable.
+The recipes document the build; the original LHTB environment files, including project/data build contexts, are published under each task's `inputs/environment/` directory. Image tags in `environment.json` are recorded configuration values, not guarantees that an image is publicly downloadable.
 
 <a id="ale-environments"></a>
 ## ALE Containers and Virtual Machines

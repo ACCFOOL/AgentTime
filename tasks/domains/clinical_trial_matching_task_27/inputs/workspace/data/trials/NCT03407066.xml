@@ -1,0 +1,350 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT03407066</url>
+  </required_header>
+  <id_info>
+    <org_study_id>180046</org_study_id>
+    <secondary_id>18-EI-0046</secondary_id>
+    <nct_id>NCT03407066</nct_id>
+  </id_info>
+  <brief_title>Perception, Sensation, Cognition and Action in Humans</brief_title>
+  <official_title>Perception, Sensation, Cognition and Action in Humans</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>National Eye Institute (NEI)</agency>
+      <agency_class>NIH</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>National Institutes of Health Clinical Center (CC)</source>
+  <oversight_info>
+    <is_fda_regulated_drug>No</is_fda_regulated_drug>
+    <is_fda_regulated_device>No</is_fda_regulated_device>
+  </oversight_info>
+  <brief_summary>
+    <textblock>
+      Background:&#xD;
+&#xD;
+      When people see and hear, the brain changes signals from the eyes and ears into perceptions&#xD;
+      and thoughts. No one fully understands how this happens. Researchers want to explore how&#xD;
+      healthy brains process sights and sounds.&#xD;
+&#xD;
+      Objectives:&#xD;
+&#xD;
+      To explore how people understand what they see and hear when the brain processes sights and&#xD;
+      sounds.&#xD;
+&#xD;
+      Eligibility:&#xD;
+&#xD;
+      Adults ages 18-65 who have at least 20/40 vision in at least one eye and do not use a hearing&#xD;
+      aid.&#xD;
+&#xD;
+      Design:&#xD;
+&#xD;
+      Some participants will take tests online anonymously. They will do computer tasks related to&#xD;
+      colors and behavior.&#xD;
+&#xD;
+      In-person participants will be screened with medical history and physical exam. They will&#xD;
+      complete questionnaires and vision and hearing tests.&#xD;
+&#xD;
+      Participants will plan how many testing sessions they will have and when. Sessions last 2-5&#xD;
+      hours. They may include:&#xD;
+&#xD;
+      Magnetic Resonance Imaging: Magnets and radio waves to take pictures of the brain.&#xD;
+      Participants will lie on a table that slides in and out of a tube. They will do a task during&#xD;
+      the scan.&#xD;
+&#xD;
+      Magnetoencephalography: Records magnetic field changes from brain activity. Participants will&#xD;
+      sit or lie down. A cone will be lowered onto their head. They may do a task during the test.&#xD;
+&#xD;
+      Electromyography: Electrodes attached to the skin will measure the electrical activity of&#xD;
+      muscles.&#xD;
+&#xD;
+      Electroencephalogram: Electrodes on the scalp will record brain waves.&#xD;
+&#xD;
+      Electrocardiography: Electrodes on the chest will record heart electrical activity.&#xD;
+&#xD;
+      Tests of memory, attention, thinking, vision, and hearing.&#xD;
+&#xD;
+      Eye Tracking: Cameras will follow participants eye movements. They may wear a cap with&#xD;
+      infrared cameras in front of their eyes.&#xD;
+&#xD;
+      During the sessions, participants vital signs may be monitored.&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      Objective:&#xD;
+&#xD;
+      The experiments covered by this protocol aim to uncover basic knowledge about the normal&#xD;
+      brain mechanisms that give rise to perception and cognition. The protocol encompasses&#xD;
+      sub-studies in healthy volunteers ( participants ) to uncover behaviors and their&#xD;
+      physiological basis.&#xD;
+&#xD;
+      The protocol includes only non- or minimally-invasive techniques with minimal risk, including&#xD;
+      psychophysics, functional magnetic resonance imaging (fMRI), magnetoencephalography (MEG),&#xD;
+      genetic testing, and on-line tests using Amazon s Mechanical Turk (MTurk). The overarching&#xD;
+      goal of the research is to obtain new knowledge in the organization and operation of cortical&#xD;
+      circuits involved in visual and auditory perception. The protocol covers six specific&#xD;
+      inter-related aims, with specific sub-studies:&#xD;
+&#xD;
+        1. Neurophysiological Mechanisms for Color&#xD;
+&#xD;
+        2. Object-Color Associations (Color Memory)&#xD;
+&#xD;
+        3. Connectivity of Functionally-Defined Regions&#xD;
+&#xD;
+        4. Homologies between Monkeys and Humans&#xD;
+&#xD;
+        5. Functional Organization of Sound Perception and Visual-Auditory Integration&#xD;
+&#xD;
+        6. Multi-stability in Color Perception&#xD;
+&#xD;
+      Study Population:&#xD;
+&#xD;
+      Normal volunteer participants aged 18-65, who are in good general health and have normal or&#xD;
+      corrected-to-normal vision will be recruited from the local community and studied under this&#xD;
+      minimal risk protocol. We plan to recruit up to 200 in-person participants and up to 10,000&#xD;
+      on-line volunteers.&#xD;
+&#xD;
+      Design:&#xD;
+&#xD;
+      In some sub-studies, the same subject will be asked to participate in tasks involving fMRI,&#xD;
+      MEG and psychophysics, and multiple sessions of each, so that we can control for individual&#xD;
+      differences in relating the outcomes of each experimental technique. In other sub-studies,&#xD;
+      participation in multiple tasks will not be required. The extent of the participant&#xD;
+      involvement, and what they will be asked to do, will be clearly disclosed during consent, as&#xD;
+      indicated in the consent documents. Brain activity of healthy human volunteers will be&#xD;
+      monitored by fMRI and/or MEG. Anatomical MRI will be collected in some subjects to allow&#xD;
+      better localization of brain dynamics. Behavioral tests will be conducted using standard&#xD;
+      psychophysical approaches, involving presentation of visual and/or auditory stimuli while&#xD;
+      eye-movements are monitored using non-invasive eye tracking (such as with an infra-red camera&#xD;
+      directed at the participant s eyes). Subjects will be shown simple visual stimuli such as&#xD;
+      blobs, stripes and spirals in assorted colors, moving dots, checkerboards, and every-day&#xD;
+      images and video clips, such as of fruit rolling on a table cloth, faces, and scenery&#xD;
+      recorded in a car. Auditory stimuli will include every-day sounds such as birds singing,&#xD;
+      conversation, whispering, footsteps, car engines, and animal vocalizations, presented within&#xD;
+      normal sound limits (60- 90 dB). We will not use provocative or sexually explicit images,&#xD;
+      clips or sounds. During fMRI and MEG sessions, subjects will be asked to free view, passively&#xD;
+      fixate, or engage in an attentional task during fixation, such as reporting with an eye&#xD;
+      movement or button press occasions when two images of the same category are presented&#xD;
+      sequentially.&#xD;
+&#xD;
+      Outcome Measures:&#xD;
+&#xD;
+      Performance on behavioral tasks and brain activity (fMRI and MEG) will be combined to yield&#xD;
+      information about the neural correlates and processes underlying different aspects of the&#xD;
+      human neural visual processing stream including color perception, attention, visual&#xD;
+      discrimination and object/face/place recognition.&#xD;
+&#xD;
+      i. MRI: to analyze measures such as the anatomical structures of the brain (using structural&#xD;
+      MRI); amplitude of the blood-oxygenation-level-dependent (BOLD) signal &amp; using fMRI).&#xD;
+&#xD;
+      ii. MEG: to quantify measures such as power spectrum, event- or task-related potentials,&#xD;
+      synchronization/desynchronization, and coherence between sensors or sources located close to&#xD;
+      the brain areas of interest.&#xD;
+&#xD;
+      iii. Behavioral measures: to quantify measures such as hit rate, reaction times, thresholds,&#xD;
+      similarity judgments, associations, naming (such as names for color stimuli and sounds) and&#xD;
+      eye movements.&#xD;
+&#xD;
+      We may measure autonomic data during the course of the experiment (such as heart rate,&#xD;
+      respiration, end-tidal CO2, skin conductance), which will be correlated with the outcome&#xD;
+      measures.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Recruiting</overall_status>
+  <start_date type="Actual">March 26, 2019</start_date>
+  <completion_date type="Anticipated">December 31, 2025</completion_date>
+  <primary_completion_date type="Anticipated">December 31, 2025</primary_completion_date>
+  <study_type>Observational</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <observational_model>Cohort</observational_model>
+    <time_perspective>Prospective</time_perspective>
+  </study_design_info>
+  <primary_outcome>
+    <measure>MRI, fMRI</measure>
+    <time_frame>ongoing</time_frame>
+    <description>We will analyze measures such as the anatomical structures of the brain (using structural MRI or DTI); amplitude of the bloodoxygenation-level-dependent (BOLD) signal (using fMRI).</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>MEG</measure>
+    <time_frame>ongoing</time_frame>
+    <description>We will quantify measures such as power spectrum, event- or task-related potentials, synchronization/de synchronization and coherence between sensors or sources located close to the brain areas of interest</description>
+  </primary_outcome>
+  <primary_outcome>
+    <measure>Behavioral measures</measure>
+    <time_frame>ongoing</time_frame>
+    <description>We will quantify measures such as hit rate, reaction times, detection thresholds, eye movement patterns, color, shape and sound judgment. We may measure autonomic data during the course of the sub-study (such as heart rate, respiration, end-tidal CO2, skin conductance), which will be correlated to the outcome measures.</description>
+  </primary_outcome>
+  <number_of_groups>2</number_of_groups>
+  <enrollment type="Anticipated">10200</enrollment>
+  <condition>Normal Physiology</condition>
+  <arm_group>
+    <arm_group_label>In-person</arm_group_label>
+    <description>200 in-person healthy volunteers.</description>
+  </arm_group>
+  <arm_group>
+    <arm_group_label>On-line</arm_group_label>
+    <description>10,000 online healthy volunteers</description>
+  </arm_group>
+  <eligibility>
+    <study_pop>
+      <textblock>
+        For in-lab testing, two hundred subjects (200) will be recruited from a healthy adult&#xD;
+        population and are expected to represent a broad cross-section of the population. For&#xD;
+        on-line testing, we anticipate up to 10,000 subjects will be recruited.&#xD;
+      </textblock>
+    </study_pop>
+    <sampling_method>Non-Probability Sample</sampling_method>
+    <criteria>
+      <textblock>
+        -  INCLUSION CRITERIA FOR ALL PARTICIPANTS:&#xD;
+&#xD;
+        A subject can be included in this study if he/she:&#xD;
+&#xD;
+          -  is in good general health;&#xD;
+&#xD;
+          -  is between 18 and 65 years old;&#xD;
+&#xD;
+          -  is capable of understanding the procedures and requirements of this study;&#xD;
+&#xD;
+          -  is willing and able to provide his/her own informed consent;&#xD;
+&#xD;
+        ADDITIONAL INCLUSION CRITERIA FOR IN-LAB PARTICIPANTS:&#xD;
+&#xD;
+          -  has visual acuity of 20/40 in at least one eye (corrected with contact lenses is&#xD;
+             okay);&#xD;
+&#xD;
+          -  has no hearing impairment requiring a hearing aid.&#xD;
+&#xD;
+        EXCLUSION CRITIERA FOR IN-LAB PARTICIPANTS:&#xD;
+&#xD;
+        A participant is not eligible for participation in the in-lab portion of this study if any&#xD;
+        of the following exclusion criteria are present, as self-reported by the prospective&#xD;
+        participant or determined during clinical testing following consent:&#xD;
+&#xD;
+          -  Participant has serious vision or hearing problems; for some sub-studies focused on&#xD;
+             color vision, subjects who are colorblind will also be excluded;&#xD;
+&#xD;
+          -  Participants without consent capacity will not be enrolled;&#xD;
+&#xD;
+          -  Participant has a neurological disorder (examples include, but are not limited to:&#xD;
+             epilepsy, schizophrenia, Alzheimer s Disease, Parkinson s Disease, multiple sclerosis)&#xD;
+             or a psychiatric disorder (examples include, but are not limited to: clinical anxiety,&#xD;
+             depression, attention deficit hyperactivity disorder (ADHD), schizophrenia);&#xD;
+&#xD;
+          -  Participant has had a serious head injury or has a history of brain surgery. Head&#xD;
+             injury is defined as an injury to the brain from some external force resulting in loss&#xD;
+             of consciousness of 30 minutes or more;&#xD;
+&#xD;
+          -  Participant has psychoactive drug or alcohol abuse or dependence in the past three&#xD;
+             months, as determined by the Drug Abuse Screening Test (DAST), except nicotine and&#xD;
+             caffeine. A score of 6 or greater on the DAST will be considered exclusionary. The&#xD;
+             effects of nicotine and caffeine in neuroimaging are attenuated if participants do not&#xD;
+             smoke or consume caffeine 2-3 hours before the scan session; Over-the-counter&#xD;
+             medication/herbals will not be a criterion for exclusion;&#xD;
+&#xD;
+          -  Participant is an NEI employee within the Sensation, Cognition and Action section.&#xD;
+&#xD;
+        ADDITIONAL EXCLUSION CRITERIA FOR MRI SUB-STUDIES:&#xD;
+&#xD;
+        Contraindication to MR scanning include the following: pregnancy; metallic tattoos or&#xD;
+        metallic eyeliner; claustrophobia; inability to lie still on their back for ~2 hours;&#xD;
+        implanted cardiac pacemaker or auto-defibrillator; surgical aneurysm clips; implanted&#xD;
+        neural stimulator; artificial heart valves or pumps; metal fragments in cranial cavity,&#xD;
+        body or eyes (e.g., history as a metal worker); nitroglycerin patch (foil backer); cochlear&#xD;
+        implants (tubes are okay); weight &gt; 450 lbs; metal rods, plates, screws in body; shrapnel&#xD;
+        or bullet wound; intrauterine device (IUD) not approved on mrisafety.com (most IUDs are&#xD;
+        okay); vestibular or inner ear abnormality such as Meniere s disease; metallic braces; hair&#xD;
+        extensions attached with metallic wires; transdermal patches; movement disorders; dental&#xD;
+        implants; consumed of nicotine or caffeine in the two hours prior to the experimental&#xD;
+        session. Subjects may participate in this study, but will not be allowed to have a 7.0 T&#xD;
+        MRI scan if they have metallic dental crowns or a bridge.&#xD;
+&#xD;
+        EXCLUSION CRITERIA FOR ON-LINE PARTICIPANTS:&#xD;
+&#xD;
+        Subjects may not participate in the on-line portion of the study if they:&#xD;
+&#xD;
+          -  Do not have access to compatible equipment. For example, smartphone screens are too&#xD;
+             small to be used. Amazon MTurk will outline which devices may be used.&#xD;
+&#xD;
+          -  Are unwilling to allow permission for Javascript to run on the site and disable any&#xD;
+             script blockers.&#xD;
+&#xD;
+          -  Are unwilling to agree to Amazon MTurk's terms and conditions.&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>18 Years</minimum_age>
+    <maximum_age>65 Years</maximum_age>
+    <healthy_volunteers>Accepts Healthy Volunteers</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Bevil Conway, Ph.D.</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>National Eye Institute (NEI)</affiliation>
+  </overall_official>
+  <overall_contact>
+    <last_name>Marianne F Duyck, Ph.D.</last_name>
+    <phone>(301) 496-9375</phone>
+    <email>marianne.duyck@nih.gov</email>
+  </overall_contact>
+  <location>
+    <facility>
+      <name>National Eye Institute (NEI)</name>
+      <address>
+        <city>Bethesda</city>
+        <state>Maryland</state>
+        <zip>20892</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+  </location>
+  <location>
+    <facility>
+      <name>National Institutes of Health Clinical Center</name>
+      <address>
+        <city>Bethesda</city>
+        <state>Maryland</state>
+        <zip>20892</zip>
+        <country>United States</country>
+      </address>
+    </facility>
+    <status>Recruiting</status>
+    <contact>
+      <last_name>For more information at the NIH Clinical Center contact Office of Patient Recruitment (OPR)</last_name>
+      <phone>800-411-1222</phone>
+      <phone_ext>TTY8664111010</phone_ext>
+      <email>prpl@cc.nih.gov</email>
+    </contact>
+  </location>
+  <location_countries>
+    <country>United States</country>
+  </location_countries>
+  <link>
+    <url>https://clinicalstudies.info.nih.gov/cgi/detail.cgi?A_2018-EI-0046.html</url>
+    <description>NIH Clinical Center Detailed Web Page</description>
+  </link>
+  <verification_date>April 7, 2021</verification_date>
+  <study_first_submitted>January 20, 2018</study_first_submitted>
+  <study_first_submitted_qc>January 20, 2018</study_first_submitted_qc>
+  <study_first_posted type="Actual">January 23, 2018</study_first_posted>
+  <last_update_submitted>April 8, 2021</last_update_submitted>
+  <last_update_submitted_qc>April 8, 2021</last_update_submitted_qc>
+  <last_update_posted type="Actual">April 9, 2021</last_update_posted>
+  <responsible_party>
+    <responsible_party_type>Sponsor</responsible_party_type>
+  </responsible_party>
+  <keyword>Magnetic Resonance Imaging (MRI)</keyword>
+  <keyword>MEG</keyword>
+  <keyword>Color Vision</keyword>
+  <keyword>Neuroimaging</keyword>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

@@ -1,0 +1,217 @@
+<clinical_study>
+  <!-- This xml conforms to an XML Schema at:
+    https://clinicaltrials.gov/ct2/html/images/info/public.xsd -->
+  <required_header>
+    <download_date>ClinicalTrials.gov processed this data on April 27, 2021</download_date>
+    <link_text>Link to the current ClinicalTrials.gov record.</link_text>
+    <url>https://clinicaltrials.gov/show/NCT00296959</url>
+  </required_header>
+  <id_info>
+    <org_study_id>MDCTOP2005</org_study_id>
+    <nct_id>NCT00296959</nct_id>
+  </id_info>
+  <brief_title>Topiramate as a Treatment for Levodopa-Induced Dyskinesia in Parkinson's Disease</brief_title>
+  <official_title>Anti-Dyskinetic Properties of Topiramate: A Double-Blind, Placebo-Controlled Trial in Patients With Parkinson's Disease and Levodopa-Induced Dyskinesias</official_title>
+  <sponsors>
+    <lead_sponsor>
+      <agency>University Health Network, Toronto</agency>
+      <agency_class>Other</agency_class>
+    </lead_sponsor>
+  </sponsors>
+  <source>University Health Network, Toronto</source>
+  <brief_summary>
+    <textblock>
+      A phase II double blind trial to evaluate the effects of the AMPA, glutamte antagonist,&#xD;
+      topiramate on levodopa-induced dyskinesia in Parkinson's disease&#xD;
+    </textblock>
+  </brief_summary>
+  <detailed_description>
+    <textblock>
+      The proposed study is a proof-of-concept, Phase II, randomized, double-blind,&#xD;
+      placebo-controlled, crossover trial to assess the anti-dyskinetic properties of topiramate in&#xD;
+      patients with PD and bothersome levodopa-induced dyskinesias.&#xD;
+&#xD;
+      Patients will be randomized to receive tablets of either placebo or topiramate in a&#xD;
+      double-blind, crossover design using randomization tables. Following the completion of the&#xD;
+      first arm of the study and the tapering and washout phases, patients will receive topiramate&#xD;
+      or placebo in a crossover design for the same treatment duration. The dose of topiramate will&#xD;
+      be slowly escalated twice each week as tolerated. If a patient cannot tolerate a higher dose,&#xD;
+      the dose will be reduced to the previously tolerated dose.&#xD;
+&#xD;
+      Clinical assessments during each arm of the study will include the following:&#xD;
+&#xD;
+        1. Investigator-rated dyskinesia severity (Levodopa challenge): Anti-parkinsonian&#xD;
+           medications will be held for 12 hours prior to testing. At the time of the assessment,&#xD;
+           patients will receive the morning dose of either topiramate or placebo and their usual&#xD;
+           morning levodopa dose. Patients will be videotaped prior to and following medication&#xD;
+           administration, and dyskinesia severity will subsequently be rated by a blinded&#xD;
+           investigator. Levodopa challenges will be conducted before each treatment arm (baseline)&#xD;
+           and at the completion of each treatment arm.&#xD;
+&#xD;
+        2. Subject-rated dyskinesia severity: Dyskinesia severity will be rated by the patient&#xD;
+           using several validated methods (Lang-Fahn Activities of Daily Living Dyskinesia scale,&#xD;
+           Clinical Global Impression, Unified Parkinson's Disease Rating Scale, and home&#xD;
+           dyskinesia diaries). Rating scales will be completed at the time of each levodopa&#xD;
+           challenge and at 2-week intervals. Dyskinesia diaries will be completed for 3 days prior&#xD;
+           to each levodopa challenge.&#xD;
+&#xD;
+        3. Assessment of parkinsonism: Parkinsonian disability will be assessed using the UPDRS at&#xD;
+           the baseline evaluation and at the completion of each treatment arm as well as at each&#xD;
+           bi-weekly visit.&#xD;
+&#xD;
+        4. Safety and tolerability assessment: During the course of each titration phase, patients&#xD;
+           will be assessed in the clinic at 2-week intervals, or sooner if indicated. A general&#xD;
+           physical examination including blood pressure, pulse, and weight as well as detailed&#xD;
+           questioning regarding possible adverse events and tolerability will be completed. The&#xD;
+           Epworth Sleepiness Scale will be completed at each visit. Telephone contact will be made&#xD;
+           on alternate weeks to assess for the occurrence of adverse events and to discuss&#xD;
+           titration schedules. Patients will be able to reach a physician at all times via pager&#xD;
+           in the event of difficulties encountered between scheduled contact times.&#xD;
+&#xD;
+      In addition, for safety monitoring, laboratory tests including urinalysis, clinical&#xD;
+      chemistries (sodium, potassium, chloride, bicarbonate, BUN, creatinine), CBC with&#xD;
+      differential, and liver function tests will be followed. These studies will be evaluated at&#xD;
+      the beginning and end of each treatment arm and mid-way through each dose escalation phase. A&#xD;
+      baseline EKG will be obtained, and repeat EKGs will be obtained at the completion of each&#xD;
+      treatment arm.&#xD;
+&#xD;
+      Results from this study will aid in the development of a larger Phase III clinical trial.&#xD;
+&#xD;
+      From the proposed trial, information regarding the anti-dyskinetic efficacy of topiramate&#xD;
+      will be obtained, and tolerability in the PD patient population will be determined.&#xD;
+    </textblock>
+  </detailed_description>
+  <overall_status>Terminated</overall_status>
+  <why_stopped>
+    early termination due to slow recruitment&#xD;
+  </why_stopped>
+  <start_date>September 2004</start_date>
+  <completion_date type="Actual">March 2007</completion_date>
+  <phase>Phase 2</phase>
+  <study_type>Interventional</study_type>
+  <has_expanded_access>No</has_expanded_access>
+  <study_design_info>
+    <allocation>Randomized</allocation>
+    <intervention_model>Crossover Assignment</intervention_model>
+    <primary_purpose>Treatment</primary_purpose>
+    <masking>Double</masking>
+  </study_design_info>
+  <primary_outcome>
+    <measure>investigator-rated change in dyskinesia severity from video recordings using Goetz Dyskinesia scale</measure>
+  </primary_outcome>
+  <secondary_outcome>
+    <measure>subject-rated change in dyskinesia severity</measure>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>subject-rated change in dyskinesia disability</measure>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>subject-rated parkinsonian disability</measure>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>investigator-rated parkinsonian disability using UPDRS</measure>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>tolerability</measure>
+  </secondary_outcome>
+  <secondary_outcome>
+    <measure>adverse events</measure>
+  </secondary_outcome>
+  <enrollment type="Anticipated">20</enrollment>
+  <condition>Parkinson's Disease</condition>
+  <intervention>
+    <intervention_type>Drug</intervention_type>
+    <intervention_name>topiramate (drug)</intervention_name>
+  </intervention>
+  <eligibility>
+    <criteria>
+      <textblock>
+        Inclusion Criteria:&#xD;
+&#xD;
+          -  UK PD Society Brain Bank criteria for the diagnosis of idiopathic PD.&#xD;
+&#xD;
+          -  Patients with stable levodopa-induced dyskinesias present greater than 25% of the day&#xD;
+             (Unified Parkinson's Disease Rating Scale (UPDRS), item 32, rating &gt; 2) and be&#xD;
+             moderately to completely disabling (UPDRS item 33, rating &gt; 2).&#xD;
+&#xD;
+          -  All anti-parkinsonian medications must be stable for at least one month prior to study&#xD;
+             enrollment.&#xD;
+&#xD;
+        Exclusion Criteria:&#xD;
+&#xD;
+          -  Include prior surgery for PD&#xD;
+&#xD;
+          -  Hoehn and Yahr score of 5 when &quot;off&quot;&#xD;
+&#xD;
+          -  History of nephrolithiasis&#xD;
+&#xD;
+          -  Renal impairment&#xD;
+&#xD;
+          -  Liver disease&#xD;
+&#xD;
+          -  Pregnancy&#xD;
+&#xD;
+          -  Premenopausal females and males not using adequate contraception&#xD;
+&#xD;
+          -  Cognitive impairment (Mini Mental State Exam score less than 24)&#xD;
+&#xD;
+          -  History of glaucoma or seizures&#xD;
+&#xD;
+          -  Use of other antiepileptic drugs&#xD;
+&#xD;
+          -  Amantadine&#xD;
+&#xD;
+          -  Carbonic anhydrase inhibitors&#xD;
+&#xD;
+          -  Digoxin&#xD;
+&#xD;
+          -  Metformin&#xD;
+&#xD;
+          -  Or illicit drugs&#xD;
+      </textblock>
+    </criteria>
+    <gender>All</gender>
+    <minimum_age>30 Years</minimum_age>
+    <maximum_age>75 Years</maximum_age>
+    <healthy_volunteers>No</healthy_volunteers>
+  </eligibility>
+  <overall_official>
+    <last_name>Susan H Fox, MRCP, PhD</last_name>
+    <role>Principal Investigator</role>
+    <affiliation>UHN, Toronto, Canada</affiliation>
+  </overall_official>
+  <location>
+    <facility>
+      <name>Toronto Western Hospital, UHN</name>
+      <address>
+        <city>Toronto</city>
+        <state>Ontario</state>
+        <zip>M5T 2S8</zip>
+        <country>Canada</country>
+      </address>
+    </facility>
+  </location>
+  <location_countries>
+    <country>Canada</country>
+  </location_countries>
+  <verification_date>August 2007</verification_date>
+  <study_first_submitted>February 23, 2006</study_first_submitted>
+  <study_first_submitted_qc>February 23, 2006</study_first_submitted_qc>
+  <study_first_posted type="Estimate">February 27, 2006</study_first_posted>
+  <last_update_submitted>September 19, 2007</last_update_submitted>
+  <last_update_submitted_qc>September 19, 2007</last_update_submitted_qc>
+  <last_update_posted type="Estimate">September 20, 2007</last_update_posted>
+  <keyword>Dyskinesia</keyword>
+  <keyword>AMPA receptor antagonists</keyword>
+  <condition_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Parkinson Disease</mesh_term>
+    <mesh_term>Dyskinesias</mesh_term>
+  </condition_browse>
+  <intervention_browse>
+    <!-- CAUTION:  The following MeSH terms are assigned with an imperfect algorithm            -->
+    <mesh_term>Topiramate</mesh_term>
+  </intervention_browse>
+  <!-- Results have not yet been posted for this study                                          -->
+</clinical_study>
+

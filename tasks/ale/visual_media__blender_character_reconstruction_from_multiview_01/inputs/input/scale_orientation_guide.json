@@ -1,0 +1,57 @@
+{
+  "coordinate_space": "blender_world_space",
+  "up_axis": "+Z",
+  "front_direction": "-Y",
+  "right_direction": "+X",
+  "computed_bounding_box": {
+    "min": [
+      -2.015681,
+      -1.790394,
+      0.0
+    ],
+    "max": [
+      2.015681,
+      1.790394,
+      10.000025
+    ],
+    "extent": [
+      4.031362,
+      3.580788,
+      10.000025
+    ],
+    "center": [
+      0.0,
+      0.0,
+      5.000012
+    ]
+  },
+  "lowest_point": [
+    0.42345,
+    -0.175946,
+    0.0
+  ],
+  "highest_point": [
+    0.1258,
+    -0.270274,
+    10.000025
+  ],
+  "target_alignment_requirements": {
+    "stand_upright": true,
+    "place_character_center_near_reference_center": true,
+    "match_front_direction": "-Y"
+  },
+  "allowed_bounding_box_ranges": {
+    "min_scale_factor": 0.95,
+    "max_scale_factor": 1.05,
+    "max_center_offset_world_units": 0.05
+  },
+  "scale_orientation_tolerances": {
+    "uniform_scale_tolerance_percent": 5.0,
+    "axis_alignment_tolerance_degrees": 5.0
+  },
+  "notes": [
+    "Candidate outputs should align to Blender world space with +Z as up.",
+    "The character should face -Y in the evaluation coordinate frame.",
+    "The reconstructed character should fit approximately within the recorded reference bounding box after alignment."
+  ]
+}
