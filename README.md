@@ -10,7 +10,7 @@ AgentTime evaluates how LLM agents perceive time and regulate their plans and ac
 
 Tasks include data auditing, scientific analysis, 3D scene reconstruction, clinical-trial matching, legal document preparation, and research report writing. The benchmark records how agents carry out these tasks under different time budgets and instruction conditions.
 
-This release provides execution code, the complete task catalog, running instructions, and four selected trajectory excerpts. Full task assets and experimental results are not included. Component availability and validation are documented in [Release Status](docs/release-status.md).
+This release provides execution code, the complete task catalog, running instructions, four short trajectory excerpts, and three detailed budget-change case studies. Full task assets and experimental results are not included. Component availability and validation are documented in [Release Status](docs/release-status.md).
 
 ## Project Architecture
 
@@ -29,6 +29,7 @@ AgentTime/
 ├── prompts/            # Agent instructions and recorded prompt variants
 ├── tasks/              # 82-task catalog
 ├── examples/           # Selected execution records and HTML viewer
+├── case_studies/       # Plan, workflow, and tool-call comparisons
 ├── docs/               # Architecture, environments, tasks, and protocol
 └── tests/              # Offline entry-point tests
 ```
@@ -147,6 +148,12 @@ python -m agenttime run --config /absolute/path/to/job.json
 ```
 
 The default configuration uses Codex, a Docker environment, and explicit time-budget instructions. The `prepare` command accepts budgets of `600`, `1800`, or `7200` seconds. Provider authentication and task-specific settings must be configured before execution; `run` makes model requests. Refer to the [Execution Guide](docs/running.md) for Qwen, DeepSeek, ALE, and budget-change integration.
+
+## Budget-Change Case Studies
+
+[Adapting to a Shortened Time Budget](case_studies/budget_change/README.md) compares initial plans with post-notice revisions and actual tool calls in three tasks: 2048, staged configuration repair, and Blender reconstruction. Each case shows what work was already available, what changed after the deadline update, and which tool returns establish progress preservation.
+
+The case pages include before/after workflow diagrams, original plan text, changed tool parameters, and timestamped evidence. They also retain incomplete or unsuccessful aspects of execution.
 
 ## Selected Trajectories
 

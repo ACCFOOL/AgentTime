@@ -12,7 +12,7 @@
 | Task catalog | All 82 task identifiers and display names included |
 | Task descriptions | Six task descriptions and a budget-change description included |
 | Agent instructions | Manuscript templates, Instruction Without Planning, and recorded deployment variants included |
-| Trajectory examples | Four selected excerpts with provenance fields included |
+| Trajectory examples | Four short excerpts and three detailed budget-change case studies with selected native records |
 | Full task assets and reference materials | Not included |
 | Complete experimental trajectories and scores | Not included |
 | Metric computation and LLM-judge pipelines | Not included |

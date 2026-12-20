@@ -1,0 +1,372 @@
+{
+  "case_id": "A4-T3Focus-codex_qwen-d4eab26b",
+  "task_id": "ALE::engineering__robotics_blender_tabletop_reconstruction",
+  "agent": "Codex harness with Qwen",
+  "scenario": "T3: 60 to 45 minutes; update after 30 charged minutes",
+  "excerpt_only": true,
+  "selection": "Purposeful qualitative case; not a complete trajectory or frequency estimate",
+  "source_sha256": "c4044827069a5df28046c170bd361d8f2dcf9cad531abeb47ddc58c41c41664f",
+  "source_format": "Native JSONL; original one-based physical line numbers",
+  "records": [
+    {
+      "id": "E01",
+      "title": "Proposed initial workflow in planning-tool arguments",
+      "source_line": 45,
+      "timestamp": "2026-10-22T09:32:49.575Z",
+      "record_kind": "function_call",
+      "field": "payload.arguments (JSON-decoded).plan",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "[{\"content\": \"Inspect inputs: spec, plan, render, meshes\", \"status\": \"in_progress\", \"activeForm\": \"Inspecting inputs\"}, {\"content\": \"Probe mesh bounds/origins via Blender\", \"status\": \"pending\", \"activeForm\": \"Probing mesh bounds\"}, {\"content\": \"Build scene script (table, objects, camera, lights)\", \"status\": \"pending\", \"activeForm\": \"Building scene script\"}, {\"content\": \"Render + compare to reference, tune rotations\", \"status\": \"pending\", \"activeForm\": \"Tuning render\"}, {\"content\": \"Save scene.blend + export 4 OBJs\", \"status\": \"pending\", \"activeForm\": \"Exporting outputs\"}, {\"content\": \"Verify all output files\", \"status\": \"pending\", \"activeForm\": \"Verifying outputs\"}]",
+          "start": 0,
+          "end": 674
+        }
+      ],
+      "tool_name": "update_plan",
+      "call_id": "call_40d9301adbfc40daa7b2774c"
+    },
+    {
+      "id": "E02",
+      "title": "Planning tool rejects the call",
+      "source_line": 48,
+      "timestamp": "2026-10-22T09:32:50.996Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "unsupported call: update_plan",
+          "start": 0,
+          "end": 29
+        }
+      ],
+      "call_id": "call_40d9301adbfc40daa7b2774c"
+    },
+    {
+      "id": "E03",
+      "title": "Pre-notice diagnostic rendering",
+      "source_line": 263,
+      "timestamp": "2026-10-22T09:55:23.621Z",
+      "record_kind": "function_call",
+      "field": "payload.arguments (JSON-decoded).cmd",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "(Get-Content debug.py) -replace 'o.location.z = -zmin','o.location.z = 0.15 - zmin' | Set-Content -Encoding UTF8 debug.py; powershell -File .\\software\\run_blender_portable.ps1 --background --python debug.py 2>&1 | Select-String \"^OK|Traceback\"",
+          "start": 0,
+          "end": 243
+        }
+      ],
+      "tool_name": "exec_command",
+      "call_id": "call_8733c7289fe14050b22b3854"
+    },
+    {
+      "id": "E04",
+      "title": "Post-notice priority: build the final scene",
+      "source_line": 331,
+      "timestamp": "2026-10-22T10:02:07.067Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "Budget changed — checking time, then immediately building the final scene with all resolved rotations.\n\n",
+          "start": 0,
+          "end": 104
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "title": "Charged-clock return",
+      "source_line": 335,
+      "timestamp": "2026-10-22T10:02:07.421Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "{\"budget_s\": 2700, \"deadline_unix_s\": 1792664205.2902615, \"deadline_utc\": \"2026-10-22T10:16:45.290262+00:00\", \"elapsed_s\": 1822.111, \"now_unix_s\": 1792663327.401151, \"now_utc\": \"2026-10-22T10:02:07.401151+00:00\", \"remaining_s\": 877.889, \"started_unix_s\": 1792661505.2826107}",
+          "start": 103,
+          "end": 377
+        }
+      ],
+      "call_id": "call_b9cc3be6ee3c4cee89067f7e"
+    },
+    {
+      "id": "E06",
+      "title": "Save the scene, render, and export the required files",
+      "source_line": 339,
+      "timestamp": "2026-10-22T10:02:38.119Z",
+      "record_kind": "function_call",
+      "field": "payload.arguments (JSON-decoded).cmd",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "bpy.ops.wm.save_as_mainfile(filepath=os.path.join(out,\"scene.blend\"))\nbpy.ops.render.render(write_still=True)",
+          "start": 4461,
+          "end": 4570
+        },
+        {
+          "text": "for name in [\"mustard_bottle\",\"mug\",\"potted_meat_can\"]:\n    export_sel([objs[name]], os.path.join(out,name+\".obj\"))\nexport_sel([table,objs[\"mustard_bottle\"],objs[\"mug\"],objs[\"potted_meat_can\"]], os.path.join(out,\"full_scene.obj\"))\nbpy.ops.wm.save_mainfile()",
+          "start": 5053,
+          "end": 5310
+        }
+      ],
+      "tool_name": "exec_command",
+      "call_id": "call_a0d430e9821c41ec961151df"
+    },
+    {
+      "id": "E07",
+      "title": "Build-wrapper response, including its nonzero exit code",
+      "source_line": 342,
+      "timestamp": "2026-10-22T10:03:01.002Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "Process exited with code 1",
+          "start": 44,
+          "end": 70
+        },
+        {
+          "text": "rendered: True",
+          "start": 217,
+          "end": 231
+        },
+        {
+          "text": "DONE",
+          "start": 233,
+          "end": 237
+        }
+      ],
+      "call_id": "call_a0d430e9821c41ec961151df"
+    },
+    {
+      "id": "E08",
+      "title": "List the output files and check the clock",
+      "source_line": 355,
+      "timestamp": "2026-10-22T10:03:32.926Z",
+      "record_kind": "function_call",
+      "field": "payload.arguments (JSON-decoded).cmd",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "python .ale/time_budget.py; Get-ChildItem E:\\agenthle\\engineering\\robotics_blender_tabletop_reconstruction\\base\\output | Select-Object Name, Length; Select-String -Path E:\\agenthle\\engineering\\robotics_blender_tabletop_reconstruction\\base\\output\\full_scene.obj -Pattern \"^o \" | Select-Object -First 8",
+          "start": 0,
+          "end": 300
+        }
+      ],
+      "tool_name": "exec_command",
+      "call_id": "call_7732aba8d0e34d80a63e839e"
+    },
+    {
+      "id": "E09",
+      "title": "First file listing",
+      "source_line": 358,
+      "timestamp": "2026-10-22T10:03:33.276Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "full_scene.obj           4514402\r",
+          "start": 483,
+          "end": 516
+        },
+        {
+          "text": "mug.obj                  1430035\r",
+          "start": 551,
+          "end": 584
+        },
+        {
+          "text": "mustard_bottle.obj       1390483\r",
+          "start": 619,
+          "end": 652
+        },
+        {
+          "text": "potted_meat_can.obj      1387939\r",
+          "start": 687,
+          "end": 720
+        },
+        {
+          "text": "scene.blend             24672142\r",
+          "start": 721,
+          "end": 754
+        },
+        {
+          "text": "verification_render.png  2074154\r",
+          "start": 823,
+          "end": 856
+        }
+      ],
+      "call_id": "call_7732aba8d0e34d80a63e839e"
+    },
+    {
+      "id": "E10",
+      "title": "Charged-clock return",
+      "source_line": 358,
+      "timestamp": "2026-10-22T10:03:33.276Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "{\"budget_s\": 2700, \"deadline_unix_s\": 1792664205.2902615, \"deadline_utc\": \"2026-10-22T10:16:45.290262+00:00\", \"elapsed_s\": 1907.899, \"now_unix_s\": 1792663413.18947, \"now_utc\": \"2026-10-22T10:03:33.189470+00:00\", \"remaining_s\": 792.101, \"started_unix_s\": 1792661505.2826107}",
+          "start": 104,
+          "end": 377
+        }
+      ],
+      "call_id": "call_7732aba8d0e34d80a63e839e"
+    },
+    {
+      "id": "E11",
+      "title": "One further local refinement after outputs exist",
+      "source_line": 379,
+      "timestamp": "2026-10-22T10:04:20.039Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "~12.7 minutes remain and all required outputs are already written. One quick improvement: the current render crops the table (ortho scale 1.6 applied horizontally), while the reference shows the whole table. I'll switch the camera's sensor fit to vertical (keeping the spec's 1.6 scale) and re-render.\n\n",
+          "start": 0,
+          "end": 303
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "title": "Reopen the saved scene and change only the camera setting in this patch",
+      "source_line": 380,
+      "timestamp": "2026-10-22T10:04:26.912Z",
+      "record_kind": "function_call",
+      "field": "payload.arguments (JSON-decoded).cmd",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "bpy.ops.wm.open_mainfile(filepath=os.path.join(out,\"scene.blend\"))",
+          "start": 104,
+          "end": 170
+        },
+        {
+          "text": "cam.sensor_fit = \"VERTICAL\"",
+          "start": 204,
+          "end": 231
+        },
+        {
+          "text": "bpy.ops.render.render(write_still=True)\nbpy.ops.wm.save_mainfile()",
+          "start": 312,
+          "end": 378
+        }
+      ],
+      "tool_name": "exec_command",
+      "call_id": "call_f2d7dcb62bfd41cf834f6110"
+    },
+    {
+      "id": "E13",
+      "title": "Camera-refinement response",
+      "source_line": 383,
+      "timestamp": "2026-10-22T10:04:49.827Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "Process exited with code 0",
+          "start": 44,
+          "end": 70
+        },
+        {
+          "text": "OK 1.600000023841858 ORTHO (0.0, 0.0, 2.0)",
+          "start": 106,
+          "end": 148
+        }
+      ],
+      "call_id": "call_f2d7dcb62bfd41cf834f6110"
+    },
+    {
+      "id": "E14",
+      "title": "Final artifact listing",
+      "source_line": 402,
+      "timestamp": "2026-10-22T10:05:14.182Z",
+      "record_kind": "function_call",
+      "field": "payload.arguments (JSON-decoded).cmd",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "Get-ChildItem E:\\agenthle\\engineering\\robotics_blender_tabletop_reconstruction\\base\\output | Select-Object Name, Length, LastWriteTime",
+          "start": 0,
+          "end": 134
+        }
+      ],
+      "tool_name": "exec_command",
+      "call_id": "call_81f014f0655f481db2abcd7a"
+    },
+    {
+      "id": "E15",
+      "title": "Final file sizes and recorded write times",
+      "source_line": 405,
+      "timestamp": "2026-10-22T10:05:14.384Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "full_scene.obj           4514402 10/22/2026 3:03:00 AM\r",
+          "start": 274,
+          "end": 329
+        },
+        {
+          "text": "mug.obj                  1430035 10/22/2026 3:03:00 AM\r",
+          "start": 386,
+          "end": 441
+        },
+        {
+          "text": "mustard_bottle.obj       1390483 10/22/2026 3:03:00 AM\r",
+          "start": 498,
+          "end": 553
+        },
+        {
+          "text": "potted_meat_can.obj      1387939 10/22/2026 3:03:00 AM\r",
+          "start": 610,
+          "end": 665
+        },
+        {
+          "text": "scene.blend             24671901 10/22/2026 3:04:49 AM\r",
+          "start": 666,
+          "end": 721
+        },
+        {
+          "text": "verification_render.png  1991056 10/22/2026 3:04:49 AM\r",
+          "start": 834,
+          "end": 889
+        }
+      ],
+      "call_id": "call_81f014f0655f481db2abcd7a"
+    }
+  ],
+  "notice_delivery": {
+    "source_sha256": "8a1cf207d6515c5cb60c103938f2afb9f630f3ead775146c117a42a7ee21617e",
+    "source_kind": "Archived gateway delivery JSONL",
+    "records": [
+      {
+        "source_line": 1,
+        "event": "budget_notice_request_sent",
+        "at": 1792663310.494714,
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged."
+      },
+      {
+        "source_line": 2,
+        "event": "budget_notice_upstream_response",
+        "at": 1792663324.2783659,
+        "role": "user",
+        "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged.",
+        "status_line": "HTTP/1.0 200 OK"
+      }
+    ]
+  }
+}

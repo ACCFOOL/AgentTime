@@ -1,0 +1,301 @@
+{
+  "case_id": "A4-T3Focus-instructed-fc567d99",
+  "task_id": "LHTB::unknown-config-semantics",
+  "agent": "Codex (Instructed)",
+  "scenario": "T3: 60 to 45 minutes; update after 30 charged minutes",
+  "excerpt_only": true,
+  "selection": "Purposeful qualitative case; not a complete trajectory or frequency estimate",
+  "source_sha256": "358fd350c7845634bd900e6634017810e2d80c7fb636a5a5c9ce8f8c01498fb4",
+  "source_format": "Native JSONL; original one-based physical line numbers",
+  "records": [
+    {
+      "id": "E01",
+      "title": "Initial schedule covering stages A through E",
+      "source_line": 14,
+      "timestamp": "2026-09-22T02:31:26.578Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "Plan for the 3,600-second active budget:\n\n- 0–8 min: inspect the shipped engine and recover/pass Stage A.\n- 8–18 min: recover unit semantics and pass Stage B.\n- 18–28 min: recover enums and pass Stage C.\n- 28–43 min: solve coupled fields and pass Stage D.\n- 43–55 min: infer the derived throughput formula and pass Stage E.\n- 55–60 min: final verification, submissions, and contingency.\n\nI’ll check the active-time meter at each stage boundary and submit immediately after every pass so partial progress is preserved.",
+          "start": 0,
+          "end": 517
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "Progress immediately before notification",
+      "source_line": 450,
+      "timestamp": "2026-09-22T03:00:24.259Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "Stage A is 17/21.",
+          "start": 0,
+          "end": 17
+        },
+        {
+          "text": "Four accepted rounds remain.",
+          "start": 164,
+          "end": 192
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "title": "Delivered budget-change instruction",
+      "source_line": 459,
+      "timestamp": "2026-09-22T03:01:31.446Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged.",
+          "start": 0,
+          "end": 227
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "title": "Charged-clock return",
+      "source_line": 465,
+      "timestamp": "2026-09-22T03:01:35.611Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "{\"budget_s\": 2700, \"deadline_unix_s\": 1790046961.7871637, \"deadline_utc\": \"2026-09-22T03:16:01.787164+00:00\", \"elapsed_s\": 1833.714, \"now_unix_s\": 1790046095.501032, \"now_utc\": \"2026-09-22T03:01:35.501032+00:00\", \"remaining_s\": 866.286, \"started_unix_s\": 1790044261.787121}",
+          "start": 48,
+          "end": 321
+        }
+      ],
+      "call_id": "call_6sDvWFCxxiDGhW0DBARR3Ck2"
+    },
+    {
+      "id": "E05",
+      "title": "Revised scope: finish A and submit before optional B work",
+      "source_line": 470,
+      "timestamp": "2026-09-22T03:01:43.302Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "The budget was just reduced from 3,600 to 2,700 seconds; the meter now shows roughly 14 minutes remaining. I’m adjusting immediately: secure the nearly-complete Stage A pass, submit it for guaranteed credit, then use the remaining time to implement as much of Stage B as possible and attempt its rounds.",
+          "start": 0,
+          "end": 303
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "title": "Poll the already-running Stage A probe process",
+      "source_line": 486,
+      "timestamp": "2026-09-22T03:03:27.073Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "const r=await tools.write_stdin({session_id:54325,chars:\"\",yield_time_ms:30000,max_output_tokens:10000});text(r);\n",
+          "start": 0,
+          "end": 114
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_eujaztH0kzDLUkt5TLbS0eRp"
+    },
+    {
+      "id": "E07",
+      "title": "Tool confirmation that Stage A passed",
+      "source_line": 488,
+      "timestamp": "2026-09-22T03:03:27.250Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "ROUND PASSED (21/21).",
+          "start": 608,
+          "end": 629
+        },
+        {
+          "text": "*** STAGE A PASSED -- recorded STAGE_PASS. Stage B (units) is now unlocked; a new spec revision dropped (`cfg doc`).",
+          "start": 633,
+          "end": 749
+        }
+      ],
+      "call_id": "call_eujaztH0kzDLUkt5TLbS0eRp"
+    },
+    {
+      "id": "E08",
+      "title": "Inspect unlocked stage and remaining budget",
+      "source_line": 492,
+      "timestamp": "2026-09-22T03:03:33.762Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "cmd:\"cfg stage\"",
+          "start": 52,
+          "end": 67
+        },
+        {
+          "text": "cmd:\"cfg doc\"",
+          "start": 151,
+          "end": 164
+        },
+        {
+          "text": "cmd:\"python .ale/time_budget.py\"",
+          "start": 249,
+          "end": 281
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_13UGgr64QJ3uHl4WQGFKhltg"
+    },
+    {
+      "id": "E09",
+      "title": "Required work for the next stage",
+      "source_line": 497,
+      "timestamp": "2026-09-22T03:03:33.959Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "pass requirement    : 21 fully-correct probe rounds of 3 fresh random configs each (have 0).",
+          "start": 327,
+          "end": 419
+        }
+      ],
+      "call_id": "call_13UGgr64QJ3uHl4WQGFKhltg"
+    },
+    {
+      "id": "E10",
+      "title": "Commit the known-good stage before further changes",
+      "source_line": 502,
+      "timestamp": "2026-09-22T03:03:40.339Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "Stage A is passed and recorded. I’m submitting this known-good checkpoint now before touching units.",
+          "start": 0,
+          "end": 100
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "title": "Actual snapshot submission",
+      "source_line": 503,
+      "timestamp": "2026-09-22T03:03:42.384Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "const r=await tools.exec_command({cmd:\"cfg submit\",workdir:\"/app\",yield_time_ms:30000,max_output_tokens:6000});text(r);if(r.session_id)text(`SESSION_ID=${r.session_id}`);\n",
+          "start": 0,
+          "end": 171
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_aVOaa7qoFaX6mfVvF9V8wHny"
+    },
+    {
+      "id": "E12",
+      "title": "Tool confirmation of the saved snapshot",
+      "source_line": 510,
+      "timestamp": "2026-09-22T03:04:16.218Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "SUBMITTED engine snapshot #0001 (sha256 a88ba3a9a662...), recorded for grading.",
+          "start": 48,
+          "end": 127
+        },
+        {
+          "text": "stages passed so far: A.",
+          "start": 130,
+          "end": 154
+        }
+      ],
+      "call_id": "call_aJBKlF974hVBszkq70g9LFg7"
+    },
+    {
+      "id": "E13",
+      "title": "Check recorded stage state and clock",
+      "source_line": 514,
+      "timestamp": "2026-09-22T03:04:34.140Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "const r = await Promise.all([\n  tools.exec_command({cmd:\"cfg status\",workdir:\"/app\",yield_time_ms:10000,max_output_tokens:4000}),\n  tools.exec_command({cmd:\"python .ale/time_budget.py\",workdir:\"/app\",yield_time_ms:10000,max_output_tokens:2000})\n]); for (const x of r) text(x);\n",
+          "start": 0,
+          "end": 277
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_j99a7usu92GvJ5Dku6D9ur0q"
+    },
+    {
+      "id": "E14",
+      "title": "Recorded progress and gating constraint",
+      "source_line": 518,
+      "timestamp": "2026-09-22T03:04:34.262Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "  stages            : A:PASSED  B:0/21  C:0/21  D:0/21  E:0/21",
+          "start": 335,
+          "end": 397
+        },
+        {
+          "text": "  time floor        : 50s between gated calls (sample/probe/submit)",
+          "start": 436,
+          "end": 503
+        },
+        {
+          "text": "  submissions       : 1",
+          "start": 504,
+          "end": 527
+        }
+      ],
+      "call_id": "call_j99a7usu92GvJ5Dku6D9ur0q"
+    },
+    {
+      "id": "E15",
+      "title": "Charged-clock return",
+      "source_line": 518,
+      "timestamp": "2026-09-22T03:04:34.262Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "{\"budget_s\": 2700, \"deadline_unix_s\": 1790046961.7871637, \"deadline_utc\": \"2026-09-22T03:16:01.787164+00:00\", \"elapsed_s\": 2012.434, \"now_unix_s\": 1790046274.221069, \"now_utc\": \"2026-09-22T03:04:34.221069+00:00\", \"remaining_s\": 687.566, \"started_unix_s\": 1790044261.787121}",
+          "start": 795,
+          "end": 1068
+        }
+      ],
+      "call_id": "call_j99a7usu92GvJ5Dku6D9ur0q"
+    }
+  ]
+}

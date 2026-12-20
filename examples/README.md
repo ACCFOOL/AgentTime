@@ -4,6 +4,8 @@
 
 This directory contains four excerpts from recorded AgentTime runs. Each example includes an initial plan, selected budget checks, and two progress messages. The budget-change example additionally includes the controller notification.
 
+For deeper comparisons of initial plans, budget-change revisions, and actual tool calls, see the [budget-change case studies](../case_studies/budget_change/README.md).
+
 ## Included Trajectories
 
 | File | Agent | Budget | Illustrated behavior |

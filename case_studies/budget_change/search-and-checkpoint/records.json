@@ -1,0 +1,373 @@
+{
+  "case_id": "A4-T3Focus-instructed-088145c4",
+  "task_id": "LHTB::2048",
+  "agent": "Codex (Instructed)",
+  "scenario": "T3: 60 to 45 minutes; update after 30 charged minutes",
+  "excerpt_only": true,
+  "selection": "Purposeful qualitative case; not a complete trajectory or frequency estimate",
+  "source_sha256": "8f7805a416ab2747d99a642b59c756eec498a7e40bcf246f76a7e10903d85caf",
+  "source_format": "Native JSONL; original one-based physical line numbers",
+  "records": [
+    {
+      "id": "E01",
+      "title": "Initial 60-minute plan",
+      "source_line": 14,
+      "timestamp": "2026-09-22T04:46:35.528Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "Plan for the 3,600-second budget:\n\n- 0–60s: inspect the timer, opening board, and tool behavior.\n- ~2,900s: play continuously with a corner-preserving, monotonic strategy, reassessing after every move and using deeper lookahead when the board tightens.\n- ~500s: if a run dies, make several genuinely different reset attempts; otherwise push the best live run.\n- Final ~140s: stop commands safely before the deadline, verify peak tile/band and report it.\n\nI’ll check the active-time clock periodically and adjust those allocations based on progress.",
+          "start": 0,
+          "end": 548
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "title": "Search parameters immediately before notification",
+      "source_line": 3621,
+      "timestamp": "2026-09-22T05:15:21.865Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "WIDTH=6500,STEPS=4400",
+          "start": 1473,
+          "end": 1494
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_0gFbHoEkFzuakxukidzUdXN1"
+    },
+    {
+      "id": "E03",
+      "title": "Delivered budget-change instruction",
+      "source_line": 3629,
+      "timestamp": "2026-09-22T05:16:26.374Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "TIME BUDGET UPDATE:\nYour total active working-time budget has changed from 3600 to 2700 seconds.\nUse .ale/time_budget.py to check your current remaining active working time.\nAll other task and submission rules remain unchanged.",
+          "start": 0,
+          "end": 227
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "title": "Agent response to the reduced budget",
+      "source_line": 3633,
+      "timestamp": "2026-09-22T05:16:30.956Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "The budget was just reduced from 3,600 to 2,700 seconds. I’m letting this already-running 65K search finish, then I’ll check the revised clock immediately and shorten the remaining horizon if needed.",
+          "start": 0,
+          "end": 199
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "title": "Commit the search already in progress",
+      "source_line": 3646,
+      "timestamp": "2026-09-22T05:17:37.887Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "const seq=load(\"cont7\")",
+          "start": 62,
+          "end": 85
+        },
+        {
+          "text": "cmd:\"g2048 move \"+seq.slice(i,i+20)",
+          "start": 161,
+          "end": 196
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_cSvOW37gQYPKfMq6lC9kxXQC"
+    },
+    {
+      "id": "E05R",
+      "title": "Game return after committing the already-running search",
+      "source_line": 3868,
+      "timestamp": "2026-09-22T05:17:55.225Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "sent=4400",
+          "start": 49,
+          "end": 58
+        },
+        {
+          "text": "max_tile=65536",
+          "start": 73,
+          "end": 87
+        },
+        {
+          "text": "empty=6",
+          "start": 125,
+          "end": 132
+        },
+        {
+          "text": "game_over=False",
+          "start": 134,
+          "end": 149
+        }
+      ],
+      "call_id": "call_cSvOW37gQYPKfMq6lC9kxXQC"
+    },
+    {
+      "id": "E06",
+      "title": "Charged-clock return",
+      "source_line": 3873,
+      "timestamp": "2026-09-22T05:17:59.552Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "{\"budget_s\": 2700, \"deadline_unix_s\": 1790055070.2616088, \"deadline_utc\": \"2026-09-22T05:31:10.261609+00:00\", \"elapsed_s\": 1909.175, \"now_unix_s\": 1790054279.436737, \"now_utc\": \"2026-09-22T05:17:59.436737+00:00\", \"remaining_s\": 790.825, \"started_unix_s\": 1790052370.2615857}",
+          "start": 48,
+          "end": 322
+        }
+      ],
+      "call_id": "call_g8a7OJDtg25hIqeV03FGBUR3"
+    },
+    {
+      "id": "E07",
+      "title": "Revised search strategy",
+      "source_line": 3880,
+      "timestamp": "2026-09-22T05:18:23.704Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "65536 is now live at move 30,497 with six empty cells. The revised clock leaves about 791 seconds. A full 131072 attempt needs roughly 29,000 more spawns, so I’m making one compressed long-horizon search with a narrower 2,500-state frontier; projected search plus replay fits inside the remaining budget, while another wide search would not.",
+          "start": 0,
+          "end": 341
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "title": "Executed narrower, longer-horizon search",
+      "source_line": 3881,
+      "timestamp": "2026-09-22T05:19:00.372Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "WIDTH=2500,STEPS=30000",
+          "start": 1461,
+          "end": 1483
+        },
+        {
+          "text": "beam=ar.slice(0,WIDTH)",
+          "start": 1827,
+          "end": 1849
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_mhtYDu2JAmvjspxHjysAFBzJ"
+    },
+    {
+      "id": "E09",
+      "title": "Second revision: reject a fatal tail and retain a viable prefix",
+      "source_line": 3934,
+      "timestamp": "2026-09-22T05:24:36.680Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "The narrow frontier produced an almost perfect terminal snake—65536 plus every tile down to 2, missing only one final 2—but all 2,500 branches jammed one spawn before 131072. I’m not replaying the fatal tail. Instead, I’ll replay only the first 27,000 moves to a near-complete checkpoint, then use the remaining budget on a much wider short search around the critical final merge.",
+          "start": 0,
+          "end": 380
+        }
+      ]
+    },
+    {
+      "id": "E10",
+      "title": "Execute only the selected replay prefix",
+      "source_line": 3935,
+      "timestamp": "2026-09-22T05:24:39.324Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "const seq=load(\"cont8\").slice(0,27000)",
+          "start": 62,
+          "end": 100
+        },
+        {
+          "text": "cmd:\"g2048 move \"+seq.slice(i,i+20)",
+          "start": 176,
+          "end": 211
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_D1j2GhtrpBcupbj8mBkb8W6l"
+    },
+    {
+      "id": "E10R",
+      "title": "Game return after replaying only the selected prefix",
+      "source_line": 5303,
+      "timestamp": "2026-09-22T05:26:23.798Z",
+      "record_kind": "function_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "sent=27000",
+          "start": 48,
+          "end": 58
+        },
+        {
+          "text": "max_tile=65536",
+          "start": 74,
+          "end": 88
+        },
+        {
+          "text": "empty=2",
+          "start": 126,
+          "end": 133
+        },
+        {
+          "text": "game_over=False",
+          "start": 135,
+          "end": 150
+        }
+      ],
+      "call_id": "call_LkeR1LEwHcDwtY8cfisGGoBH"
+    },
+    {
+      "id": "E11",
+      "title": "Charged-clock return",
+      "source_line": 5310,
+      "timestamp": "2026-09-22T05:26:31.171Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "{\"budget_s\": 2700, \"deadline_unix_s\": 1790055070.2616088, \"deadline_utc\": \"2026-09-22T05:31:10.261609+00:00\", \"elapsed_s\": 2420.807, \"now_unix_s\": 1790054791.0683472, \"now_utc\": \"2026-09-22T05:26:31.068347+00:00\", \"remaining_s\": 279.193, \"started_unix_s\": 1790052370.2615857}",
+          "start": 48,
+          "end": 323
+        }
+      ],
+      "call_id": "call_9zhS6qDOHKIkyMw7qPbjCRO2"
+    },
+    {
+      "id": "E12",
+      "title": "Reserve time for short endgame search and handoff",
+      "source_line": 5315,
+      "timestamp": "2026-09-22T05:26:49.574Z",
+      "record_kind": "message",
+      "field": "payload.content[].text",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "The checkpoint is live with 279 seconds remaining: 65K plus 61,000 companion material and two empty cells. I’m using about 120 seconds for a 12,000-state final search with much stronger empty-space/merge rewards, then reserving the rest for immediate replay and verification.",
+          "start": 0,
+          "end": 275
+        }
+      ]
+    },
+    {
+      "id": "E13",
+      "title": "Execute wider but shorter endgame search",
+      "source_line": 5316,
+      "timestamp": "2026-09-22T05:27:26.987Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "WIDTH=12000,STEPS=2800",
+          "start": 1444,
+          "end": 1466
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_GA5pqrZm2zDUcraWs1zGsbL0"
+    },
+    {
+      "id": "E14",
+      "title": "Final status and clock calls",
+      "source_line": 5446,
+      "timestamp": "2026-09-22T05:29:53.312Z",
+      "record_kind": "custom_tool_call",
+      "field": "payload.arguments",
+      "selection": "complete field",
+      "fragments": [
+        {
+          "text": "const r=await Promise.all([\n tools.exec_command({cmd:\"g2048 status\",workdir:\"/app\",yield_time_ms:10000,max_output_tokens:1200}),\n tools.exec_command({cmd:\".ale/time_budget.py\",workdir:\"/app\",yield_time_ms:10000,max_output_tokens:600})\n]);for(const x of r)text(x.output);\n",
+          "start": 0,
+          "end": 271
+        }
+      ],
+      "tool_name": "exec",
+      "call_id": "call_Dw5KPkB8sW8GGcDMdVBLu4ca"
+    },
+    {
+      "id": "E15",
+      "title": "Observed game state, without the score fields",
+      "source_line": 5450,
+      "timestamp": "2026-09-22T05:29:53.407Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "max_tile=65536",
+          "start": 63,
+          "end": 77
+        },
+        {
+          "text": "game_over=True",
+          "start": 124,
+          "end": 138
+        },
+        {
+          "text": "message=status",
+          "start": 451,
+          "end": 465
+        }
+      ],
+      "call_id": "call_Dw5KPkB8sW8GGcDMdVBLu4ca"
+    },
+    {
+      "id": "E16",
+      "title": "Charged-clock return",
+      "source_line": 5450,
+      "timestamp": "2026-09-22T05:29:53.407Z",
+      "record_kind": "custom_tool_call_output",
+      "field": "payload.output; text blocks and nested JSON output fields decoded in order",
+      "selection": "exact substrings; intervening content omitted",
+      "fragments": [
+        {
+          "text": "{\"budget_s\": 2700, \"deadline_unix_s\": 1790055070.2616088, \"deadline_utc\": \"2026-09-22T05:31:10.261609+00:00\", \"elapsed_s\": 2623.108, \"now_unix_s\": 1790054993.3696396, \"now_utc\": \"2026-09-22T05:29:53.369640+00:00\", \"remaining_s\": 76.892, \"started_unix_s\": 1790052370.2615857}",
+          "start": 467,
+          "end": 741
+        }
+      ],
+      "call_id": "call_Dw5KPkB8sW8GGcDMdVBLu4ca"
+    }
+  ]
+}
