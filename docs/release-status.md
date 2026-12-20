@@ -1,16 +1,40 @@
-# Release scope and validation
+# Release Status
 
-This initial release contains execution source, a task-name inventory, brief task explanations and four selected trajectory excerpts. It does not contain full task assets, complete logs, model responses from the full experiment, hidden reference answers, judge ratings or experiment scores.
+[← README](../README.md) · [Execution Guide](running.md)
 
-The framework comes from the local Harbor execution source. Qwen/DeepSeek components come from the local deployment adapter source; ALE components were read from the corresponding server deployment. This is a curated snapshot, not an immutable manifest proving that every historical trial used exactly these bytes. Private host paths were replaced with `/srv/agenttime` and `/srv/agenttime-host`; credentials and deployment result/config files were not copied.
+## Availability
 
-Validation performed for this release:
+| Component | Status |
+| :--- | :--- |
+| Fixed-budget command-line entry point | Included; requires a separately supplied task package and model configuration |
+| Harbor runtime with time-budget integration | Included |
+| Qwen, DeepSeek, ALE, and domain adapters | Source snapshots included; deployment-specific dependencies required |
+| Task catalog | All 82 task identifiers and display names included |
+| Task descriptions | Six detailed examples and a budget-change example included |
+| Trajectory examples | Four selected excerpts with provenance fields included |
+| Full task assets and reference materials | Not included |
+| Complete experimental trajectories and scores | Not included |
+| Metric computation and LLM-judge pipelines | Not included |
 
-- Python syntax parsing of every shipped Python source.
-- Import of the vendored `harbor.job.Job`, config schema and budget helper in the existing experiment Python environment.
-- Offline entry-point tests for config preparation, no implicit execution, overwrite refusal, missing task rejection and rejection of a fixed 45-minute substitute for the dynamic scenario.
-- Inventory reconciliation: 40 LHTB + 12 ALE + 30 domain-collection task IDs, all unique.
-- Verification that each trace excerpt is a selected record from an archived full, uncompressed input, with its source hash and record IDs retained.
-- Screening for credentials, private server addresses, full experiment result files and unintended dataset assets.
+## Source Provenance
 
-No new paid model calls, Docker/VM benchmark execution, full clean-machine install, or end-to-end numerical reproduction was performed for this release. The adapter snapshots still need their runtime distributions, private control receipts, site integration and task assets. The running guide makes these prerequisites explicit.
+The Harbor runtime and Qwen/DeepSeek adapters were assembled from the local execution source. ALE components were collected from the corresponding server deployment. This release is a curated source snapshot; it is not a per-run manifest of the exact files deployed in every historical experiment.
+
+Private deployment paths have been replaced with `/srv/agenttime` and `/srv/agenttime-host`. Credentials, deployment-specific configurations, and experimental result files are excluded. Upstream attribution is retained in [NOTICE](../NOTICE) and the applicable license files.
+
+## Validation
+
+| Check | Coverage |
+| :--- | :--- |
+| Python syntax | All shipped Python files |
+| Core imports | Harbor job runner, configuration schema, and budget helper in the existing experiment environment |
+| Offline entry-point tests | Configuration creation, schema validation, overwrite refusal, missing-task rejection, and fixed-budget restrictions |
+| Task catalog | 82 unique identifiers; 40 LHTB, 12 ALE, and 30 domain tasks |
+| Example provenance | Source hashes, retained record IDs, messages, timestamps, and budget readings |
+| Publication contents | Credential patterns, private host identifiers, and unintended result/data files |
+
+## Deployment Requirements
+
+The fixed-budget entry point needs a complete task environment and provider authentication. The historical adapter snapshots additionally require compatible native runtimes, task-specific images or VMs, control receipts, and gateway integration. These dependencies are described in the [Execution Guide](running.md).
+
+A clean-machine installation, full Docker/VM benchmark execution, and end-to-end score reproduction have not been validated for this release. The offline checks do not establish those capabilities.

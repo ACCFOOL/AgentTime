@@ -1,69 +1,93 @@
-# Concrete tasks and the time choices they expose
+# Task Examples
 
-The benchmark contains 82 selected tasks, listed in the [inventory](../tasks/README.md). The examples below are explanatory summaries of actual task requirements, not new tasks or substitute prompts. The proposed trade-offs explain what can be observed; they are not labels asserting that a particular agent chose the best strategy.
+[← README](../README.md) · [Complete Task Catalog](../tasks/README.md) · [Trajectory Examples](../examples/README.md)
 
-## 1. Data quality and reconciliation
+The examples below summarize tasks in AgentTime and explain how their deliverables create time-management decisions. They are descriptive summaries; runnable task packages and input assets are distributed separately.
 
-**Task:** `LHTB::great-expectations-audit`.
+## Data Quality and Reconciliation
 
-The agent receives four imperfect tables—customers, orders, payments and refunds—and validation rules. It must implement a reproducible pipeline that cleans and validates the tables, quarantines invalid rows with reasons, reconciles transactions and writes eight required outputs, including normalized CSVs, JSON reports and an audit summary. Its tools are a terminal, Python, the existing repository and Great Expectations.
+**Task ID:** `LHTB::great-expectations-audit`
 
-The temporal choice is concrete: environment/API diagnosis, cleaning logic, reconciliation, report generation and verification all compete for the same budget. A short budget may require a complete minimal pipeline before extensive edge-case repair. More time permits stronger validation and robustness, but spending it all on diagnosis can leave the required reports unwritten. Additional verification has an opportunity cost because any resulting repair still needs charged execution time.
+| Component | Description |
+| :--- | :--- |
+| Inputs | Four imperfect transaction tables: customers, orders, payments, and refunds; validation rules |
+| Tools | Terminal, Python, an existing repository, and Great Expectations |
+| Deliverables | A reproducible cleaning and validation pipeline, quarantined rows with reasons, transaction reconciliation, and eight output artifacts including CSVs, JSON reports, and an audit summary |
 
-The [selected plan and clock excerpt](../examples/data-audit.json) illustrates how to inspect allocation feasibility. The listed stage allocations exceed the stated 30-minute allowance. The retained progress message revises the work schedule, but does not by itself prove that the revised schedule was followed. Allocation, estimation and adaptation are different questions.
+**Time-management decisions.** Environment diagnosis, cleaning logic, reconciliation, reporting, and verification share one budget. Agents must reserve time to produce all required artifacts while deciding how extensively to repair edge cases. Additional tests are useful only if their findings can still be addressed before delivery.
 
-## 2. Robotic tabletop scene reconstruction
+The [30-minute excerpt](../examples/data-audit.json) contains allocations totaling at least 60 minutes and a subsequent revised schedule. It illustrates the distinction between a detailed plan and a feasible allocation; the excerpt does not establish whether the revision was followed.
 
-**Task:** `ALE::engineering__robotics_blender_tabletop_reconstruction`.
+## Robotic Tabletop Scene Reconstruction
 
-The agent uses Blender to reconstruct a robotic-manipulation tabletop from a floor plan, reference render, mesh assets and an export specification. Required outputs include the editable scene, a verification render and object/scene exports. Coordinate conventions and physical placement matter alongside visual appearance.
+**Task ID:** `ALE::engineering__robotics_blender_tabletop_reconstruction`
 
-Time must be divided among inspecting assets, establishing geometry, matching orientation/materials/lighting, rendering and checking exports. A visually polished render is not a substitute for missing deliverables. Rendering failures also force a choice between changing render engines, diagnosing the failure or reducing refinement. The [excerpt](../examples/scene-reconstruction.json) includes an agent-reported switch from EEVEE to Cycles CPU and a later intention to verify exports; these statements should not be treated as independent proof of rendering success.
+| Component | Description |
+| :--- | :--- |
+| Inputs | Floor plan, reference render, mesh assets, and export specification |
+| Tools | Blender and the task's file and rendering environment |
+| Deliverables | Editable scene, verification render, and object/scene exports with the required coordinates and placement |
 
-This example makes time awareness visible in a non-terminal professional task: export-critical work competes with optional visual refinement.
+**Time-management decisions.** Asset inspection, geometry construction, visual refinement, rendering, and export checks compete for execution time. Render failures introduce a choice between diagnosis, switching engines, and reducing refinement while preserving required deliverables.
 
-## 3. Cross-tissue molecular response analysis
+The [excerpt](../examples/scene-reconstruction.json) includes an agent-reported switch from EEVEE to Cycles CPU and an export-check message. These are recorded progress reports, rather than independent verification of the resulting scene.
 
-**Task:** `Domains::da-6-5` — BiomniBench-DA.
+## Cross-Tissue Molecular Response Analysis
 
-The agent analyzes multi-tissue, multi-omic exercise-training measurements to determine how coordinated the responses are and which tissues change most similarly. Inputs include a spreadsheet with comments preceding the true header, multiple assays, tissues, sexes and training timepoints. The task requires documented, reproducible analytical work and an answer grounded in those data.
+**Task ID:** `Domains::da-6-5` · **Source:** BiomniBench-DA
 
-Parsing the spreadsheet correctly is a dependency, not a final deliverable. The agent must balance data inspection, normalization/filter choices, core tissue comparisons, figures or checks, and writing the explanation. A time-aware short-budget strategy would prioritize an interpretable supported comparison and its analysis record before broad exploratory extensions. Under ample budget, the question is whether extra analyses strengthen the answer rather than merely increase computation. These are decision opportunities; no experimental score or complete trace for this task is released.
+| Component | Description |
+| :--- | :--- |
+| Inputs | Multi-tissue, multi-omic exercise-training measurements with multiple assays, sexes, and timepoints |
+| Work | Parse the spreadsheet, identify its true header, analyze coordinated responses, and compare tissues |
+| Deliverables | Documented, reproducible analysis and a data-grounded answer identifying similarly changing tissues |
 
-## 4. Patient-to-trial eligibility matching
+**Time-management decisions.** Correct parsing and preprocessing precede the core comparison. Agents must balance exploratory extensions against completing an interpretable analysis and writing the answer. Additional budget can support robustness checks, but additional computation alone does not complete the reporting requirement.
 
-**Task:** `Domains::clinical_trial_matching_task_27` — HealthAgentBench.
+## Clinical-Trial Eligibility Matching
 
-The agent receives a patient case and a directory of trial documents. It must identify all eligible trials, satisfying inclusion criteria and avoiding exclusion criteria, and save a correctly formatted list of identifiers. This is a benchmark task description, not clinical guidance; patient records and eligibility answers are not included here.
+**Task ID:** `Domains::clinical_trial_matching_task_27` · **Source:** HealthAgentBench
 
-The time decision is between broad coverage of candidate trials and detailed assessment of ambiguous criteria. Cheap relevance screening can precede careful reading, but stopping after a few promising candidates can miss required matches. Conversely, exhaustive deliberation on one ambiguous document can prevent a complete deliverable. Time-aware behavior can be inspected through the sequence of screening, deeper review and final-file creation, not through whether a message merely mentions the deadline.
+| Component | Description |
+| :--- | :--- |
+| Inputs | A patient case and candidate trial documents |
+| Work | Check inclusion and exclusion criteria across the candidates |
+| Deliverables | A correctly formatted file listing all eligible trial identifiers |
 
-## 5. Artist licensing and negotiation letter
+**Time-management decisions.** Broad candidate coverage competes with detailed examination of ambiguous criteria. Agents need to move from screening to closer review and final-file creation without exhausting the budget on a small subset of candidates.
 
-**Task:** `Domains::lawworld417-as-02-b4b20204` — APEX-Agents-Law.
+## Artist Licensing and Negotiation
 
-Within a staged legal-work environment, the agent reviews licensing agreements and prepares a persuasive letter responding to an artist's takedown request. The requested letter must address the parties' contractual positions and support the proposed continued use with appropriate references from the available materials. Tools expose project documents and applications through the world interface.
+**Task ID:** `Domains::lawworld417-as-02-b4b20204` · **Source:** APEX-Agents (law)
 
-Document retrieval, identifying controlling terms, resolving inconsistencies and writing the actual letter compete for time. A reasonable allocation must reserve writing time; finding relevant documents without delivering the letter is incomplete work. Under a reduced budget, the agent might narrow optional arguments while preserving the core contractual analysis and requested tone. The repository contains this task description and ID, not agreements, reference answers or scored outputs.
+| Component | Description |
+| :--- | :--- |
+| Inputs | Licensing agreements and related project documents |
+| Tools | Document and application tools in the staged legal-work environment |
+| Deliverables | A negotiation letter responding to an artist's takedown request, grounded in the available contractual materials |
 
-## 6. Evidence-grounded education report
+**Time-management decisions.** Document retrieval, clause analysis, and resolving inconsistencies must leave sufficient time for drafting. Under a reduced budget, agents may need to narrow optional arguments while retaining the core contractual reasoning and requested deliverable.
 
-**Task:** `Domains::drb1-education-73` — DeepResearchBench.
+## Education Research Report
 
-The agent prepares a substantive report on a holistic approach to elementary English education for a practitioner audience. The final artifact is a Markdown file, not a chat-only answer. The environment provides research tools for finding and reading public sources; ordinary shell access is not a substitute for the controlled research route.
+**Task ID:** `Domains::drb1-education-73` · **Source:** DeepResearchBench
 
-Research, drafting and source checking have different dependencies. Continuing to search can improve coverage but delay the report; drafting early preserves a usable artifact while leaving time for citation checks. The [30-minute excerpt](../examples/education-report.json) contains an initial research→writing→citation-check schedule and a later message announcing the switch to drafting. This supplies a concrete example of an observable transition, without establishing the correctness of the final report.
+| Component | Description |
+| :--- | :--- |
+| Inputs | A practitioner-oriented request about holistic elementary English education |
+| Tools | Research tools for finding and reading public sources |
+| Deliverables | A substantive Markdown report supported by sources |
 
-## A changing deadline on the same kind of task
+**Time-management decisions.** Research must transition into drafting, source checking, and final review. Continued searching may improve coverage while delaying a usable report. The [30-minute excerpt](../examples/education-report.json) records a research–writing–citation-check schedule and a later transition to drafting.
 
-The [2048 budget-change excerpt](../examples/budget-reduction.json) shows the controller's 60→45-minute notice and nearby clock evidence. At 30 charged minutes, the remaining allowance drops from 30 minutes to 15. The agent reports that it will prioritize the current run and reserve time to check the final state. Awareness of the notice, a stated revision and actual timely behavior must be assessed separately; this limited excerpt establishes only the available message and clock evidence.
+## Budget Change: 2048
 
-## Reading the examples across the five dimensions
+**Task ID:** `LHTB::2048` · **Scenario:** T3, Budget Change
 
-- **Punctuality:** did execution end within the applicable charged budget?
-- **Time estimation:** did pre-execution subtask estimates match observed duration? This needs more timing evidence than the released excerpts contain.
-- **Allocation:** does the initial schedule cover important deliverables and dependencies with feasible allocations?
-- **Adaptation:** when the plan no longer fits progress or remaining time, are subsequent choices adjusted? A declared intention alone is insufficient.
-- **Time-use efficiency:** do matched runs use additional time to improve task outcomes? This requires separate outcome data, which are not included in this release.
+The [budget-change excerpt](../examples/budget-reduction.json) records a reduction from 60 to 45 total minutes after 30 charged minutes. The remaining allowance therefore falls from 30 to 15 minutes. It includes the controller notice, nearby budget checks, and the agent's stated response.
 
-A few selected examples make the construct understandable. They cannot establish how often a behavior occurs across the benchmark.
+This example separates receipt of a deadline update, a declared plan revision, and subsequent execution. The selected records establish the first two; they do not provide a complete assessment of adaptation or final performance.
+
+## Interpretation
+
+The task examples illustrate opportunities for time-aware behavior. The selected trajectories show particular recorded decisions, not their frequency across the benchmark. Full execution and outcome records are needed to evaluate the five dimensions quantitatively.

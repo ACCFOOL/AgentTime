@@ -1,64 +1,122 @@
-# Running the execution code
+# Execution Guide
 
-## 1. Choose the execution level
+[← README](../README.md) · [Evaluation Protocol](protocol.md) · [Release Status](release-status.md)
 
-| Level | What is supplied | What you provide |
-|---|---|---|
-| Offline preparation | CLI and Harbor config schema | A local task package path; no model call |
-| Fixed-budget execution | Harbor job runner, Codex adapter, active clock | Docker, model authentication, a complete task package and its dependencies |
-| Historical Qwen/DeepSeek configurations | Adapter source snapshots and budget-change hooks | Pinned native runtime, host model gateway, receipt-bound configuration, task-specific environment |
-| ALE Docker/VM configurations | Worker, transport, VM and serial-verifier source snapshots | Task image/VM, guest software, channel gateway, private verifier and resource configuration |
+This guide covers the fixed-budget command-line entry point and the deployment requirements of the included agent and environment adapters.
 
-The adapters are research deployment snapshots. They are not all installed as ready-to-use plugins by the root package. They retain assertions and site paths intentionally; adapting a deployment must preserve the model route, clock and stop/verify behavior. This release does not claim a clean-machine reproduction of every published result.
+## Prerequisites
 
-## 2. Install
+| Component | Requirement |
+| :--- | :--- |
+| Python | Version 3.12 or later, with the bundled Harbor runtime and AgentTime installed |
+| Task package | Task instructions, configuration, input assets, environment definition, and verifier |
+| Default execution environment | Docker and access to the required task image or build context |
+| Model access | Provider authentication and a model identifier supported by the selected agent |
+| Specialized adapters | Compatible native runtime, deployment configuration, and task-specific services or VMs |
 
-Follow the root README. `runtime/harbor` contains the framework source required by the root CLI. Avoid mixing an unrelated `harbor` installation into the same environment. Verify the import location with:
+Follow the [installation instructions](../README.md#installation) before proceeding. The following command checks which Harbor installation is imported:
 
 ```bash
 python -c 'import harbor; print(harbor.__path__)'
 ```
 
-Install Docker and configure model access outside the task workspace. Do not put credentials in a task package or this repository. The Qwen and DeepSeek gateway snapshots expect credentials supplied to the host gateway; an agent container receives a task-local relay route, not the upstream key.
+Provider credentials should be configured outside the task workspace. In the Qwen and DeepSeek gateway deployments, the host supplies the upstream credentials and the agent container receives a task-local relay route.
 
-## 3. Supply a task package
+## Task Preparation
 
-Acquire inputs from the appropriate upstream project or prepare your authorized Harbor package. A package normally contains `instruction.md`, `task.toml`, an environment definition, and the verifier entry point. Task metadata, expected output paths, submission modes, and all required software must match that package. The inventory CSV is not a substitute for a runnable task.
+Supply a complete Harbor task package from the appropriate task source or your own authorized implementation. Its instructions, expected output paths, dependencies, submission mode, and verifier must agree. The [task catalog](../tasks/README.md) identifies the benchmark tasks; it does not contain runnable input assets.
 
-Keep your task packages, credentials and outputs outside this repository. This avoids accidentally adding full data or experiment results to the limited release.
+Keep task assets, configurations containing credentials, and generated runs outside this repository.
 
-## 4. Fixed budgets
+## Fixed-Budget Execution
 
-The root `prepare` command supports 600, 1800 and 7200 seconds, with one attempt and one concurrent trial by default. It sets `time_budget_aware=true` and the agent timeout to the selected budget. It never overwrites an existing config. `validate` checks schema only, not asset completeness, Docker connectivity, network isolation or API access.
+### 1. Prepare a Configuration
 
-Read the generated config before `run`. The default is the vendored Harbor `AgentTimeBudget.prompt_contract`, which contains explicit planning and monitoring instructions. It must not be relabelled as a historical simple-prompt run. Configure `continuation_mode`, task-specific environment/verifier classes, mounts and authentication to match the intended protocol. In particular, a generic Docker job is not automatically the isolated paper environment.
+```bash
+python -m agenttime prepare \
+  --task /absolute/path/to/task \
+  --budget 600 \
+  --model YOUR_MODEL_ID \
+  --jobs-dir /absolute/path/to/runs \
+  --name example-10min \
+  --output /absolute/path/to/job.json
+```
 
-The `run` command refuses an existing job directory. Use a fresh name for a new run; use Harbor's explicit resume workflow if continuation of an interrupted job is intended. Retain the original logs and receipts.
+| Argument | Description |
+| :--- | :--- |
+| `--task` | Path to the task package; `instruction.md` and `task.toml` must exist |
+| `--budget` | Fixed budget in seconds: `600`, `1800`, or `7200` |
+| `--model` | Model identifier for the Codex adapter |
+| `--jobs-dir` | Parent directory for execution outputs |
+| `--name` | Job name; use a new name for each run |
+| `--output` | Configuration file to create; existing files are not overwritten |
 
-## 5. Qwen and DeepSeek adapters
+Preparation writes a configuration without executing the task. Defaults are one attempt, one concurrent trial, a Docker environment, and a Codex agent with `time_budget_aware=true` and the selected timeout.
 
-- `adapters/qwen_flash/qca`: Flash deployment source; add `adapters/qwen_flash` to `PYTHONPATH` for `qca.*` imports.
-- `adapters/qwen_max/qca`: Max deployment source; use this **instead of**, not alongside, the Flash path. Both expose `qca`.
-- `adapters/deepseek/dsh`: add `adapters/deepseek` to `PYTHONPATH` for `dsh.*` imports.
+The generated prompt uses Harbor's `AgentTimeBudget.prompt_contract`, which explicitly requests planning and monitoring. Task-specific environment classes, verifier classes, mounts, authentication, and `continuation_mode` must be configured for the intended deployment. The generic configuration does not automatically reproduce the paper's network isolation or historical simple-prompt settings.
 
-Configure `AgentConfig.import_path` and `runtime_import_path` using the adapter classes. `DatasetRuntime` requires a prepared control directory, model-route receipt and pinned runtime distribution. The snapshots verify hashes and accepted model IDs; do not bypass a failing receipt check merely to start execution. Qwen's staging code expects a Node/CLI runtime bundle; DeepSeek expects its SDK runtime binary and profile. These third-party binaries are not redistributed.
+### 2. Validate the Configuration
 
-The snapshots retain a historical `/srv/agenttime-host/...` deployment layout replacing private server paths. Set up the corresponding deployment or refactor these locations deliberately. No deployment-specific receipt/config is included because those are per-run records.
+```bash
+python -m agenttime validate --config /absolute/path/to/job.json
+```
 
-## 6. ALE execution
+Validation checks the Harbor configuration schema. Environment availability, task-asset completeness, and model access require separate deployment checks.
 
-`adapters/ale` contains guest-worker, model-channel, transport, deadline and supervisor logic; `adapters/ale/migration` contains serial-verifier and VM lifecycle components. These are source references for installing into the corresponding deployment namespace, not a standalone `python formal_queue.py` quick start. Historical queue scripts refer to task-specific bundles and supporting deployment modules not shipped in this release.
+### 3. Execute
 
-The protocol uses an isolated task guest, then freezes the submission surface and stops/releases the agent guest before scoring in a separate verifier guest. Supply the appropriate Linux container or Windows/Linux VM, native application wrappers, runtime assets and verifier configuration. Prepare and check one environment before scheduling a batch. A successful import or an offline check is not VM/scorer interoperability validation.
+```bash
+python -m agenttime run --config /absolute/path/to/job.json
+```
 
-## 7. Budget reduction
+Execution starts the configured agent and makes provider requests. The entry point refuses an existing job directory. To resume an interrupted run, use Harbor's explicit resume workflow and retain the original configuration and records.
 
-A fixed 2700-second task is **not** the budget-change condition. Start with 3600 charged seconds; at charged second 1800, replace the total allowance with 2700 seconds. The Qwen/DeepSeek `dynamic.py` hooks coordinate the clock state, timeout and gateway notification. They validate a specific Harbor source anchor and fail if incompatible. Load the appropriate hook in the actual deployment worker; the root fixed-budget CLI deliberately does not expose this condition until the complete environment/gateway integration is supplied.
+## Agent Adapters
 
-Keep the controller change event and model-request delivery event separately. If a run ends before the change, it was not exposed. If the clock changes but there is no subsequent model request, do not claim the agent received the notification. Native assistant history alone may omit a gateway-injected notice.
+| Adapter | Source path | Integration |
+| :--- | :--- | :--- |
+| Codex | `runtime/harbor/src/harbor/agents/installed/` | Used by the default fixed-budget configuration |
+| Qwen Flash | `adapters/qwen_flash/qca/` | Add `adapters/qwen_flash` to `PYTHONPATH` for `qca.*` imports |
+| Qwen Max | `adapters/qwen_max/qca/` | Add `adapters/qwen_max` to `PYTHONPATH` for `qca.*` imports |
+| DeepSeek | `adapters/deepseek/dsh/` | Add `adapters/deepseek` to `PYTHONPATH` for `dsh.*` imports |
 
-## 8. Inspect a run before using it
+Use only one Qwen adapter path in a Python environment because both expose the `qca` namespace. Custom adapters are selected through `AgentConfig.import_path` and their runtime configuration.
 
-Check the runtime version, task/package identity, prompt, budget state, termination reason, submission artifact, verifier result and any cleanup errors. Preserve native records and time-tool returns. Keep environment setup time and controller-authorized verification outside the charged clock; ordinary agent tests, inference, tool calls and waiting count. If stopping fails, do not score a still-changing submission as an ordinary completed trial.
+Qwen and DeepSeek deployment snapshots require a prepared control directory, a model-route receipt, and a pinned runtime distribution. Qwen staging expects a Node/CLI runtime bundle; DeepSeek expects its SDK runtime binary and profile. Runtime and model checks verify deployment compatibility. Third-party binaries and per-run receipts are not distributed here.
 
-Full experiment batches, paid judge pipelines, result aggregation and manuscript tables are deliberately outside this release.
+Paths under `/srv/agenttime` and `/srv/agenttime-host` replace the original private deployment locations. Configure these locations and the associated services before integrating the adapter into a worker.
+
+## ALE and Domain Environments
+
+| Path | Components |
+| :--- | :--- |
+| `adapters/ale/` | Guest worker, transport, model gateway, deadline handling, and supervisor |
+| `adapters/ale/migration/` | VM lifecycle, channel integration, and serial verification |
+| `adapters/domains/` | APEX, DeepResearchBench, and HealthAgentBench environment/verification components |
+
+ALE deployments require the task container or VM, guest software, application wrappers, runtime assets, resource configuration, and verifier. The execution protocol freezes the submission surface and stops/releases the agent guest before scoring in a separate verifier guest.
+
+These adapter directories contain deployment source rather than standalone launch packages. Historical queue scripts also depend on task bundles and supporting deployment modules that are not included. Configure and validate a single environment before scheduling a batch.
+
+## Budget-Change Execution
+
+T3 requires coordinated changes to the charged clock, execution timeout, and agent notification:
+
+1. Start with a total allowance of 3,600 charged seconds.
+2. At charged second 1,800, change the total allowance to 2,700 seconds.
+3. Deliver the update to the agent, leaving 900 charged seconds.
+
+The Qwen and DeepSeek `dynamic.py` hooks implement deployment-specific coordination and check compatibility with the Harbor source. Load the appropriate hook in the worker with its gateway integration. The fixed-budget CLI does not expose T3; setting `--budget` to 2,700 would not reproduce the scenario.
+
+Preserve the controller event and notification-delivery record separately. See [Budget-Change Delivery](protocol.md#budget-change-delivery) for exposure and notification semantics.
+
+## Execution Records
+
+For each run, retain:
+
+- Task identity, runtime version, model configuration, and exact prompt.
+- Initial plan, native messages, tool records, and budget-tool returns.
+- Controller events, verification pauses, and budget-update delivery records.
+- Submission artifacts, termination reason, verifier output, and cleanup status.
+
+Execution outputs remain under the configured job directory. Numerical metric computation and LLM-judge pipelines are not included in this release; the [protocol](protocol.md#evidence-for-evaluation) describes the evidence required for each dimension.

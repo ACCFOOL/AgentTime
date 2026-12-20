@@ -1,15 +1,34 @@
-# Task inventory
+# Task Catalog
 
-82 selected tasks. IDs are the archival identifiers. Descriptive labels are for navigation; ID-derived labels are not asserted to be official task titles. LHTB, ALE and Domains denote storage collections; Domains comprises four upstream sources. No task inputs, reference answers, grader fixtures or experimental scores are distributed here.
+[← README](../README.md) · [Task Examples](../docs/task-examples.md) · [CSV Catalog](catalog.csv)
 
-| Collection | Source | Task count |
-|---|---|---:|
-| LHTB | LHTB | 40 |
-| ALE | ALE | 12 |
-| Domains | HealthAgentBench | 6 |
+AgentTime comprises 82 selected tasks. The tables below list their archival identifiers and display names; [catalog.csv](catalog.csv) provides the same inventory in a machine-readable format.
+
+## Composition
+
+| Collection | Source | Tasks |
+| :--- | :--- | ---: |
+| LHTB | Long-Horizon Terminal-Bench | 40 |
+| ALE | Agents' Last Exam | 12 |
 | Domains | BiomniBench-DA | 6 |
+| Domains | HealthAgentBench | 6 |
+| Domains | APEX-Agents (law) | 12 |
 | Domains | DeepResearchBench | 6 |
-| Domains | APEX-Agents-Law | 12 |
+| **Total** | | **82** |
+
+`LHTB`, `ALE`, and `Domains` are storage collections. `Domains` groups four task sources and is not an additional benchmark source.
+
+## Catalog Schema
+
+| Column | Description |
+| :--- | :--- |
+| `task_id` | Unique identifier, prefixed with its storage collection |
+| `collection` | Storage collection: `LHTB`, `ALE`, or `Domains` |
+| `source` | Source benchmark |
+| `name` | Human-readable display label |
+| `name_type` | Whether the label is descriptive or derived from the task ID |
+
+Display labels support navigation and are not necessarily official upstream task titles. Use `task_id` when matching records. Task assets, reference answers, grader fixtures, and experimental scores are not included in this catalog.
 
 ## LHTB
 
