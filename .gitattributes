@@ -8,3 +8,7 @@ tasks/*/*/README.md whitespace=-blank-at-eol
 
 # Preserve original task input bytes, including source line endings.
 tasks/**/inputs/** -text whitespace=-blank-at-eol,-blank-at-eof
+
+# Native case records retain their original bytes.
+case_studies/budget_change/*/trajectory.jsonl -text whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+case_studies/budget_change/*/trajectory/*.md whitespace=-blank-at-eol,-blank-at-eof

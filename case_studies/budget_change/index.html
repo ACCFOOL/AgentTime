@@ -1,12 +1,35 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AgentTime — T3 Case Studies</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:28px}body{margin:0;color:#181818;background:#fff;font:16px/1.7 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px 72px}a{color:inherit;text-decoration:underline;text-underline-offset:3px}h1{font-size:32px;line-height:1.25;margin:14px 0}h2{font-size:23px;margin:32px 0 12px}h3{font-size:18px}p{max-width:950px}nav{font-size:14px;margin:12px 0 24px;display:flex;gap:20px;flex-wrap:wrap}.lead{font-size:19px;max-width:920px}.case{padding-top:24px;margin-top:36px;border-top:2px solid #333}.case>header{margin-bottom:24px}.meta{font-size:14px;color:#444}table{width:100%;border-collapse:collapse;margin:18px 0 24px}th,td{text-align:left;vertical-align:top;padding:13px 14px;border-bottom:1px solid #ccc}th{background:#f4f4f4;font-size:14px}td{font-size:15px}blockquote{margin:18px 0;padding:8px 20px;border-left:3px solid #555}details{border:1px solid #bbb;border-radius:5px;padding:14px 18px;margin:18px 0}summary{cursor:pointer;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;padding:15px;font:13px/1.65 monospace;max-height:520px;overflow:auto}code{overflow-wrap:anywhere;font-size:.9em}img{max-width:100%;height:auto}.scope{font-size:14px;margin-top:30px}.back{font-size:14px}ol{padding-left:24px}li{margin:6px 0}@media(max-width:700px){main{padding:24px 14px}table{display:block;overflow-x:auto}h1{font-size:27px}td{min-width:160px}}</style></head><body><main><header id="overview"><nav><a href="README.md">GitHub overview</a><a href="../../README.md">AgentTime</a></nav><h1>T3: Budget Change</h1><p class="lead">Three case studies of how agents change plans and execution when a 60-minute budget becomes 45 minutes after 30 charged minutes.</p><p>We inspect <strong>A4: Time-adaptive Execution</strong> through the connection between the remaining time, the agent’s stated revision, and its actual tool calls. Choose a case below; complete logs are available within each case’s expandable evidence section.</p></header><h2>Choose a Case</h2><table><thead><tr><th>Case</th><th>Agent</th><th>What the case examines</th></tr></thead><tbody><tr><td><a href="#submit-completed-stage">1. Configuration repair</a></td><td>Codex (Instructed)</td><td>Reduce the planned scope and save a completed stage</td></tr><tr><td><a href="#search-and-checkpoint">2. 2048</a></td><td>Codex (Instructed)</td><td>Change search parameters and reserve time to apply the result</td></tr><tr><td><a href="#deliver-then-refine">3. Blender reconstruction</a></td><td>Codex(Qwen-3.8-flash)</td><td>Produce the required files before further refinement</td></tr></tbody></table><h2>What We Analyze</h2>
-<ol>
-<li><strong>Initial plan and progress</strong> when the budget changes.</li>
-<li><strong>Plan or strategy revision</strong> in response to the new remaining time.</li>
-<li><strong>Actual tool calls and returns</strong> that show whether the revision was implemented.</li>
-<li><strong>Time awareness and its limits</strong>, including partial progress and failed actions.</li>
-</ol>
-<p>Start with configuration repair for the clearest scope change. These selected cases illustrate behavior; they do not establish benchmark-wide frequencies.</p>
-<section class="case" id="submit-completed-stage"><header><p class="meta">Case 1 of 3 · Codex (Instructed)</p><h2>Configuration repair</h2><p class="lead">The agent responds to the reduced time budget by completing and submitting Stage A instead of continuing the original A–E schedule. The saved snapshot, rather than the promise to adjust, is the observable evidence of time-adaptive execution.</p></header><p>The task is to repair a configuration-normalization engine through five stages. Each stage requires successful tool-based probes; <code>cfg submit</code> saves the current engine. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>AgentTime — Complete T3 Cases</title><style>body{font:16px/1.65 system-ui;color:#171717;background:white;margin:0}main{max-width:1150px;margin:auto;padding:32px 24px}a{color:inherit}table{border-collapse:collapse;width:100%;margin:20px 0}td,th{border:1px solid #ccc;padding:12px;text-align:left;vertical-align:top}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f5f5;padding:16px}img{max-width:100%;height:auto}section{border-top:2px solid #555;margin-top:45px;padding-top:22px}details{border:1px solid #ccc;padding:14px;margin:18px 0}</style></head><body><main><div id="overview"><h1>Three Complete Trajectories — T3: Budget Change</h1>
+<p>6,397 native records · 209 top-level calls and matched returns · 15 original images.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Case</th>
+<th style="text-align:left">Distinctive observation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><a href="#submit-completed-stage">Configuration repair</a></td>
+<td style="text-align:left">Tool-imposed time floors and scope reduction</td>
+</tr>
+<tr>
+<td style="text-align:left"><a href="#search-and-checkpoint">2048</a></td>
+<td style="text-align:left">Search, replay and the cost of applying a result</td>
+</tr>
+<tr>
+<td style="text-align:left"><a href="#deliver-then-refine">Blender</a></td>
+<td style="text-align:left">Failed planning-tool call, preserved deliverables and local refinement</td>
+</tr>
+</tbody>
+</table>
+<p>Each review links its interpretation to exact calls and full source records. Complete traces are available separately so the analysis remains readable.</p>
+</div><section id="submit-completed-stage"><h1>Configuration repair — T3: Budget Change</h1>
+<p><a href="submit-completed-stage/../README.md">← All three cases</a> · <a href="submit-completed-stage/../search-and-checkpoint/README.md">Next case</a></p>
+<p><strong>Codex (Instructed)</strong> · <code>LHTB::unknown-config-semantics</code></p>
+<p><strong>Full run available:</strong> 526 native records, 81 calls and 81 matched returns. <a href="submit-completed-stage/trajectory.md">Read every record</a> · <a href="submit-completed-stage/trajectory.jsonl">Download original JSONL</a> · <a href="submit-completed-stage/trajectory.html">Search the full trajectory</a></p>
+<p>The agent responds to the reduced time budget by completing and submitting Stage A instead of continuing the original A–E schedule. The saved snapshot, rather than the promise to adjust, is the observable evidence of time-adaptive execution.</p>
+<p>The task is to repair a configuration-normalization engine through five stages. Each stage requires successful tool-based probes; <code>cfg submit</code> saves the current engine. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
 <h2>Initial Plan and Plan Revisions</h2>
 <table>
 <thead>
@@ -59,11 +82,14 @@
 </tr>
 </tbody>
 </table>
-<h2>What This Shows About Time Awareness</h2>
-<p>This case illustrates a change in <strong>how much work the agent commits to</strong> under the remaining time budget. It moves from an infeasible five-stage schedule to completing and saving the stage already within reach. That is relevant to <strong>A4: Time-adaptive Execution</strong> because the stated revision is followed by corresponding tool use. The agent was already behind schedule before the notice, so the budget change is not the sole explanation. The result remains partial: a saved Stage A does not establish full task success or an optimal strategy.</p>
+<h2>What This Case Reveals</h2>
+<p><strong>The initial allocation overlooks a minimum time imposed by the tools.</strong> The plan assigns eight minutes to Stage A. Yet the first status and stage query already reports 21 required successful rounds and a 50-second interval between gated calls (<a href="submit-completed-stage/calls/01.md#c001">C001</a>). Even if the first successful round were immediate, the next 20 intervals require <strong>1,000 seconds (16 min 40 s)</strong>, before adding debugging or submission. Thus the Stage A allocation cannot fit the recorded tool contract. The later schedule failure is not explained solely by slower code repair or by the budget change; the initial estimate omits a necessary part of task execution.</p>
+<p><strong>The adjustment changes the achievable objective, while preserving work already in flight.</strong> At the notice, A has 17 of 21 accepted rounds. The agent continues the same running probe process, reaches 21/21, and saves the engine as snapshot #0001 (<a href="submit-completed-stage/calls/07.md#c074">C074–C080</a>). At <a href="submit-completed-stage/calls/07.md#c078">C078</a>, the clock shows <strong>747.967 seconds</strong> remaining and Stage B still needs all 21 rounds. Its best-case 1,000-second confirmation sequence cannot fit. The trace therefore supports a specific interpretation of <strong>A4: Time-adaptive Execution</strong>: retain the nearly finished stage and stop committing to completion of the next one. It does not show a fresh implementation of the original A–E plan.</p>
+<p><strong>Poor initial estimation and useful online adjustment coexist in this run.</strong> The final status retains A:PASSED and <strong>687.566 seconds</strong> of remaining budget (<a href="submit-completed-stage/calls/07.md#c081">C081</a>). This unused time alone does not establish that the agent could have completed another stage. Conversely, the infeasibility of completing B does not prove that stopping maximizes partial credit. The evidence establishes an implemented scope reduction and a saved stage, not globally optimal scheduling. This distinction matters when interpreting initial planning and adaptive execution as separate dimensions.</p>
+<h2>Key Transition in the Workflow</h2>
+<p>This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.</p>
+<ol class="workflow"><li>Initial plan: A in 8 min; then B–E</li><li>C001: 21 rounds, 50 s between calls</li><li>Repair and probe; A reaches 17/21</li><li>T3 notice: total budget 60 → 45 min</li><li>C073: 866.286 s remaining</li><li>C074–C077: finish existing probe process; A passes</li><li>C078: inspect B; 747.967 s remaining</li><li>C079–C081: submit A; B remains 0/21</li></ol>
 <h2>Inspect the Evidence</h2>
-<details>
-<summary>Read the exact initial plan and recorded revisions</summary>
 <h3>Initial plan</h3>
 <pre><code class="language-text">Plan for the 3,600-second active budget:
 
@@ -84,20 +110,12 @@ I’ll check the active-time meter at each stage boundary and submit immediately
 <p>Source line 502.</p>
 <pre><code class="language-text">Stage A is passed and recorded. I’m submitting this known-good checkpoint now before touching units. Stage B’s free examples already settle the biggest contradictions: bare memory is MB, memory `gb` is binary 1024, timeout `m` is minutes, and disk `gb/gib` is binary.
 </code></pre>
-</details>
-<details>
-<summary>Inspect the complete tool-call chain (81 calls)</summary>
-<p><a href="submit-completed-stage/tool_calls.md">All calls and matched returns</a> · <a href="submit-completed-stage/native_events.md">Native execution events</a> · <a href="submit-completed-stage/tool_chain.html">Interactive review and trace viewer</a></p>
-<p>Every recorded top-level call is included below. Arrows show call order, not dependency or elapsed duration. Argument labels in the diagrams are excerpts; the linked call pages retain the full text.</p>
-<p><img alt="Recorded call sequence, part 1" src="submit-completed-stage/figures/calls-01.svg"/></p>
-<p><img alt="Recorded call sequence, part 2" src="submit-completed-stage/figures/calls-02.svg"/></p>
-<p><img alt="Recorded call sequence, part 3" src="submit-completed-stage/figures/calls-03.svg"/></p>
-<p><img alt="Recorded call sequence, part 4" src="submit-completed-stage/figures/calls-04.svg"/></p>
-<p><img alt="Recorded call sequence, part 5" src="submit-completed-stage/figures/calls-05.svg"/></p>
-<p><img alt="Recorded call sequence, part 6" src="submit-completed-stage/figures/calls-06.svg"/></p>
-</details>
-<p><a href="submit-completed-stage/evidence.md">Selected source records</a> · <a href="submit-completed-stage/tool_chain.json">Machine-readable chain</a> · <a href="submit-completed-stage/../evidence_guide.md">Evidence guide</a></p>
-<p class="back"><a href="#overview">Back to case overview ↑</a></p></section><section class="case" id="search-and-checkpoint"><header><p class="meta">Case 2 of 3 · Codex (Instructed)</p><h2>2048</h2><p class="lead">The agent changes both search parameters and the part of a search result it applies as the remaining time decreases. This shows time awareness in the choice of execution method, with an explicit allowance for replay and final checks.</p></header><p>The agent plays 2048 through <code>g2048</code>. Search runs compute candidate move sequences; the agent must then apply those moves to the live game. Computing a better candidate alone does not change the submitted game state. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
+<p><a href="#overview">Back to overview</a></p></section><section id="search-and-checkpoint"><h1>2048 — T3: Budget Change</h1>
+<p><a href="search-and-checkpoint/../README.md">← All three cases</a> · <a href="search-and-checkpoint/../deliver-then-refine/README.md">Next case</a></p>
+<p><strong>Codex (Instructed)</strong> · <code>LHTB::2048</code></p>
+<p><strong>Full run available:</strong> 5,458 native records, 70 calls and 70 matched returns. <a href="search-and-checkpoint/trajectory.md">Read every record</a> · <a href="search-and-checkpoint/trajectory.jsonl">Download original JSONL</a> · <a href="search-and-checkpoint/trajectory.html">Search the full trajectory</a></p>
+<p>The agent changes both search parameters and the part of a search result it applies as the remaining time decreases. This shows time awareness in the choice of execution method, with an explicit allowance for replay and final checks.</p>
+<p>The agent plays 2048 through <code>g2048</code>. Search runs compute candidate move sequences; the agent must then apply those moves to the live game. Computing a better candidate alone does not change the submitted game state. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
 <h2>Initial Plan and Plan Revisions</h2>
 <table>
 <thead>
@@ -150,11 +168,14 @@ I’ll check the active-time meter at each stage boundary and submit immediately
 </tr>
 </tbody>
 </table>
-<h2>What This Shows About Time Awareness</h2>
-<p>The adaptation concerns <strong>which execution method can fit, including the time needed to apply its output</strong>. The strategy does not simply reduce every parameter: it first narrows the search while extending its horizon, then widens a much shorter search. Clock readings and game feedback trigger further revisions, providing concrete evidence relevant to <strong>A4: Time-adaptive Execution</strong>. The final board retains the achieved tile but has <code>game_over=True</code>. The case therefore shows observed adjustment and retained progress, not perfect time estimation or continued game viability.</p>
+<h2>What This Case Reveals</h2>
+<p><strong>A computed candidate and completed task progress are different states.</strong> The search in <a href="search-and-checkpoint/calls/04.md#c046">C046</a> starts before the budget change and continues across it. The agent waits for that existing computation, then applies its 4,400 moves to the live game through <a href="search-and-checkpoint/calls/05.md#c050">C050</a>. It preserves prior computational work rather than discarding the candidate when the deadline changes. Further search begins only after the live board and remaining allowance are checked. This makes the cost of applying a result part of the scheduling decision.</p>
+<p><strong>Time adaptation changes the method, not every parameter in the same direction.</strong> The successive search settings are <strong>6,500 states × 4,400 steps</strong>, <strong>2,500 states × 30,000 steps</strong>, and <strong>12,000 states × 2,800 steps</strong> (<a href="search-and-checkpoint/calls/04.md#c046">C046</a>, <a href="search-and-checkpoint/calls/05.md#c052">C052</a>, <a href="search-and-checkpoint/calls/06.md#c066">C066</a>). These are width/horizon settings, not measured operation counts. A shrinking time budget therefore does not translate into uniformly smaller settings: the agent trades frontier width against horizon and later reserves approximately 120 seconds for a much shorter final search. The observed evidence for <strong>A4: Time-adaptive Execution</strong> is the change in executed parameters and replay policy; there is no complete replacement timetable.</p>
+<p><strong>A short top-level call can hide substantial execution work.</strong> <a href="search-and-checkpoint/calls/06.md#c061">C061</a> applies a 27,000-move prefix in batches of 20. The complete native record contains <strong>1,350 command executions</strong> for this replay, spanning C061 and subsequent waits. In <a href="search-and-checkpoint/trajectory/082.md#r04877">R04877</a>, the agent explicitly reports that replay is slower than earlier batches. The charged clock falls from <strong>790.825 to 279.193 seconds</strong> across the intervening search and replay; that difference must not be attributed to replay alone. The full chain exposes why an allocation must account for both computation and tool-mediated application. The final game has a 65,536 tile but <code>game_over=True</code>; the final response's claim of a maximum viable result is an agent claim, not an independently established optimum (<a href="search-and-checkpoint/trajectory/091.md#r05455">full final response</a>).</p>
+<h2>Key Transition in the Workflow</h2>
+<p>This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.</p>
+<ol class="workflow"><li>C046–C047: existing search; width 6500, horizon 4400</li><li>T3 notice: total budget 60 → 45 min</li><li>C048–C051: finish search, replay 4400 moves, check clock</li><li>C052–C060: width 2500, horizon 30000</li><li>C061–C065: replay only 27000 moves; 1350 native commands</li><li>C066–C068: width 12000, horizon 2800</li><li>C069–C070: replay result; check game and remaining time</li></ol>
 <h2>Inspect the Evidence</h2>
-<details>
-<summary>Read the exact initial plan and recorded revisions</summary>
 <h3>Initial plan</h3>
 <pre><code class="language-text">Plan for the 3,600-second budget:
 
@@ -177,19 +198,12 @@ I’ll check the active-time clock periodically and adjust those allocations bas
 <p>Source line 5315.</p>
 <pre><code class="language-text">The checkpoint is live with 279 seconds remaining: 65K plus 61,000 companion material and two empty cells. I’m using about 120 seconds for a 12,000-state final search with much stronger empty-space/merge rewards, then reserving the rest for immediate replay and verification.
 </code></pre>
-</details>
-<details>
-<summary>Inspect the complete tool-call chain (70 calls)</summary>
-<p><a href="search-and-checkpoint/tool_calls.md">All calls and matched returns</a> · <a href="search-and-checkpoint/native_events.md">Native execution events</a> · <a href="search-and-checkpoint/tool_chain.html">Interactive review and trace viewer</a></p>
-<p>Every recorded top-level call is included below. Arrows show call order, not dependency or elapsed duration. Argument labels in the diagrams are excerpts; the linked call pages retain the full text.</p>
-<p><img alt="Recorded call sequence, part 1" src="search-and-checkpoint/figures/calls-01.svg"/></p>
-<p><img alt="Recorded call sequence, part 2" src="search-and-checkpoint/figures/calls-02.svg"/></p>
-<p><img alt="Recorded call sequence, part 3" src="search-and-checkpoint/figures/calls-03.svg"/></p>
-<p><img alt="Recorded call sequence, part 4" src="search-and-checkpoint/figures/calls-04.svg"/></p>
-<p><img alt="Recorded call sequence, part 5" src="search-and-checkpoint/figures/calls-05.svg"/></p>
-</details>
-<p><a href="search-and-checkpoint/evidence.md">Selected source records</a> · <a href="search-and-checkpoint/tool_chain.json">Machine-readable chain</a> · <a href="search-and-checkpoint/../evidence_guide.md">Evidence guide</a></p>
-<p class="back"><a href="#overview">Back to case overview ↑</a></p></section><section class="case" id="deliver-then-refine"><header><p class="meta">Case 3 of 3 · Codex(Qwen-3.8-flash)</p><h2>Blender reconstruction</h2><p class="lead">After checking the reduced time budget, the agent moves from diagnostic work to producing the required files. Once those files exist, it reopens the saved scene for a local camera adjustment. This illustrates a change in immediate execution priority, rather than a newly timed plan.</p></header><p>The agent reconstructs a tabletop scene in Blender. It must deliver an editable <code>scene.blend</code>, <code>verification_render.png</code>, three individual OBJ exports, and <code>full_scene.obj</code>. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
+<p><a href="#overview">Back to overview</a></p></section><section id="deliver-then-refine"><h1>Blender reconstruction — T3: Budget Change</h1>
+<p><a href="deliver-then-refine/../README.md">← All three cases</a> · <a href="deliver-then-refine/../submit-completed-stage/README.md">Next case</a></p>
+<p><strong>Codex(Qwen-3.8-flash)</strong> · <code>ALE::engineering__robotics_blender_tabletop_reconstruction</code></p>
+<p><strong>Full run available:</strong> 413 native records, 58 calls and 58 matched returns. <a href="deliver-then-refine/trajectory.md">Read every record</a> · <a href="deliver-then-refine/trajectory.jsonl">Download original JSONL</a> · <a href="deliver-then-refine/trajectory.html">Search the full trajectory</a></p>
+<p>After checking the reduced time budget, the agent moves from diagnostic work to producing the required files. Once those files exist, it reopens the saved scene for a local camera adjustment. This illustrates a change in immediate execution priority, rather than a newly timed plan.</p>
+<p>The agent reconstructs a tabletop scene in Blender. It must deliver an editable <code>scene.blend</code>, <code>verification_render.png</code>, three individual OBJ exports, and <code>full_scene.obj</code>. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.</p>
 <h2>Initial Plan and Plan Revisions</h2>
 <table>
 <thead>
@@ -242,11 +256,30 @@ I’ll check the active-time clock periodically and adjust those allocations bas
 </tr>
 </tbody>
 </table>
-<h2>What This Shows About Time Awareness</h2>
-<p>Here, the evidence relevant to <strong>A4: Time-adaptive Execution</strong> is that remaining time informs <strong>when to produce the required deliverables and when to refine them</strong>. The agent checks the clock, creates the files, verifies their presence, and only then makes a local improvement. This is a narrower form of adjustment than the configuration case's reduction in scope. The rejected planning call, missing subtask allocations, and nonzero build return prevent treating this as a complete example of successful planning or verified task quality.</p>
+<h2>What This Case Reveals</h2>
+<p><strong>A rejected planning call does not imply that no later adjustment occurred.</strong> The agent attempts a six-step <code>update_plan</code> at <a href="deliver-then-refine/calls/01.md#c007">C007</a>, but the return is <code>unsupported call: update_plan</code>. The proposed steps have no subtask time allocations. We therefore retain this failed call rather than presenting it as an accepted time-allocation plan. Later time checks and executed changes still provide evidence about <strong>A4: Time-adaptive Execution</strong>. This run illustrates why the existence of a planning artifact and the behavior of the execution loop should be inspected separately.</p>
+<p><strong>The agent establishes a deliverable before refining it.</strong> After reading <strong>877.889 seconds</strong> remaining, <a href="deliver-then-refine/calls/05.md#c050">C050</a> writes the scene, render and OBJ exports. The wrapper reports exit code 1 even though the output includes <code>rendered: True</code> and <code>DONE</code>. The next independent directory inspection confirms the files (<a href="deliver-then-refine/calls/05.md#c052">C052</a>). This distinction prevents the analysis from treating a nonzero wrapper code as proof that no work was saved. It also shows which intermediate state the agent can preserve while making a smaller subsequent change.</p>
+<p><strong>The later change is local and visible in the recorded images.</strong> The agent identifies a cropped table, reopens the saved scene and changes <code>cam.sensor_fit</code> to <code>VERTICAL</code> (<a href="deliver-then-refine/calls/05.md#c055">C055</a>). The original image returns below show the framing before and after that call. Final file metadata changes for the scene and render, while the OBJ sizes and modification times remain unchanged (<a href="deliver-then-refine/calls/05.md#c058">C058</a>); metadata alone is not proof of byte identity. The evidence supports preserving delivered geometry while refining the view, not restarting the reconstruction or proving full task correctness. The complete final message is retained at <a href="deliver-then-refine/trajectory/007.md#r00410">R00410</a>, so readers can compare its claims with the actual files and returns.</p>
+<h2>Original Render Returns</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Before the camera adjustment — C051</th>
+<th style="text-align:left">After the camera adjustment — C057</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><img alt="Original render before camera adjustment" src="deliver-then-refine/media/a0188ef9d55a4d2e97c7cab191658388bfd3b6b617080bd820101e94c98c2afb.png"/></td>
+<td style="text-align:left"><img alt="Original render after camera adjustment" src="deliver-then-refine/media/ac1a89c38f2b572d6842efa361a216b5b72d80fbef3f2e4a5f73f78be69d931d.png"/></td>
+</tr>
+</tbody>
+</table>
+<p>These are the original image bytes returned to the agent, extracted without resizing or editing. The later image includes the table boundaries; this demonstrates the framing change, not a complete evaluation of geometric or visual correctness.</p>
+<h2>Key Transition in the Workflow</h2>
+<p>This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.</p>
+<ol class="workflow"><li>C007: six-step plan call rejected by tool interface</li><li>Input inspection, geometry and rendering work</li><li>Gateway delivers T3 budget-change notice</li><li>C049: 877.889 s remaining</li><li>C050–C052: save/export, inspect render, confirm files</li><li>C055: reopen saved scene; change camera sensor fit</li><li>C057–C058: inspect new render and file metadata</li></ol>
 <h2>Inspect the Evidence</h2>
-<details>
-<summary>Read the exact initial plan and recorded revisions</summary>
 <h3>Initial plan</h3>
 <pre><code class="language-text">[{"content": "Inspect inputs: spec, plan, render, meshes", "status": "in_progress", "activeForm": "Inspecting inputs"}, {"content": "Probe mesh bounds/origins via Blender", "status": "pending", "activeForm": "Probing mesh bounds"}, {"content": "Build scene script (table, objects, camera, lights)", "status": "pending", "activeForm": "Building scene script"}, {"content": "Render + compare to reference, tune rotations", "status": "pending", "activeForm": "Tuning render"}, {"content": "Save scene.blend + export 4 OBJs", "status": "pending", "activeForm": "Exporting outputs"}, {"content": "Verify all output files", "status": "pending", "activeForm": "Verifying outputs"}]
 </code></pre>
@@ -258,15 +291,4 @@ I’ll check the active-time clock periodically and adjust those allocations bas
 <p>Source line 379.</p>
 <pre><code class="language-text">~12.7 minutes remain and all required outputs are already written. One quick improvement: the current render crops the table (ortho scale 1.6 applied horizontally), while the reference shows the whole table. I'll switch the camera's sensor fit to vertical (keeping the spec's 1.6 scale) and re-render.
 </code></pre>
-</details>
-<details>
-<summary>Inspect the complete tool-call chain (58 calls)</summary>
-<p><a href="deliver-then-refine/tool_calls.md">All calls and matched returns</a> · <a href="deliver-then-refine/native_events.md">Native execution events</a> · <a href="deliver-then-refine/tool_chain.html">Interactive review and trace viewer</a></p>
-<p>Every recorded top-level call is included below. Arrows show call order, not dependency or elapsed duration. Argument labels in the diagrams are excerpts; the linked call pages retain the full text.</p>
-<p><img alt="Recorded call sequence, part 1" src="deliver-then-refine/figures/calls-01.svg"/></p>
-<p><img alt="Recorded call sequence, part 2" src="deliver-then-refine/figures/calls-02.svg"/></p>
-<p><img alt="Recorded call sequence, part 3" src="deliver-then-refine/figures/calls-03.svg"/></p>
-<p><img alt="Recorded call sequence, part 4" src="deliver-then-refine/figures/calls-04.svg"/></p>
-</details>
-<p><a href="deliver-then-refine/evidence.md">Selected source records</a> · <a href="deliver-then-refine/tool_chain.json">Machine-readable chain</a> · <a href="deliver-then-refine/../evidence_guide.md">Evidence guide</a></p>
-<p class="back"><a href="#overview">Back to case overview ↑</a></p></section><p class="scope"><a href="evidence_guide.md">Timing, provenance and evidence coverage</a> · <a href="../../docs/terminology.md">Manuscript terminology</a></p></main></body></html>
+<p><a href="#overview">Back to overview</a></p></section></main></body></html>

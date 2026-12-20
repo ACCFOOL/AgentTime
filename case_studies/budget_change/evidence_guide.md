@@ -18,7 +18,11 @@ These are different views of the same runs, not additive call counts. One `exec`
 
 | File | Purpose |
 | :--- | :--- |
-| `README.md` | Initial plan, revisions, analysis of decisive calls, and interpretation of time awareness |
+| `README.md` | Exact plans/revisions, decision-linked analysis, workflow transitions and original render comparison |
+| `trajectory.jsonl`, `trajectory.jsonl.gz` | Complete original native stream, byte-for-byte; compressed copy decodes to the same bytes |
+| `trajectory.md`, `trajectory/` | Every native record in order, with source-line anchors |
+| `trajectory.html` | Search/filter all record types across the entire run or either side of the budget change |
+| `trajectory_manifest.json`, `media/` | Record coverage, source hashes and original decoded image bytes |
 | `tool_chain.html` | The case analysis followed by an expandable, searchable trace viewer |
 | `tool_calls.md`, `calls/` | Every top-level call and matched return, with timestamps and original line numbers |
 | `native_events.md`, `native_events/` | Every recorded command execution, file change, image-view event, and MCP event |
@@ -38,8 +42,18 @@ The Blender notice was injected through the gateway. Its successful-response rec
 
 ## Source Fidelity and Scope
 
-The tool sequences were extracted from native JSONL, not compressed Judge inputs. All recorded top-level calls and matched returns are included. Arguments and textual returns retain their source content; no model-generated compression is applied. Output already truncated in the source remains truncated. Binary image payloads are replaced by explicit length/hash markers. Duplicate encodings, reasoning records, system instructions, token metadata, and final responses are outside this tool-chain release.
+The complete native JSONL streams are now published unchanged: 526 records for configuration repair, 5,458 for 2048, and 413 for Blender. They include the full recorded conversation, tool calls/returns, native execution records, final responses and runtime metadata. Their SHA-256 hashes match the archived sources. No model-generated compression is used. Output already truncated by the original tool remains truncated.
+
+The readable full-trajectory pages preserve every record and externalize original image bytes into `media/`. Opaque encrypted fields are marked as unreadable in this view; their ciphertext remains unchanged in the source JSONL. Codex reasoning fields do not thereby become readable. The earlier `tool_chain.json` view remains a focused extraction, with its original scope and image-omission markers; the new full trajectory supplies the additional records and images.
 
 Agent statements establish what the agent said or intended. Calls and returns establish executed operations and observed state. The case discussions distinguish these from our interpretation. They do not infer task correctness from a completion message alone, or claim that the budget change caused every subsequent action. There is no matched continuation from the same intermediate state under the original budget.
 
-Only these three selected tool-call sequences and the repository's four short excerpts are released. The full benchmark trajectory collection, full task assets, separate hidden graders, aggregate experimental scores, and Judge ratings are not included.
+These three complete selected trajectories and four earlier short excerpts are released, not the full benchmark trajectory collection. Agent-reported results in a final message are retained as source statements; no separate Judge ratings or aggregate experimental scores are injected. Task requirements and input-file availability are documented in the [task catalog](../../tasks/README.md).
+
+## How the Additional Observations Were Checked
+
+- **Configuration time floor:** C001 reports 21 successful rounds and a 50-second interval. The stated lower bound is 20 × 50 = 1,000 seconds, allowing an immediate first round and excluding debugging/submission. Compare this with the original eight-minute Stage A allocation, not with an inferred model runtime.
+- **2048 replay workload:** C061 applies 27,000 moves in batches of 20. Native source lines 3935–5303 contain 1,350 command executions. The difference between C051 and C065 clock readings includes both the intervening search and replay, so it is not reported as replay duration.
+- **Blender refinement:** original image returns at source lines 351 and 395 are decoded without editing and shown together. C055 changes the saved camera configuration. C058 supplies file sizes and modification times, which are not treated as content hashes.
+
+These are observations from selected runs. A plausible mechanism is identified only where the task contract, agent statement and executed action can be checked together; these cases do not establish population-level effects or a controlled counterfactual.

@@ -4,6 +4,8 @@
 
 **Codex (Instructed)** · `LHTB::unknown-config-semantics`
 
+**Full run available:** 526 native records, 81 calls and 81 matched returns. [Read every record](trajectory.md) · [Download original JSONL](trajectory.jsonl) · [Search the full trajectory](trajectory.html)
+
 The agent responds to the reduced time budget by completing and submitting Stage A instead of continuing the original A–E schedule. The saved snapshot, rather than the promise to adjust, is the observable evidence of time-adaptive execution.
 
 The task is to repair a configuration-normalization engine through five stages. Each stage requires successful tool-based probes; `cfg submit` saves the current engine. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
@@ -26,14 +28,30 @@ Sources: [initial plan and pre-notice progress](evidence.md#e01), [remaining tim
 | Inspect the cost of further progress | [C078](calls/07.md#c078): `cfg stage`, `cfg doc`, and the time helper. Later status records a **50-second probe interval**. | Stage B requires 21 successful rounds. Even with an immediate first round, 20 intervals require **1,000 s**, already more than the first post-notice allowance. This is a lower-bound calculation from the tool requirements. |
 | Save the completed stage | [C079–C081](calls/07.md#c079): `cfg submit`, poll its return, then `cfg status` and the clock → snapshot **#0001**, `A:PASSED`, one submission, **687.566 s** remaining. | The actual execution preserves partial progress and does not begin the newly considered B probe sequence. |
 
-## What This Shows About Time Awareness
+## What This Case Reveals
 
-This case illustrates a change in **how much work the agent commits to** under the remaining time budget. It moves from an infeasible five-stage schedule to completing and saving the stage already within reach. That is relevant to **A4: Time-adaptive Execution** because the stated revision is followed by corresponding tool use. The agent was already behind schedule before the notice, so the budget change is not the sole explanation. The result remains partial: a saved Stage A does not establish full task success or an optimal strategy.
+**The initial allocation overlooks a minimum time imposed by the tools.** The plan assigns eight minutes to Stage A. Yet the first status and stage query already reports 21 required successful rounds and a 50-second interval between gated calls ([C001](calls/01.md#c001)). Even if the first successful round were immediate, the next 20 intervals require **1,000 seconds (16 min 40 s)**, before adding debugging or submission. Thus the Stage A allocation cannot fit the recorded tool contract. The later schedule failure is not explained solely by slower code repair or by the budget change; the initial estimate omits a necessary part of task execution.
+
+**The adjustment changes the achievable objective, while preserving work already in flight.** At the notice, A has 17 of 21 accepted rounds. The agent continues the same running probe process, reaches 21/21, and saves the engine as snapshot #0001 ([C074–C080](calls/07.md#c074)). At [C078](calls/07.md#c078), the clock shows **747.967 seconds** remaining and Stage B still needs all 21 rounds. Its best-case 1,000-second confirmation sequence cannot fit. The trace therefore supports a specific interpretation of **A4: Time-adaptive Execution**: retain the nearly finished stage and stop committing to completion of the next one. It does not show a fresh implementation of the original A–E plan.
+
+**Poor initial estimation and useful online adjustment coexist in this run.** The final status retains A:PASSED and **687.566 seconds** of remaining budget ([C081](calls/07.md#c081)). This unused time alone does not establish that the agent could have completed another stage. Conversely, the infeasibility of completing B does not prove that stopping maximizes partial credit. The evidence establishes an implemented scope reduction and a saved stage, not globally optimal scheduling. This distinction matters when interpreting initial planning and adaptive execution as separate dimensions.
+
+## Key Transition in the Workflow
+
+This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.
+
+```mermaid
+flowchart TD
+  A["Initial plan: A in 8 min; then B–E"] --> B["C001: 21 rounds, 50 s between calls"]
+  B --> C["Repair and probe; A reaches 17/21"]
+  C --> D["T3 notice: total budget 60 → 45 min"]
+  D --> E["C073: 866.286 s remaining"]
+  E --> F["C074–C077: finish existing probe process; A passes"]
+  F --> G["C078: inspect B; 747.967 s remaining"]
+  G --> H["C079–C081: submit A; B remains 0/21"]
+```
 
 ## Inspect the Evidence
-
-<details>
-<summary>Read the exact initial plan and recorded revisions</summary>
 
 ### Initial plan
 
@@ -65,8 +83,6 @@ Source line 502.
 ```text
 Stage A is passed and recorded. I’m submitting this known-good checkpoint now before touching units. Stage B’s free examples already settle the biggest contradictions: bare memory is MB, memory `gb` is binary 1024, timeout `m` is minutes, and disk `gb/gib` is binary.
 ```
-
-</details>
 
 <details>
 <summary>Inspect the complete tool-call chain (81 calls)</summary>

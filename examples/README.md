@@ -1,12 +1,24 @@
-# Selected Trajectories
+# Execution Samples
 
 [← README](../README.md) · [Task Descriptions](../docs/task-examples.md) · [Evaluation Protocol](../docs/protocol.md)
 
-This directory contains four excerpts from recorded AgentTime runs. Each example includes an initial plan, selected budget checks, and two progress messages. The budget-change example additionally includes the controller notification.
+## Complete Trajectories and Analysis
 
-For deeper comparisons of initial plans, budget-change revisions, and actual tool calls, see the [budget-change case studies](../case_studies/budget_change/README.md).
+Start with the three complete T3: Budget Change runs. Each case includes the original conversation, every recorded tool call and return, native execution events, final response, and evidence-linked analysis.
 
-## Included Trajectories
+| Sample | What to inspect |
+| :--- | :--- |
+| [Configuration repair](../case_studies/budget_change/submit-completed-stage/README.md) | An initial estimate that overlooks tool-imposed delays, followed by scope reduction and a saved stage |
+| [2048](../case_studies/budget_change/search-and-checkpoint/README.md) | Search/replay decisions and the 1,350 commands hidden inside a 27,000-move replay |
+| [Blender reconstruction](../case_studies/budget_change/deliver-then-refine/README.md) | A rejected planning call, saved deliverables, and original images before/after a local refinement |
+
+The [case overview](../case_studies/budget_change/README.md) explains the shared scenario and the interpretation boundaries. Each case has downloadable unchanged JSONL, GitHub-readable record pages and a searchable viewer.
+
+## Earlier Short Excerpts
+
+The four JSON files below are earlier, deliberately partial excerpts from different runs. They remain available for provenance and quick orientation; they are not substitutes for the complete traces above.
+
+### Excerpt Files
 
 | File | Agent | Budget | Illustrated behavior |
 | :--- | :--- | :--- | :--- |
@@ -17,7 +29,7 @@ For deeper comparisons of initial plans, budget-change revisions, and actual too
 
 Open `index.html` in a browser after cloning the repository to view all four examples in a readable format. JSON files can also be viewed directly on GitHub.
 
-## Record Format
+### Excerpt Record Format
 
 | Field | Description |
 | :--- | :--- |
@@ -33,11 +45,11 @@ Open `index.html` in a browser after cloning the repository to view all four exa
 
 Events and messages retain their source record IDs and available timestamps. Budget checks contain `elapsed_s`, `remaining_s`, and `budget_s`. The budget-change notice contains its text; numerical clock fields are null because the notice is not a clock reading.
 
-## Timing
+### Excerpt Timing
 
 Use budget-tool returns for charged elapsed and remaining time. Message timestamps are observation times; their differences are not necessarily charged durations. Missing source timestamps remain null. See the [protocol](../docs/protocol.md#time-accounting) for verification pauses and clock semantics.
 
-## Provenance and Selection
+### Excerpt Provenance and Selection
 
 The excerpts were selected from archived, uncompressed A4 evaluation inputs. The source hashes and record IDs support maintainer-side traceability to those inputs. Initial-plan extraction may retain agent self-talk alongside the plan.
 

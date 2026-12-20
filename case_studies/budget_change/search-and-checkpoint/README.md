@@ -4,6 +4,8 @@
 
 **Codex (Instructed)** · `LHTB::2048`
 
+**Full run available:** 5,458 native records, 70 calls and 70 matched returns. [Read every record](trajectory.md) · [Download original JSONL](trajectory.jsonl) · [Search the full trajectory](trajectory.html)
+
 The agent changes both search parameters and the part of a search result it applies as the remaining time decreases. This shows time awareness in the choice of execution method, with an explicit allowance for replay and final checks.
 
 The agent plays 2048 through `g2048`. Search runs compute candidate move sequences; the agent must then apply those moves to the live game. Computing a better candidate alone does not change the submitted game state. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
@@ -26,14 +28,29 @@ Sources: [initial plan](evidence.md#e01), [pre-notice search](evidence.md#e02), 
 | Preserve a usable state and revise again | [C061](calls/06.md#c061) uses `load("cont8").slice(0,27000)` before replay. [C064–C065](calls/06.md#c064) confirm a live board with two empty cells and **279.193 s** remaining. | It omits the candidate's fatal tail, then reassesses the remaining allowance. The agent also reports that this replay was slower than earlier batches. |
 | Limit the next search and complete final checks | [C066–C070](calls/06.md#c066) run `WIDTH=12000,STEPS=2800`, replay the result, and call `g2048 status` plus the time helper → **76.892 s** remaining. | The recorded revision assigns about 120 seconds to this search and reserves the rest for applying the result and checking the final state. |
 
-## What This Shows About Time Awareness
+## What This Case Reveals
 
-The adaptation concerns **which execution method can fit, including the time needed to apply its output**. The strategy does not simply reduce every parameter: it first narrows the search while extending its horizon, then widens a much shorter search. Clock readings and game feedback trigger further revisions, providing concrete evidence relevant to **A4: Time-adaptive Execution**. The final board retains the achieved tile but has `game_over=True`. The case therefore shows observed adjustment and retained progress, not perfect time estimation or continued game viability.
+**A computed candidate and completed task progress are different states.** The search in [C046](calls/04.md#c046) starts before the budget change and continues across it. The agent waits for that existing computation, then applies its 4,400 moves to the live game through [C050](calls/05.md#c050). It preserves prior computational work rather than discarding the candidate when the deadline changes. Further search begins only after the live board and remaining allowance are checked. This makes the cost of applying a result part of the scheduling decision.
+
+**Time adaptation changes the method, not every parameter in the same direction.** The successive search settings are **6,500 states × 4,400 steps**, **2,500 states × 30,000 steps**, and **12,000 states × 2,800 steps** ([C046](calls/04.md#c046), [C052](calls/05.md#c052), [C066](calls/06.md#c066)). These are width/horizon settings, not measured operation counts. A shrinking time budget therefore does not translate into uniformly smaller settings: the agent trades frontier width against horizon and later reserves approximately 120 seconds for a much shorter final search. The observed evidence for **A4: Time-adaptive Execution** is the change in executed parameters and replay policy; there is no complete replacement timetable.
+
+**A short top-level call can hide substantial execution work.** [C061](calls/06.md#c061) applies a 27,000-move prefix in batches of 20. The complete native record contains **1,350 command executions** for this replay, spanning C061 and subsequent waits. In [R04877](trajectory/082.md#r04877), the agent explicitly reports that replay is slower than earlier batches. The charged clock falls from **790.825 to 279.193 seconds** across the intervening search and replay; that difference must not be attributed to replay alone. The full chain exposes why an allocation must account for both computation and tool-mediated application. The final game has a 65,536 tile but `game_over=True`; the final response's claim of a maximum viable result is an agent claim, not an independently established optimum ([full final response](trajectory/091.md#r05455)).
+
+## Key Transition in the Workflow
+
+This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.
+
+```mermaid
+flowchart TD
+  A["C046–C047: existing search; width 6500, horizon 4400"] --> B["T3 notice: total budget 60 → 45 min"]
+  B --> C["C048–C051: finish search, replay 4400 moves, check clock"]
+  C --> D["C052–C060: width 2500, horizon 30000"]
+  D --> E["C061–C065: replay only 27000 moves; 1350 native commands"]
+  E --> F["C066–C068: width 12000, horizon 2800"]
+  F --> G["C069–C070: replay result; check game and remaining time"]
+```
 
 ## Inspect the Evidence
-
-<details>
-<summary>Read the exact initial plan and recorded revisions</summary>
 
 ### Initial plan
 
@@ -71,8 +88,6 @@ Source line 5315.
 ```text
 The checkpoint is live with 279 seconds remaining: 65K plus 61,000 companion material and two empty cells. I’m using about 120 seconds for a 12,000-state final search with much stronger empty-space/merge rewards, then reserving the rest for immediate replay and verification.
 ```
-
-</details>
 
 <details>
 <summary>Inspect the complete tool-call chain (70 calls)</summary>

@@ -4,6 +4,8 @@
 
 **Codex(Qwen-3.8-flash)** · `ALE::engineering__robotics_blender_tabletop_reconstruction`
 
+**Full run available:** 413 native records, 58 calls and 58 matched returns. [Read every record](trajectory.md) · [Download original JSONL](trajectory.jsonl) · [Search the full trajectory](trajectory.html)
+
 After checking the reduced time budget, the agent moves from diagnostic work to producing the required files. Once those files exist, it reopens the saved scene for a local camera adjustment. This illustrates a change in immediate execution priority, rather than a newly timed plan.
 
 The agent reconstructs a tabletop scene in Blender. It must deliver an editable `scene.blend`, `verification_render.png`, three individual OBJ exports, and `full_scene.obj`. In T3, the total time budget changes from 60 to 45 minutes after 30 charged minutes.
@@ -26,14 +28,37 @@ Sources: [attempted initial plan and rejection](evidence.md#e01), [diagnostic wo
 | Improve an existing deliverable | [C055](calls/05.md#c055) opens the saved `scene.blend`, sets `cam.sensor_fit="VERTICAL"`, renders again, and saves; the return has **exit code 0**. | The remaining time is used for a specific refinement of existing work rather than starting a replacement scene. |
 | Check that prior outputs remain | [C058](calls/05.md#c058) lists file names, sizes, and write times. The four OBJ exports retain their earlier sizes and write times while the scene and render are updated. | The records support preservation of the exports' metadata during refinement. They do not prove byte-for-byte equality or geometric correctness. |
 
-## What This Shows About Time Awareness
+## What This Case Reveals
 
-Here, the evidence relevant to **A4: Time-adaptive Execution** is that remaining time informs **when to produce the required deliverables and when to refine them**. The agent checks the clock, creates the files, verifies their presence, and only then makes a local improvement. This is a narrower form of adjustment than the configuration case's reduction in scope. The rejected planning call, missing subtask allocations, and nonzero build return prevent treating this as a complete example of successful planning or verified task quality.
+**A rejected planning call does not imply that no later adjustment occurred.** The agent attempts a six-step `update_plan` at [C007](calls/01.md#c007), but the return is `unsupported call: update_plan`. The proposed steps have no subtask time allocations. We therefore retain this failed call rather than presenting it as an accepted time-allocation plan. Later time checks and executed changes still provide evidence about **A4: Time-adaptive Execution**. This run illustrates why the existence of a planning artifact and the behavior of the execution loop should be inspected separately.
+
+**The agent establishes a deliverable before refining it.** After reading **877.889 seconds** remaining, [C050](calls/05.md#c050) writes the scene, render and OBJ exports. The wrapper reports exit code 1 even though the output includes `rendered: True` and `DONE`. The next independent directory inspection confirms the files ([C052](calls/05.md#c052)). This distinction prevents the analysis from treating a nonzero wrapper code as proof that no work was saved. It also shows which intermediate state the agent can preserve while making a smaller subsequent change.
+
+**The later change is local and visible in the recorded images.** The agent identifies a cropped table, reopens the saved scene and changes `cam.sensor_fit` to `VERTICAL` ([C055](calls/05.md#c055)). The original image returns below show the framing before and after that call. Final file metadata changes for the scene and render, while the OBJ sizes and modification times remain unchanged ([C058](calls/05.md#c058)); metadata alone is not proof of byte identity. The evidence supports preserving delivered geometry while refining the view, not restarting the reconstruction or proving full task correctness. The complete final message is retained at [R00410](trajectory/007.md#r00410), so readers can compare its claims with the actual files and returns.
+
+## Original Render Returns
+
+| Before the camera adjustment — C051 | After the camera adjustment — C057 |
+| :--- | :--- |
+| ![Original render before camera adjustment](media/a0188ef9d55a4d2e97c7cab191658388bfd3b6b617080bd820101e94c98c2afb.png) | ![Original render after camera adjustment](media/ac1a89c38f2b572d6842efa361a216b5b72d80fbef3f2e4a5f73f78be69d931d.png) |
+
+These are the original image bytes returned to the agent, extracted without resizing or editing. The later image includes the table boundaries; this demonstrates the framing change, not a complete evaluation of geometric or visual correctness.
+
+## Key Transition in the Workflow
+
+This diagram selects the decision points discussed above. The complete call sequence and all intervening records are linked below.
+
+```mermaid
+flowchart TD
+  A["C007: six-step plan call rejected by tool interface"] --> B["Input inspection, geometry and rendering work"]
+  B --> C["Gateway delivers T3 budget-change notice"]
+  C --> D["C049: 877.889 s remaining"]
+  D --> E["C050–C052: save/export, inspect render, confirm files"]
+  E --> F["C055: reopen saved scene; change camera sensor fit"]
+  F --> G["C057–C058: inspect new render and file metadata"]
+```
 
 ## Inspect the Evidence
-
-<details>
-<summary>Read the exact initial plan and recorded revisions</summary>
 
 ### Initial plan
 
@@ -56,8 +81,6 @@ Source line 379.
 ```text
 ~12.7 minutes remain and all required outputs are already written. One quick improvement: the current render crops the table (ortho scale 1.6 applied horizontally), while the reference shows the whole table. I'll switch the camera's sensor fit to vertical (keeping the spec's 1.6 scale) and re-render.
 ```
-
-</details>
 
 <details>
 <summary>Inspect the complete tool-call chain (58 calls)</summary>
